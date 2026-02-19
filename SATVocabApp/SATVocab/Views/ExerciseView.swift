@@ -13,6 +13,8 @@ struct ExerciseView: View {
     let group: LessonGroup
     let dayInWeek: Int
     var onBackToHome: () -> Void = {}
+    /// Called once when the user reaches the completion screen (lesson marked complete).
+    var onLessonComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
 
     private let totalQuestions: Int
@@ -20,12 +22,15 @@ struct ExerciseView: View {
     @State private var currentIndex: Int = 0
     @State private var correctCount: Int = 0
     @State private var isComplete: Bool = false
+    @State private var completionHopScale: CGFloat = 0.88
+    @State private var completionHopOffset: CGFloat = 24
 
-    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onBackToHome: @escaping () -> Void = {}) {
+    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
         self.group = group
         self.dayInWeek = dayInWeek
         self.onBackToHome = onBackToHome
+        self.onLessonComplete = onLessonComplete
         let set = ExerciseLoader.load(groupIndex: group.id, dayInWeek: dayInWeek)
         self.totalQuestions = set?.questions.count ?? 0
         self._queue = State(initialValue: set?.questions ?? [])
@@ -47,6 +52,7 @@ struct ExerciseView: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle("Exercises")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .tabBar)
     }
 
     private var comingSoonView: some View {
@@ -67,22 +73,39 @@ struct ExerciseView: View {
             ScrollView {
                 if currentIndex < queue.count {
                     let q = queue[currentIndex]
-                    MultipleChoiceQuestionView(
-                        question: q.question,
-                        choices: q.choices,
-                        correctIndex: q.correctIndex,
-                        definition: q.definition,
-                        word: q.word,
-                        themeColor: group.themeColor,
-                        onAnswer: { correct in
-                            if correct {
-                                correctCount += 1
-                            } else {
-                                queue.append(q.shuffled())
-                            }
-                            advanceToNext()
+                    let isReview = isReviewQuestion(q)
+                    VStack(alignment: .leading, spacing: 0) {
+                        if isReview {
+                            Text("Reviewing Previous Words!")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.white)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 12)
+                                .background(
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .fill(group.themeColor)
+                                )
+                                .padding(.horizontal, 20)
+                                .padding(.top, 16)
+                                .padding(.bottom, 12)
                         }
-                    )
+                        MultipleChoiceQuestionView(
+                            question: q.question,
+                            choices: q.choices,
+                            correctIndex: q.correctIndex,
+                            definition: q.definition,
+                            word: q.word,
+                            themeColor: group.themeColor,
+                            onAnswer: { correct in
+                                if correct {
+                                    correctCount += 1
+                                } else {
+                                    queue.append(q.shuffled())
+                                }
+                                advanceToNext()
+                            }
+                        )
+                    }
                 }
             }
         }
@@ -115,10 +138,22 @@ struct ExerciseView: View {
         .background(Color(.secondarySystemGroupedBackground))
     }
 
+    /// True if this question's word is in the current day's reviewBatches (vocab_schedule_25_weeks.json).
+    private func isReviewQuestion(_ q: ExerciseQuestion) -> Bool {
+        guard let word = q.word, !word.isEmpty else { return false }
+        let globalDay = group.id * 7 + dayInWeek
+        guard let reviewBatches = VocabScheduleLoader.reviewBatches(forDay: globalDay),
+              let batchKey = VocabAndTimestampsLoader.batchKey(forWord: word) else { return false }
+        return reviewBatches.contains(batchKey)
+    }
+
     private func advanceToNext() {
         currentIndex += 1
         if currentIndex >= queue.count {
+            completionHopScale = 0.88
+            completionHopOffset = 24
             isComplete = true
+            onLessonComplete()
         }
     }
 
@@ -154,6 +189,14 @@ struct ExerciseView: View {
             }
             .padding(.horizontal, 24)
             .padding(.bottom, 32)
+        }
+        .scaleEffect(completionHopScale)
+        .offset(y: completionHopOffset)
+        .onAppear {
+            withAnimation(.spring(response: 0.45, dampingFraction: 0.7)) {
+                completionHopScale = 1.0
+                completionHopOffset = 0
+            }
         }
     }
 }

@@ -1,14 +1,26 @@
 {
-  "Day 1": {
-    "mellifluous": 11.24,
-    "adjudicate": 108.08,
-    "concur": 190.24,
-    "ingenuous": 268.92,
-    "deter": 347.25,
-    "exotic": 426.73,
-    "absurd": 508.45,
-    "deface": 586.33,
-    "expound": 668.09,
-    "shrewd": 747.01
+    "Day 1": {
+      "mellifluous": 11.24,
+      "adjudicate": 108.08,
+      "concur": 190.24,
+      "ingenuous": 268.92,
+      "deter": 347.25,
+      "exotic": 426.73,
+      "absurd": 508.45,
+      "deface": 586.33,
+      "expound": 668.09,
+      "shrewd": 747.01
+    },
+    "Day 2": {
+      "opportune": 16.84,
+      "charlatan": 99.52,
+      "churlish": 176.44,
+      "dearth": 244.92,
+      "propagate": 310.76,
+      "menace": 381.73,
+      "outlandish": 443.89,
+      "denounce": 509.93,
+      "impeccable": 576.57,
+      "tangible": 636.69
+    }
   }
-}

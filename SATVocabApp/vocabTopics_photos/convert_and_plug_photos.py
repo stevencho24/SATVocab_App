@@ -1,22 +1,17 @@
 #!/usr/bin/env python3
 """
-Convert images in vocabTopics_photos to black-and-white and add them to
-SATVocabApp Assets.xcassets as Week1Theme ... Week25Theme.
+Copy/rename images from vocabTopics_photos into SATVocabApp Assets.xcassets
+as Week1Theme ... Week25Theme. No image processing; originals (e.g. PNG with
+transparency) are used as-is.
 Supports: (1) WeekN.png / 01.png style names, (2) theme-based filenames via mapping.
-Requires: Python 3, Pillow (pip install Pillow).
+Requires: Python 3 only (no Pillow).
 Run from repo root or from SATVocabApp.
 """
-import os
 import re
 import json
+import shutil
 from pathlib import Path
 from typing import Optional
-
-try:
-    from PIL import Image
-except ImportError:
-    print("Please install Pillow: pip install Pillow")
-    raise SystemExit(1)
 
 # Directory of this script
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -30,31 +25,34 @@ PHOTOS_DIRS = [SCRIPT_DIR, REPO_ROOT / "vocabTopics_photos"]
 
 # Week number (1-25) -> theme-based filename (must exist in one of PHOTOS_DIRS).
 # Matches LessonGroup.scrambledThemes() order (seed 12345). Review weeks (5,10,15,20,25) = None.
+# This mapping is by app theme: Week N shows the theme at themeIndexForWeek(N); the filename
+# here must match that theme (see PROJECT_OVERVIEW.md "Week/Theme Photos" and PHOTOS_README.md).
+# File types may be .png or .jpg; script checks both via find_file.
 WEEK_TO_THEME_FILE: dict[int, Optional[str]] = {
-    1: "chief_seattle_Seattle19th.jpg",
-    2: "washington_state_history_20th.jpg",
-    3: "washington_state20th.jpg",  # or add washington_state_21st.jpg when you have it
-    4: "tech_ai_1.jpg",
+    1: "chief_seattle_Seattle19th.png",           # Washington state history 19th century
+    2: "washington_state_history_20th.png",      # Washington state history 20th century
+    3: "washington_state20th.png",               # Washington state history 21st century (no 21st PNG; stem matches 20th)
+    4: "tech_ai_1.png",                          # Technology & AI 1
     5: None,   # REVIEW
-    6: "tech_ai_2.jpg",
-    7: "us_history_18th.jpg",
-    8: "us_history_19th.jpg",
-    9: "us_history_20th.jpg",
+    6: "tech_ai_2.png",                          # Technology & AI 2
+    7: "us_history_18th.png",                    # US history 18th century
+    8: "us_history_19th.png",                    # US history 19th century
+    9: "us_history_20th.png",                    # US history 20th century
     10: None,  # REVIEW
-    11: "us_history_21st.jpg",
-    12: "sports_1.jpg",
-    13: "climate_sustainability.jpg",
-    14: "pop_culture.jpg",
+    11: "us_history_21st.png",                   # US history 21st century
+    12: "sports_1.png",                          # Sports
+    13: "climate_sustainability.png",            # Climate change sustainability
+    14: "pop_culture.png",                       # Pop culture social media trends
     15: None,  # REVIEW
-    16: "space_astronomy.jpg",
-    17: "fitness_nutrition.jpg",
-    18: "sleep.jpg",
-    19: "women_in_stem.jpg",
+    16: "space_astronomy.png",                   # Space astronomy
+    17: "fitness_nutrition.png",                 # Fitness and nutrition
+    18: "sleep.png",                             # Sleep
+    19: "women_in_stem.png",                     # Women in STEM
     20: None,  # REVIEW
-    21: "women_in_us_history.jpg",
-    22: "mental_health_1_and_2.jpg",  # Philosophy and Ethics — use same if no dedicated photo
-    23: "mental_health_1_and_2.jpg",
-    24: "mental_health_1_and_2.jpg",
+    21: "women_in_us_history.png",               # Women in US history
+    22: "mental_health_1_and_2.png",             # Philosophy and Ethics (no dedicated PNG; reuse)
+    23: "mental_health_1_and_2.png",            # Mental health and Self Improvement 1
+    24: "mental_health_1_and_2.png",            # Mental health and Self Improvement 2
     25: None,  # REVIEW
 }
 
@@ -83,17 +81,12 @@ def find_photos_dir() -> Optional[Path]:
     return None
 
 def find_file(filename: str, photos_dir: Path) -> Optional[Path]:
-    """Find file by name (case-insensitive) in photos_dir."""
-    target = filename.lower()
+    """Find file by stem (case-insensitive); accepts .png, .jpg, .jpeg."""
+    target_stem = Path(filename).stem.lower()
     for f in photos_dir.iterdir():
-        if f.suffix.lower() in (".png", ".jpg", ".jpeg") and f.name.lower() == target:
+        if f.suffix.lower() in (".png", ".jpg", ".jpeg") and f.stem.lower() == target_stem:
             return f
     return None
-
-def convert_to_grayscale(src: Path) -> Image.Image:
-    """Open image and convert to grayscale (B&W)."""
-    img = Image.open(src).convert("RGB")
-    return img.convert("L")  # grayscale
 
 def ensure_imageset(week: int) -> Path:
     """Ensure WeekNTheme.imageset exists; return path to that folder."""
@@ -127,20 +120,20 @@ def main():
     extensions = (".png", ".jpg", ".jpeg")
     found: dict[int, Path] = {}
 
-    # 1) WeekN / 0N style
-    for f in photos_dir.iterdir():
-        if f.suffix.lower() in extensions:
-            w = week_number_from_filename(f.name)
-            if w is not None:
-                found[w] = f
-
-    # 2) Theme-based mapping
+    # 1) Theme-based mapping (preferred): matches app theme order from LessonGroup.scrambledThemes()
     for week, theme_file in WEEK_TO_THEME_FILE.items():
-        if week in found or theme_file is None:
+        if theme_file is None:
             continue
         path = find_file(theme_file, photos_dir)
         if path is not None:
             found[week] = path
+
+    # 2) WeekN / 0N style fallback for weeks still missing (e.g. no theme file found)
+    for f in photos_dir.iterdir():
+        if f.suffix.lower() in extensions:
+            w = week_number_from_filename(f.name)
+            if w is not None and w not in found:
+                found[w] = f
 
     if not found:
         print("No matching images in", photos_dir)
@@ -149,13 +142,13 @@ def main():
     for week in sorted(found.keys()):
         src = found[week]
         imageset_dir = ensure_imageset(week)
-        out_name = f"Week{week}Theme.png"
+        ext = src.suffix.lower()
+        out_name = f"Week{week}Theme{ext}"
         out_path = imageset_dir / out_name
         try:
-            img = convert_to_grayscale(src)
-            img.save(out_path, "PNG")
+            shutil.copy2(src, out_path)
             write_contents_json(imageset_dir, out_name)
-            print(f"Week {week}: {src.name} -> B&W -> {out_name}")
+            print(f"Week {week}: {src.name} -> {out_name}")
         except Exception as e:
             print(f"Week {week}: failed - {e}")
 

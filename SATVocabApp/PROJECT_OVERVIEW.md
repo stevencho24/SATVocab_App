@@ -144,6 +144,8 @@ A **Duolingo-style app** focused on SAT vocabulary: students master **1,000 SAT 
 - **Playback:** Play/pause, skip back/forward (15 s); **no auto-restart** when audio ends. **Progress freezes** at end (currentTime = duration); replay from beginning only when user taps play again.
 - **Completion state:** When playback reaches the end for the first time: **"To Exercises!"** appears in the top-right (nothing shown before that). Tapping it navigates to **ExerciseView**. All word buttons remain active; `AudioPlaybackController.didReachEnd` and view `hasCompletedPlaybackOnce` drive this.
 - **Nav bar:** Back (unchanged). No "Done"; only **"To Exercises!"** after first completion.
+- **Audio playback completion (persisted):** “Has the user listened through this lesson’s audio once?” is stored in **UserProgress** as **audioCompletedLessonIds** (a set of lesson indices 0–174). When **audio.didReachEnd** fires, **AudioLessonView** calls **progress.markAudioCompleted(lessonIndex)** and sets **hasCompletedPlaybackOnce = true**. On **onAppear**, if **progress.hasCompletedAudio(lessonIndex)** is true, the view restores **hasCompletedPlaybackOnce** so word buttons and “To Exercises!” are already available when the user returns to that lesson. **Applies to all 175 lessons.** Persistence is via **UserDefaults** (see “Progress persistence” below); the only way to clear it is **Reset Progress** (Me tab) or app deletion.
+- **“To Exercises!” button animation:** When the button first appears (playback reaches end), it uses a **jump animation** (scale from 0.6 → 1.15 → 1.0 with spring) and a **theme-colored highlight** (stroke around the button) that fades out after about 1.2 seconds.
 - **Light/dark mode:** All fonts and backgrounds use semantic colors (`.primary`, `.secondary`, `Color(.systemGroupedBackground)`) so the screen adapts to appearance.
 
 ### Layout (top → bottom)
@@ -175,6 +177,42 @@ A **Duolingo-style app** focused on SAT vocabulary: students master **1,000 SAT 
 
 ### Navigation
 - **Back button** available in both **Audio Lesson View** and **Exercise section** to return to homepage.
+
+---
+
+## App root: tab bar and shared progress
+
+**Reference:** The app root is **ContentView** (`SATVocab/ContentView.swift`), which hosts a **TabView** and a single **UserProgress** instance shared via **.environmentObject(progress)** so all tabs and pushed views (e.g. **AudioLessonView**, **ExerciseView**) use the same progress and persistence.
+
+### Tab bar (bottom)
+- **Four tabs** with labels and SF Symbol icons:
+  - **Home** (`house.fill`) — shows **HomepageView** (lesson path, top bar, soft-edge tab, circles).
+  - **Prizes** (`gift.fill`) — shows **PrizesTabView** (see below).
+  - **Review** (`book.fill`) — shows **ReviewPlaceholderView** (placeholder: “Review content coming soon.”).
+  - **Me** (`person.circle.fill`) — shows **MeView** (see below).
+
+### Me tab (MeView)
+- **Sections** are list headers with **content below** (no navigation to other screens):
+  - **Mission** — Short description of the app goal (master 1,000 words in 25 weeks, etc.).
+  - **About Us** — Short description of the app and team.
+  - **Privacy** — Statement that progress is stored locally and no personal data is collected or shared.
+  - **Reset Progress** — Explanation that clearing progress resets completed lessons, streak, and audio state. **Button:** “Reset Progress” (destructive). Tapping it shows an **alert**: “Are you sure?” with message “This will clear all your progress. You cannot undo this.” **Actions:** Cancel | Reset (destructive). Reset calls **progress.resetProgress()**.
+  - **Contact Us** — Placeholder contact text (e.g. support email).
+
+### Prizes tab (PrizesTabView)
+- **Two sections:**
+  - **Next Prize** — Single block, **centered at the top**, same data as the homepage prize popup (**progress.nextPrize**). Block style: image placeholder (e.g. gift icon), store name, discount, expiration. The **Next Prize** content is the **same data object** as the slide-up sheet opened from the Home tab soft-edge bar.
+  - **Earned Prizes** — Grid in **two columns**. Each earned prize is a **block** with: image placeholder, **caption area** showing **expiration date**, **date earned**, **business name**, and a tappable line **“For discount, show store this QR code!”**. When that line is tapped, a **popup/overlay** appears with a **placeholder QR code** and a Done button. UI is consistent across blocks. If the user has no earned prizes, show a message (e.g. “No prizes earned yet. Complete a 7-day streak to earn your first prize!”).
+- **EarnedPrizeEntry** (in **PrizeInfo.swift**) holds **prize** (PrizeInfo) and **dateEarned** (String). Earned list can be empty until streak logic awards prizes.
+
+### Progress persistence (UserProgress)
+- **All of UserProgress** is persisted to **UserDefaults**: **circlesCompleted**, **streakCount**, and **audioCompletedLessonIds** (lesson indices where the user has listened through the audio once).
+- **When it’s saved:** On **completeLesson()**, **markAudioCompleted(lessonIndex)**, and **resetProgress()**.
+- **When it’s loaded:** In **UserProgress**’s **init()** from UserDefaults.
+- **When it’s cleared:** Only when the user taps **Reset Progress** in the Me tab and confirms, or when the app is deleted. No automatic reset.
+
+### Exercise completion animation
+- When the user **reaches the exercise completion view** (“You did it!”), the completion view plays a **hop animation**: it appears with a slight scale down and offset, then animates (spring) to full scale and zero offset so the star and text “hop” into place.
 
 ---
 
@@ -245,10 +283,16 @@ These should be decided before building the homepage and audio views:
 
 ## Week/Theme Photos (vocabTopics_photos)
 
-- **Folder:** `SATVocabApp/vocabTopics_photos/` — place one image per **week** (1–25), named e.g. `Week1.png`, `Week2.png`, … or `01.png` … `25.png`.
-- **Black and white:** The script **convert_and_plug_photos.py** in that folder converts each image to **grayscale** and writes it into the app’s asset catalog.
-- **Plug-in:** Output assets are **Week1Theme** … **Week25Theme** in `Assets.xcassets`, so they appear in the lesson path hero and in the Audio Lesson cover. Weeks 5, 10, 15, 20, 25 are review weeks; you can use a placeholder image or omit (app falls back to theme color + icon).
-- **Run:** From project root: `python3 SATVocabApp/vocabTopics_photos/convert_and_plug_photos.py` (requires Python 3 and Pillow). See `vocabTopics_photos/PHOTOS_README.md` for details.
+- **Folder:** `vocabTopics_photos/` at repo root or `SATVocabApp/vocabTopics_photos/` — place images named by **theme** (or by week as fallback). See table in PHOTOS_README.
+- **No B&W:** The script **convert_and_plug_photos.py** **copies** images as-is (no grayscale); originals (e.g. PNG with transparency) are used so theme color shows through.
+- **Plug-in:** Output assets are **Week1Theme** … **Week25Theme** in `Assets.xcassets`, used in the lesson path hero and Audio Lesson cover. Weeks 5, 10, 15, 20, 25 are review weeks (no image; app uses theme color + studying placeholder).
+- **Run:** From project root: `python3 SATVocabApp/vocabTopics_photos/convert_and_plug_photos.py` (Python 3 only, no Pillow). See `vocabTopics_photos/PHOTOS_README.md` for the full week→theme→filename table.
+
+### Why assignment is by theme (not "received order")
+
+- **Problem:** Assigning week PNGs by **filesystem or received order** (e.g. whatever order files are in the folder, or `Week1.png` → Week 1 without regard to theme) can mismatch the app: the app shows a **fixed theme order** from `LessonGroup.scrambledThemes()` (seed 12345). Week 1 is always "Washington state history 19th century," Week 2 "Washington state history 20th century," etc. If the script had assigned photos in folder order, Week 1 might have shown "Sports" and Week 12 "Washington 19th," which would be wrong.
+- **Fix:** The script uses **`WEEK_TO_THEME_FILE`**, which maps **week number → theme-based filename** in the **same order as the app's themes**. Theme-based mapping is applied **first**; only for weeks that still have no file does the script fall back to `WeekN.png` / `01.png` style names.
+- **Source of truth:** The app's theme order is defined in `LessonGroup.swift` (scrambled groups: Washington 19th–21st, US 18th–21st, Technology & AI 1–2, Mental health 1–2, then single themes). The Python mapping is kept in sync so each **Week N** asset shows the **correct theme** for that week. The full week→theme→filename table is in **`vocabTopics_photos/PHOTOS_README.md`** and in comments in **`convert_and_plug_photos.py`**.
 
 ---
 
@@ -271,6 +315,13 @@ These updates improve clarity, performance, and feel of the exercise experience:
 | **Continue resets state** | When the user taps **Continue** after feedback, the view sets **showingFeedback = false** and **selectedIndex = nil**, then calls **onAnswer(isCorrect)**. | Ensures the next question appears in a clean state with no leftover selection or feedback UI. |
 | **Fade-in, pulse, and haptic on tap** | On tapping a choice: (1) **Feedback** fades in quickly (opacity transition, ~0.18s). (2) The **tapped choice button** briefly pulses (scale up then back to 1.0). (3) **Haptic** feedback is triggered (`UIImpactFeedbackGenerator(style: .light)`). | Gives immediate, satisfying feedback so the user feels the tap was registered; works on device (simulator may not vibrate). |
 | **Back to home pops to root** | The completion screen **"Back to home"** calls **onBackToHome()**, which is passed from **HomepageView** → **AudioLessonView** → **ExerciseView**. In **HomepageView**, **onBackToHome** sets **selectedLesson = nil**, clearing the navigation stack. | Returns the user to **HomepageView** (home) in one tap, instead of only dismissing to **AudioLessonView** and requiring a second back tap. |
+
+### Lesson completion and progress
+
+- **When a lesson is marked complete:** The **circle** is marked complete only when the user **reaches the exercise completion screen** (the “You did it!” view). They do **not** need to tap “Back to home”; **ExerciseView** calls **onLessonComplete()** once when it transitions to the completion state (in **advanceToNext()** when the last question is answered). That triggers **UserProgress.completeLesson()**, which increments **circlesCompleted** so **LessonCircleView** and **LessonPathView** show the checkmark and update the “current” circle.
+- **One completion per lesson:** Completion is triggered only from the exercise flow (reaching the completion screen). **onBackToHome** is used only to pop to the homepage; it does not call **completeLesson()**.
+- **Linear progression:** The user can redo any **completed** circle (word buttons and “To Exercises!” remain available when they re-enter). They **cannot** jump ahead: circles with **index > nextLessonIndex** are **upcoming** and disabled.
+- **Review days (e.g. Day 6–7):** No audio; **ReviewDayView** shows “Continue to exercises” and pushes **ExerciseView**. When the user reaches the exercise completion screen for that review day, **onLessonComplete()** runs and that day is marked complete the same way as audio days.
 
 ---
 
@@ -356,9 +407,11 @@ So the same template is reused; the app fills in question text, answer choices, 
 | `ExerciseData/week1_glossary.json` | Definitions and context sentences for Week 1 words (Day 1–5 batches); used by the exercise generator. |
 | `scripts/generate_week1_exercises.py` | Generates **exercise_templates** and **ExerciseData** for Day 1–7: one question per word, meaning/context mix, wrong options from other words’ definitions. Run from repo root: `python3 SATVocabApp/scripts/generate_week1_exercises.py`. |
 | `ExerciseData/Day1_exercises.json` … `Day7_exercises.json` | Per-question exercise data (question, choices, correct index, definition, word) for the app; generated by the script above. |
-| `vocabTopics_photos/` | Folder for week/theme photos. Name files `Week1.png` … `Week25.png` (or `01.png` … `25.png`). |
-| `vocabTopics_photos/convert_and_plug_photos.py` | Converts images to B&W and adds them to `Assets.xcassets` as **Week1Theme** … **Week25Theme**. |
+| `vocabTopics_photos/` | Folder for week/theme photos. Prefer theme-named files (see PHOTOS_README); fallback `Week1.png` … `Week25.png` or `01.png` … `25.png`. |
+| `vocabTopics_photos/convert_and_plug_photos.py` | Copies images (no B&W) into `Assets.xcassets` as **Week1Theme** … **Week25Theme**. Assignment by **theme** (WEEK_TO_THEME_FILE) to match app theme order; see PROJECT_OVERVIEW “Week/Theme Photos” and PHOTOS_README. |
 | `word_timestamps.json` | Per-day word timestamps for audio highlight and tap-to-seek in Audio Lesson. |
+| **App root & tabs** | **ContentView** — TabView (Home, Prizes, Review, Me); **UserProgress** created here and injected via `.environmentObject(progress)`. **MeView** — Me tab (Mission, About Us, Privacy, Reset Progress with confirmation alert, Contact Us). **PrizesTabView** — Next Prize (shared with homepage) + Earned Prizes grid + QR popup. **ReviewPlaceholderView** — Placeholder for Review tab. |
+| **UserProgress** | Persisted to **UserDefaults** (circlesCompleted, streakCount, audioCompletedLessonIds). Cleared only by Reset Progress (Me tab) or app deletion. See “Progress persistence” above. |
 
 ---
 

@@ -2,8 +2,8 @@
 //  AudioPlaybackController.swift
 //  SAT Vocab App
 //
-//  Plays a single WAV from the bundle. For now uses vocabulary_lesson_Day1_2026-02-18.wav;
-//  replace with per-day naming (e.g. vocabulary_lesson_Day{N}_*.wav) when multiple files exist.
+//  Plays the lesson WAV for the given day. Discovers by name: vocabulary_lesson_Day{N}_*.wav
+//  (e.g. vocabulary_lesson_Day1_2026-02-18.wav, vocabulary_lesson_Day2_2026-02-19.wav).
 //
 
 import AVFoundation
@@ -31,14 +31,18 @@ final class AudioPlaybackController: NSObject, ObservableObject {
         stopTimer()
     }
 
-    /// Resource name for the lesson WAV. For now always Day 1; later use dayNumber for vocabulary_lesson_Day{N}_*.wav.
-    private func audioResourceName() -> String {
-        // When you have one file per day, use: "vocabulary_lesson_Day\(dayNumber)_..." or discover by day.
-        "vocabulary_lesson_Day1_2026-02-18"
+    /// Find the first WAV in the bundle whose name matches vocabulary_lesson_Day{N}_*.
+    private func audioResourceURL() -> URL? {
+        let prefix = "vocabulary_lesson_Day\(dayNumber)_"
+        guard let urls = Bundle.main.urls(forResourcesWithExtension: "wav", subdirectory: nil) else { return nil }
+        return urls.first { url in
+            let name = url.deletingPathExtension().lastPathComponent
+            return name.hasPrefix(prefix) || name == "vocabulary_lesson_Day\(dayNumber)"
+        }
     }
 
     private func loadAndPrepare() {
-        guard let url = Bundle.main.url(forResource: audioResourceName(), withExtension: "wav") else {
+        guard let url = audioResourceURL() else {
             duration = 0
             return
         }

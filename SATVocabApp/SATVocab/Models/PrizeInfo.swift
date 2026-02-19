@@ -24,3 +24,10 @@ struct PrizeInfo {
         couponImageName: nil
     )
 }
+
+/// Earned prize entry (prize + date earned) for Prizes tab.
+struct EarnedPrizeEntry: Identifiable {
+    let id: String
+    let prize: PrizeInfo
+    let dateEarned: String
+}

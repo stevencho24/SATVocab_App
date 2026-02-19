@@ -15,6 +15,24 @@ struct WordWithTimestamp: Identifiable {
 }
 
 enum VocabAndTimestampsLoader {
+    private static var cachedWordToBatchKey: [String: String]? = {
+        guard let url = Bundle.main.url(forResource: "vocab_day_assignments", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let json = try? JSONSerialization.jsonObject(with: data) as? [String: [String]] else { return nil }
+        var map: [String: String] = [:]
+        for (key, words) in json {
+            for word in words {
+                map[word] = key
+            }
+        }
+        return map
+    }()
+
+    /// Batch key ("Day 1", "Day 2", …) that contains the given word. Nil if unknown or file missing.
+    static func batchKey(forWord word: String) -> String? {
+        cachedWordToBatchKey?[word]
+    }
+
     /// JSON "Day #" key for (groupIndex 0-based, dayInWeek 1–7). Only 1–5 have keys; 6–7 are review.
     static func dayKey(groupIndex: Int, dayInWeek: Int) -> String? {
         guard dayInWeek >= 1, dayInWeek <= 5 else { return nil }

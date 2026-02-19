@@ -27,7 +27,10 @@ struct AudioLessonView: View {
     let dayInWeek: Int
     var onComplete: () -> Void = {}
     var onBackToHome: () -> Void = {}
+    /// Called when the user reaches the exercise completion screen (lesson marked complete).
+    var onLessonComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject var progress: UserProgress
 
     /// Day # for JSON and future audio naming (1–5, 8–12, …). Only 1–5 have audio/vocab; this view is not shown for 6–7.
     private var dayNumber: Int { group.id * 7 + dayInWeek }
@@ -36,13 +39,16 @@ struct AudioLessonView: View {
     private let wordsWithTimestamps: [WordWithTimestamp]
     @State private var hasCompletedPlaybackOnce = false
     @State private var showExerciseView = false
+    @State private var toExercisesButtonScale: CGFloat = 0.6
+    @State private var toExercisesHighlightOpacity: Double = 1.0
 
-    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onComplete: @escaping () -> Void = {}, onBackToHome: @escaping () -> Void = {}) {
+    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onComplete: @escaping () -> Void = {}, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
         self.group = group
         self.dayInWeek = dayInWeek
         self.onComplete = onComplete
         self.onBackToHome = onBackToHome
+        self.onLessonComplete = onLessonComplete
         let dayNum = group.id * 7 + dayInWeek
         _audio = StateObject(wrappedValue: AudioPlaybackController(dayNumber: dayNum))
         wordsWithTimestamps = VocabAndTimestampsLoader.wordsWithTimestamps(groupIndex: group.id, dayInWeek: dayInWeek)
@@ -62,14 +68,16 @@ struct AudioLessonView: View {
                     let side = min(allocatedHeight, maxCoverWidth)
                     ZStack {
                         group.themeColor
-                        Image(systemName: "photo.fill")
-                            .font(.system(size: 36))
-                            .foregroundStyle(.white.opacity(0.5))
-                        Image(weekThemeImageName(weekIndex: group.id))
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: side, height: side)
-                            .clipped()
+                        if group.isReviewWeek {
+                            Image(systemName: "book.fill")
+                                .font(.system(size: 36))
+                                .foregroundStyle(.white.opacity(0.6))
+                        } else {
+                            Image(weekThemeImageName(weekIndex: group.id))
+                                .resizable()
+                                .scaledToFit()
+                                .frame(width: side, height: side, alignment: .bottom)
+                        }
                     }
                     .frame(width: side, height: side)
                     .clipShape(RoundedRectangle(cornerRadius: coverCornerRadius))
@@ -151,6 +159,7 @@ struct AudioLessonView: View {
         .navigationTitle("Audio Lesson")
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(false)
+        .toolbar(.hidden, for: .tabBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 if hasCompletedPlaybackOnce {
@@ -158,15 +167,47 @@ struct AudioLessonView: View {
                         showExerciseView = true
                     }
                     .foregroundStyle(.primary)
+                    .scaleEffect(toExercisesButtonScale)
+                    .overlay {
+                        RoundedRectangle(cornerRadius: 8)
+                            .stroke(group.themeColor, lineWidth: 2)
+                            .opacity(toExercisesHighlightOpacity)
+                            .padding(-4)
+                    }
                 }
             }
         }
+        .onAppear {
+            if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
+                hasCompletedPlaybackOnce = true
+                toExercisesButtonScale = 1.0
+                toExercisesHighlightOpacity = 0
+            }
+        }
         .onChange(of: audio.didReachEnd) { _, reached in
-            if reached { hasCompletedPlaybackOnce = true }
+            if reached {
+                hasCompletedPlaybackOnce = true
+                progress.markAudioCompleted(lessonIndex: lessonIndex)
+                toExercisesButtonScale = 0.6
+                toExercisesHighlightOpacity = 1.0
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.6)) {
+                    toExercisesButtonScale = 1.15
+                }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
+                    withAnimation(.easeOut(duration: 0.2)) {
+                        toExercisesButtonScale = 1.0
+                    }
+                }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+                    withAnimation(.easeOut(duration: 0.4)) {
+                        toExercisesHighlightOpacity = 0
+                    }
+                }
+            }
         }
         .background {
             NavigationLink(
-                destination: ExerciseView(lessonIndex: lessonIndex, group: group, dayInWeek: dayInWeek, onBackToHome: onBackToHome),
+                destination: ExerciseView(lessonIndex: lessonIndex, group: group, dayInWeek: dayInWeek, onBackToHome: onBackToHome, onLessonComplete: onLessonComplete),
                 isActive: $showExerciseView
             ) {
                 EmptyView()
@@ -221,5 +262,6 @@ struct AudioLessonView: View {
             group: LessonGroup.allGroups(totalLessons: 175)[0],
             dayInWeek: 1
         )
+        .environmentObject(UserProgress())
     }
 }

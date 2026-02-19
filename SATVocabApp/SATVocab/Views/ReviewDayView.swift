@@ -9,10 +9,15 @@
 import SwiftUI
 
 struct ReviewDayView: View {
+    let lessonIndex: Int
     let group: LessonGroup
     let dayInWeek: Int
-    var onContinueToExercises: () -> Void = {}
+    var onBackToHome: () -> Void = {}
+    /// Called when the user reaches the exercise completion screen (lesson marked complete).
+    var onLessonComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
+
+    @State private var showExerciseView = false
 
     var body: some View {
         VStack(spacing: 24) {
@@ -25,8 +30,7 @@ struct ReviewDayView: View {
                 .multilineTextAlignment(.center)
                 .padding(.horizontal)
             Button("Continue to exercises") {
-                onContinueToExercises()
-                dismiss()
+                showExerciseView = true
             }
             .buttonStyle(.borderedProminent)
         }
@@ -34,12 +38,27 @@ struct ReviewDayView: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle("Week \(group.id + 1): \(group.name) Day \(dayInWeek)")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .tabBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Button("Done") {
                     dismiss()
                 }
                 .foregroundStyle(.primary)
+            }
+        }
+        .background {
+            NavigationLink(
+                destination: ExerciseView(
+                    lessonIndex: lessonIndex,
+                    group: group,
+                    dayInWeek: dayInWeek,
+                    onBackToHome: onBackToHome,
+                    onLessonComplete: onLessonComplete
+                ),
+                isActive: $showExerciseView
+            ) {
+                EmptyView()
             }
         }
     }

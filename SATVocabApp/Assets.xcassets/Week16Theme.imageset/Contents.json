@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "filename": "Week16Theme.png",
+      "idiom": "universal",
+      "scale": "1x"
+    },
+    {
+      "filename": "Week16Theme.png",
+      "idiom": "universal",
+      "scale": "2x"
+    },
+    {
+      "filename": "Week16Theme.png",
+      "idiom": "universal",
+      "scale": "3x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

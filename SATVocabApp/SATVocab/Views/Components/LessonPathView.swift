@@ -32,8 +32,14 @@ struct LessonPathView: View {
     }
 }
 
-/// Hero strip height for theme image placeholder (same across all week cards).
+/// Hero strip height for theme image (same across all week cards).
 private let heroPlaceholderHeight: CGFloat = 160
+
+/// Asset catalog name for week theme image (Week1Theme … Week25Theme). Review weeks use placeholder.
+private func weekThemeImageName(weekIndex: Int) -> String {
+    let n = max(1, min(25, weekIndex + 1))
+    return "Week\(n)Theme"
+}
 
 struct LessonGroupRow: View {
     let group: LessonGroup
@@ -43,12 +49,19 @@ struct LessonGroupRow: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            // Hero placeholder: group color background, 160pt, SF symbol. Replace with B&W image later.
+            // Hero: theme color background, week image on top (or studying placeholder for review weeks).
             ZStack {
                 group.themeColor
-                Image(systemName: "photo.fill")
-                    .font(.system(size: 44))
-                    .foregroundStyle(.white.opacity(0.6))
+                if group.isReviewWeek {
+                    Image(systemName: "book.fill")
+                        .font(.system(size: 44))
+                        .foregroundStyle(.white.opacity(0.6))
+                } else {
+                    Image(weekThemeImageName(weekIndex: group.id))
+                        .resizable()
+                        .scaledToFit()
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
+                }
             }
             .frame(height: heroPlaceholderHeight)
             .frame(maxWidth: .infinity)

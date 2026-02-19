@@ -13,7 +13,7 @@ struct LessonDestination: Identifiable, Hashable {
 }
 
 struct HomepageView: View {
-    @StateObject private var progress = UserProgress()
+    @EnvironmentObject var progress: UserProgress
     @State private var showPrizeSheet = false
     @State private var selectedLesson: LessonDestination? = nil
     
@@ -45,7 +45,7 @@ struct HomepageView: View {
             }
             .background(Color(.systemGroupedBackground))
             .sheet(isPresented: $showPrizeSheet) {
-                PrizeDetailSheet(prize: .sample)
+                PrizeDetailSheet(prize: progress.nextPrize)
             }
             .navigationDestination(item: $selectedLesson) { dest in
                 audioLessonDestination(for: dest)
@@ -78,20 +78,21 @@ struct HomepageView: View {
         if groupIndex >= 0, groupIndex < groups.count {
             let group = groups[groupIndex]
             if isReviewDay(group: group, dayInWeek: dayInWeek) {
-                ReviewDayView(group: group, dayInWeek: dayInWeek) {
-                    progress.completeLesson()
-                    selectedLesson = nil
-                }
+                ReviewDayView(
+                    lessonIndex: dest.id,
+                    group: group,
+                    dayInWeek: dayInWeek,
+                    onBackToHome: { selectedLesson = nil },
+                    onLessonComplete: { progress.completeLesson() }
+                )
             } else {
                 AudioLessonView(
                     lessonIndex: dest.id,
                     group: group,
                     dayInWeek: dayInWeek,
-                    onComplete: {
-                        progress.completeLesson()
-                        selectedLesson = nil
-                    },
-                    onBackToHome: { selectedLesson = nil }
+                    onComplete: { },
+                    onBackToHome: { selectedLesson = nil },
+                    onLessonComplete: { progress.completeLesson() }
                 )
             }
         } else {
@@ -102,4 +103,5 @@ struct HomepageView: View {
 
 #Preview {
     HomepageView()
+        .environmentObject(UserProgress())
 }
