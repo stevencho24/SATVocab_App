@@ -1,0 +1,485 @@
+{
+  "day": 6,
+  "questions": [
+    {
+      "question": "persevere most nearly means:",
+      "choices": [
+        "to express grief or regret",
+        "to judge or settle a dispute",
+        "extremely beautiful or delicate",
+        "to continue despite difficulty"
+      ],
+      "correctIndex": 3,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "The ______ man struggled to climb the stairs.",
+      "choices": [
+        "propagate",
+        "corpulent",
+        "ruminate",
+        "mellifluous"
+      ],
+      "correctIndex": 1,
+      "definition": "fat; having a large body",
+      "word": "corpulent"
+    },
+    {
+      "question": "obscure most nearly means:",
+      "choices": [
+        "firm and unwavering",
+        "well-timed; suitable for the occasion",
+        "distress caused by humiliation or failure",
+        "unclear; not well known"
+      ],
+      "correctIndex": 3,
+      "definition": "unclear; not well known",
+      "word": "obscure"
+    },
+    {
+      "question": "The two amounts were ______.",
+      "choices": [
+        "burgeon",
+        "abolish",
+        "equivalent",
+        "outlandish"
+      ],
+      "correctIndex": 2,
+      "definition": "equal in value or meaning",
+      "word": "equivalent"
+    },
+    {
+      "question": "indolent most nearly means:",
+      "choices": [
+        "to damage or spoil the surface of",
+        "varied in appearance; multicolored",
+        "clever and sharp in judgment",
+        "lazy; avoiding effort"
+      ],
+      "correctIndex": 3,
+      "definition": "lazy; avoiding effort",
+      "word": "indolent"
+    },
+    {
+      "question": "The movement sought to ______ the tax.",
+      "choices": [
+        "ingenuous",
+        "propagate",
+        "abolish",
+        "indolent"
+      ],
+      "correctIndex": 2,
+      "definition": "to formally end or eliminate",
+      "word": "abolish"
+    },
+    {
+      "question": "heinous most nearly means:",
+      "choices": [
+        "utterly wicked; abominable",
+        "to agree",
+        "flawless; without fault",
+        "firm and unwavering"
+      ],
+      "correctIndex": 0,
+      "definition": "utterly wicked; abominable",
+      "word": "heinous"
+    },
+    {
+      "question": "She remained ______ in her support.",
+      "choices": [
+        "steadfast",
+        "cajole",
+        "preservation",
+        "impeccable"
+      ],
+      "correctIndex": 0,
+      "definition": "firm and unwavering",
+      "word": "steadfast"
+    },
+    {
+      "question": "variegated most nearly means:",
+      "choices": [
+        "to explain in detail",
+        "varied in appearance; multicolored",
+        "sweet-sounding; pleasing to the ear",
+        "flawless; without fault"
+      ],
+      "correctIndex": 1,
+      "definition": "varied in appearance; multicolored",
+      "word": "variegated"
+    },
+    {
+      "question": "The ______ lace was hand-made.",
+      "choices": [
+        "exquisite",
+        "exacerbate",
+        "tangible",
+        "abolish"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely beautiful or delicate",
+      "word": "exquisite"
+    },
+    {
+      "question": "cajole most nearly means:",
+      "choices": [
+        "to agree",
+        "rude; mean-spirited",
+        "to persuade by flattery or coaxing",
+        "fat; having a large body"
+      ],
+      "correctIndex": 2,
+      "definition": "to persuade by flattery or coaxing",
+      "word": "cajole"
+    },
+    {
+      "question": "To his ______, he forgot the lines on stage.",
+      "choices": [
+        "chagrin",
+        "ruminate",
+        "rectify",
+        "dearth"
+      ],
+      "correctIndex": 0,
+      "definition": "distress caused by humiliation or failure",
+      "word": "chagrin"
+    },
+    {
+      "question": "preservation most nearly means:",
+      "choices": [
+        "to discourage or prevent from acting",
+        "to continue despite difficulty",
+        "the act of keeping something intact",
+        "ridiculous; contrary to reason"
+      ],
+      "correctIndex": 2,
+      "definition": "the act of keeping something intact",
+      "word": "preservation"
+    },
+    {
+      "question": "The town's population began to ______.",
+      "choices": [
+        "burgeon",
+        "absurd",
+        "concur",
+        "denounce"
+      ],
+      "correctIndex": 0,
+      "definition": "to grow or expand rapidly",
+      "word": "burgeon"
+    },
+    {
+      "question": "rectify most nearly means:",
+      "choices": [
+        "capable of being touched; real",
+        "fat; having a large body",
+        "to agree",
+        "to correct or make right"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct or make right",
+      "word": "rectify"
+    },
+    {
+      "question": "The ______ ended the stalemate.",
+      "choices": [
+        "concession",
+        "opportune",
+        "outlandish",
+        "lament"
+      ],
+      "correctIndex": 0,
+      "definition": "something granted; a compromise",
+      "word": "concession"
+    },
+    {
+      "question": "lament most nearly means:",
+      "choices": [
+        "to express grief or regret",
+        "flawless; without fault",
+        "rude; mean-spirited",
+        "ridiculous; contrary to reason"
+      ],
+      "correctIndex": 0,
+      "definition": "to express grief or regret",
+      "word": "lament"
+    },
+    {
+      "question": "He would ______ for days on a single problem.",
+      "choices": [
+        "lament",
+        "opportune",
+        "ruminate",
+        "exacerbate"
+      ],
+      "correctIndex": 2,
+      "definition": "to think deeply; to chew cud",
+      "word": "ruminate"
+    },
+    {
+      "question": "exacerbate most nearly means:",
+      "choices": [
+        "foreign; strikingly unusual",
+        "firm and unwavering",
+        "to make worse",
+        "a fraud; someone who pretends to have skills"
+      ],
+      "correctIndex": 2,
+      "definition": "to make worse",
+      "word": "exacerbate"
+    },
+    {
+      "question": "New data ______ the earlier hypothesis.",
+      "choices": [
+        "adjudicate",
+        "expound",
+        "disprove",
+        "ruminate"
+      ],
+      "correctIndex": 2,
+      "definition": "to show to be false",
+      "word": "disprove"
+    },
+    {
+      "question": "opportune most nearly means:",
+      "choices": [
+        "to correct or make right",
+        "well-timed; suitable for the occasion",
+        "to spread or multiply",
+        "to make worse"
+      ],
+      "correctIndex": 1,
+      "definition": "well-timed; suitable for the occasion",
+      "word": "opportune"
+    },
+    {
+      "question": "The ______ sold fake cures to the sick.",
+      "choices": [
+        "variegated",
+        "exotic",
+        "ruminate",
+        "charlatan"
+      ],
+      "correctIndex": 3,
+      "definition": "a fraud; someone who pretends to have skills",
+      "word": "charlatan"
+    },
+    {
+      "question": "churlish most nearly means:",
+      "choices": [
+        "utterly wicked; abominable",
+        "varied in appearance; multicolored",
+        "to agree",
+        "rude; mean-spirited"
+      ],
+      "correctIndex": 3,
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    },
+    {
+      "question": "There was a ______ of qualified applicants.",
+      "choices": [
+        "tangible",
+        "charlatan",
+        "dearth",
+        "adjudicate"
+      ],
+      "correctIndex": 2,
+      "definition": "a scarcity or lack of something",
+      "word": "dearth"
+    },
+    {
+      "question": "propagate most nearly means:",
+      "choices": [
+        "firm and unwavering",
+        "to spread or multiply",
+        "to judge or settle a dispute",
+        "lazy; avoiding effort"
+      ],
+      "correctIndex": 1,
+      "definition": "to spread or multiply",
+      "word": "propagate"
+    },
+    {
+      "question": "Pollution is a ______ to public health.",
+      "choices": [
+        "menace",
+        "exquisite",
+        "equivalent",
+        "deface"
+      ],
+      "correctIndex": 0,
+      "definition": "a threat or danger",
+      "word": "menace"
+    },
+    {
+      "question": "outlandish most nearly means:",
+      "choices": [
+        "to formally end or eliminate",
+        "bizarre; strikingly odd",
+        "something granted; a compromise",
+        "firm and unwavering"
+      ],
+      "correctIndex": 1,
+      "definition": "bizarre; strikingly odd",
+      "word": "outlandish"
+    },
+    {
+      "question": "The senator rose to ______ the policy.",
+      "choices": [
+        "denounce",
+        "propagate",
+        "deter",
+        "tangible"
+      ],
+      "correctIndex": 0,
+      "definition": "to publicly condemn",
+      "word": "denounce"
+    },
+    {
+      "question": "impeccable most nearly means:",
+      "choices": [
+        "to show to be false",
+        "to damage or spoil the surface of",
+        "equal in value or meaning",
+        "flawless; without fault"
+      ],
+      "correctIndex": 3,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "The plan produced ______ results.",
+      "choices": [
+        "cajole",
+        "abolish",
+        "tangible",
+        "lament"
+      ],
+      "correctIndex": 2,
+      "definition": "capable of being touched; real",
+      "word": "tangible"
+    },
+    {
+      "question": "mellifluous most nearly means:",
+      "choices": [
+        "sweet-sounding; pleasing to the ear",
+        "to persuade by flattery or coaxing",
+        "to continue despite difficulty",
+        "bizarre; strikingly odd"
+      ],
+      "correctIndex": 0,
+      "definition": "sweet-sounding; pleasing to the ear",
+      "word": "mellifluous"
+    },
+    {
+      "question": "The judge was asked to ______ the dispute between the two parties.",
+      "choices": [
+        "adjudicate",
+        "exacerbate",
+        "rectify",
+        "obscure"
+      ],
+      "correctIndex": 0,
+      "definition": "to judge or settle a dispute",
+      "word": "adjudicate"
+    },
+    {
+      "question": "concur most nearly means:",
+      "choices": [
+        "capable of being touched; real",
+        "to agree",
+        "to correct or make right",
+        "lazy; avoiding effort"
+      ],
+      "correctIndex": 1,
+      "definition": "to agree",
+      "word": "concur"
+    },
+    {
+      "question": "The ______ child believed everything he was told.",
+      "choices": [
+        "exotic",
+        "ingenuous",
+        "steadfast",
+        "denounce"
+      ],
+      "correctIndex": 1,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    },
+    {
+      "question": "deter most nearly means:",
+      "choices": [
+        "extremely beautiful or delicate",
+        "to think deeply; to chew cud",
+        "lazy; avoiding effort",
+        "to discourage or prevent from acting"
+      ],
+      "correctIndex": 3,
+      "definition": "to discourage or prevent from acting",
+      "word": "deter"
+    },
+    {
+      "question": "The market sold ______ fruits from tropical regions.",
+      "choices": [
+        "deface",
+        "shrewd",
+        "exotic",
+        "exacerbate"
+      ],
+      "correctIndex": 2,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "absurd most nearly means:",
+      "choices": [
+        "a threat or danger",
+        "ridiculous; contrary to reason",
+        "to show to be false",
+        "to think deeply; to chew cud"
+      ],
+      "correctIndex": 1,
+      "definition": "ridiculous; contrary to reason",
+      "word": "absurd"
+    },
+    {
+      "question": "Vandals had ______ the monument with graffiti.",
+      "choices": [
+        "deface",
+        "shrewd",
+        "denounce",
+        "obscure"
+      ],
+      "correctIndex": 0,
+      "definition": "to damage or spoil the surface of",
+      "word": "deface"
+    },
+    {
+      "question": "expound most nearly means:",
+      "choices": [
+        "to correct or make right",
+        "fat; having a large body",
+        "to formally end or eliminate",
+        "to explain in detail"
+      ],
+      "correctIndex": 3,
+      "definition": "to explain in detail",
+      "word": "expound"
+    },
+    {
+      "question": "A ______ investor avoids unnecessary risks.",
+      "choices": [
+        "shrewd",
+        "absurd",
+        "obscure",
+        "chagrin"
+      ],
+      "correctIndex": 0,
+      "definition": "clever and sharp in judgment",
+      "word": "shrewd"
+    }
+  ]
+}

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		06461A192F4636530008278F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		06461A082F4636510008278F /* SATVocabApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SATVocabApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		06461A182F4636530008278F /* SATVocabAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SATVocabAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		06461A222F4636530008278F /* SATVocabAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SATVocabAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day1_2026-02-18.wav"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +84,7 @@
 				06461A1B2F4636530008278F /* SATVocabAppTests */,
 				06461A252F4636530008278F /* SATVocabAppUITests */,
 				06461A092F4636510008278F /* Products */,
+				06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

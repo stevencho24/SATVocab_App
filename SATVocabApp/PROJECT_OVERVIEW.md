@@ -1,0 +1,365 @@
+# SAT Vocabulary App — Project Overview
+
+## Target Audience
+**All SAT/ACT preparing students**
+
+---
+
+## App Concept
+A **Duolingo-style app** focused on SAT vocabulary: students master **1,000 SAT words in 25 weeks** using a structured, peer-reviewed exercise cadence.
+
+---
+
+## Core Value Proposition
+**Master 1000 SAT vocabulary in just 25 weeks with peer-reviewed exercises and a clear review cadence.**
+
+---
+
+## Goals
+- **Learn the 1,000 SAT vocab words** — full coverage in 25 weeks with a clear review schedule.
+- **Keep daily time short** — **~10 min audio lesson** + **~10 min exercises** each day (~20 min total).
+- **AUDIO CENTRIC** — Design so kids **want to come back every day**: fun, motivating, and effective vocab lessons built around audio.
+
+---
+
+## Engagement & Rewards
+- **7-day streak prize:** Users who maintain a streak from the start of the week through 7 consecutive days receive a **discount coupon at a nearby store**.
+- Streaks are counted from the **start of a week**.
+
+---
+
+## Daily User Flow
+1. **Listen** to the **audio lesson** for the day.
+2. **Complete** the **Daily Problem-Solving Exercises**.
+   - Exercises test **new words** and **review older words**.
+   - Content is driven by **`vocab_day_assignments.json`**.
+   - The app generates **multiple-choice problems** from the assigned words.
+
+---
+
+## App UI: Homepage View (Duolingo-style)
+
+**Reference:** Structure follows the Duolingo-style path (scrollable lesson path, grouped nodes, top metrics).
+
+### Top bar (always visible)
+- **Left → right:**  
+  **`# weeks / 25 weeks`** (graduation cap icon) | **`circles_completed × 10 words`** (letter icon) | **`streak N / 7`** (flame icon)
+- **Metrics calculation:**
+  - **# weeks:** Determined by which nth group the user is currently doing (based on internal storage of completed circles/lessons).
+  - **circles_completed × 10:** Each circle/lesson = 10 words. Count of completed circles × 10 = total words mastered.
+  - **streak N / 7:** Internal storage tracks consecutive days the user completed a lesson/circle.
+
+### Soft-edge tab (below top bar)
+- **Rounded edge bar** showing:
+  - **Current to-do topic**
+  - **nth week**
+  - **Next prize** (e.g., "3 days to coupon")
+- **Right portion of this bar:** Acts as a sidebar/tappable area for prize info.
+- **When tapped:** Opens a **slide-up page** with prize details:
+  - QR code
+  - Name of the cafe/store
+  - Amount of discount
+  - Location of cafe/store
+  - Expiration date of coupon
+  - Image of coupon
+
+### Main content: lesson path
+- **Scrollable** vertically; user scrolls to find and tap the desired vocab lesson (day).
+- **Groups of circles:**
+  - Each group = **7 circles** (5 new vocab days + 2 review days, per `vocab_1000_schedule_25_weeks.xlsx`).
+  - Each group has its own **theme**, **name**, **color**, and **image**.
+  - **All circles within a group share the same inner circle color.**
+  - After one group of 7, the next group of 7 circles gets a **new theme/color**.
+- **Each circle = one day:** One circle = one day's lesson (audio + exercises).
+  - Each circle loads a **different audio file** and **vocab exercise lesson**.
+  - Tapping a circle leads to its respective lesson.
+
+### Circle states
+| State | Appearance |
+|-------|------------|
+| **Completed** | Checkmark **centered inside** the circle (lesson done). |
+| **To be completed** | Gray (future / locked or just not done yet). |
+| **Current / next lesson not done** | **Yellow/golden outline** on the **single circle** (the next lesson the user hasn't started; not tied to a specific date since users can start any day). |
+
+### Visual separation
+- Groups are **clearly separated** visually (different background color per group, card/container, or divider between groups).
+
+### Interaction
+- Tapping a circle (especially the one with the yellow/golden outline) opens the **Audio Lesson View** (see below).
+
+### Screen overflow prevention (all iOS devices)
+- **Problem:** Each week row shows 7 lesson circles in a horizontal row. With fixed circle size (~52pt) and spacing, the row width (~492pt) exceeded the usable width on many iPhones in portrait (e.g. ~390pt), so content overflowed off the right edge and was cut off.
+- **Approach:** Each week’s row of circles is placed inside a **horizontal ScrollView** (scroll indicators off). The row keeps its natural width, but users can swipe horizontally within the row to see all 7 circles. The main screen stays within the device bounds; no horizontal overflow. This works across all iOS device sizes (narrow phones to larger screens) without changing circle size or layout density.
+
+### Themes, review weeks, and hero image (lesson path blocks)
+
+**20 themes (assigned to 20 of 25 weeks):**
+- Washington state history 19th century, 20th century, 21st century  
+- US history 18th century, 19th century, 20th century, 21st century  
+- Technology & AI 1, Technology & AI 2  
+- Mental health and Self Improvement 1, Mental health and Self Improvement 2  
+- Sports, Climate change sustainability, Pop culture social media trends, Space astronomy, Fitness and nutrition, Sleep, Women in STEM, Women in US history, Philosophy and Ethics  
+
+**Scramble rules:** Themes are scrambled (order randomized) with these constraints:
+- **Historical topics** stay in chronological order: Washington 19th → 20th → 21st; US 18th → 19th → 20th → 21st. They do not need to be adjacent, but must not be out of order.
+- **“1 & 2” themes** stay sequential: Technology & AI 1 before 2; Mental health 1 before 2. Not required to be adjacent.
+
+**Review weeks (every 5th week):** Weeks **5, 10, 15, 20, 25** are review weeks. They are **not** assigned a theme. Display names:
+- Week 5 → **First Review Week**
+- Week 10 → **Second Review Week**
+- Week 15 → **Third Review Week**
+- Week 20 → **Fourth Review Week**
+- Week 25 → **Fifth Review Week**
+
+**Hero image placeholder (top of each week card):**
+- **Height:** 160 pt (fixed; same for all week cards).
+- **Background:** Group theme color for that week.
+- **Placeholder content:** SF Symbol (e.g. `photo.fill`) until a real image is added. **Week/theme photos:** Use the **vocabTopics_photos** folder and script (see “Week/Theme Photos” below) to add **black-and-white** images per week; they plug into **Week1Theme** … **Week25Theme** in the asset catalog and show here and in the Audio Lesson cover.
+- **Placement:** Inside each lesson-path block, above the “Week N” / theme name and the row of circles. Corners clipped to the card’s rounded rect.
+
+**Soft-edge tab (current topic):** The “current topic” line in the soft-edge tab comes from the **current week’s group**: either the **theme name** (e.g. “Washington state history 19th century”) or the **review week name** (e.g. “First Review Week”). Use the group’s `topicName`; do not derive from progress text like “New words” / “Review”.
+
+**Checkmark (completed lesson):** The completed state shows a **single checkmark centered inside** the circle (no separate badge above the circle). Icon: checkmark, centered in the circle, white on the group’s fill color.
+
+**Week card title:** Each lesson-path card displays **"Week N: &lt;name&gt;"** at the top of the content (below the hero image). For themed weeks, &lt;name&gt; is the theme (e.g. "Washington state history 19th century"). For review weeks, &lt;name&gt; is the review week label: **First Review Week**, **Second Review Week**, **Third Review Week**, **Fourth Review Week**, or **Fifth Review Week** (weeks 5, 10, 15, 20, 25 respectively).
+
+**Day label under each circle:** Below every lesson circle, show **"Day #"** where # is 1–7 within that week. So the first circle in a group is "Day 1", the second "Day 2", … the seventh "Day 7". This is part of the `LessonCircleView` template. Use a small, secondary style (e.g. `.caption`, `.secondary`) so it fits the existing UI.
+
+---
+
+## App UI: Audio Lesson View
+
+**Reference:** Matches the “Now Playing”–style audio lesson screen (dark theme, large art, waveform, playback controls).
+
+**When:** Opened when the user taps today’s lesson circle on the homepage.
+
+### Implemented features (Audio Lesson View)
+- **File:** `SATVocab/Views/AudioLessonView.swift` (own file; navigated to from HomepageView).
+- **Page background:** `Color(.systemGroupedBackground)` so it matches the homepage and works in light and dark mode.
+- **Cover / image block:** Centered, **square** (aspect ratio 1:1), with horizontal spacing on the sides. **Rounded corners** on the `group.themeColor` frame (same style as lesson path). Uses the same theme color and placeholder as that week's LessonPathView. **Dynamic height:** The cover uses remaining vertical space (`.frame(maxHeight: .infinity)`) so it scales to fill the screen; title and content below take their natural height first.
+- **25 theme image placeholders:** Asset names **Week1Theme** … **Week25Theme**; when those images are added to the asset catalog they show here (and can be shared with the lesson path). See **Week/Theme photos (vocabTopics_photos)** below for B&W photo workflow. Until then, theme color + SF Symbol `photo.fill` placeholder is shown.
+- **Title:** **"Week N: &lt;group name&gt; Day D"** (e.g. "Week 1: Washington state history 19th century Day 1"). **Full line:** No truncation; `.fixedSize(horizontal: false, vertical: true)` so the full title wraps to as many lines as needed.
+- **Word buttons:** 2×5 grid from `vocab_day_assignments.json` for the day; **theme-colored** (current word and reached words use `group.themeColor` for background/text). **After first completion:** All 10 buttons stay active (tappable, “reached”) even when the user replays from the start.
+- **Waveform:** Progress-based bar (filled by playback); **full width** with side margin; **centered**; current/total time below.
+- **Playback:** Play/pause, skip back/forward (15 s); **no auto-restart** when audio ends. **Progress freezes** at end (currentTime = duration); replay from beginning only when user taps play again.
+- **Completion state:** When playback reaches the end for the first time: **"To Exercises!"** appears in the top-right (nothing shown before that). Tapping it navigates to **ExerciseView**. All word buttons remain active; `AudioPlaybackController.didReachEnd` and view `hasCompletedPlaybackOnce` drive this.
+- **Nav bar:** Back (unchanged). No "Done"; only **"To Exercises!"** after first completion.
+- **Light/dark mode:** All fonts and backgrounds use semantic colors (`.primary`, `.secondary`, `Color(.systemGroupedBackground)`) so the screen adapts to appearance.
+
+### Layout (top → bottom)
+1. **Top bar**
+   - **Back** (chevron left) to return to homepage.
+   - **Title:** “Now Playing” (centered).
+
+2. **Lesson visual / album art**
+   - Large area; **purple** (or app brand) background.
+   - Optional: speaker/lesson image (e.g., host or topic art).
+
+3. **Lesson info**
+   - **Lesson title** (e.g., daily vocab lesson title).
+   - **Speaker/author** (smaller text, e.g., “SAT Vocab” or narrator name).
+
+4. **Audio progress**
+   - **Waveform or progress bar** (e.g., vertical bars).
+   - **Played** portion: highlighted (e.g., white).
+   - **Unplayed** portion: muted (e.g., gray).
+   - **Current time** and **total duration** (e.g., `24:32` / `34:00`).
+
+5. **Playback controls** (centered, bottom)
+   - **Previous** (skip back).
+   - **Play / Pause** (large circular button, primary).
+   - **Next** (skip forward).
+
+6. **After audio completes (first time)**
+   - Progress stays at end (no reset to 0:00). **"To Exercises!"** appears in the top-right; tapping it navigates to the **Exercise View** (placeholder; see below). Replaying from the start (tap play again) keeps all word buttons active.
+
+### Navigation
+- **Back button** available in both **Audio Lesson View** and **Exercise section** to return to homepage.
+
+---
+
+## Implementation Decisions (Resolved)
+
+### 1. Yellow/golden outline
+- **Answer:** Indicates the **next lesson not done** (not tied to a specific date, since users can start any day).
+- **Scope:** Applies to the **single circle** only (not the whole group).
+- **Group consistency:** Each group should have the same **inner circle color** for all circles within that group.
+
+### 2. Green check marks (completed lessons)
+- **Answer:** Check mark sits **on top of** the circle.
+
+### 3. Soft-edge tab vs. prize info
+- **Answer:** "Next prize" is displayed **in the rounded edge bar** (soft-edge tab) below the current topic and nth week.
+- **Sidebar:** The right portion of the rounded edge bar acts as the sidebar/tappable area.
+- **Prize details:** When tapped, opens a **slide-up page** with:
+  - QR code
+  - Name of the cafe/store
+  - Amount of discount
+  - Location of cafe/store
+  - Expiration date of coupon
+  - Image of coupon
+
+### 4. Group visual delineation
+- **Answer:** Groups are **clearly separated** visually (different background color per group, card/container, or divider between groups).
+- **Group structure:** Each group = **7 circles** (5 new vocab days + 2 review days, per `vocab_1000_schedule_25_weeks.xlsx`).
+- **Group theming:** All circles within a group share the same theme, name, color, and image. After one group of 7, the next group gets a new theme/color.
+
+### 5. Top bar metrics
+- **Answer:** Use only these 3 metrics with custom icons (graduation cap | letter | flame).
+- **Calculation:**
+  - **# weeks:** Based on which nth group the user is currently doing (internal storage of completed circles → deduce group).
+  - **circles_completed × 10:** Each circle = 10 words. Count of completed circles × 10 = total words mastered.
+  - **streak N / 7:** Internal storage tracks consecutive days the user completed a lesson/circle.
+
+### 6. Audio lesson → exercises
+- **Answer:** After audio completes for the first time, show **"To Exercises!"** in the top-right (nothing before that). No auto-navigation; user taps to go to Exercise View. Progress freezes at end; replay from start only on play tap.
+- **Navigation:** Back from Audio Lesson and from Exercise View returns to homepage. **ExerciseView** is pushed when user taps **"To Exercises!"** (placeholder screen; real exercises to be wired later).
+
+---
+
+## Clarifying Questions (Before Implementation)
+
+These should be decided before building the homepage and audio views:
+
+1. **Yellow/golden outline**
+   - Should the outline indicate the **current day’s lesson** (today’s date) or the **next lesson** the user hasn’t started (could be today or catch-up)?
+   - Should the outline apply to the **whole group** (e.g., week container) or only the **single circle** for that day?
+
+2. **Green check marks (completed lessons)**
+   - Should the check mark sit **on top of** the circle, **beside** the circle, or **replace the icon inside** the circle once the lesson is done?
+
+3. **Soft-edge tab vs. prize info**
+   - Should “next prize” live **inside** the soft-edge tab text (e.g., “3 days to coupon”) only, or also be **duplicated** in the right sidebar?
+   - Is the right sidebar **always visible** on the homepage, or only when the user opens a “prize” or “info” panel?
+
+4. **Group visual delineation**
+   - Should groups (weeks/units) be **only conceptual** (same background, spacing), or **visually separated** (e.g., different background color per group, card/container, or divider between groups)?
+
+5. **Top bar icons**
+   - Should the **graduation cap** and **letter** icons **replace** the Duolingo-style gem and avatar spots, or do you want **all three** metrics (weeks, words, streak) with custom icons as specified (graduation cap | letter | flame)?
+
+6. **Audio lesson → exercises**
+   - After the audio ends (or user skips), should the app **auto-navigate** to the daily exercises, or show a **“Continue to exercises”** (or similar) button on the same screen?
+
+---
+
+## Week/Theme Photos (vocabTopics_photos)
+
+- **Folder:** `SATVocabApp/vocabTopics_photos/` — place one image per **week** (1–25), named e.g. `Week1.png`, `Week2.png`, … or `01.png` … `25.png`.
+- **Black and white:** The script **convert_and_plug_photos.py** in that folder converts each image to **grayscale** and writes it into the app’s asset catalog.
+- **Plug-in:** Output assets are **Week1Theme** … **Week25Theme** in `Assets.xcassets`, so they appear in the lesson path hero and in the Audio Lesson cover. Weeks 5, 10, 15, 20, 25 are review weeks; you can use a placeholder image or omit (app falls back to theme color + icon).
+- **Run:** From project root: `python3 SATVocabApp/vocabTopics_photos/convert_and_plug_photos.py` (requires Python 3 and Pillow). See `vocabTopics_photos/PHOTOS_README.md` for details.
+
+---
+
+## Exercise View & Templates
+
+- **ExerciseView** (`SATVocab/Views/ExerciseView.swift`): Shown when the user taps **"To Exercises!"** after completing the audio lesson. Loads exercise data from **ExerciseData/** (e.g. `Day1_exercises.json` … `Day7_exercises.json`), shows one question at a time, progress (correct/total), and a completion screen with **"Back to home"** that pops to the homepage.
+- **One question per word:** Each day has **exactly one question per word** assigned to that day (new + review from the schedule). Day 1 = 10 questions; Day 2–3 = 20; Day 4–5 = 30; Day 6 = 40; Day 7 = 50. Question types alternate between **meaning** (“X most nearly means:”) and **context** (sentence with blank); wrong options in meaning questions use **other words’ definitions** from the same day.
+- **Exercise templates (Day 1–7):** In **`exercise_templates/`**:
+  - **Day1_exercises_template** … **Day7_exercises_template** — one question per word, answer key at the bottom (e.g. `1. C — mellifluous: sweet-sounding; pleasing to the ear`).
+- **Data source:** Word assignments per calendar day from **vocab_schedule_25_weeks.json** (derived from **vocab_1000_schedule_25_weeks.xlsx**); word lists from **vocab_day_assignments.json**. **ExerciseData/** JSON (e.g. `Day1_exercises.json` … `Day7_exercises.json`) is generated by **scripts/generate_week1_exercises.py** using **ExerciseData/week1_glossary.json** (definitions + context sentences for Week 1 words).
+
+### Implemented features (Exercise flow & feedback)
+
+These updates improve clarity, performance, and feel of the exercise experience:
+
+| Feature | What was implemented | Motivation |
+|--------|------------------------|------------|
+| **Word + definition in feedback** | After each answer (correct or incorrect), the feedback block always shows the **word** (in theme color) and its **definition**. **MultipleChoiceQuestionView** takes an optional `word` and displays it with the definition in a single, consistent block. | Reinforces learning by tying the correct answer to the vocabulary word and its meaning every time, not only when the user is wrong. |
+| **Word in ExerciseData JSON** | The **word** for each question is stored in the **ExerciseData** JSON files (e.g. `Day1_exercises.json` … `Day7_exercises.json`) as a `"word"` field. It is extracted from the **Answer Key** section of the corresponding **exercise_templates** file (e.g. `mellifluous` from `B — mellifluous: definition`). | **Reduces overhead per run:** the app only reads the JSON; no need to parse the template or answer key at runtime. Cheaper and simpler for future loads. |
+| **Continue resets state** | When the user taps **Continue** after feedback, the view sets **showingFeedback = false** and **selectedIndex = nil**, then calls **onAnswer(isCorrect)**. | Ensures the next question appears in a clean state with no leftover selection or feedback UI. |
+| **Fade-in, pulse, and haptic on tap** | On tapping a choice: (1) **Feedback** fades in quickly (opacity transition, ~0.18s). (2) The **tapped choice button** briefly pulses (scale up then back to 1.0). (3) **Haptic** feedback is triggered (`UIImpactFeedbackGenerator(style: .light)`). | Gives immediate, satisfying feedback so the user feels the tap was registered; works on device (simulator may not vibrate). |
+| **Back to home pops to root** | The completion screen **"Back to home"** calls **onBackToHome()**, which is passed from **HomepageView** → **AudioLessonView** → **ExerciseView**. In **HomepageView**, **onBackToHome** sets **selectedLesson = nil**, clearing the navigation stack. | Returns the user to **HomepageView** (home) in one tap, instead of only dismissing to **AudioLessonView** and requiring a second back tap. |
+
+---
+
+## Vocab Review Schedule (Assignment Rules)
+
+### Source of Truth
+The full day-by-day assignment table is in: **`vocab_1000_schedule_25_weeks.xlsx`**.
+
+### Rules Summary
+
+- **10 new words per day** (except on review-only days).
+- **Spaced review:** On day **X**, the same words are reviewed again on **day X+1** and **day X+3**.
+
+- **End-of-week review (no new words):**
+  - **Day n×7 − 1:** Review only.
+    - Reviews words from: **(n×7 − 1) − 1**, **(n×7 − 1) − 3**, **(n×7 − 1) − 4**, **(n×7 − 1) − 5**.
+  - **Day n×7:** Review only.
+    - Reviews **all** words from days **n×7 − 2, 3, 4, 5, 6**.
+
+- **Review weeks (every 5th week):**
+  - Starting on **day n×28 + 1**, the next **5 days** (including that day) are **review-only**.
+  - Each of these 5 days reviews **40 words** from the **200 words** learned so far.
+  - **Batching:** 4 days’ worth of words per review day (e.g., batch 4 days into one review day).
+  - These are marked as **review week** days in the schedule.
+
+- **Total timeline:** **25 weeks** to cover and review all **1,000 words**.
+
+### Excel Schedule (`vocab_1000_schedule_25_weeks.xlsx`)
+- **Rows** = days.
+- **New word column:** Uses **"Day #"** to indicate which day’s new-word batch is studied.
+- **Review column:** Lists the **review word batches** for that day.
+- **Review week days** are clearly marked.
+
+---
+
+## Exercise Design
+
+### Data & Template
+- **Word assignments:** `vocab_day_assignments.json`
+- **Structure and style:** `sample_exercises_template`
+
+### Vocab day assignments JSON format (required for smooth retrieval)
+- **Key format:** Use **"Day #"** only (e.g. `"Day 1"`, `"Day 8"`, `"Day 15"`). **Do not** include "Week" in the key names.
+- **Day number hops at 6 and 7:** Days **6 and 7** of each week are review-only (no new words), so the day numbers in the keys **skip** those: keys run **1–5**, then **8–12**, then **15–19**, etc. So the sequence is 1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 15, 16, … (no 6, 7, 13, 14, 20, 21, …). There are **125 keys** total (25 weeks × 5 new-word days).
+- **Mapping:** For week K (1–25) and day-in-week D (1–5), the key is **"Day \((K-1)×7 + D)\)** (e.g. Week 1 Day 1 → "Day 1", Week 2 Day 1 → "Day 8").
+- **Value:** Each key maps to an array of 10 word strings (the new words for that day).
+- **Retrieval:** Given (week, dayInWeek) with dayInWeek 1–5, use key `"Day \((week - 1) * 7 + dayInWeek)"`. For dayInWeek 6 or 7, no key exists (review-only).
+
+**Implemented:** `vocab_day_assignments.json` uses **"Day #"** keys only (no "Week" in the name), with day numbers hopping at 6 and 7 (e.g. Day 1–5, Day 8–12, Day 15–19, …). This format is in place for smooth retrieval.
+
+### Template Behavior
+The template applies to **all daily sessions** with one important exception:
+
+| Day type | Behavior |
+|----------|----------|
+| **Regular days** (not n×7 or n×7−1) | **New words** → use **new-word questions**. **Review words** → use **review questions**. |
+| **Days n×7 and n×7−1** | **Review-style questions only** (no “new word” question type). |
+
+### Question Types (from template)
+- **New words:** Meaning (1–5), Context (6–10).
+- **Review:** Meaning, Context, Synonym (e.g., 11–18 Meaning, 19–26 Context, 27–30 Synonym).
+
+### App Implementation
+- The exercise **template** is fixed in terms of:
+  - Color, size, borders, animations, transitions.
+- Only these are **dynamic inputs**:
+  - **Correct answer**
+  - **Text for options and questions**
+
+So the same template is reused; the app fills in question text, answer choices, and correct answer per day from `vocab_day_assignments.json` and the schedule.
+
+---
+
+## File Reference
+
+| File | Purpose |
+|------|--------|
+| `vocab_day_assignments.json` | Day-by-day word assignments; source for generating exercises. **Must** use keys **"Day #"** with # hopping at 6 and 7 (1–5, 8–12, 15–19, …)—see “Vocab day assignments JSON format” above. |
+| `vocab_1000_schedule_25_weeks.xlsx` | Full 25-week schedule: new-word batches, review batches, review weeks. |
+| `sample_exercises_template` | Structure and style for daily vocab exercises (new vs. review, question types). |
+| `exercise_templates/Day1_exercises_template` … `Day7_exercises_template` | Filled practice tests for days 1–7 (answer choices + answer key with definitions at bottom). |
+| `vocab_schedule_25_weeks.json` | Per-day schedule (new batches + review batches) derived from the 25-week schedule (e.g. `vocab_1000_schedule_25_weeks.xlsx`); used to resolve which words belong to each calendar day. |
+| `ExerciseData/week1_glossary.json` | Definitions and context sentences for Week 1 words (Day 1–5 batches); used by the exercise generator. |
+| `scripts/generate_week1_exercises.py` | Generates **exercise_templates** and **ExerciseData** for Day 1–7: one question per word, meaning/context mix, wrong options from other words’ definitions. Run from repo root: `python3 SATVocabApp/scripts/generate_week1_exercises.py`. |
+| `ExerciseData/Day1_exercises.json` … `Day7_exercises.json` | Per-question exercise data (question, choices, correct index, definition, word) for the app; generated by the script above. |
+| `vocabTopics_photos/` | Folder for week/theme photos. Name files `Week1.png` … `Week25.png` (or `01.png` … `25.png`). |
+| `vocabTopics_photos/convert_and_plug_photos.py` | Converts images to B&W and adds them to `Assets.xcassets` as **Week1Theme** … **Week25Theme**. |
+| `word_timestamps.json` | Per-day word timestamps for audio highlight and tap-to-seek in Audio Lesson. |
+
+---
+
+*Last updated: February 2026*
