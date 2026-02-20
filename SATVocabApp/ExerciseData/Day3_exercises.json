@@ -2,244 +2,244 @@
   "day": 3,
   "questions": [
     {
-      "question": "cajole most nearly means:",
+      "question": "The town's population began to ______ after the new highway was built, growing and expanding so rapidly that new schools were needed.",
       "choices": [
-        "distress caused by humiliation or failure",
-        "to persuade by flattery or coaxing",
-        "a fraud; someone who pretends to have skills",
-        "to grow or expand rapidly"
+        "Concession",
+        "Chagrin",
+        "Cajole",
+        "Burgeon"
       ],
-      "correctIndex": 1,
-      "definition": "to persuade by flattery or coaxing",
-      "word": "cajole"
-    },
-    {
-      "question": "To his ______, he forgot the lines on stage.",
-      "choices": [
-        "preservation",
-        "burgeon",
-        "chagrin",
-        "cajole"
-      ],
-      "correctIndex": 2,
-      "definition": "distress caused by humiliation or failure",
-      "word": "chagrin"
-    },
-    {
-      "question": "preservation most nearly means:",
-      "choices": [
-        "the act of keeping something intact",
-        "to grow or expand rapidly",
-        "to publicly condemn",
-        "a fraud; someone who pretends to have skills"
-      ],
-      "correctIndex": 0,
-      "definition": "the act of keeping something intact",
-      "word": "preservation"
-    },
-    {
-      "question": "The town's population began to ______.",
-      "choices": [
-        "impeccable",
-        "ruminate",
-        "burgeon",
-        "concession"
-      ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "definition": "to grow or expand rapidly",
       "word": "burgeon"
     },
     {
-      "question": "rectify most nearly means:",
+      "question": "Preservation most nearly means:",
       "choices": [
-        "to grow or expand rapidly",
-        "to spread or multiply",
-        "to think deeply; to chew cud",
-        "to correct or make right"
+        "To think deeply; to chew cud",
+        "Distress caused by humiliation or failure",
+        "The act of keeping something intact",
+        "To make worse"
+      ],
+      "correctIndex": 2,
+      "definition": "the act of keeping something intact",
+      "word": "preservation"
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "To make worse",
+        "To show to be false",
+        "Something granted; a compromise",
+        "To persuade by flattery or coaxing"
+      ],
+      "correctIndex": 0,
+      "definition": "to make worse",
+      "word": "exacerbate"
+    },
+    {
+      "question": "Rectify most nearly means:",
+      "choices": [
+        "To express grief or regret",
+        "To grow or expand rapidly",
+        "Something granted; a compromise",
+        "To correct or make right"
       ],
       "correctIndex": 3,
       "definition": "to correct or make right",
       "word": "rectify"
     },
     {
-      "question": "The ______ ended the stalemate.",
+      "question": "New data ______ the earlier hypothesis and showed it to be false, so the researchers had to propose a new theory.",
       "choices": [
-        "churlish",
-        "concession",
-        "propagate",
-        "impeccable"
+        "Lament",
+        "Disprove",
+        "Concession",
+        "Cajole"
       ],
       "correctIndex": 1,
-      "definition": "something granted; a compromise",
-      "word": "concession"
-    },
-    {
-      "question": "lament most nearly means:",
-      "choices": [
-        "to grow or expand rapidly",
-        "a scarcity or lack of something",
-        "to express grief or regret",
-        "distress caused by humiliation or failure"
-      ],
-      "correctIndex": 2,
-      "definition": "to express grief or regret",
-      "word": "lament"
-    },
-    {
-      "question": "He would ______ for days on a single problem.",
-      "choices": [
-        "tangible",
-        "ruminate",
-        "menace",
-        "lament"
-      ],
-      "correctIndex": 1,
-      "definition": "to think deeply; to chew cud",
-      "word": "ruminate"
-    },
-    {
-      "question": "exacerbate most nearly means:",
-      "choices": [
-        "a threat or danger",
-        "to think deeply; to chew cud",
-        "to show to be false",
-        "to make worse"
-      ],
-      "correctIndex": 3,
-      "definition": "to make worse",
-      "word": "exacerbate"
-    },
-    {
-      "question": "New data ______ the earlier hypothesis.",
-      "choices": [
-        "chagrin",
-        "impeccable",
-        "cajole",
-        "disprove"
-      ],
-      "correctIndex": 3,
       "definition": "to show to be false",
       "word": "disprove"
     },
     {
-      "question": "opportune most nearly means:",
+      "question": "To his ______, he forgot his lines on stage in front of a full audience, and the distress of that humiliation stayed with him.",
       "choices": [
-        "bizarre; strikingly odd",
-        "well-timed; suitable for the occasion",
-        "flawless; without fault",
-        "to spread or multiply"
+        "Preservation",
+        "Cajole",
+        "Chagrin",
+        "Lament"
       ],
-      "correctIndex": 1,
-      "definition": "well-timed; suitable for the occasion",
-      "word": "opportune"
+      "correctIndex": 2,
+      "definition": "distress caused by humiliation or failure",
+      "word": "chagrin"
     },
     {
-      "question": "The ______ sold fake cures to the sick.",
+      "question": "Cajole most nearly means:",
       "choices": [
-        "charlatan",
-        "dearth",
-        "concession",
-        "cajole"
+        "To persuade by flattery or coaxing",
+        "To correct or make right",
+        "Distress caused by humiliation or failure",
+        "To grow or expand rapidly"
       ],
       "correctIndex": 0,
-      "definition": "a fraud; someone who pretends to have skills",
-      "word": "charlatan"
+      "definition": "to persuade by flattery or coaxing",
+      "word": "cajole"
     },
     {
-      "question": "churlish most nearly means:",
+      "question": "Lament most nearly means:",
       "choices": [
-        "to spread or multiply",
-        "bizarre; strikingly odd",
-        "rude; mean-spirited",
-        "to show to be false"
+        "Something granted; a compromise",
+        "To think deeply; to chew cud",
+        "To show to be false",
+        "To express grief or regret"
       ],
-      "correctIndex": 2,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
+      "correctIndex": 3,
+      "definition": "to express grief or regret",
+      "word": "lament"
     },
     {
-      "question": "There was a ______ of qualified applicants.",
+      "question": "He would ______ for days on a single problem, thinking deeply about every angle before making a decision.",
       "choices": [
-        "lament",
-        "impeccable",
-        "dearth",
-        "chagrin"
+        "Cajole",
+        "Chagrin",
+        "Ruminate",
+        "Lament"
       ],
       "correctIndex": 2,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
+      "definition": "to think deeply; to chew cud",
+      "word": "ruminate"
     },
     {
-      "question": "propagate most nearly means:",
+      "question": "The ______ ended the stalemate: one side granted a compromise that the other had asked for, and the deal was finally signed.",
       "choices": [
-        "to publicly condemn",
-        "bizarre; strikingly odd",
-        "to spread or multiply",
-        "capable of being touched; real"
+        "Concession",
+        "Disprove",
+        "Chagrin",
+        "Cajole"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
+      "definition": "something granted; a compromise",
+      "word": "concession"
+    },
+    {
+      "question": "Propagate most nearly means:",
+      "choices": [
+        "The act of keeping something intact",
+        "To show to be false",
+        "To grow or expand rapidly",
+        "To spread or multiply"
+      ],
+      "correctIndex": 3,
       "definition": "to spread or multiply",
       "word": "propagate"
     },
     {
-      "question": "Pollution is a ______ to public health.",
+      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
       "choices": [
-        "preservation",
-        "menace",
-        "impeccable",
-        "concession"
+        "Churlish",
+        "Outlandish",
+        "Opportune",
+        "Denounce"
       ],
-      "correctIndex": 1,
-      "definition": "a threat or danger",
-      "word": "menace"
+      "correctIndex": 3,
+      "definition": "to publicly condemn",
+      "word": "denounce"
     },
     {
-      "question": "outlandish most nearly means:",
+      "question": "Opportune most nearly means:",
       "choices": [
-        "distress caused by humiliation or failure",
-        "to think deeply; to chew cud",
-        "capable of being touched; real",
-        "bizarre; strikingly odd"
+        "Well-timed; suitable for the occasion",
+        "Flawless; without fault",
+        "A threat or danger",
+        "To grow or expand rapidly"
+      ],
+      "correctIndex": 0,
+      "definition": "well-timed; suitable for the occasion",
+      "word": "opportune"
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Flawless; without fault",
+        "Something granted; a compromise",
+        "A scarcity or lack of something",
+        "To grow or expand rapidly"
+      ],
+      "correctIndex": 0,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
+      "choices": [
+        "Dearth",
+        "Charlatan",
+        "Impeccable",
+        "Disprove"
+      ],
+      "correctIndex": 1,
+      "definition": "a fraud; someone who pretends to have skills",
+      "word": "charlatan"
+    },
+    {
+      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
+      "choices": [
+        "Dearth",
+        "Lament",
+        "Tangible",
+        "Chagrin"
+      ],
+      "correctIndex": 2,
+      "definition": "capable of being touched; real",
+      "word": "tangible"
+    },
+    {
+      "question": "Outlandish most nearly means:",
+      "choices": [
+        "Capable of being touched; real",
+        "The act of keeping something intact",
+        "To publicly condemn",
+        "Bizarre; strikingly odd"
       ],
       "correctIndex": 3,
       "definition": "bizarre; strikingly odd",
       "word": "outlandish"
     },
     {
-      "question": "The senator rose to ______ the policy.",
+      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
       "choices": [
-        "denounce",
-        "lament",
-        "opportune",
-        "exacerbate"
+        "Rectify",
+        "Disprove",
+        "Denounce",
+        "Dearth"
       ],
-      "correctIndex": 0,
-      "definition": "to publicly condemn",
-      "word": "denounce"
+      "correctIndex": 3,
+      "definition": "a scarcity or lack of something",
+      "word": "dearth"
     },
     {
-      "question": "impeccable most nearly means:",
+      "question": "Churlish most nearly means:",
       "choices": [
-        "to correct or make right",
-        "to spread or multiply",
-        "flawless; without fault",
-        "to show to be false"
-      ],
-      "correctIndex": 2,
-      "definition": "flawless; without fault",
-      "word": "impeccable"
-    },
-    {
-      "question": "The plan produced ______ results.",
-      "choices": [
-        "tangible",
-        "preservation",
-        "burgeon",
-        "propagate"
+        "Rude; mean-spirited",
+        "A scarcity or lack of something",
+        "To persuade by flattery or coaxing",
+        "To grow or expand rapidly"
       ],
       "correctIndex": 0,
-      "definition": "capable of being touched; real",
-      "word": "tangible"
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    },
+    {
+      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
+      "choices": [
+        "Cajole",
+        "Opportune",
+        "Exacerbate",
+        "Menace"
+      ],
+      "correctIndex": 3,
+      "definition": "a threat or danger",
+      "word": "menace"
     }
   ]
 }

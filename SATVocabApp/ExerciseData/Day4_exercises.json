@@ -2,362 +2,362 @@
   "day": 4,
   "questions": [
     {
-      "question": "congenial most nearly means:",
+      "question": "She was ______ in her search for answers and continued firmly despite many setbacks until she finally found the documents.",
       "choices": [
-        "the act of keeping something intact",
-        "absurd; ridiculous",
-        "clever and sharp in judgment",
-        "pleasant; compatible"
+        "Rationale",
+        "Temperate",
+        "Congenial",
+        "Persistent"
+      ],
+      "correctIndex": 3,
+      "definition": "continuing firmly despite difficulty",
+      "word": "persistent"
+    },
+    {
+      "question": "Respite most nearly means:",
+      "choices": [
+        "Pleasant; compatible",
+        "A short period of rest or relief",
+        "Moderate; self-restrained",
+        "An innocent or naive young woman"
+      ],
+      "correctIndex": 1,
+      "definition": "a short period of rest or relief",
+      "word": "respite"
+    },
+    {
+      "question": "Congenial most nearly means:",
+      "choices": [
+        "Moderate; self-restrained",
+        "Holding firmly; persistent",
+        "Continuing firmly despite difficulty",
+        "Pleasant; compatible"
       ],
       "correctIndex": 3,
       "definition": "pleasant; compatible",
       "word": "congenial"
     },
     {
-      "question": "She was ______ in her search for answers.",
+      "question": "Tenacious most nearly means:",
       "choices": [
-        "cajole",
-        "persistent",
-        "concession",
-        "tenacious"
-      ],
-      "correctIndex": 1,
-      "definition": "continuing firmly despite difficulty",
-      "word": "persistent"
-    },
-    {
-      "question": "rationale most nearly means:",
-      "choices": [
-        "to agree",
-        "the reason or justification for something",
-        "to make worse",
-        "to damage or spoil the surface of"
-      ],
-      "correctIndex": 1,
-      "definition": "the reason or justification for something",
-      "word": "rationale"
-    },
-    {
-      "question": "The lake was ______ at dawn.",
-      "choices": [
-        "shrewd",
-        "ludicrous",
-        "temperate",
-        "tranquil"
-      ],
-      "correctIndex": 3,
-      "definition": "calm; free from disturbance",
-      "word": "tranquil"
-    },
-    {
-      "question": "querulous most nearly means:",
-      "choices": [
-        "complaining; whining",
-        "sweet-sounding; pleasing to the ear",
-        "to persuade by flattery or coaxing",
-        "moderate; self-restrained"
-      ],
-      "correctIndex": 0,
-      "definition": "complaining; whining",
-      "word": "querulous"
-    },
-    {
-      "question": "The ______ claim was quickly dismissed.",
-      "choices": [
-        "ludicrous",
-        "ingenue",
-        "adjudicate",
-        "concur"
-      ],
-      "correctIndex": 0,
-      "definition": "absurd; ridiculous",
-      "word": "ludicrous"
-    },
-    {
-      "question": "tenacious most nearly means:",
-      "choices": [
-        "clever and sharp in judgment",
-        "moderate; self-restrained",
-        "to explain in detail",
-        "holding firmly; persistent"
+        "Complaining; whining",
+        "An innocent or naive young woman",
+        "Moderate; self-restrained",
+        "Holding firmly; persistent"
       ],
       "correctIndex": 3,
       "definition": "holding firmly; persistent",
       "word": "tenacious"
     },
     {
-      "question": "She played the ______ in the comedy.",
+      "question": "She played the ______ in the comedy, an innocent and naive young woman who believes every tall tale the other characters tell.",
       "choices": [
-        "temperate",
-        "persistent",
-        "deface",
-        "ingenue"
+        "Persistent",
+        "Tranquil",
+        "Ingenue",
+        "Respite"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "definition": "an innocent or naive young woman",
       "word": "ingenue"
     },
     {
-      "question": "respite most nearly means:",
+      "question": "The lake was ______ at dawn, calm and free from disturbance, with not a single ripple on the water.",
       "choices": [
-        "a short period of rest or relief",
-        "to judge or settle a dispute",
-        "moderate; self-restrained",
-        "absurd; ridiculous"
+        "Querulous",
+        "Tranquil",
+        "Rationale",
+        "Persistent"
       ],
-      "correctIndex": 0,
-      "definition": "a short period of rest or relief",
-      "word": "respite"
+      "correctIndex": 1,
+      "definition": "calm; free from disturbance",
+      "word": "tranquil"
     },
     {
-      "question": "The region enjoys a ______ climate.",
+      "question": "The region enjoys a ______ climate that is moderate and rarely extreme, so neither summers nor winters are harsh.",
       "choices": [
-        "exacerbate",
-        "tranquil",
-        "congenial",
-        "temperate"
+        "Temperate",
+        "Congenial",
+        "Tranquil",
+        "Ingenue"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "definition": "moderate; self-restrained",
       "word": "temperate"
     },
     {
-      "question": "cajole most nearly means:",
+      "question": "Rationale most nearly means:",
       "choices": [
-        "to make worse",
-        "to persuade by flattery or coaxing",
-        "to damage or spoil the surface of",
-        "continuing firmly despite difficulty"
-      ],
-      "correctIndex": 1,
-      "definition": "to persuade by flattery or coaxing",
-      "word": "cajole"
-    },
-    {
-      "question": "To his ______, he forgot the lines on stage.",
-      "choices": [
-        "persistent",
-        "chagrin",
-        "rectify",
-        "querulous"
-      ],
-      "correctIndex": 1,
-      "definition": "distress caused by humiliation or failure",
-      "word": "chagrin"
-    },
-    {
-      "question": "preservation most nearly means:",
-      "choices": [
-        "holding firmly; persistent",
-        "the act of keeping something intact",
-        "distress caused by humiliation or failure",
-        "clever and sharp in judgment"
-      ],
-      "correctIndex": 1,
-      "definition": "the act of keeping something intact",
-      "word": "preservation"
-    },
-    {
-      "question": "The town's population began to ______.",
-      "choices": [
-        "chagrin",
-        "burgeon",
-        "exotic",
-        "exacerbate"
-      ],
-      "correctIndex": 1,
-      "definition": "to grow or expand rapidly",
-      "word": "burgeon"
-    },
-    {
-      "question": "rectify most nearly means:",
-      "choices": [
-        "to explain in detail",
-        "to correct or make right",
-        "absurd; ridiculous",
-        "an innocent or naive young woman"
-      ],
-      "correctIndex": 1,
-      "definition": "to correct or make right",
-      "word": "rectify"
-    },
-    {
-      "question": "The ______ ended the stalemate.",
-      "choices": [
-        "ludicrous",
-        "concession",
-        "deter",
-        "cajole"
-      ],
-      "correctIndex": 1,
-      "definition": "something granted; a compromise",
-      "word": "concession"
-    },
-    {
-      "question": "lament most nearly means:",
-      "choices": [
-        "absurd; ridiculous",
-        "ridiculous; contrary to reason",
-        "a short period of rest or relief",
-        "to express grief or regret"
-      ],
-      "correctIndex": 3,
-      "definition": "to express grief or regret",
-      "word": "lament"
-    },
-    {
-      "question": "He would ______ for days on a single problem.",
-      "choices": [
-        "ruminate",
-        "concession",
-        "ingenue",
-        "expound"
+        "The reason or justification for something",
+        "Continuing firmly despite difficulty",
+        "Complaining; whining",
+        "Calm; free from disturbance"
       ],
       "correctIndex": 0,
-      "definition": "to think deeply; to chew cud",
-      "word": "ruminate"
+      "definition": "the reason or justification for something",
+      "word": "rationale"
     },
     {
-      "question": "exacerbate most nearly means:",
+      "question": "The ______ claim was so absurd and ridiculous that it was quickly dismissed by everyone in the room.",
       "choices": [
-        "ridiculous; contrary to reason",
-        "to damage or spoil the surface of",
-        "to make worse",
-        "moderate; self-restrained"
+        "Congenial",
+        "Ludicrous",
+        "Persistent",
+        "Querulous"
+      ],
+      "correctIndex": 1,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous"
+    },
+    {
+      "question": "Querulous most nearly means:",
+      "choices": [
+        "Absurd; ridiculous",
+        "Continuing firmly despite difficulty",
+        "Complaining; whining",
+        "Moderate; self-restrained"
       ],
       "correctIndex": 2,
-      "definition": "to make worse",
-      "word": "exacerbate"
+      "definition": "complaining; whining",
+      "word": "querulous"
     },
     {
-      "question": "New data ______ the earlier hypothesis.",
+      "question": "New data ______ the earlier hypothesis and showed it to be false, so the researchers had to propose a new theory.",
       "choices": [
-        "preservation",
-        "disprove",
-        "concur",
-        "tenacious"
+        "Adjudicate",
+        "Disprove",
+        "Tranquil",
+        "Ruminate"
       ],
       "correctIndex": 1,
       "definition": "to show to be false",
       "word": "disprove"
     },
     {
-      "question": "mellifluous most nearly means:",
+      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
       "choices": [
-        "sweet-sounding; pleasing to the ear",
-        "foreign; strikingly unusual",
-        "a short period of rest or relief",
-        "distress caused by humiliation or failure"
+        "Preservation",
+        "Exotic",
+        "Expound",
+        "Querulous"
+      ],
+      "correctIndex": 1,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Cajole most nearly means:",
+      "choices": [
+        "To damage or spoil the surface of",
+        "To persuade by flattery or coaxing",
+        "Absurd; ridiculous",
+        "To explain in detail"
+      ],
+      "correctIndex": 1,
+      "definition": "to persuade by flattery or coaxing",
+      "word": "cajole"
+    },
+    {
+      "question": "He would ______ for days on a single problem, thinking deeply about every angle before making a decision.",
+      "choices": [
+        "Ruminate",
+        "Querulous",
+        "Rationale",
+        "Concession"
       ],
       "correctIndex": 0,
+      "definition": "to think deeply; to chew cud",
+      "word": "ruminate"
+    },
+    {
+      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
+      "choices": [
+        "Expound",
+        "Disprove",
+        "Exacerbate",
+        "Deface"
+      ],
+      "correctIndex": 3,
+      "definition": "to damage or spoil the surface of",
+      "word": "deface"
+    },
+    {
+      "question": "Deter most nearly means:",
+      "choices": [
+        "To discourage or prevent from acting",
+        "Calm; free from disturbance",
+        "Absurd; ridiculous",
+        "To think deeply; to chew cud"
+      ],
+      "correctIndex": 0,
+      "definition": "to discourage or prevent from acting",
+      "word": "deter"
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "To make worse",
+        "Pleasant; compatible",
+        "To express grief or regret",
+        "To explain in detail"
+      ],
+      "correctIndex": 0,
+      "definition": "to make worse",
+      "word": "exacerbate"
+    },
+    {
+      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
+      "choices": [
+        "Ingenuous",
+        "Ingenue",
+        "Concession",
+        "Preservation"
+      ],
+      "correctIndex": 0,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    },
+    {
+      "question": "Mellifluous most nearly means:",
+      "choices": [
+        "Absurd; ridiculous",
+        "Sweet-sounding; pleasing to the ear",
+        "Calm; free from disturbance",
+        "To correct or make right"
+      ],
+      "correctIndex": 1,
       "definition": "sweet-sounding; pleasing to the ear",
       "word": "mellifluous"
     },
     {
-      "question": "The judge was asked to ______ the dispute between the two parties.",
+      "question": "Expound most nearly means:",
       "choices": [
-        "shrewd",
-        "congenial",
-        "adjudicate",
-        "tranquil"
+        "A short period of rest or relief",
+        "The act of keeping something intact",
+        "To explain in detail",
+        "Sweet-sounding; pleasing to the ear"
       ],
       "correctIndex": 2,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
+      "definition": "to explain in detail",
+      "word": "expound"
     },
     {
-      "question": "concur most nearly means:",
+      "question": "Rectify most nearly means:",
       "choices": [
-        "to agree",
-        "calm; free from disturbance",
-        "continuing firmly despite difficulty",
-        "to show to be false"
+        "To make worse",
+        "To correct or make right",
+        "Something granted; a compromise",
+        "Sweet-sounding; pleasing to the ear"
+      ],
+      "correctIndex": 1,
+      "definition": "to correct or make right",
+      "word": "rectify"
+    },
+    {
+      "question": "Concur most nearly means:",
+      "choices": [
+        "To agree",
+        "Complaining; whining",
+        "Innocent or naive; frank",
+        "To think deeply; to chew cud"
       ],
       "correctIndex": 0,
       "definition": "to agree",
       "word": "concur"
     },
     {
-      "question": "The ______ child believed everything he was told.",
+      "question": "The ______ ended the stalemate: one side granted a compromise that the other had asked for, and the deal was finally signed.",
       "choices": [
-        "disprove",
-        "lament",
-        "burgeon",
-        "ingenuous"
-      ],
-      "correctIndex": 3,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
-    },
-    {
-      "question": "deter most nearly means:",
-      "choices": [
-        "a short period of rest or relief",
-        "continuing firmly despite difficulty",
-        "to discourage or prevent from acting",
-        "to agree"
+        "Temperate",
+        "Disprove",
+        "Concession",
+        "Shrewd"
       ],
       "correctIndex": 2,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
+      "definition": "something granted; a compromise",
+      "word": "concession"
     },
     {
-      "question": "The market sold ______ fruits from tropical regions.",
+      "question": "Absurd most nearly means:",
       "choices": [
-        "exotic",
-        "chagrin",
-        "rationale",
-        "burgeon"
+        "The act of keeping something intact",
+        "Foreign; strikingly unusual",
+        "Complaining; whining",
+        "Ridiculous; contrary to reason"
       ],
-      "correctIndex": 0,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
-    },
-    {
-      "question": "absurd most nearly means:",
-      "choices": [
-        "ridiculous; contrary to reason",
-        "to judge or settle a dispute",
-        "calm; free from disturbance",
-        "to explain in detail"
-      ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "definition": "ridiculous; contrary to reason",
       "word": "absurd"
     },
     {
-      "question": "Vandals had ______ the monument with graffiti.",
+      "question": "Preservation most nearly means:",
       "choices": [
-        "deface",
-        "adjudicate",
-        "burgeon",
-        "cajole"
+        "To show to be false",
+        "Foreign; strikingly unusual",
+        "The act of keeping something intact",
+        "To judge or settle a dispute"
       ],
-      "correctIndex": 0,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
+      "correctIndex": 2,
+      "definition": "the act of keeping something intact",
+      "word": "preservation"
     },
     {
-      "question": "expound most nearly means:",
+      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
       "choices": [
-        "to explain in detail",
-        "to think deeply; to chew cud",
-        "complaining; whining",
-        "holding firmly; persistent"
+        "Disprove",
+        "Deface",
+        "Adjudicate",
+        "Shrewd"
       ],
-      "correctIndex": 0,
-      "definition": "to explain in detail",
-      "word": "expound"
+      "correctIndex": 2,
+      "definition": "to judge or settle a dispute",
+      "word": "adjudicate"
     },
     {
-      "question": "A ______ investor avoids unnecessary risks.",
+      "question": "Lament most nearly means:",
       "choices": [
-        "shrewd",
-        "expound",
-        "ingenuous",
-        "adjudicate"
+        "To grow or expand rapidly",
+        "To express grief or regret",
+        "Sweet-sounding; pleasing to the ear",
+        "Holding firmly; persistent"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
+      "definition": "to express grief or regret",
+      "word": "lament"
+    },
+    {
+      "question": "To his ______, he forgot his lines on stage in front of a full audience, and the distress of that humiliation stayed with him.",
+      "choices": [
+        "Preservation",
+        "Rationale",
+        "Concur",
+        "Chagrin"
+      ],
+      "correctIndex": 3,
+      "definition": "distress caused by humiliation or failure",
+      "word": "chagrin"
+    },
+    {
+      "question": "The town's population began to ______ after the new highway was built, growing and expanding so rapidly that new schools were needed.",
+      "choices": [
+        "Disprove",
+        "Deter",
+        "Respite",
+        "Burgeon"
+      ],
+      "correctIndex": 3,
+      "definition": "to grow or expand rapidly",
+      "word": "burgeon"
+    },
+    {
+      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
+      "choices": [
+        "Tranquil",
+        "Shrewd",
+        "Ingenuous",
+        "Ludicrous"
+      ],
+      "correctIndex": 1,
       "definition": "clever and sharp in judgment",
       "word": "shrewd"
     }

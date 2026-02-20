@@ -2,124 +2,124 @@
   "day": 1,
   "questions": [
     {
-      "question": "mellifluous most nearly means:",
+      "question": "Expound most nearly means:",
       "choices": [
-        "to agree",
-        "ridiculous; contrary to reason",
-        "sweet-sounding; pleasing to the ear",
-        "to judge or settle a dispute"
-      ],
-      "correctIndex": 2,
-      "definition": "sweet-sounding; pleasing to the ear",
-      "word": "mellifluous"
-    },
-    {
-      "question": "The judge was asked to ______ the dispute between the two parties.",
-      "choices": [
-        "absurd",
-        "ingenuous",
-        "concur",
-        "adjudicate"
-      ],
-      "correctIndex": 3,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
-    },
-    {
-      "question": "concur most nearly means:",
-      "choices": [
-        "to explain in detail",
-        "clever and sharp in judgment",
-        "to agree",
-        "sweet-sounding; pleasing to the ear"
-      ],
-      "correctIndex": 2,
-      "definition": "to agree",
-      "word": "concur"
-    },
-    {
-      "question": "The ______ child believed everything he was told.",
-      "choices": [
-        "deter",
-        "shrewd",
-        "ingenuous",
-        "absurd"
-      ],
-      "correctIndex": 2,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
-    },
-    {
-      "question": "deter most nearly means:",
-      "choices": [
-        "to discourage or prevent from acting",
-        "to damage or spoil the surface of",
-        "sweet-sounding; pleasing to the ear",
-        "foreign; strikingly unusual"
-      ],
-      "correctIndex": 0,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
-    },
-    {
-      "question": "The market sold ______ fruits from tropical regions.",
-      "choices": [
-        "deter",
-        "exotic",
-        "adjudicate",
-        "absurd"
-      ],
-      "correctIndex": 1,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
-    },
-    {
-      "question": "absurd most nearly means:",
-      "choices": [
-        "ridiculous; contrary to reason",
-        "sweet-sounding; pleasing to the ear",
-        "to judge or settle a dispute",
-        "to damage or spoil the surface of"
-      ],
-      "correctIndex": 0,
-      "definition": "ridiculous; contrary to reason",
-      "word": "absurd"
-    },
-    {
-      "question": "Vandals had ______ the monument with graffiti.",
-      "choices": [
-        "expound",
-        "deter",
-        "mellifluous",
-        "deface"
-      ],
-      "correctIndex": 3,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
-    },
-    {
-      "question": "expound most nearly means:",
-      "choices": [
-        "clever and sharp in judgment",
-        "to explain in detail",
-        "ridiculous; contrary to reason",
-        "to discourage or prevent from acting"
+        "To agree",
+        "To explain in detail",
+        "To discourage or prevent from acting",
+        "Ridiculous; contrary to reason"
       ],
       "correctIndex": 1,
       "definition": "to explain in detail",
       "word": "expound"
     },
     {
-      "question": "A ______ investor avoids unnecessary risks.",
+      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
       "choices": [
-        "mellifluous",
-        "shrewd",
-        "exotic",
-        "adjudicate"
+        "Expound",
+        "Exotic",
+        "Deter",
+        "Shrewd"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "definition": "clever and sharp in judgment",
       "word": "shrewd"
+    },
+    {
+      "question": "Deter most nearly means:",
+      "choices": [
+        "To discourage or prevent from acting",
+        "Sweet-sounding; pleasing to the ear",
+        "Ridiculous; contrary to reason",
+        "To damage or spoil the surface of"
+      ],
+      "correctIndex": 0,
+      "definition": "to discourage or prevent from acting",
+      "word": "deter"
+    },
+    {
+      "question": "Absurd most nearly means:",
+      "choices": [
+        "To judge or settle a dispute",
+        "To discourage or prevent from acting",
+        "Ridiculous; contrary to reason",
+        "Sweet-sounding; pleasing to the ear"
+      ],
+      "correctIndex": 2,
+      "definition": "ridiculous; contrary to reason",
+      "word": "absurd"
+    },
+    {
+      "question": "Mellifluous most nearly means:",
+      "choices": [
+        "To explain in detail",
+        "To discourage or prevent from acting",
+        "Clever and sharp in judgment",
+        "Sweet-sounding; pleasing to the ear"
+      ],
+      "correctIndex": 3,
+      "definition": "sweet-sounding; pleasing to the ear",
+      "word": "mellifluous"
+    },
+    {
+      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
+      "choices": [
+        "Ingenuous",
+        "Deface",
+        "Mellifluous",
+        "Exotic"
+      ],
+      "correctIndex": 0,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    },
+    {
+      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
+      "choices": [
+        "Adjudicate",
+        "Exotic",
+        "Shrewd",
+        "Ingenuous"
+      ],
+      "correctIndex": 0,
+      "definition": "to judge or settle a dispute",
+      "word": "adjudicate"
+    },
+    {
+      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
+      "choices": [
+        "Adjudicate",
+        "Exotic",
+        "Deter",
+        "Absurd"
+      ],
+      "correctIndex": 1,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
+      "choices": [
+        "Exotic",
+        "Concur",
+        "Expound",
+        "Deface"
+      ],
+      "correctIndex": 3,
+      "definition": "to damage or spoil the surface of",
+      "word": "deface"
+    },
+    {
+      "question": "Concur most nearly means:",
+      "choices": [
+        "Foreign; strikingly unusual",
+        "To agree",
+        "To judge or settle a dispute",
+        "To damage or spoil the surface of"
+      ],
+      "correctIndex": 1,
+      "definition": "to agree",
+      "word": "concur"
     }
   ]
 }

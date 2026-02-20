@@ -294,6 +294,35 @@ These should be decided before building the homepage and audio views:
 - **Fix:** The script uses **`WEEK_TO_THEME_FILE`**, which maps **week number → theme-based filename** in the **same order as the app's themes**. Theme-based mapping is applied **first**; only for weeks that still have no file does the script fall back to `WeekN.png` / `01.png` style names.
 - **Source of truth:** The app's theme order is defined in `LessonGroup.swift` (scrambled groups: Washington 19th–21st, US 18th–21st, Technology & AI 1–2, Mental health 1–2, then single themes). The Python mapping is kept in sync so each **Week N** asset shows the **correct theme** for that week. The full week→theme→filename table is in **`vocabTopics_photos/PHOTOS_README.md`** and in comments in **`convert_and_plug_photos.py`**.
 
+### Current week→image assignment (modifications and motivation)
+
+The following changes were made to **`WEEK_TO_THEME_FILE`** in **`convert_and_plug_photos.py`** and used to update **`Assets.xcassets`** (Week1Theme … Week24Theme):
+
+| Modification | What was done | Motivation |
+|--------------|----------------|------------|
+| **Custom week→image mapping** | Week→filename mapping was set to the project’s chosen assignment (see table below). Review weeks 5, 10, 15, 20, 25 remain without an image (theme color + placeholder only). | New images were added in **vocabTopics_photos** and the product owner specified which image should appear for each non-review week. |
+| **Dedicated Philosophy & Ethics image** | Week 17 now uses **philosophy_ethics.png** instead of reusing mental_health_1_and_2. | A dedicated image for the Philosophy and Ethics theme was added so that week has its own visual. |
+| **Washington 21st century image** | Week 3 uses **washington_state21st.png** (replacing the previous washington_state20th placeholder for 21st century). | Correct filename for the Washington state history 21st century theme. |
+| **Reordered images for weeks 7–22** | Weeks 7–9, 11–14, 16–17 now use sports, climate, pop culture, space, fitness, sleep, women in STEM, women in US history, and philosophy_ethics; weeks 18–19 and 21–22 use US history 18th–21st; weeks 23–24 use mental_health_1_and_2. | Aligns the asset catalog with the chosen visual for each week. |
+
+**Current assignment (non-review weeks only):**
+
+| Week | Filename (stem) | Week | Filename (stem) |
+|------|-----------------|------|-----------------|
+| 1 | chief_seattle_Seattle19th | 14 | women_in_stem |
+| 2 | washington_state_history_20th | 16 | women_in_us_history |
+| 3 | washington_state21st | 17 | philosophy_ethics |
+| 4 | tech_ai_1 | 18 | us_history_18th |
+| 6 | tech_ai_2 | 19 | us_history_19th |
+| 7 | sports_1 | 21 | us_history_20th |
+| 8 | climate_sustainability | 22 | us_history_21st |
+| 9 | pop_culture | 23–24 | mental_health_1_and_2 |
+| 11 | space_astronomy | 5, 10, 15, 20, 25 | *(review: no image)* |
+| 12 | fitness_nutrition | | |
+| 13 | sleep | | |
+
+After editing **`WEEK_TO_THEME_FILE`**, run **`python3 SATVocabApp/vocabTopics_photos/convert_and_plug_photos.py`** from the repo root to copy the images into **Assets.xcassets** and update the app.
+
 ---
 
 ## Exercise View & Templates

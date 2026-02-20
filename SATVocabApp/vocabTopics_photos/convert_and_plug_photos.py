@@ -24,35 +24,33 @@ ASSETS = APP_DIR / "Assets.xcassets"
 PHOTOS_DIRS = [SCRIPT_DIR, REPO_ROOT / "vocabTopics_photos"]
 
 # Week number (1-25) -> theme-based filename (must exist in one of PHOTOS_DIRS).
-# Matches LessonGroup.scrambledThemes() order (seed 12345). Review weeks (5,10,15,20,25) = None.
-# This mapping is by app theme: Week N shows the theme at themeIndexForWeek(N); the filename
-# here must match that theme (see PROJECT_OVERVIEW.md "Week/Theme Photos" and PHOTOS_README.md).
+# Review weeks (5, 10, 15, 20, 25) = None. Script matches by stem (e.g. tech_ai_1).
 # File types may be .png or .jpg; script checks both via find_file.
 WEEK_TO_THEME_FILE: dict[int, Optional[str]] = {
-    1: "chief_seattle_Seattle19th.png",           # Washington state history 19th century
-    2: "washington_state_history_20th.png",      # Washington state history 20th century
-    3: "washington_state20th.png",               # Washington state history 21st century (no 21st PNG; stem matches 20th)
-    4: "tech_ai_1.png",                          # Technology & AI 1
+    1: "chief_seattle_Seattle19th.png",
+    2: "washington_state_history_20th.png",
+    3: "washington_state21st.png",
+    4: "tech_ai_1.png",
     5: None,   # REVIEW
-    6: "tech_ai_2.png",                          # Technology & AI 2
-    7: "us_history_18th.png",                    # US history 18th century
-    8: "us_history_19th.png",                    # US history 19th century
-    9: "us_history_20th.png",                    # US history 20th century
+    6: "tech_ai_2.png",
+    7: "sports_1.png",
+    8: "climate_sustainability.png",
+    9: "pop_culture.png",
     10: None,  # REVIEW
-    11: "us_history_21st.png",                   # US history 21st century
-    12: "sports_1.png",                          # Sports
-    13: "climate_sustainability.png",            # Climate change sustainability
-    14: "pop_culture.png",                       # Pop culture social media trends
+    11: "space_astronomy.png",
+    12: "fitness_nutrition.png",
+    13: "sleep.png",
+    14: "women_in_stem.png",
     15: None,  # REVIEW
-    16: "space_astronomy.png",                   # Space astronomy
-    17: "fitness_nutrition.png",                 # Fitness and nutrition
-    18: "sleep.png",                             # Sleep
-    19: "women_in_stem.png",                     # Women in STEM
+    16: "women_in_us_history.png",
+    17: "philosophy_ethics.png",
+    18: "us_history_18th.png",
+    19: "us_history_19th.png",
     20: None,  # REVIEW
-    21: "women_in_us_history.png",               # Women in US history
-    22: "mental_health_1_and_2.png",             # Philosophy and Ethics (no dedicated PNG; reuse)
-    23: "mental_health_1_and_2.png",            # Mental health and Self Improvement 1
-    24: "mental_health_1_and_2.png",            # Mental health and Self Improvement 2
+    21: "us_history_20th.png",
+    22: "us_history_21st.png",
+    23: "mental_health_1_and_2.png",
+    24: "mental_health_1_and_2.png",
     25: None,  # REVIEW
 }
 

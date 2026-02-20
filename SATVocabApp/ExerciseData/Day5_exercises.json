@@ -2,364 +2,364 @@
   "day": 5,
   "questions": [
     {
-      "question": "persevere most nearly means:",
+      "question": "The two amounts were ______ in value, so exchanging one for the other would not change the total.",
       "choices": [
-        "to publicly condemn",
-        "a short period of rest or relief",
-        "calm; free from disturbance",
-        "to continue despite difficulty"
-      ],
-      "correctIndex": 3,
-      "definition": "to continue despite difficulty",
-      "word": "persevere"
-    },
-    {
-      "question": "The ______ man struggled to climb the stairs.",
-      "choices": [
-        "corpulent",
-        "outlandish",
-        "steadfast",
-        "querulous"
-      ],
-      "correctIndex": 0,
-      "definition": "fat; having a large body",
-      "word": "corpulent"
-    },
-    {
-      "question": "obscure most nearly means:",
-      "choices": [
-        "absurd; ridiculous",
-        "unclear; not well known",
-        "rude; mean-spirited",
-        "firm and unwavering"
-      ],
-      "correctIndex": 1,
-      "definition": "unclear; not well known",
-      "word": "obscure"
-    },
-    {
-      "question": "The two amounts were ______.",
-      "choices": [
-        "churlish",
-        "congenial",
-        "equivalent",
-        "obscure"
+        "Steadfast",
+        "Heinous",
+        "Equivalent",
+        "Variegated"
       ],
       "correctIndex": 2,
       "definition": "equal in value or meaning",
       "word": "equivalent"
     },
     {
-      "question": "indolent most nearly means:",
+      "question": "Indolent most nearly means:",
       "choices": [
-        "varied in appearance; multicolored",
-        "pleasant; compatible",
-        "lazy; avoiding effort",
-        "rude; mean-spirited"
+        "Utterly wicked; abominable",
+        "Firm and unwavering",
+        "Lazy; avoiding effort",
+        "To continue despite difficulty"
       ],
       "correctIndex": 2,
       "definition": "lazy; avoiding effort",
       "word": "indolent"
     },
     {
-      "question": "The movement sought to ______ the tax.",
+      "question": "The ______ lace was hand-made and so extremely beautiful and delicate that collectors offered high prices for it.",
       "choices": [
-        "tenacious",
-        "variegated",
-        "corpulent",
-        "abolish"
+        "Variegated",
+        "Indolent",
+        "Steadfast",
+        "Exquisite"
       ],
       "correctIndex": 3,
-      "definition": "to formally end or eliminate",
-      "word": "abolish"
+      "definition": "extremely beautiful or delicate",
+      "word": "exquisite"
     },
     {
-      "question": "heinous most nearly means:",
+      "question": "The ______ man struggled to climb the stairs because of his large build, and he had to stop on the landing to catch his breath.",
       "choices": [
-        "utterly wicked; abominable",
-        "moderate; self-restrained",
-        "a fraud; someone who pretends to have skills",
-        "capable of being touched; real"
+        "Steadfast",
+        "Exquisite",
+        "Indolent",
+        "Corpulent"
+      ],
+      "correctIndex": 3,
+      "definition": "fat; having a large body",
+      "word": "corpulent"
+    },
+    {
+      "question": "Persevere most nearly means:",
+      "choices": [
+        "Utterly wicked; abominable",
+        "To continue despite difficulty",
+        "Lazy; avoiding effort",
+        "Varied in appearance; multicolored"
+      ],
+      "correctIndex": 1,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "Heinous most nearly means:",
+      "choices": [
+        "Utterly wicked; abominable",
+        "Unclear; not well known",
+        "Varied in appearance; multicolored",
+        "To continue despite difficulty"
       ],
       "correctIndex": 0,
       "definition": "utterly wicked; abominable",
       "word": "heinous"
     },
     {
-      "question": "She remained ______ in her support.",
+      "question": "Obscure most nearly means:",
       "choices": [
-        "variegated",
-        "steadfast",
-        "tranquil",
-        "tenacious"
+        "Extremely beautiful or delicate",
+        "Fat; having a large body",
+        "Unclear; not well known",
+        "Lazy; avoiding effort"
+      ],
+      "correctIndex": 2,
+      "definition": "unclear; not well known",
+      "word": "obscure"
+    },
+    {
+      "question": "She remained ______ in her support, firm and unwavering even when others tried to change her mind.",
+      "choices": [
+        "Abolish",
+        "Steadfast",
+        "Indolent",
+        "Heinous"
       ],
       "correctIndex": 1,
       "definition": "firm and unwavering",
       "word": "steadfast"
     },
     {
-      "question": "variegated most nearly means:",
+      "question": "The movement sought to ______ the tax and formally eliminate it, gathering signatures so that the law would be repealed.",
       "choices": [
-        "a threat or danger",
-        "flawless; without fault",
-        "capable of being touched; real",
-        "varied in appearance; multicolored"
+        "Heinous",
+        "Variegated",
+        "Obscure",
+        "Abolish"
       ],
       "correctIndex": 3,
+      "definition": "to formally end or eliminate",
+      "word": "abolish"
+    },
+    {
+      "question": "Variegated most nearly means:",
+      "choices": [
+        "Varied in appearance; multicolored",
+        "Equal in value or meaning",
+        "To continue despite difficulty",
+        "To formally end or eliminate"
+      ],
+      "correctIndex": 0,
       "definition": "varied in appearance; multicolored",
       "word": "variegated"
     },
     {
-      "question": "The ______ lace was hand-made.",
+      "question": "Propagate most nearly means:",
       "choices": [
-        "abolish",
-        "outlandish",
-        "exquisite",
-        "dearth"
+        "Capable of being touched; real",
+        "Rude; mean-spirited",
+        "Utterly wicked; abominable",
+        "To spread or multiply"
       ],
-      "correctIndex": 2,
-      "definition": "extremely beautiful or delicate",
-      "word": "exquisite"
+      "correctIndex": 3,
+      "definition": "to spread or multiply",
+      "word": "propagate"
     },
     {
-      "question": "congenial most nearly means:",
+      "question": "Querulous most nearly means:",
       "choices": [
-        "pleasant; compatible",
-        "equal in value or meaning",
-        "absurd; ridiculous",
-        "flawless; without fault"
+        "Lazy; avoiding effort",
+        "Complaining; whining",
+        "An innocent or naive young woman",
+        "Firm and unwavering"
       ],
-      "correctIndex": 0,
-      "definition": "pleasant; compatible",
-      "word": "congenial"
-    },
-    {
-      "question": "She was ______ in her search for answers.",
-      "choices": [
-        "persistent",
-        "menace",
-        "tangible",
-        "ludicrous"
-      ],
-      "correctIndex": 0,
-      "definition": "continuing firmly despite difficulty",
-      "word": "persistent"
-    },
-    {
-      "question": "rationale most nearly means:",
-      "choices": [
-        "the reason or justification for something",
-        "to formally end or eliminate",
-        "capable of being touched; real",
-        "to spread or multiply"
-      ],
-      "correctIndex": 0,
-      "definition": "the reason or justification for something",
-      "word": "rationale"
-    },
-    {
-      "question": "The lake was ______ at dawn.",
-      "choices": [
-        "tranquil",
-        "menace",
-        "denounce",
-        "steadfast"
-      ],
-      "correctIndex": 0,
-      "definition": "calm; free from disturbance",
-      "word": "tranquil"
-    },
-    {
-      "question": "querulous most nearly means:",
-      "choices": [
-        "firm and unwavering",
-        "a fraud; someone who pretends to have skills",
-        "complaining; whining",
-        "varied in appearance; multicolored"
-      ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "definition": "complaining; whining",
       "word": "querulous"
     },
     {
-      "question": "The ______ claim was quickly dismissed.",
+      "question": "Outlandish most nearly means:",
       "choices": [
-        "steadfast",
-        "ludicrous",
-        "congenial",
-        "variegated"
+        "A threat or danger",
+        "Capable of being touched; real",
+        "Well-timed; suitable for the occasion",
+        "Bizarre; strikingly odd"
       ],
-      "correctIndex": 1,
-      "definition": "absurd; ridiculous",
-      "word": "ludicrous"
+      "correctIndex": 3,
+      "definition": "bizarre; strikingly odd",
+      "word": "outlandish"
     },
     {
-      "question": "tenacious most nearly means:",
+      "question": "She was ______ in her search for answers and continued firmly despite many setbacks until she finally found the documents.",
       "choices": [
-        "the reason or justification for something",
-        "holding firmly; persistent",
-        "firm and unwavering",
-        "lazy; avoiding effort"
+        "Temperate",
+        "Corpulent",
+        "Variegated",
+        "Persistent"
       ],
-      "correctIndex": 1,
-      "definition": "holding firmly; persistent",
-      "word": "tenacious"
+      "correctIndex": 3,
+      "definition": "continuing firmly despite difficulty",
+      "word": "persistent"
     },
     {
-      "question": "She played the ______ in the comedy.",
+      "question": "Opportune most nearly means:",
       "choices": [
-        "tranquil",
-        "ingenue",
-        "obscure",
-        "congenial"
-      ],
-      "correctIndex": 1,
-      "definition": "an innocent or naive young woman",
-      "word": "ingenue"
-    },
-    {
-      "question": "respite most nearly means:",
-      "choices": [
-        "utterly wicked; abominable",
-        "a short period of rest or relief",
-        "to publicly condemn",
-        "calm; free from disturbance"
-      ],
-      "correctIndex": 1,
-      "definition": "a short period of rest or relief",
-      "word": "respite"
-    },
-    {
-      "question": "The region enjoys a ______ climate.",
-      "choices": [
-        "tangible",
-        "temperate",
-        "impeccable",
-        "menace"
-      ],
-      "correctIndex": 1,
-      "definition": "moderate; self-restrained",
-      "word": "temperate"
-    },
-    {
-      "question": "opportune most nearly means:",
-      "choices": [
-        "extremely beautiful or delicate",
-        "well-timed; suitable for the occasion",
-        "continuing firmly despite difficulty",
-        "a threat or danger"
+        "To continue despite difficulty",
+        "Well-timed; suitable for the occasion",
+        "An innocent or naive young woman",
+        "To publicly condemn"
       ],
       "correctIndex": 1,
       "definition": "well-timed; suitable for the occasion",
       "word": "opportune"
     },
     {
-      "question": "The ______ sold fake cures to the sick.",
+      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
       "choices": [
-        "steadfast",
-        "charlatan",
-        "ludicrous",
-        "variegated"
-      ],
-      "correctIndex": 1,
-      "definition": "a fraud; someone who pretends to have skills",
-      "word": "charlatan"
-    },
-    {
-      "question": "churlish most nearly means:",
-      "choices": [
-        "the reason or justification for something",
-        "rude; mean-spirited",
-        "pleasant; compatible",
-        "a fraud; someone who pretends to have skills"
-      ],
-      "correctIndex": 1,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
-    },
-    {
-      "question": "There was a ______ of qualified applicants.",
-      "choices": [
-        "querulous",
-        "indolent",
-        "denounce",
-        "dearth"
-      ],
-      "correctIndex": 3,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
-    },
-    {
-      "question": "propagate most nearly means:",
-      "choices": [
-        "well-timed; suitable for the occasion",
-        "to spread or multiply",
-        "calm; free from disturbance",
-        "unclear; not well known"
-      ],
-      "correctIndex": 1,
-      "definition": "to spread or multiply",
-      "word": "propagate"
-    },
-    {
-      "question": "Pollution is a ______ to public health.",
-      "choices": [
-        "rationale",
-        "corpulent",
-        "menace",
-        "variegated"
+        "Impeccable",
+        "Outlandish",
+        "Menace",
+        "Churlish"
       ],
       "correctIndex": 2,
       "definition": "a threat or danger",
       "word": "menace"
     },
     {
-      "question": "outlandish most nearly means:",
+      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
       "choices": [
-        "bizarre; strikingly odd",
-        "to spread or multiply",
-        "pleasant; compatible",
-        "capable of being touched; real"
+        "Denounce",
+        "Persevere",
+        "Variegated",
+        "Propagate"
       ],
       "correctIndex": 0,
-      "definition": "bizarre; strikingly odd",
-      "word": "outlandish"
-    },
-    {
-      "question": "The senator rose to ______ the policy.",
-      "choices": [
-        "variegated",
-        "outlandish",
-        "denounce",
-        "obscure"
-      ],
-      "correctIndex": 2,
       "definition": "to publicly condemn",
       "word": "denounce"
     },
     {
-      "question": "impeccable most nearly means:",
+      "question": "The lake was ______ at dawn, calm and free from disturbance, with not a single ripple on the water.",
       "choices": [
-        "continuing firmly despite difficulty",
-        "well-timed; suitable for the occasion",
-        "firm and unwavering",
-        "flawless; without fault"
+        "Steadfast",
+        "Tranquil",
+        "Charlatan",
+        "Congenial"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
+      "definition": "calm; free from disturbance",
+      "word": "tranquil"
+    },
+    {
+      "question": "The ______ claim was so absurd and ridiculous that it was quickly dismissed by everyone in the room.",
+      "choices": [
+        "Persevere",
+        "Equivalent",
+        "Ludicrous",
+        "Tranquil"
+      ],
+      "correctIndex": 2,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous"
+    },
+    {
+      "question": "She played the ______ in the comedy, an innocent and naive young woman who believes every tall tale the other characters tell.",
+      "choices": [
+        "Tranquil",
+        "Obscure",
+        "Ingenue",
+        "Indolent"
+      ],
+      "correctIndex": 2,
+      "definition": "an innocent or naive young woman",
+      "word": "ingenue"
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "A scarcity or lack of something",
+        "Unclear; not well known",
+        "Flawless; without fault",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 2,
       "definition": "flawless; without fault",
       "word": "impeccable"
     },
     {
-      "question": "The plan produced ______ results.",
+      "question": "The region enjoys a ______ climate that is moderate and rarely extreme, so neither summers nor winters are harsh.",
       "choices": [
-        "steadfast",
-        "persevere",
-        "tangible",
-        "propagate"
+        "Abolish",
+        "Impeccable",
+        "Temperate",
+        "Ludicrous"
       ],
       "correctIndex": 2,
+      "definition": "moderate; self-restrained",
+      "word": "temperate"
+    },
+    {
+      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
+      "choices": [
+        "Menace",
+        "Dearth",
+        "Tangible",
+        "Ludicrous"
+      ],
+      "correctIndex": 1,
+      "definition": "a scarcity or lack of something",
+      "word": "dearth"
+    },
+    {
+      "question": "Churlish most nearly means:",
+      "choices": [
+        "Lazy; avoiding effort",
+        "Rude; mean-spirited",
+        "To publicly condemn",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 1,
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    },
+    {
+      "question": "Congenial most nearly means:",
+      "choices": [
+        "Calm; free from disturbance",
+        "A scarcity or lack of something",
+        "To spread or multiply",
+        "Pleasant; compatible"
+      ],
+      "correctIndex": 3,
+      "definition": "pleasant; compatible",
+      "word": "congenial"
+    },
+    {
+      "question": "Respite most nearly means:",
+      "choices": [
+        "Bizarre; strikingly odd",
+        "A short period of rest or relief",
+        "To formally end or eliminate",
+        "Fat; having a large body"
+      ],
+      "correctIndex": 1,
+      "definition": "a short period of rest or relief",
+      "word": "respite"
+    },
+    {
+      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
+      "choices": [
+        "Opportune",
+        "Rationale",
+        "Charlatan",
+        "Propagate"
+      ],
+      "correctIndex": 2,
+      "definition": "a fraud; someone who pretends to have skills",
+      "word": "charlatan"
+    },
+    {
+      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
+      "choices": [
+        "Corpulent",
+        "Outlandish",
+        "Persevere",
+        "Tangible"
+      ],
+      "correctIndex": 3,
       "definition": "capable of being touched; real",
       "word": "tangible"
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "Moderate; self-restrained",
+        "Varied in appearance; multicolored",
+        "Well-timed; suitable for the occasion",
+        "The reason or justification for something"
+      ],
+      "correctIndex": 3,
+      "definition": "the reason or justification for something",
+      "word": "rationale"
+    },
+    {
+      "question": "Tenacious most nearly means:",
+      "choices": [
+        "The reason or justification for something",
+        "Holding firmly; persistent",
+        "To spread or multiply",
+        "Utterly wicked; abominable"
+      ],
+      "correctIndex": 1,
+      "definition": "holding firmly; persistent",
+      "word": "tenacious"
     }
   ]
 }

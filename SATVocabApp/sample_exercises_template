@@ -1,60 +1,70 @@
+——— GUIDELINES FOR GENERATING QUESTIONS (for LLM / authors) ———
+• Order: New-word questions come first, review questions second. Within each section, question order is scrambled (so users cannot follow the audio lesson order for answers).
+• Wrong answer choices:
+  – New-word questions (meaning and fill-in): use only other NEW words (or their definitions) as wrong options.
+  – Review questions: wrong options may be from either new words or review words.
+• Fill-in-the-blank (context) questions: Provide PLENTY of context so the sentence clearly points to one correct word and avoids ambiguity. Use full, specific sentences (e.g. two clauses, clear scenario) rather than short or vague blanks.
+• Capitalization: The first letter of the first word in every sentence must be capitalized — in the question stem and in ALL answer choices.
+
+——— SAMPLE TEMPLATE (structure and style) ———
+
 🧠 SAT Vocabulary Practice Test (30 Questions)
 PART I — NEW WORDS (1–10)
 📚 New Word List
 pragmatic, meticulous, inevitable, reluctant, resilient,
 ambiguous, enhance, diminish, superficial, diligent
 A. Meaning (1–5)
-pragmatic most nearly means:
-A) emotional
-B) practical
-C) careless
-D) theoretical
-meticulous most nearly means:
-A) careless
-B) detailed and careful
-C) energetic
-D) impatient
-resilient most nearly means:
-A) easily damaged
-B) flexible in opinion
-C) able to recover quickly
-D) reluctant
-superficial most nearly means:
-A) deep
-B) shallow
-C) intense
-D) permanent
-inevitable most nearly means:
-A) preventable
-B) temporary
-C) unavoidable
-D) flexible
+Pragmatic most nearly means:
+A) Emotional
+B) Practical
+C) Careless
+D) Theoretical
+Meticulous most nearly means:
+A) Careless
+B) Detailed and careful
+C) Energetic
+D) Impatient
+Resilient most nearly means:
+A) Easily damaged
+B) Flexible in opinion
+C) Able to recover quickly
+D) Reluctant
+Superficial most nearly means:
+A) Deep
+B) Shallow
+C) Intense
+D) Permanent
+Inevitable most nearly means:
+A) Preventable
+B) Temporary
+C) Unavoidable
+D) Flexible
 B. Context (6–10)
 The manager took a ______ approach, focusing on realistic solutions instead of ideal ones.
-A) superficial
-B) pragmatic
-C) reluctant
-D) ambiguous
+A) Superficial
+B) Pragmatic
+C) Reluctant
+D) Ambiguous
 Despite repeated failures, the team remained ______ and continued training.
-A) resilient
-B) meticulous
-C) inevitable
-D) superficial
+A) Resilient
+B) Meticulous
+C) Inevitable
+D) Superficial
 His explanation was so ______ that no one understood his true position.
-A) pragmatic
-B) ambiguous
-C) diligent
-D) resilient
+A) Pragmatic
+B) Ambiguous
+C) Diligent
+D) Resilient
 The editor worked in a ______ manner, checking every detail before publishing.
-A) reluctant
-B) superficial
-C) meticulous
-D) inevitable
+A) Reluctant
+B) Superficial
+C) Meticulous
+D) Inevitable
 The new policy will likely ______ the company’s profits.
-A) diminish
-B) endure
-C) eliminate
-D) contradict
+A) Diminish
+B) Endure
+C) Eliminate
+D) Contradict
 PART II — REVIEW QUESTIONS (11–30)
 📚 Review Word Pool
 mitigate, transient, obscure, diligent, futile,
@@ -62,105 +72,105 @@ abundant, rigid, evident, contradict, inevitable,
 concise, endure, skeptical, eliminate, justify,
 vulnerable, optimistic, scarce, convey, resilient
 A. Meaning (11–18)
-mitigate means:
-A) increase
-B) reduce
-C) deny
-D) exaggerate
-transient means:
-A) permanent
-B) brief
-C) logical
-D) severe
-concise means:
-A) lengthy
-B) confusing
-C) brief and clear
-D) emotional
-skeptical means:
-A) doubtful
-B) optimistic
-C) careless
-D) patient
-vulnerable means:
-A) protected
-B) strong
-C) exposed to harm
-D) rigid
-scarce means:
-A) plentiful
-B) limited
-C) evident
-D) abundant
-futile means:
-A) useful
-B) pointless
-C) strong
-D) accurate
-convey means:
-A) hide
-B) communicate
-C) contradict
-D) endure
+Mitigate means:
+A) Increase
+B) Reduce
+C) Deny
+D) Exaggerate
+Transient means:
+A) Permanent
+B) Brief
+C) Logical
+D) Severe
+Concise means:
+A) Lengthy
+B) Confusing
+C) Brief and clear
+D) Emotional
+Skeptical means:
+A) Doubtful
+B) Optimistic
+C) Careless
+D) Patient
+Vulnerable means:
+A) Protected
+B) Strong
+C) Exposed to harm
+D) Rigid
+Scarce means:
+A) Plentiful
+B) Limited
+C) Evident
+D) Abundant
+Futile means:
+A) Useful
+B) Pointless
+C) Strong
+D) Accurate
+Convey means:
+A) Hide
+B) Communicate
+C) Contradict
+D) Endure
 B. Context (19–26)
 The government tried to ______ the damage caused by the flood.
-A) eliminate
-B) enhance
-C) mitigate
-D) contradict
+A) Eliminate
+B) Enhance
+C) Mitigate
+D) Contradict
 Food became ______ during the drought.
-A) abundant
-B) scarce
-C) optimistic
-D) rigid
+A) Abundant
+B) Scarce
+C) Optimistic
+D) Rigid
 She remained calm and ______ despite the criticism.
-A) resilient
-B) superficial
-C) skeptical
-D) evident
+A) Resilient
+B) Superficial
+C) Skeptical
+D) Evident
 His answer directly ______ the evidence presented earlier.
-A) conveyed
-B) endured
-C) contradicted
-D) justified
+A) Conveyed
+B) Endured
+C) Contradicted
+D) Justified
 The professor gave a ______ explanation that was easy to understand.
-A) concise
-B) obscure
-C) vulnerable
-D) transient
+A) Concise
+B) Obscure
+C) Vulnerable
+D) Transient
 The storm damage was ______; there was no way to prevent it.
-A) rigid
-B) inevitable
-C) scarce
-D) superficial
+A) Rigid
+B) Inevitable
+C) Scarce
+D) Superficial
 The company decided to ______ unnecessary expenses.
-A) eliminate
-B) convey
-C) endure
-D) justify
+A) Eliminate
+B) Convey
+C) Endure
+D) Justify
 The results were clearly ______ from the data.
-A) scarce
-B) skeptical
-C) evident
-D) futile
+A) Scarce
+B) Skeptical
+C) Evident
+D) Futile
 C. Synonym (27–30)
-obscure most nearly means:
-A) unclear
-B) brief
-C) obvious
-D) severe
-diligent most nearly means:
-A) lazy
-B) hardworking
-C) doubtful
-D) emotional
-abundant most nearly means:
-A) limited
-B) rare
-C) plentiful
-D) reluctant
-endure most nearly means:
-A) avoid
-B) suffer through
-C) contradict
-D) explain
+Obscure most nearly means:
+A) Unclear
+B) Brief
+C) Obvious
+D) Severe
+Diligent most nearly means:
+A) Lazy
+B) Hardworking
+C) Doubtful
+D) Emotional
+Abundant most nearly means:
+A) Limited
+B) Rare
+C) Plentiful
+D) Reluctant
+Endure most nearly means:
+A) Avoid
+B) Suffer through
+C) Contradict
+D) Explain

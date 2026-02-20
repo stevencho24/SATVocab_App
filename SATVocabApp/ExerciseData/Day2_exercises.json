@@ -2,244 +2,244 @@
   "day": 2,
   "questions": [
     {
-      "question": "opportune most nearly means:",
+      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
       "choices": [
-        "well-timed; suitable for the occasion",
-        "innocent or naive; frank",
-        "flawless; without fault",
-        "to spread or multiply"
+        "Propagate",
+        "Tangible",
+        "Charlatan",
+        "Dearth"
+      ],
+      "correctIndex": 3,
+      "definition": "a scarcity or lack of something",
+      "word": "dearth"
+    },
+    {
+      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
+      "choices": [
+        "Opportune",
+        "Tangible",
+        "Menace",
+        "Impeccable"
+      ],
+      "correctIndex": 1,
+      "definition": "capable of being touched; real",
+      "word": "tangible"
+    },
+    {
+      "question": "Propagate most nearly means:",
+      "choices": [
+        "Well-timed; suitable for the occasion",
+        "Rude; mean-spirited",
+        "A scarcity or lack of something",
+        "To spread or multiply"
+      ],
+      "correctIndex": 3,
+      "definition": "to spread or multiply",
+      "word": "propagate"
+    },
+    {
+      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
+      "choices": [
+        "Impeccable",
+        "Denounce",
+        "Charlatan",
+        "Menace"
+      ],
+      "correctIndex": 3,
+      "definition": "a threat or danger",
+      "word": "menace"
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "A fraud; someone who pretends to have skills",
+        "Flawless; without fault",
+        "A threat or danger",
+        "Rude; mean-spirited"
+      ],
+      "correctIndex": 1,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "Churlish most nearly means:",
+      "choices": [
+        "A scarcity or lack of something",
+        "Rude; mean-spirited",
+        "Flawless; without fault",
+        "A threat or danger"
+      ],
+      "correctIndex": 1,
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    },
+    {
+      "question": "Outlandish most nearly means:",
+      "choices": [
+        "A fraud; someone who pretends to have skills",
+        "Bizarre; strikingly odd",
+        "To spread or multiply",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 1,
+      "definition": "bizarre; strikingly odd",
+      "word": "outlandish"
+    },
+    {
+      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
+      "choices": [
+        "Charlatan",
+        "Propagate",
+        "Dearth",
+        "Denounce"
+      ],
+      "correctIndex": 3,
+      "definition": "to publicly condemn",
+      "word": "denounce"
+    },
+    {
+      "question": "Opportune most nearly means:",
+      "choices": [
+        "Well-timed; suitable for the occasion",
+        "To spread or multiply",
+        "Bizarre; strikingly odd",
+        "Rude; mean-spirited"
       ],
       "correctIndex": 0,
       "definition": "well-timed; suitable for the occasion",
       "word": "opportune"
     },
     {
-      "question": "The ______ sold fake cures to the sick.",
+      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
       "choices": [
-        "charlatan",
-        "expound",
-        "concur",
-        "outlandish"
+        "Impeccable",
+        "Outlandish",
+        "Propagate",
+        "Charlatan"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "definition": "a fraud; someone who pretends to have skills",
       "word": "charlatan"
     },
     {
-      "question": "churlish most nearly means:",
+      "question": "Expound most nearly means:",
       "choices": [
-        "rude; mean-spirited",
-        "bizarre; strikingly odd",
-        "flawless; without fault",
-        "a scarcity or lack of something"
-      ],
-      "correctIndex": 0,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
-    },
-    {
-      "question": "There was a ______ of qualified applicants.",
-      "choices": [
-        "tangible",
-        "impeccable",
-        "dearth",
-        "expound"
-      ],
-      "correctIndex": 2,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
-    },
-    {
-      "question": "propagate most nearly means:",
-      "choices": [
-        "a fraud; someone who pretends to have skills",
-        "innocent or naive; frank",
-        "to spread or multiply",
-        "to judge or settle a dispute"
-      ],
-      "correctIndex": 2,
-      "definition": "to spread or multiply",
-      "word": "propagate"
-    },
-    {
-      "question": "Pollution is a ______ to public health.",
-      "choices": [
-        "menace",
-        "adjudicate",
-        "shrewd",
-        "denounce"
-      ],
-      "correctIndex": 0,
-      "definition": "a threat or danger",
-      "word": "menace"
-    },
-    {
-      "question": "outlandish most nearly means:",
-      "choices": [
-        "bizarre; strikingly odd",
-        "clever and sharp in judgment",
-        "capable of being touched; real",
-        "to spread or multiply"
-      ],
-      "correctIndex": 0,
-      "definition": "bizarre; strikingly odd",
-      "word": "outlandish"
-    },
-    {
-      "question": "The senator rose to ______ the policy.",
-      "choices": [
-        "shrewd",
-        "ingenuous",
-        "denounce",
-        "deter"
-      ],
-      "correctIndex": 2,
-      "definition": "to publicly condemn",
-      "word": "denounce"
-    },
-    {
-      "question": "impeccable most nearly means:",
-      "choices": [
-        "to damage or spoil the surface of",
-        "ridiculous; contrary to reason",
-        "rude; mean-spirited",
-        "flawless; without fault"
+        "Foreign; strikingly unusual",
+        "Capable of being touched; real",
+        "A fraud; someone who pretends to have skills",
+        "To explain in detail"
       ],
       "correctIndex": 3,
-      "definition": "flawless; without fault",
-      "word": "impeccable"
-    },
-    {
-      "question": "The plan produced ______ results.",
-      "choices": [
-        "tangible",
-        "deter",
-        "menace",
-        "churlish"
-      ],
-      "correctIndex": 0,
-      "definition": "capable of being touched; real",
-      "word": "tangible"
-    },
-    {
-      "question": "mellifluous most nearly means:",
-      "choices": [
-        "well-timed; suitable for the occasion",
-        "to damage or spoil the surface of",
-        "flawless; without fault",
-        "sweet-sounding; pleasing to the ear"
-      ],
-      "correctIndex": 3,
-      "definition": "sweet-sounding; pleasing to the ear",
-      "word": "mellifluous"
-    },
-    {
-      "question": "The judge was asked to ______ the dispute between the two parties.",
-      "choices": [
-        "dearth",
-        "mellifluous",
-        "adjudicate",
-        "tangible"
-      ],
-      "correctIndex": 2,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
-    },
-    {
-      "question": "concur most nearly means:",
-      "choices": [
-        "to damage or spoil the surface of",
-        "to agree",
-        "flawless; without fault",
-        "well-timed; suitable for the occasion"
-      ],
-      "correctIndex": 1,
-      "definition": "to agree",
-      "word": "concur"
-    },
-    {
-      "question": "The ______ child believed everything he was told.",
-      "choices": [
-        "deface",
-        "ingenuous",
-        "outlandish",
-        "tangible"
-      ],
-      "correctIndex": 1,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
-    },
-    {
-      "question": "deter most nearly means:",
-      "choices": [
-        "well-timed; suitable for the occasion",
-        "to discourage or prevent from acting",
-        "to explain in detail",
-        "to damage or spoil the surface of"
-      ],
-      "correctIndex": 1,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
-    },
-    {
-      "question": "The market sold ______ fruits from tropical regions.",
-      "choices": [
-        "tangible",
-        "adjudicate",
-        "exotic",
-        "dearth"
-      ],
-      "correctIndex": 2,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
-    },
-    {
-      "question": "absurd most nearly means:",
-      "choices": [
-        "clever and sharp in judgment",
-        "rude; mean-spirited",
-        "ridiculous; contrary to reason",
-        "to explain in detail"
-      ],
-      "correctIndex": 2,
-      "definition": "ridiculous; contrary to reason",
-      "word": "absurd"
-    },
-    {
-      "question": "Vandals had ______ the monument with graffiti.",
-      "choices": [
-        "deface",
-        "propagate",
-        "menace",
-        "exotic"
-      ],
-      "correctIndex": 0,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
-    },
-    {
-      "question": "expound most nearly means:",
-      "choices": [
-        "to explain in detail",
-        "clever and sharp in judgment",
-        "bizarre; strikingly odd",
-        "to damage or spoil the surface of"
-      ],
-      "correctIndex": 0,
       "definition": "to explain in detail",
       "word": "expound"
     },
     {
-      "question": "A ______ investor avoids unnecessary risks.",
+      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
       "choices": [
-        "deter",
-        "absurd",
-        "expound",
-        "shrewd"
+        "Outlandish",
+        "Exotic",
+        "Adjudicate",
+        "Ingenuous"
+      ],
+      "correctIndex": 1,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Absurd most nearly means:",
+      "choices": [
+        "To explain in detail",
+        "Ridiculous; contrary to reason",
+        "Bizarre; strikingly odd",
+        "A fraud; someone who pretends to have skills"
+      ],
+      "correctIndex": 1,
+      "definition": "ridiculous; contrary to reason",
+      "word": "absurd"
+    },
+    {
+      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
+      "choices": [
+        "Mellifluous",
+        "Denounce",
+        "Propagate",
+        "Shrewd"
       ],
       "correctIndex": 3,
       "definition": "clever and sharp in judgment",
       "word": "shrewd"
+    },
+    {
+      "question": "Concur most nearly means:",
+      "choices": [
+        "To judge or settle a dispute",
+        "To damage or spoil the surface of",
+        "To agree",
+        "Ridiculous; contrary to reason"
+      ],
+      "correctIndex": 2,
+      "definition": "to agree",
+      "word": "concur"
+    },
+    {
+      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
+      "choices": [
+        "Outlandish",
+        "Exotic",
+        "Deface",
+        "Mellifluous"
+      ],
+      "correctIndex": 2,
+      "definition": "to damage or spoil the surface of",
+      "word": "deface"
+    },
+    {
+      "question": "Mellifluous most nearly means:",
+      "choices": [
+        "A threat or danger",
+        "Sweet-sounding; pleasing to the ear",
+        "A fraud; someone who pretends to have skills",
+        "A scarcity or lack of something"
+      ],
+      "correctIndex": 1,
+      "definition": "sweet-sounding; pleasing to the ear",
+      "word": "mellifluous"
+    },
+    {
+      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
+      "choices": [
+        "Adjudicate",
+        "Propagate",
+        "Mellifluous",
+        "Outlandish"
+      ],
+      "correctIndex": 0,
+      "definition": "to judge or settle a dispute",
+      "word": "adjudicate"
+    },
+    {
+      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
+      "choices": [
+        "Dearth",
+        "Concur",
+        "Mellifluous",
+        "Ingenuous"
+      ],
+      "correctIndex": 3,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    },
+    {
+      "question": "Deter most nearly means:",
+      "choices": [
+        "To explain in detail",
+        "Capable of being touched; real",
+        "Well-timed; suitable for the occasion",
+        "To discourage or prevent from acting"
+      ],
+      "correctIndex": 3,
+      "definition": "to discourage or prevent from acting",
+      "word": "deter"
     }
   ]
 }
