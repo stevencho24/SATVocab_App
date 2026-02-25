@@ -184,11 +184,14 @@ A **Duolingo-style app** focused on SAT vocabulary: students master **1,000 SAT 
 
 **Reference:** The app root is **ContentView** (`SATVocab/ContentView.swift`), which hosts a **TabView** and a single **UserProgress** instance shared via **.environmentObject(progress)** so all tabs and pushed views (e.g. **AudioLessonView**, **ExerciseView**) use the same progress and persistence.
 
+### Launch screen
+- **LaunchScreen.storyboard** (with **UILaunchStoryboardName** in Info.plist): **gradientBackgroundSAT** image centered and **scaleAspectFit** (scaled until restricted by the first limiting dimension). **LaunchScreenBackground** color (white in light mode, black in dark) fills the background. The fanfare asset is **not** used on the launch screen; it is used only for the exercise completion view (see “Completion fanfare” below).
+
 ### Tab bar (bottom)
 - **Four tabs** with labels and SF Symbol icons:
   - **Home** (`house.fill`) — shows **HomepageView** (lesson path, top bar, soft-edge tab, circles).
   - **Prizes** (`gift.fill`) — shows **PrizesTabView** (see below).
-  - **Review** (`book.fill`) — shows **ReviewPlaceholderView** (placeholder: “Review content coming soon.”).
+  - **Review** (`book.fill`) — shows **ReviewTabView** (see below).
   - **Me** (`person.circle.fill`) — shows **MeView** (see below).
 
 ### Me tab (MeView)
@@ -196,23 +199,45 @@ A **Duolingo-style app** focused on SAT vocabulary: students master **1,000 SAT 
   - **Mission** — Short description of the app goal (master 1,000 words in 25 weeks, etc.).
   - **About Us** — Short description of the app and team.
   - **Privacy** — Statement that progress is stored locally and no personal data is collected or shared.
-  - **Reset Progress** — Explanation that clearing progress resets completed lessons, streak, and audio state. **Button:** “Reset Progress” (destructive). Tapping it shows an **alert**: “Are you sure?” with message “This will clear all your progress. You cannot undo this.” **Actions:** Cancel | Reset (destructive). Reset calls **progress.resetProgress()**.
+  - **Streak and “days to coupon”:** **UserProgress** tracks **consecutive days** a lesson was completed (**streakCount**, **lastLessonCompletionDate**). **completeLesson()** updates streak (same day = no change; next day = +1; gap = reset to 1). **daysToCoupon** = max(0, 7 − streakCount). Shown in **SoftEdgeTabView** (“X days to coupon”), **TopBarView** (streak N/7), **PrizesTabView** under Next Prize, and **PrizeDetailSheet** (optional **daysToCoupon** under the title).
+- **Reset Progress** — Explanation that clearing progress resets completed lessons, streak, and audio state. **Button:** “Reset Progress” (destructive). Tapping it shows an **alert**: “Are you sure?” with message “This will clear all your progress. You cannot undo this.” **Actions:** Cancel | Reset (destructive). Reset calls **progress.resetProgress()**.
   - **Contact Us** — Placeholder contact text (e.g. support email).
+
+### Review tab (ReviewTabView)
+- **Dropdown per started week:** For each week where at least one lesson is completed, a **DisclosureGroup** with theme-colored header (“Week N · &lt;group name&gt;”). Tapping expands to show that week’s completed days.
+- **Word buttons per day:** For each completed lesson in the week, a section “Day 1” … “Day 7” lists **word buttons** (theme-colored pills) from **VocabAndTimestampsLoader** for that day. Words wrap in a flow layout.
+- **Definition sheet on tap:** Tapping a word opens a sheet with **word**, **Definition:**, **Example Sentence:** (from **GlossaryLoader** / **week1_glossary.json**; blank replaced by the word). Example sentence uses the same color as the definition for readability.
+- **Empty state:** If no lessons are completed, shows **ContentUnavailableView** (“No lessons yet” / “Complete a lesson on the Home tab to see words here.”).
+- **List section spacing:** `.listSectionSpacing(.compact)` for tighter spacing between days.
 
 ### Prizes tab (PrizesTabView)
 - **Two sections:**
-  - **Next Prize** — Single block, **centered at the top**, same data as the homepage prize popup (**progress.nextPrize**). Block style: image placeholder (e.g. gift icon), store name, discount, expiration. The **Next Prize** content is the **same data object** as the slide-up sheet opened from the Home tab soft-edge bar.
+  - **Next Prize** — Single block, **centered at the top**, same data as the homepage prize popup (**progress.nextPrize**). **“X days to coupon”** is shown below the block (from **progress.daysToCoupon**). Block style: image placeholder (e.g. gift icon), store name, discount, expiration. The **Next Prize** content is the **same data object** as the slide-up sheet opened from the Home tab soft-edge bar.
   - **Earned Prizes** — Grid in **two columns**. Each earned prize is a **block** with: image placeholder, **caption area** showing **expiration date**, **date earned**, **business name**, and a tappable line **“For discount, show store this QR code!”**. When that line is tapped, a **popup/overlay** appears with a **placeholder QR code** and a Done button. UI is consistent across blocks. If the user has no earned prizes, show a message (e.g. “No prizes earned yet. Complete a 7-day streak to earn your first prize!”).
 - **EarnedPrizeEntry** (in **PrizeInfo.swift**) holds **prize** (PrizeInfo) and **dateEarned** (String). Earned list can be empty until streak logic awards prizes.
 
 ### Progress persistence (UserProgress)
-- **All of UserProgress** is persisted to **UserDefaults**: **circlesCompleted**, **streakCount**, and **audioCompletedLessonIds** (lesson indices where the user has listened through the audio once).
-- **When it’s saved:** On **completeLesson()**, **markAudioCompleted(lessonIndex)**, and **resetProgress()**.
-- **When it’s loaded:** In **UserProgress**’s **init()** from UserDefaults.
-- **When it’s cleared:** Only when the user taps **Reset Progress** in the Me tab and confirms, or when the app is deleted. No automatic reset.
+- **All of UserProgress** is persisted to **UserDefaults**: **circlesCompleted**, **streakCount**, **audioCompletedLessonIds**, **in-progress exercise state** (current lesson only), and **last audio timestamp** (before first full listen per lesson).
+- **When it’s saved:** On **completeLesson()**, **markAudioCompleted(lessonIndex)**, **saveInProgressExercise(...)**, **saveLastAudioTimestamp(...)**, and **resetProgress()**.
+- **When it’s loaded:** In **UserProgress**’s **init()** from UserDefaults; exercise and timestamp state loaded on demand.
+- **When it’s cleared:** Only when the user taps **Reset Progress** in the Me tab and confirms, or when the app is deleted. **resetProgress()** also clears in-progress exercise and last-audio timestamps.
+
+### Exercise and audio persistence — current lesson only (revisions and intent)
+
+All of the following apply **only to the current lesson** (the next lesson not completed, `lessonIndex == progress.nextLessonIndex`). When the user **redoes** a previous lesson, there is **no** persistence, warning, or auto-navigation for that redo.
+
+| Revision | What was implemented | Intent |
+|----------|------------------------|--------|
+| **Exercise progress persists when returning to Audio Lesson** | **ExerciseView** restores queue, currentIndex, and correctCount from **UserProgress** on appear when the lesson is the current lesson and saved state exists. Progress is saved after each answer and on disappear. When the user navigates back from ExerciseView to AudioLessonView, exercise state is preserved so tapping "To Exercises!" again resumes where they left off. | Avoid losing exercise progress when the user briefly returns to the audio lesson (e.g. to check a word) without completing the exercises. |
+| **"Exercise progress will be lost" warning** | **AudioLessonView** uses a custom back button. When the user taps back to leave the Audio Lesson (go home), if the **current** lesson has **in-progress** exercise state (at least one question answered, not completed), an alert is shown: **"Are you sure? Exercise progress will be lost!"** with **Leave** (clears state and goes home) and **Cancel**. No warning if the user never started exercises. | Confirm before discarding incomplete exercise progress when leaving the lesson. |
+| **Auto-navigate on app return (audio or exercises)** | **HomepageView** observes **scenePhase**. When the app enters **background**, the current screen (Audio or Exercise) and lesson index are persisted (**UserProgress** resume context). When the app becomes **active**, that context is applied then cleared. **Current lesson:** If they left from Audio → navigate to that Audio Lesson; if they left from Exercise → navigate to ExerciseView (with persisted progress). **Older lesson:** If they left from Audio → navigate to that Audio Lesson (e.g. audio still playing in background); if they left from Exercise → do not navigate to exercises (show **HomepageView**). Exercise progress and last-audio timestamp are still persisted **only for the current lesson**. Cold open always shows **HomepageView**. | Return users to the screen they were on when they left (audio for any lesson; exercises only for current lesson). Older-lesson exercises do not resume so they land on home. |
+| **Audio: pause only when leaving Audio Lesson** | **AudioLessonView** calls **audio.pause()** in **onDisappear** (when navigating to ExerciseView or when tapping back to home). No pause on app background or screen lock. **Background Modes → Audio** is enabled so playback can continue when the app is in the background or the screen is off (podcast-like). | Audio stops when the user explicitly leaves the lesson; it keeps playing when the app is backgrounded or the screen is off. |
+| **Last audio timestamp (before first full listen)** | When the user leaves the Audio Lesson (back to home) **before** finishing the first full listen (**hasCompletedPlaybackOnce** is false), the **last word boundary** (timestamp) the playback had passed is saved. When they return to that lesson, playback is **restored to that time and left paused** (no auto-start). After **hasCompletedPlaybackOnce** is true, no timestamp is saved or restored. | Let the user resume from the last word they had reached when they left, instead of starting from the beginning, only until they have completed the audio once. |
+| **Now Playing (lock / background)** | When the Audio Lesson view appears, **MPNowPlayingInfoCenter** is updated with the **lesson title** (same as in the view, e.g. "Week 1: Washington state history 19th century Day 1") and **artwork** from the week theme image (**WeekNTheme**) for non–review weeks. Review weeks (e.g. day 6 and 7 have no audio lesson) do not set artwork. | Show the correct lesson title and theme image on the lock screen and in Control Center while audio is playing in the background. |
 
 ### Exercise completion animation
 - When the user **reaches the exercise completion view** (“You did it!”), the completion view plays a **hop animation**: it appears with a slight scale down and offset, then animates (spring) to full scale and zero offset so the star and text “hop” into place.
+- A **completion fanfare** sound (**Fanfare Sound Effects (mp3cut.net).mp3**) is played once when the completion view appears. The file must be in the app bundle; playback is skipped if the resource is missing.
 
 ---
 
@@ -327,7 +352,7 @@ After editing **`WEEK_TO_THEME_FILE`**, run **`python3 SATVocabApp/vocabTopics_p
 
 ## Exercise View & Templates
 
-- **ExerciseView** (`SATVocab/Views/ExerciseView.swift`): Shown when the user taps **"To Exercises!"** after completing the audio lesson. Loads exercise data from **ExerciseData/** (e.g. `Day1_exercises.json` … `Day7_exercises.json`), shows one question at a time, progress (correct/total), and a completion screen with **"Back to home"** that pops to the homepage.
+- **ExerciseView** (`SATVocab/Views/ExerciseView.swift`): Shown when the user taps **"To Exercises!"** after completing the audio lesson. Loads exercise data from **ExerciseData/** (e.g. `Day1_exercises.json` … `Day7_exercises.json`), shows one question at a time, progress (correct/total) with the **lesson title** (e.g. "Week 1: Washington state history 19th century Day 1") directly below it, and a completion screen with **"Back to home"** that pops to the homepage.
 - **One question per word:** Each day has **exactly one question per word** assigned to that day (new + review from the schedule). Day 1 = 10 questions; Day 2–3 = 20; Day 4–5 = 30; Day 6 = 40; Day 7 = 50. Question types alternate between **meaning** (“X most nearly means:”) and **context** (sentence with blank); wrong options in meaning questions use **other words’ definitions** from the same day.
 - **Exercise templates (Day 1–7):** In **`exercise_templates/`**:
   - **Day1_exercises_template** … **Day7_exercises_template** — one question per word, answer key at the bottom (e.g. `1. C — mellifluous: sweet-sounding; pleasing to the ear`).
@@ -342,7 +367,9 @@ These updates improve clarity, performance, and feel of the exercise experience:
 | **Word + definition in feedback** | After each answer (correct or incorrect), the feedback block always shows the **word** (in theme color) and its **definition**. **MultipleChoiceQuestionView** takes an optional `word` and displays it with the definition in a single, consistent block. | Reinforces learning by tying the correct answer to the vocabulary word and its meaning every time, not only when the user is wrong. |
 | **Word in ExerciseData JSON** | The **word** for each question is stored in the **ExerciseData** JSON files (e.g. `Day1_exercises.json` … `Day7_exercises.json`) as a `"word"` field. It is extracted from the **Answer Key** section of the corresponding **exercise_templates** file (e.g. `mellifluous` from `B — mellifluous: definition`). | **Reduces overhead per run:** the app only reads the JSON; no need to parse the template or answer key at runtime. Cheaper and simpler for future loads. |
 | **Continue resets state** | When the user taps **Continue** after feedback, the view sets **showingFeedback = false** and **selectedIndex = nil**, then calls **onAnswer(isCorrect)**. | Ensures the next question appears in a clean state with no leftover selection or feedback UI. |
-| **Fade-in, pulse, and haptic on tap** | On tapping a choice: (1) **Feedback** fades in quickly (opacity transition, ~0.18s). (2) The **tapped choice button** briefly pulses (scale up then back to 1.0). (3) **Haptic** feedback is triggered (`UIImpactFeedbackGenerator(style: .light)`). | Gives immediate, satisfying feedback so the user feels the tap was registered; works on device (simulator may not vibrate). |
+| **Fade-in, pulse, and haptic/sound on tap** | On tapping a choice: (1) **Feedback** fades in quickly (opacity transition, ~0.18s). (2) The **tapped choice button** briefly pulses (scale up then back to 1.0). (3) **Correct answer:** medium haptic + success sound (system sound 1057); **wrong answer:** soft haptic only. Sound respects device silent mode. | Differentiates correct (rewarding) vs wrong (softer) feedback; works on device (simulator may not vibrate). |
+| **Relisten message in exercises** | Below the question and choices, a theme-colored message: **"Feel free to go back to the audio lesson and relisten unsure words!"** so users know they can revisit the audio without losing exercise progress. | Encourages using the audio to reinforce words they're unsure of. |
+| **Completion fanfare** | When the user reaches the **completion view** (“You did it!”), the app plays the **lesson-completion fanfare** once (**Fanfare Sound Effects (mp3cut.net).mp3** from the bundle). Playback uses **AVAudioPlayer** and **.ambient** session so it mixes with the app. | Celebrates finishing a lesson and makes completion feel rewarding. |
 | **Back to home pops to root** | The completion screen **"Back to home"** calls **onBackToHome()**, which is passed from **HomepageView** → **AudioLessonView** → **ExerciseView**. In **HomepageView**, **onBackToHome** sets **selectedLesson = nil**, clearing the navigation stack. | Returns the user to **HomepageView** (home) in one tap, instead of only dismissing to **AudioLessonView** and requiring a second back tap. |
 
 ### Lesson completion and progress
@@ -439,8 +466,9 @@ So the same template is reused; the app fills in question text, answer choices, 
 | `vocabTopics_photos/` | Folder for week/theme photos. Prefer theme-named files (see PHOTOS_README); fallback `Week1.png` … `Week25.png` or `01.png` … `25.png`. |
 | `vocabTopics_photos/convert_and_plug_photos.py` | Copies images (no B&W) into `Assets.xcassets` as **Week1Theme** … **Week25Theme**. Assignment by **theme** (WEEK_TO_THEME_FILE) to match app theme order; see PROJECT_OVERVIEW “Week/Theme Photos” and PHOTOS_README. |
 | `word_timestamps.json` | Per-day word timestamps for audio highlight and tap-to-seek in Audio Lesson. |
-| **App root & tabs** | **ContentView** — TabView (Home, Prizes, Review, Me); **UserProgress** created here and injected via `.environmentObject(progress)`. **MeView** — Me tab (Mission, About Us, Privacy, Reset Progress with confirmation alert, Contact Us). **PrizesTabView** — Next Prize (shared with homepage) + Earned Prizes grid + QR popup. **ReviewPlaceholderView** — Placeholder for Review tab. |
-| **UserProgress** | Persisted to **UserDefaults** (circlesCompleted, streakCount, audioCompletedLessonIds). Cleared only by Reset Progress (Me tab) or app deletion. See “Progress persistence” above. |
+| **App root & tabs** | **ContentView** — TabView (Home, Prizes, Review, Me); **UserProgress** created here and injected via `.environmentObject(progress)`. **MeView** — Me tab (Mission, About Us, Privacy, Reset Progress with confirmation alert, Contact Us). **PrizesTabView** — Next Prize + “X days to coupon” + Earned Prizes grid + QR popup. **ReviewTabView** — Dropdowns per started week, word buttons per day, definition sheet (with example sentence from glossary). **Launch screen** — **LaunchScreen.storyboard** with **gradientBackgroundSAT** (aspect fit), **LaunchScreenBackground** (white/black by appearance). |
+| **UserProgress** | Persisted to **UserDefaults** (circlesCompleted, streakCount, lastLessonCompletionDate, audioCompletedLessonIds, in-progress exercise, last audio timestamps, resume context). Cleared only by Reset Progress (Me tab) or app deletion. See “Progress persistence” above. |
+| **Fanfare / completion sound** | **Fanfare Sound Effects (mp3cut.net).mp3** in the app bundle is played once when the exercise **completion view** appears (see “Completion fanfare” in Exercise View). |
 
 ---
 

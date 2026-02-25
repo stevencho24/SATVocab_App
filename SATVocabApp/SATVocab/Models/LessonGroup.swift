@@ -55,7 +55,7 @@ struct LessonGroup: Identifiable {
         ]
         let imageNames = (0..<groupCount).map { _ in "book.fill" }
         let themes = Self.scrambledThemes()
-        let reviewWeekNames = ["First Review Week", "Second Review Week", "Third Review Week", "Fourth Review Week", "Fifth Review Week"]
+        let reviewWeekNames = ["First Review Weeks 1-4", "Second Review Weeks 6-9", "Third Review Weeks 11-14", "Fourth Review Weeks 16-19", "Fifth Review Weeks 21-24"]
 
         return (0..<groupCount).map { groupIndex in
             let start = groupIndex * circlesPerGroup

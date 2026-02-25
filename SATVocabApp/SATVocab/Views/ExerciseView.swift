@@ -7,6 +7,7 @@
 //
 
 import SwiftUI
+import AVFoundation
 
 struct ExerciseView: View {
     let lessonIndex: Int
@@ -16,14 +17,17 @@ struct ExerciseView: View {
     /// Called once when the user reaches the completion screen (lesson marked complete).
     var onLessonComplete: () -> Void = {}
     @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var progress: UserProgress
 
     private let totalQuestions: Int
     @State private var queue: [ExerciseQuestion] = []
     @State private var currentIndex: Int = 0
     @State private var correctCount: Int = 0
     @State private var isComplete: Bool = false
+    @State private var hasRestoredFromPersistence = false
     @State private var completionHopScale: CGFloat = 0.88
     @State private var completionHopOffset: CGFloat = 24
+    @State private var completionFanfarePlayer: AVAudioPlayer?
 
     init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
@@ -53,6 +57,28 @@ struct ExerciseView: View {
         .navigationTitle("Exercises")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
+        .onAppear {
+            progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .exercise)
+            guard !hasRestoredFromPersistence, lessonIndex == progress.nextLessonIndex,
+                  let state = progress.loadInProgressExercise(lessonIndex: lessonIndex) else { return }
+            queue = state.queue
+            currentIndex = state.currentIndex
+            correctCount = state.correctCount
+            isComplete = (state.currentIndex >= state.queue.count)
+            hasRestoredFromPersistence = true
+        }
+        .onDisappear {
+            progress.clearCurrentLessonContext()
+            persistIfCurrentLesson()
+        }
+    }
+
+    /// Persist in-progress state only for the current lesson when at least one question was answered and not complete.
+    private func persistIfCurrentLesson() {
+        guard lessonIndex == progress.nextLessonIndex, !isComplete else { return }
+        let hasStarted = currentIndex > 0 || correctCount > 0
+        guard hasStarted, currentIndex < queue.count || !queue.isEmpty else { return }
+        progress.saveInProgressExercise(lessonIndex: lessonIndex, currentIndex: currentIndex, correctCount: correctCount, totalQuestions: totalQuestions, queue: queue)
     }
 
     private var comingSoonView: some View {
@@ -76,7 +102,7 @@ struct ExerciseView: View {
                     let isReview = isReviewQuestion(q)
                     VStack(alignment: .leading, spacing: 0) {
                         if isReview {
-                            Text("Reviewing Previous Words!")
+                            Text(reviewHeaderText(for: q))
                                 .font(.subheadline.weight(.semibold))
                                 .foregroundStyle(.white)
                                 .frame(maxWidth: .infinity)
@@ -105,6 +131,25 @@ struct ExerciseView: View {
                                 advanceToNext()
                             }
                         )
+
+                        Text("Feel free to go back to the audio lesson and relisten unsure words!")
+                            .font(.subheadline)
+                            .foregroundStyle(.white)
+                            .multilineTextAlignment(.center)
+                            .padding(.horizontal, 16)
+                            .padding(.vertical, 12)
+                            .frame(maxWidth: .infinity)
+                            .background(
+                                ZStack {
+                                    RoundedRectangle(cornerRadius: 12)
+                                        .fill(group.themeColor)
+                                    RoundedRectangle(cornerRadius: 12)
+                                        .fill(.white.opacity(0.2))
+                                }
+                            )
+                            .padding(.horizontal, 20)
+                            .padding(.top, 20)
+                            .padding(.bottom, 16)
                     }
                 }
             }
@@ -113,7 +158,7 @@ struct ExerciseView: View {
 
     private var progressBar: some View {
         let total = totalQuestions
-        let progress = total > 0 ? CGFloat(correctCount) / CGFloat(total) : 0
+        let progressValue = total > 0 ? CGFloat(correctCount) / CGFloat(total) : 0
         return VStack(alignment: .leading, spacing: 6) {
             HStack {
                 Text("\(correctCount) / \(total) correct")
@@ -121,6 +166,9 @@ struct ExerciseView: View {
                     .foregroundStyle(.secondary)
                 Spacer()
             }
+            Text("Week \(group.id + 1): \(group.name) Day \(dayInWeek)")
+                .font(.caption)
+                .foregroundStyle(.secondary)
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
                     RoundedRectangle(cornerRadius: 4)
@@ -128,7 +176,7 @@ struct ExerciseView: View {
                         .frame(height: 8)
                     RoundedRectangle(cornerRadius: 4)
                         .fill(group.themeColor)
-                        .frame(width: max(0, geo.size.width * progress), height: 8)
+                        .frame(width: max(0, geo.size.width * progressValue), height: 8)
                 }
             }
             .frame(height: 8)
@@ -147,13 +195,34 @@ struct ExerciseView: View {
         return reviewBatches.contains(batchKey)
     }
 
+    /// "Reviewing Week X, Day Y" from the question word's batch key (e.g. "Day 12" → Week 2, Day 5). Fallback: "Reviewing previous words."
+    private func reviewHeaderText(for q: ExerciseQuestion) -> String {
+        guard let word = q.word, !word.isEmpty,
+              let batchKey = VocabAndTimestampsLoader.batchKey(forWord: word) else {
+            return "Reviewing previous words."
+        }
+        // batchKey is "Day N" (N = global 1-based day)
+        let prefix = "Day "
+        guard batchKey.hasPrefix(prefix), let globalDay = Int(batchKey.dropFirst(prefix.count)) else {
+            return "Reviewing previous words."
+        }
+        let week = (globalDay - 1) / 7 + 1
+        let dayInWeekOrigin = (globalDay - 1) % 7 + 1
+        return "Reviewing Week \(week), Day \(dayInWeekOrigin)"
+    }
+
     private func advanceToNext() {
         currentIndex += 1
         if currentIndex >= queue.count {
             completionHopScale = 0.88
             completionHopOffset = 24
             isComplete = true
-            onLessonComplete()
+            if lessonIndex == progress.nextLessonIndex {
+                progress.clearInProgressExercise()
+                onLessonComplete()
+            }
+        } else {
+            persistIfCurrentLesson()
         }
     }
 
@@ -197,7 +266,21 @@ struct ExerciseView: View {
                 completionHopScale = 1.0
                 completionHopOffset = 0
             }
+            playCompletionFanfare()
         }
+    }
+
+    /// Plays the lesson-completion fanfare once when the completion view appears. Requires "Fanfare Sound Effects (mp3cut.net).mp3" in the app bundle. Volume set to 0.5.
+    private func playCompletionFanfare() {
+        guard let url = Bundle.main.url(forResource: "Fanfare Sound Effects (mp3cut.net)", withExtension: "mp3") else { return }
+        do {
+            try AVAudioSession.sharedInstance().setCategory(.ambient, mode: .default)
+            let player = try AVAudioPlayer(contentsOf: url)
+            completionFanfarePlayer = player
+            player.volume = 0.1
+            player.prepareToPlay()
+            player.play()
+        } catch { }
     }
 }
 
@@ -208,5 +291,6 @@ struct ExerciseView: View {
             group: LessonGroup.allGroups(totalLessons: 175)[0],
             dayInWeek: 1
         )
+        .environmentObject(UserProgress())
     }
 }

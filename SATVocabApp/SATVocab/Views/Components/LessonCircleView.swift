@@ -20,6 +20,8 @@ struct LessonCircleView: View {
     let dayInWeek: Int
     let state: LessonCircleState
     let innerColor: Color
+    /// True for day 6–7 in any week or any day in a review week; shows pencil icon.
+    var isReviewDay: Bool = false
     var onTap: () -> Void = {}
 
     private var circleSize: CGFloat { 52 }
@@ -66,6 +68,9 @@ struct LessonCircleView: View {
     }
     
     private var iconName: String {
+        if isReviewDay, state != .completed {
+            return "pencil"
+        }
         switch state {
         case .completed: return "checkmark"
         case .current, .upcoming: return "headphones"

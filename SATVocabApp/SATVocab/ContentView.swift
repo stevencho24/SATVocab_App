@@ -20,7 +20,7 @@ struct ContentView: View {
                 .tabItem {
                     Label("Prizes", systemImage: "gift.fill")
                 }
-            ReviewPlaceholderView()
+            ReviewTabView()
                 .tabItem {
                     Label("Review", systemImage: "book.fill")
                 }

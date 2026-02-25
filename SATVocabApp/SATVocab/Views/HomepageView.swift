@@ -14,8 +14,11 @@ struct LessonDestination: Identifiable, Hashable {
 
 struct HomepageView: View {
     @EnvironmentObject var progress: UserProgress
+    @Environment(\.scenePhase) private var scenePhase
     @State private var showPrizeSheet = false
     @State private var selectedLesson: LessonDestination? = nil
+    /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
+    @State private var resumeToExerciseLessonId: Int? = nil
     
     private let totalLessons = 175
     private var groups: [LessonGroup] {
@@ -45,11 +48,57 @@ struct HomepageView: View {
             }
             .background(Color(.systemGroupedBackground))
             .sheet(isPresented: $showPrizeSheet) {
-                PrizeDetailSheet(prize: progress.nextPrize)
+                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon)
             }
             .navigationDestination(item: $selectedLesson) { dest in
+                destinationView(for: dest)
+                    .onAppear { resumeToExerciseLessonId = nil }
+            }
+            .onChange(of: scenePhase) { _, newPhase in
+                switch newPhase {
+                case .background:
+                    progress.saveResumeContextFromCurrentContext()
+                case .active:
+                    guard let (idx, screen) = progress.loadResumeContext() else { return }
+                    progress.clearResumeContext()
+                    switch screen {
+                    case .audio:
+                        selectedLesson = LessonDestination(id: idx)
+                        resumeToExerciseLessonId = nil
+                    case .exercise:
+                        if idx == progress.nextLessonIndex {
+                            selectedLesson = LessonDestination(id: idx)
+                            resumeToExerciseLessonId = idx
+                        } else {
+                            selectedLesson = nil
+                        }
+                    }
+                default:
+                    break
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func destinationView(for dest: LessonDestination) -> some View {
+        let groupIndex = min(dest.id / 7, groups.count - 1)
+        let dayInWeek = (dest.id % 7) + 1
+        if groupIndex >= 0, groupIndex < groups.count {
+            let group = groups[groupIndex]
+            if let rid = resumeToExerciseLessonId, dest.id == rid {
+                ExerciseView(
+                    lessonIndex: dest.id,
+                    group: group,
+                    dayInWeek: dayInWeek,
+                    onBackToHome: { selectedLesson = nil },
+                    onLessonComplete: { progress.completeLesson() }
+                )
+            } else {
                 audioLessonDestination(for: dest)
             }
+        } else {
+            EmptyView()
         }
     }
     

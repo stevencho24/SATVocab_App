@@ -37,6 +37,14 @@ struct MeView: View {
                         showResetConfirmation = true
                     }
                 }
+                Section("Feedback") {
+                    Text("Help us improve the app. Your answers are optional but very helpful.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    Link(destination: URL(string: "https://docs.google.com/forms/d/e/1FAIpQLSdbkTWoigl_PNarKJQsVz_tD6F9-PDhGuW4FTLI7ZOuenUIUQ/viewform?usp=sharing&ouid=112633602950733678192")!) {
+                        Label("Take the feedback survey", systemImage: "square.and.pencil")
+                    }
+                }
                 Section("Contact Us") {
                     Text("For support or feedback, contact us at support@satvocabapp.example.com")
                         .font(.subheadline)

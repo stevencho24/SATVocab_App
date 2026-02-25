@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import AudioToolbox
 
 struct MultipleChoiceQuestionView: View {
     let question: String
@@ -52,10 +53,15 @@ struct MultipleChoiceQuestionView: View {
         let isSelected = selectedIndex == index
         Button {
             guard selectedIndex == nil else { return }
-            let generator = UIImpactFeedbackGenerator(style: .light)
-            generator.impactOccurred()
             selectedIndex = index
             isCorrect = (index == correctIndex)
+            if isCorrect {
+                UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                AudioServicesPlaySystemSound(1113)  // success
+
+            } else {
+                UIImpactFeedbackGenerator(style: .soft).impactOccurred()
+            }
             withAnimation(.easeIn(duration: 0.18)) {
                 showingFeedback = true
             }

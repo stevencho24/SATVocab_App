@@ -81,11 +81,13 @@ struct LessonGroupRow: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 12) {
                     ForEach(Array(group.lessonIds.enumerated()), id: \.element) { offset, index in
+                        let dayInWeek = offset + 1
                         LessonCircleView(
                             lessonIndex: index,
-                            dayInWeek: offset + 1,
+                            dayInWeek: dayInWeek,
                             state: state(for: index),
-                            innerColor: group.themeColor
+                            innerColor: group.themeColor,
+                            isReviewDay: group.isReviewWeek || dayInWeek == 6 || dayInWeek == 7
                         ) {
                             onLessonTap(index)
                         }

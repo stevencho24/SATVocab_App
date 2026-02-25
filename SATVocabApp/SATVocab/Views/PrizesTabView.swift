@@ -22,8 +22,13 @@ struct PrizesTabView: View {
                 VStack(alignment: .leading, spacing: 24) {
                     // Next Prize — one block, centered at top
                     Section {
-                        nextPrizeBlock(prize: progress.nextPrize)
-                            .frame(maxWidth: .infinity)
+                        VStack(spacing: 8) {
+                            nextPrizeBlock(prize: progress.nextPrize)
+                            Text("\(progress.daysToCoupon) days to coupon")
+                                .font(.subheadline)
+                                .foregroundStyle(.orange)
+                        }
+                        .frame(maxWidth: .infinity)
                     } header: {
                         Text("Next Prize")
                             .font(.headline)

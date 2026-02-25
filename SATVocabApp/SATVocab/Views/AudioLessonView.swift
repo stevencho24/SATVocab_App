@@ -3,11 +3,12 @@
 //  SAT Vocab App
 //
 //  Now Playing–style audio lesson: theme-colored image, title, day's words (2×5) with timestamp
-//  highlight/seek, waveform, playback controls. Uses vocabulary_lesson_Day1_2026-02-18.wav for now;
-//  ready for per-day naming. Add vocabulary_lesson_Day1_2026-02-18.wav and word_timestamps.json to the app target.
+//  highlight/seek, waveform, playback controls. Pauses when leaving (to exercises or home); keeps playing when app backgrounds.
+//  Now Playing info (lock/background): lesson title and week theme image (non–review weeks only).
 //
 
 import SwiftUI
+import MediaPlayer
 
 /// Asset catalog names for the 25 weekly theme images. Add images with these names to show per-week art.
 private func weekThemeImageName(weekIndex: Int) -> String {
@@ -41,6 +42,7 @@ struct AudioLessonView: View {
     @State private var showExerciseView = false
     @State private var toExercisesButtonScale: CGFloat = 0.6
     @State private var toExercisesHighlightOpacity: Double = 1.0
+    @State private var showLeaveExerciseWarning = false
 
     init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onComplete: @escaping () -> Void = {}, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
@@ -158,9 +160,20 @@ struct AudioLessonView: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle("Audio Lesson")
         .navigationBarTitleDisplayMode(.inline)
-        .navigationBarBackButtonHidden(false)
+        .navigationBarBackButtonHidden(true)
         .toolbar(.hidden, for: .tabBar)
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                Button {
+                    if lessonIndex == progress.nextLessonIndex, progress.hasInProgressExerciseForCurrentLesson {
+                        showLeaveExerciseWarning = true
+                    } else {
+                        onBackToHome()
+                    }
+                } label: {
+                    Image(systemName: "chevron.left")
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 if hasCompletedPlaybackOnce {
                     Button("To Exercises!") {
@@ -177,11 +190,34 @@ struct AudioLessonView: View {
                 }
             }
         }
+        .alert("Are you sure? Exercise progress will be lost!", isPresented: $showLeaveExerciseWarning) {
+            Button("Cancel", role: .cancel) { }
+            Button("Leave", role: .destructive) {
+                progress.clearInProgressExercise()
+                onBackToHome()
+            }
+        } message: {
+            Text("You have incomplete exercises for this lesson. Leaving will reset your progress.")
+        }
         .onAppear {
+            progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .audio)
             if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
                 hasCompletedPlaybackOnce = true
                 toExercisesButtonScale = 1.0
                 toExercisesHighlightOpacity = 0
+            }
+            if !hasCompletedPlaybackOnce, let saved = progress.loadLastAudioTimestamp(lessonIndex: lessonIndex) {
+                audio.seek(to: saved)
+                audio.pause()
+            }
+            updateNowPlayingInfo()
+        }
+        .onDisappear {
+            progress.clearCurrentLessonContext()
+            audio.pause()
+            if !hasCompletedPlaybackOnce {
+                let lastWordTime = lastWordBoundaryPassed(audio.currentTime)
+                progress.saveLastAudioTimestamp(lessonIndex: lessonIndex, time: lastWordTime)
             }
         }
         .onChange(of: audio.didReachEnd) { _, reached in
@@ -252,6 +288,22 @@ struct AudioLessonView: View {
 
     private var titleText: String {
         "Week \(group.id + 1): \(group.name) Day \(dayInWeek)"
+    }
+
+    /// Last word boundary (timestamp) that currentTime has passed. Used to persist resume position before first full listen.
+    private func lastWordBoundaryPassed(_ currentTime: TimeInterval) -> TimeInterval {
+        let passed = wordsWithTimestamps.filter { $0.timestamp <= currentTime }
+        return passed.last?.timestamp ?? 0
+    }
+
+    /// Set lock screen / Now Playing: title = lesson title; artwork = week theme image (non–review weeks only).
+    private func updateNowPlayingInfo() {
+        var nowPlaying = [String: Any]()
+        nowPlaying[MPMediaItemPropertyTitle] = titleText
+        if !group.isReviewWeek, let image = UIImage(named: weekThemeImageName(weekIndex: group.id)) {
+            nowPlaying[MPMediaItemPropertyArtwork] = MPMediaItemArtwork(image: image)
+        }
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = nowPlaying.isEmpty ? nil : nowPlaying
     }
 }
 

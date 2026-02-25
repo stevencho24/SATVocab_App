@@ -9,6 +9,10 @@
 /* Begin PBXBuildFile section */
 		06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */; };
 		06461CF72F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */; };
+		06461D7F2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */; };
+		06461D802F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */; };
+		06461D812F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */; };
+		06461D992F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,11 +38,28 @@
 		06461A222F4636530008278F /* SATVocabAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SATVocabAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day1_2026-02-18.wav"; sourceTree = "<group>"; };
 		06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day2_2026-02-19 2.wav"; sourceTree = "<group>"; };
+		06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day3_2026-02-21.wav"; sourceTree = "<group>"; };
+		06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day4_2026-02-21.wav"; sourceTree = "<group>"; };
+		06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day5_2026-02-21.wav"; sourceTree = "<group>"; };
+		06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "Fanfare Sound Effects (mp3cut.net).mp3"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		06461D832F4BE07B0008278F /* Exceptions for "SATVocabApp" folder in "SATVocabApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 06461A072F4636510008278F /* SATVocabApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		06461A0A2F4636510008278F /* SATVocabApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				06461D832F4BE07B0008278F /* Exceptions for "SATVocabApp" folder in "SATVocabApp" target */,
+			);
 			path = SATVocabApp;
 			sourceTree = "<group>";
 		};
@@ -82,12 +103,16 @@
 		064619FF2F4636510008278F = {
 			isa = PBXGroup;
 			children = (
+				06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */,
+				06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */,
+				06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */,
 				06461A0A2F4636510008278F /* SATVocabApp */,
 				06461A1B2F4636530008278F /* SATVocabAppTests */,
 				06461A252F4636530008278F /* SATVocabAppUITests */,
 				06461A092F4636510008278F /* Products */,
 				06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */,
 				06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */,
+				06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */,
 			);
 			sourceTree = "<group>";
 		};
@@ -221,6 +246,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				06461D7F2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav in Resources */,
+				06461D802F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav in Resources */,
+				06461D812F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav in Resources */,
+				06461D992F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 in Resources */,
 				06461CF72F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav in Resources */,
 				06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */,
 			);
@@ -402,8 +431,10 @@
 				CODE_SIGN_ENTITLEMENTS = SATVocabApp/SATVocabApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7C4VG4ZVVJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SATVocabApp/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -439,8 +470,10 @@
 				CODE_SIGN_ENTITLEMENTS = SATVocabApp/SATVocabApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7C4VG4ZVVJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SATVocabApp/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;

@@ -3,6 +3,7 @@
 //  SAT Vocab App
 //
 //  Tracks completed circles, streak, and "audio completed once" per lesson.
+//  Also: in-progress exercise state (current lesson only) and last audio timestamp (before first full listen).
 //  Persists to UserDefaults; reset only via Reset Progress or app deletion.
 //
 
@@ -10,15 +11,41 @@ import Foundation
 
 private let kCirclesCompleted = "UserProgress.circlesCompleted"
 private let kStreakCount = "UserProgress.streakCount"
+private let kLastLessonCompletionDate = "UserProgress.lastLessonCompletionDate"
 private let kAudioCompletedIds = "UserProgress.audioCompletedLessonIds"
+private let kInProgressExercise = "UserProgress.inProgressExercise"
+private let kLastAudioTimestamps = "UserProgress.lastAudioTimestamps"
+private let kResumeLessonIndex = "UserProgress.resumeLessonIndex"
+private let kResumeScreen = "UserProgress.resumeScreen"
+
+/// Screen user was on when app went to background; used to resume on .active.
+enum ResumeScreen: String, Codable {
+    case audio
+    case exercise
+}
+
+/// Persisted in-progress exercise state (current lesson only). Used to restore when returning to exercises or when app becomes active.
+struct InProgressExerciseState: Codable {
+    let lessonIndex: Int
+    let currentIndex: Int
+    let correctCount: Int
+    let totalQuestions: Int
+    let queue: [ExerciseQuestion]
+}
 
 /// Tracks user progress for top bar, lesson completion, and audio playback state.
 final class UserProgress: ObservableObject {
     /// Number of lesson circles completed (each circle = 10 words).
     @Published var circlesCompleted: Int
 
-    /// Consecutive days the user completed a lesson (0–7 for current week).
+    /// Consecutive days the user completed a lesson (0–7); resets if a day is missed.
     @Published var streakCount: Int
+
+    /// Last calendar day (start of day) when a lesson was completed; used for consecutive-day streak.
+    private var lastLessonCompletionDate: Date?
+
+    /// Days left to earn the 7-day coupon (0 = ready to claim).
+    var daysToCoupon: Int { max(0, 7 - streakCount) }
 
     /// Lesson indices (0–174) for which the user has listened through the audio once.
     @Published var audioCompletedLessonIds: Set<Int>
@@ -36,9 +63,12 @@ final class UserProgress: ObservableObject {
         return min(((circlesCompleted - 1) / Self.circlesPerGroup) + 1, Self.totalWeeks)
     }
 
-    /// Words mastered = circles completed × 10.
+    /// Words mastered: 10 per completed lesson that has new words (audio lesson). Review-only days (e.g. 6–7, review weeks) do not add to the count.
     var wordsMastered: Int {
-        circlesCompleted * 10
+        (0..<circlesCompleted).reduce(0) { sum, idx in
+            let globalDay = idx + 1
+            return sum + (VocabScheduleLoader.hasNewWords(forDay: globalDay) ? 10 : 0)
+        }
     }
 
     /// Index of the next lesson not done (0-based). This circle gets the yellow/golden outline.
@@ -49,12 +79,31 @@ final class UserProgress: ObservableObject {
     init() {
         self.circlesCompleted = UserDefaults.standard.object(forKey: kCirclesCompleted) as? Int ?? 0
         self.streakCount = UserDefaults.standard.object(forKey: kStreakCount) as? Int ?? 0
+        if let ti = UserDefaults.standard.object(forKey: kLastLessonCompletionDate) as? TimeInterval {
+            self.lastLessonCompletionDate = Date(timeIntervalSinceReferenceDate: ti)
+        } else {
+            self.lastLessonCompletionDate = nil
+        }
         let ids = UserDefaults.standard.array(forKey: kAudioCompletedIds) as? [Int] ?? []
         self.audioCompletedLessonIds = Set(ids)
     }
 
     func completeLesson() {
         circlesCompleted += 1
+        let cal = Calendar.current
+        let today = cal.startOfDay(for: Date())
+        if let last = lastLessonCompletionDate {
+            if cal.isDate(last, inSameDayAs: today) {
+                // Same day: don't increment streak
+            } else if let yesterday = cal.date(byAdding: .day, value: -1, to: today), cal.isDate(last, inSameDayAs: yesterday) {
+                streakCount = min(7, streakCount + 1)
+            } else {
+                streakCount = 1
+            }
+        } else {
+            streakCount = 1
+        }
+        lastLessonCompletionDate = today
         save()
     }
 
@@ -68,17 +117,107 @@ final class UserProgress: ObservableObject {
         audioCompletedLessonIds.contains(lessonIndex)
     }
 
-    /// Clears all progress (circles, streak, audio-completed set). Call after user confirms.
+    // MARK: - In-progress exercise (current lesson only)
+
+    /// Save in-progress exercise state. Call only when lessonIndex == nextLessonIndex.
+    func saveInProgressExercise(lessonIndex: Int, currentIndex: Int, correctCount: Int, totalQuestions: Int, queue: [ExerciseQuestion]) {
+        let state = InProgressExerciseState(lessonIndex: lessonIndex, currentIndex: currentIndex, correctCount: correctCount, totalQuestions: totalQuestions, queue: queue)
+        guard let data = try? JSONEncoder().encode(state) else { return }
+        UserDefaults.standard.set(data, forKey: kInProgressExercise)
+    }
+
+    /// Load in-progress exercise state if it exists and matches the given lesson.
+    func loadInProgressExercise(lessonIndex: Int) -> InProgressExerciseState? {
+        guard let data = UserDefaults.standard.data(forKey: kInProgressExercise),
+              let state = try? JSONDecoder().decode(InProgressExerciseState.self, from: data),
+              state.lessonIndex == lessonIndex else { return nil }
+        return state
+    }
+
+    /// Clear in-progress exercise state (e.g. when user completes exercises or confirms leaving).
+    func clearInProgressExercise() {
+        UserDefaults.standard.removeObject(forKey: kInProgressExercise)
+    }
+
+    /// True if there is saved in-progress exercise state for the current lesson (nextLessonIndex).
+    var hasInProgressExerciseForCurrentLesson: Bool {
+        loadInProgressExercise(lessonIndex: nextLessonIndex) != nil
+    }
+
+    // MARK: - Resume context (for auto-navigate on app return)
+
+    /// In-memory: lesson and screen the user is currently on. Set by AudioLessonView/ExerciseView onAppear, cleared onDisappear.
+    private var currentLessonContext: (lessonIndex: Int, screen: ResumeScreen)?
+
+    /// Call from AudioLessonView/ExerciseView onAppear.
+    func setCurrentLessonContext(lessonIndex: Int, screen: ResumeScreen) {
+        currentLessonContext = (lessonIndex, screen)
+    }
+
+    /// Call from AudioLessonView/ExerciseView onDisappear.
+    func clearCurrentLessonContext() {
+        currentLessonContext = nil
+    }
+
+    /// Call when app enters background: persist current context so we can resume on .active.
+    func saveResumeContextFromCurrentContext() {
+        guard let (idx, screen) = currentLessonContext else { return }
+        UserDefaults.standard.set(idx, forKey: kResumeLessonIndex)
+        UserDefaults.standard.set(screen.rawValue, forKey: kResumeScreen)
+    }
+
+    /// Load saved resume context (nil if none or after clear). Call when app becomes active.
+    func loadResumeContext() -> (lessonIndex: Int, screen: ResumeScreen)? {
+        guard let raw = UserDefaults.standard.string(forKey: kResumeScreen),
+              let screen = ResumeScreen(rawValue: raw),
+              UserDefaults.standard.object(forKey: kResumeLessonIndex) != nil else { return nil }
+        let idx = UserDefaults.standard.integer(forKey: kResumeLessonIndex)
+        return (idx, screen)
+    }
+
+    /// Clear persisted resume context after applying on .active.
+    func clearResumeContext() {
+        UserDefaults.standard.removeObject(forKey: kResumeLessonIndex)
+        UserDefaults.standard.removeObject(forKey: kResumeScreen)
+    }
+
+    // MARK: - Last audio timestamp (before first full listen only)
+
+    /// Save last playback position (word boundary) for a lesson. Call only when hasCompletedPlaybackOnce is false.
+    func saveLastAudioTimestamp(lessonIndex: Int, time: TimeInterval) {
+        var dict = (UserDefaults.standard.dictionary(forKey: kLastAudioTimestamps) as? [String: Double]) ?? [:]
+        dict["\(lessonIndex)"] = time
+        UserDefaults.standard.set(dict, forKey: kLastAudioTimestamps)
+    }
+
+    /// Load saved timestamp for lesson. Nil if never saved or already completed first listen.
+    func loadLastAudioTimestamp(lessonIndex: Int) -> TimeInterval? {
+        guard let dict = UserDefaults.standard.dictionary(forKey: kLastAudioTimestamps) as? [String: Double],
+              let t = dict["\(lessonIndex)"] else { return nil }
+        return t
+    }
+
+    /// Clears all progress (circles, streak, audio-completed set, in-progress exercise, last audio timestamps, resume context). Call after user confirms.
     func resetProgress() {
         circlesCompleted = 0
         streakCount = 0
+        lastLessonCompletionDate = nil
         audioCompletedLessonIds = []
+        clearInProgressExercise()
+        clearResumeContext()
+        UserDefaults.standard.removeObject(forKey: kLastAudioTimestamps)
+        UserDefaults.standard.removeObject(forKey: kLastLessonCompletionDate)
         save()
     }
 
     private func save() {
         UserDefaults.standard.set(circlesCompleted, forKey: kCirclesCompleted)
         UserDefaults.standard.set(streakCount, forKey: kStreakCount)
+        if let d = lastLessonCompletionDate {
+            UserDefaults.standard.set(d.timeIntervalSinceReferenceDate, forKey: kLastLessonCompletionDate)
+        } else {
+            UserDefaults.standard.removeObject(forKey: kLastLessonCompletionDate)
+        }
         UserDefaults.standard.set(Array(audioCompletedLessonIds).sorted(), forKey: kAudioCompletedIds)
     }
 }
