@@ -1,0 +1,380 @@
+{
+  "day": 136,
+  "questions": [
+    {
+      "question": "Abstract most nearly means:",
+      "choices": [
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "To issue a medical prescription; to recommend or authoritatively set down as a rule",
+        "Impressively large or elaborate; pompously exaggerated",
+        "Existing in thought but not having physical existence; to extract or summarize"
+      ],
+      "correctIndex": 3,
+      "definition": "existing in thought but not having physical existence; to extract or summarize",
+      "word": "abstract"
+    },
+    {
+      "question": "The painting was read as political _____ at the time and as formal experimentation by subsequent critics \u2014 both readings supported by the evidence, the difference being in what the reader found significant \u2014 a multiplicity of meaning that _____ often produces.",
+      "choices": [
+        "Veneration",
+        "Grandiose",
+        "Allegory",
+        "Dazzle"
+      ],
+      "correctIndex": 2,
+      "definition": "a story in which characters and events represent abstract moral qualities",
+      "word": "allegory",
+      "contextVariant": 5
+    },
+    {
+      "question": "Apartheid most nearly means:",
+      "choices": [
+        "A system of institutionalized racial segregation and discrimination",
+        "Bitter and abusive language; violent verbal criticism",
+        "To temporarily blind with bright light; to impress deeply with brilliance",
+        "To damage or spoil the purity or goodness of; to tarnish"
+      ],
+      "correctIndex": 0,
+      "definition": "a system of institutionalized racial segregation and discrimination",
+      "word": "apartheid"
+    },
+    {
+      "question": "He had an _____ to meetings that had begun as a response to bad meetings and had generalized to all meetings \u2014 a case study in how a rational response to a specific stimulus becomes an irrational stance toward a category.",
+      "choices": [
+        "Aversion",
+        "Dearth",
+        "Allegory",
+        "Grandiose"
+      ],
+      "correctIndex": 0,
+      "definition": "a strong feeling of dislike or disinclination; a feeling against something",
+      "word": "aversion",
+      "contextVariant": 4
+    },
+    {
+      "question": "Cacophonous most nearly means:",
+      "choices": [
+        "Involving or producing a harsh, discordant mixture of sounds",
+        "To temporarily blind with bright light; to impress deeply with brilliance",
+        "Having a good reputation; generally regarded as honest and reliable",
+        "A story in which characters and events represent abstract moral qualities"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or producing a harsh, discordant mixture of sounds",
+      "word": "cacophonous"
+    },
+    {
+      "question": "The essay argues that _____ is a more useful emotion than it is usually credited with being \u2014 not pleasant, but productive, in the specific way of a signal that something worth attending to has been missed and that attention to it now might prevent future missing.",
+      "choices": [
+        "Edify",
+        "Philanthropist",
+        "Correlation",
+        "Chagrin"
+      ],
+      "correctIndex": 3,
+      "definition": "embarrassment and annoyance because of failure or humiliation",
+      "word": "chagrin",
+      "contextVariant": 6
+    },
+    {
+      "question": "Cogent most nearly means:",
+      "choices": [
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "A scarcity or lack of something; an inadequate supply",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Clear, logical, and convincing; compelling an assent or belief"
+      ],
+      "correctIndex": 3,
+      "definition": "clear, logical, and convincing; compelling an assent or belief",
+      "word": "cogent"
+    },
+    {
+      "question": "A _____ disagreement is one that proceeds from mutual respect and genuine interest in the other's position \u2014 disagreement that sharpens rather than damages the relationship \u2014 and the essay argues that this kind of disagreement requires specific conditions that most institutional cultures don't produce.",
+      "choices": [
+        "Vituperation",
+        "Apartheid",
+        "Congenial",
+        "Aversion"
+      ],
+      "correctIndex": 2,
+      "definition": "pleasant because suited to one's taste; friendly and agreeable",
+      "word": "congenial",
+      "contextVariant": 6
+    },
+    {
+      "question": "Correlation most nearly means:",
+      "choices": [
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Having a good reputation; generally regarded as honest and reliable",
+        "Defying authority; not submissive to the authority of a superior"
+      ],
+      "correctIndex": 0,
+      "definition": "a mutual relationship between two or more things; the degree to which they are related",
+      "word": "correlation"
+    },
+    {
+      "question": "The _____ ling display of competence in the interview \u2014 the specific answers, the precision of the references, the range of the knowledge \u2014 had produced an offer, and the job had then been the test that interviews cannot be.",
+      "choices": [
+        "Cogent",
+        "Pilfer",
+        "Intricate",
+        "Dazzle"
+      ],
+      "correctIndex": 3,
+      "definition": "to temporarily blind with bright light; to impress deeply with brilliance",
+      "word": "dazzle",
+      "contextVariant": 4
+    },
+    {
+      "question": "Dearth most nearly means:",
+      "choices": [
+        "To instruct or improve someone morally or intellectually",
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "A scarcity or lack of something; an inadequate supply",
+        "Easily influenced; having a character that is readily molded"
+      ],
+      "correctIndex": 2,
+      "definition": "a scarcity or lack of something; an inadequate supply",
+      "word": "dearth"
+    },
+    {
+      "question": "The _____ ing function of the institution \u2014 the explicit claim to improve the people who passed through it \u2014 was the claim that most needed examination, the essay argues, because it was the claim most likely to substitute for the examination itself.",
+      "choices": [
+        "Philanthropist",
+        "Edify",
+        "Serendipity",
+        "Veneration"
+      ],
+      "correctIndex": 1,
+      "definition": "to instruct or improve someone morally or intellectually",
+      "word": "edify",
+      "contextVariant": 4
+    },
+    {
+      "question": "Grandiose most nearly means:",
+      "choices": [
+        "Involving or producing a harsh, discordant mixture of sounds",
+        "Deep respect and reverence; treating someone or something with great honor",
+        "Impressively large or elaborate; pompously exaggerated",
+        "To emphasize; to draw a line under; to make more evident"
+      ],
+      "correctIndex": 2,
+      "definition": "impressively large or elaborate; pompously exaggerated",
+      "word": "grandiose"
+    },
+    {
+      "question": "The essay argues that being _____ is not a flaw to be overcome but a developmental stage to be navigated \u2014 the openness to influence being what makes growth possible, and the question being not how to eliminate it but how to direct it toward what is worth being influenced by.",
+      "choices": [
+        "Impressionable",
+        "Underscore",
+        "Correlation",
+        "Chagrin"
+      ],
+      "correctIndex": 0,
+      "definition": "easily influenced; having a character that is readily molded",
+      "word": "impressionable",
+      "contextVariant": 6
+    },
+    {
+      "question": "Insubordinate most nearly means:",
+      "choices": [
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "To instruct or improve someone morally or intellectually",
+        "Defying authority; not submissive to the authority of a superior",
+        "Of or belonging to the common people; lacking refinement; ordinary"
+      ],
+      "correctIndex": 2,
+      "definition": "defying authority; not submissive to the authority of a superior",
+      "word": "insubordinate"
+    },
+    {
+      "question": "The _____ plot of the novel required the reader to hold more threads simultaneously than most novels ask for \u2014 the reward being a resolution in which everything connected, and the cost being a reading experience that was demanding enough to exceed some readers' patience.",
+      "choices": [
+        "Intricate",
+        "Sully",
+        "Dazzle",
+        "Correlation"
+      ],
+      "correctIndex": 0,
+      "definition": "very complicated or detailed; having many interrelated parts",
+      "word": "intricate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Obsolete most nearly means:",
+      "choices": [
+        "No longer produced or used; out of date",
+        "A story in which characters and events represent abstract moral qualities",
+        "Having a good reputation; generally regarded as honest and reliable",
+        "Involving or producing a harsh, discordant mixture of sounds"
+      ],
+      "correctIndex": 0,
+      "definition": "no longer produced or used; out of date",
+      "word": "obsolete"
+    },
+    {
+      "question": "The question of what was _____ during the search was the legal question, and the question of whether the search would be worth the cost of the legal challenge was the operational question, and the two were distinct in ways the leadership hadn't fully separated.",
+      "choices": [
+        "Allegory",
+        "Sympathetic",
+        "Permissible",
+        "Obsolete"
+      ],
+      "correctIndex": 2,
+      "definition": "allowed or permitted, especially by law or rules",
+      "word": "permissible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Philanthropist most nearly means:",
+      "choices": [
+        "Involving or producing a harsh, discordant mixture of sounds",
+        "Bitter and abusive language; violent verbal criticism",
+        "A person who donates money and resources to promote human welfare",
+        "To voluntarily give up something; to cease to retain or insist on"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who donates money and resources to promote human welfare",
+      "word": "philanthropist"
+    },
+    {
+      "question": "The children _____ ed from the orchard not because they were hungry \u2014 they weren't \u2014 but because the _____ ing was the point, the risk and the forbidden quality of the fruit inseparable from why it was worth having.",
+      "choices": [
+        "Pilfer",
+        "Reputable",
+        "Abstract",
+        "Permissible"
+      ],
+      "correctIndex": 0,
+      "definition": "to steal things of small value; to filch",
+      "word": "pilfer",
+      "contextVariant": 5
+    },
+    {
+      "question": "Plebeian most nearly means:",
+      "choices": [
+        "Very complicated or detailed; having many interrelated parts",
+        "To damage or spoil the purity or goodness of; to tarnish",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Of or belonging to the common people; lacking refinement; ordinary"
+      ],
+      "correctIndex": 3,
+      "definition": "of or belonging to the common people; lacking refinement; ordinary",
+      "word": "plebeian"
+    },
+    {
+      "question": "A _____ d role is one that has been defined by the institution in advance of the person who will fill it \u2014 the expectations predetermined, the scope established \u2014 and the question of how much the institution's _____ ription and the person's actual capacity align is what makes some hires successful and others not.",
+      "choices": [
+        "Correlation",
+        "Plebeian",
+        "Sympathetic",
+        "Prescribe"
+      ],
+      "correctIndex": 3,
+      "definition": "to issue a medical prescription; to recommend or authoritatively set down as a rule",
+      "word": "prescribe",
+      "contextVariant": 6
+    },
+    {
+      "question": "Relinquish most nearly means:",
+      "choices": [
+        "Embarrassment and annoyance because of failure or humiliation",
+        "No longer produced or used; out of date",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Clear, logical, and convincing; compelling an assent or belief"
+      ],
+      "correctIndex": 2,
+      "definition": "to voluntarily give up something; to cease to retain or insist on",
+      "word": "relinquish"
+    },
+    {
+      "question": "The _____ journal's acceptance of the paper was read as a quality signal by the broader community \u2014 an imputation of quality from the journal's standards to the specific work \u2014 and the subsequent retraction changed the community's relationship to the journal's quality signal.",
+      "choices": [
+        "Congenial",
+        "Reputable",
+        "Veneration",
+        "Permissible"
+      ],
+      "correctIndex": 1,
+      "definition": "having a good reputation; generally regarded as honest and reliable",
+      "word": "reputable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Serendipity most nearly means:",
+      "choices": [
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Showing compassion; relating to or being connected to another",
+        "The occurrence of events by chance in a happy or beneficial way"
+      ],
+      "correctIndex": 3,
+      "definition": "the occurrence of events by chance in a happy or beneficial way",
+      "word": "serendipity"
+    },
+    {
+      "question": "He was careful not to _____ the legacy of his predecessor \u2014 the public acknowledgment of the problems he had inherited being separated from any suggestion that his predecessor had created them deliberately.",
+      "choices": [
+        "Philanthropist",
+        "Relinquish",
+        "Sully",
+        "Edify"
+      ],
+      "correctIndex": 2,
+      "definition": "to damage or spoil the purity or goodness of; to tarnish",
+      "word": "sully",
+      "contextVariant": 5
+    },
+    {
+      "question": "Sympathetic most nearly means:",
+      "choices": [
+        "To instruct or improve someone morally or intellectually",
+        "A scarcity or lack of something; an inadequate supply",
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "Showing compassion; relating to or being connected to another"
+      ],
+      "correctIndex": 3,
+      "definition": "showing compassion; relating to or being connected to another",
+      "word": "sympathetic"
+    },
+    {
+      "question": "She _____ d the condition in the contract during the negotiation not because the other party had missed it \u2014 they hadn't \u2014 but because she wanted it in the formal record that the condition had been explicitly discussed.",
+      "choices": [
+        "Intricate",
+        "Congenial",
+        "Underscore",
+        "Apartheid"
+      ],
+      "correctIndex": 2,
+      "definition": "to emphasize; to draw a line under; to make more evident",
+      "word": "underscore",
+      "contextVariant": 4
+    },
+    {
+      "question": "Veneration most nearly means:",
+      "choices": [
+        "Impressively large or elaborate; pompously exaggerated",
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "Deep respect and reverence; treating someone or something with great honor",
+        "Showing compassion; relating to or being connected to another"
+      ],
+      "correctIndex": 2,
+      "definition": "deep respect and reverence; treating someone or something with great honor",
+      "word": "veneration"
+    },
+    {
+      "question": "The response to the policy was _____ rather than argument \u2014 the objection expressed in terms of contempt rather than counterevidence \u2014 which told the observer more about the respondent's relationship to the policy than about the policy's actual merits or failures.",
+      "choices": [
+        "Reputable",
+        "Vituperation",
+        "Plebeian",
+        "Underscore"
+      ],
+      "correctIndex": 1,
+      "definition": "bitter and abusive language; violent verbal criticism",
+      "word": "vituperation",
+      "contextVariant": 5
+    }
+  ]
+}

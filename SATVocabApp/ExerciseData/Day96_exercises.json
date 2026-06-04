@@ -1,0 +1,380 @@
+{
+  "day": 96,
+  "questions": [
+    {
+      "question": "Antipathy most nearly means:",
+      "choices": [
+        "To make something clear; to explain or clarify",
+        "Nearness in space, time, or relationship",
+        "A deep-seated feeling of aversion or dislike",
+        "To reduce in strength, force, or value; to weaken"
+      ],
+      "correctIndex": 2,
+      "definition": "a deep-seated feeling of aversion or dislike",
+      "word": "antipathy"
+    },
+    {
+      "question": "The signal was _____ d by distance in ways that the original transmission had not anticipated \u2014 the design assuming a shorter path and not accounting for the loss that the actual path length produced.",
+      "choices": [
+        "Pertinent",
+        "Variegated",
+        "Attenuate",
+        "Antipathy"
+      ],
+      "correctIndex": 2,
+      "definition": "to reduce in strength, force, or value; to weaken",
+      "word": "attenuate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Elucidate most nearly means:",
+      "choices": [
+        "To make something clear; to explain or clarify",
+        "An extensive and destructive fire; a large-scale conflict",
+        "Of great importance or significance, especially regarding a decision or event",
+        "To combine parts into a whole; to bring groups into equal membership in society"
+      ],
+      "correctIndex": 0,
+      "definition": "to make something clear; to explain or clarify",
+      "word": "elucidate"
+    },
+    {
+      "question": "The _____ response to the news \u2014 not pleased, not disappointed, just registering that it had occurred \u2014 was the most honest response available and the one that most people had learned not to give in professional settings.",
+      "choices": [
+        "Indifferent",
+        "Misanthrope",
+        "Repercussion",
+        "Replenish"
+      ],
+      "correctIndex": 0,
+      "definition": "having no particular interest or sympathy; not concerned",
+      "word": "indifferent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Insipid most nearly means:",
+      "choices": [
+        "Relevant or applicable to a particular matter",
+        "Suave, courteous, and refined in manner",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "To formally put an end to a system, practice, or institution"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking flavor or vigor; dull and uninteresting",
+      "word": "insipid"
+    },
+    {
+      "question": "The _____ documentary approach \u2014 asking the questions that polite journalists didn't \u2014 produced the interview that made visible what every previous respectful interview had allowed to remain invisible.",
+      "choices": [
+        "Irreverent",
+        "Desiccate",
+        "Momentous",
+        "Mendacious"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a lack of respect for people or things normally treated with deference",
+      "word": "irreverent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mendacious most nearly means:",
+      "choices": [
+        "Active at night; occurring during the night",
+        "A person who dislikes and distrusts other people generally",
+        "Not telling the truth; lying",
+        "To remove moisture from; to make completely dry"
+      ],
+      "correctIndex": 2,
+      "definition": "not telling the truth; lying",
+      "word": "mendacious"
+    },
+    {
+      "question": "The _____ 's critique of humanity was comprehensive enough to be occasionally useful \u2014 the low expectation catching things that optimism missed \u2014 but too uniform to be accurate, since it couldn't accommodate the evidence of human behavior that contradicted it.",
+      "choices": [
+        "Misanthrope",
+        "Predilection",
+        "Mendacious",
+        "Repercussion"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who dislikes and distrusts other people generally",
+      "word": "misanthrope",
+      "contextVariant": 1
+    },
+    {
+      "question": "Oblige most nearly means:",
+      "choices": [
+        "Nearness in space, time, or relationship",
+        "Relevant or applicable to a particular matter",
+        "To make someone legally or morally bound to do something; to do a service for",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone legally or morally bound to do something; to do a service for",
+      "word": "oblige"
+    },
+    {
+      "question": "The _____ evidence had been excluded from the trial on procedural grounds \u2014 the mechanism by which information becomes available to judgment sometimes filtering out exactly the information that judgment most needs.",
+      "choices": [
+        "Attenuate",
+        "Replenish",
+        "Pertinent",
+        "Alleviate"
+      ],
+      "correctIndex": 2,
+      "definition": "relevant or applicable to a particular matter",
+      "word": "pertinent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abolish most nearly means:",
+      "choices": [
+        "Active at night; occurring during the night",
+        "An extensive and destructive fire; a large-scale conflict",
+        "Successful in producing the desired result; effective",
+        "To formally put an end to a system, practice, or institution"
+      ],
+      "correctIndex": 3,
+      "definition": "to formally put an end to a system, practice, or institution",
+      "word": "abolish"
+    },
+    {
+      "question": "She tried to _____ the tension with humor, which worked in the specific way that changing the subject works \u2014 the discomfort went somewhere else temporarily and returned to the same place when the conversation ran out of things to say.",
+      "choices": [
+        "Antipathy",
+        "Elucidate",
+        "Alleviate",
+        "Integrate"
+      ],
+      "correctIndex": 2,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Concession most nearly means:",
+      "choices": [
+        "A thing granted or yielded; an admission that something is true",
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "Free from disturbance; calm and peaceful"
+      ],
+      "correctIndex": 0,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession"
+    },
+    {
+      "question": "The _____ spread through the neighborhood in hours because the buildings were old, the streets were narrow, and the water pressure in the mains was insufficient \u2014 a combination of conditions that had been documented and not addressed.",
+      "choices": [
+        "Variegated",
+        "Concession",
+        "Conflagration",
+        "Indifferent"
+      ],
+      "correctIndex": 2,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration",
+      "contextVariant": 3
+    },
+    {
+      "question": "Desiccate most nearly means:",
+      "choices": [
+        "To formally put an end to a system, practice, or institution",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "To remove moisture from; to make completely dry",
+        "Extremely or unusually small; denoting a word implying smallness"
+      ],
+      "correctIndex": 2,
+      "definition": "to remove moisture from; to make completely dry",
+      "word": "desiccate"
+    },
+    {
+      "question": "The essay examines _____ ives in language \u2014 the suffixes and constructions that signal small scale \u2014 and notes that they consistently carry connotations of affection, condescension, or diminishment that the base word doesn't, depending on the relationship between speaker and subject.",
+      "choices": [
+        "Abolish",
+        "Diminutive",
+        "Proximity",
+        "Desiccate"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely or unusually small; denoting a word implying smallness",
+      "word": "diminutive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Efficacious most nearly means:",
+      "choices": [
+        "Successful in producing the desired result; effective",
+        "Of great importance or significance, especially regarding a decision or event",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "A preference or special liking for something"
+      ],
+      "correctIndex": 0,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious"
+    },
+    {
+      "question": "The essay argues that the impulse to _____ complexity \u2014 to simplify a system until it is manageable \u2014 tends to eliminate the features that made the system resilient, which is why simplified systems tend to be fragile in ways that the complexity they replaced was not.",
+      "choices": [
+        "Oblige",
+        "Eradicate",
+        "Variegated",
+        "Attenuate"
+      ],
+      "correctIndex": 1,
+      "definition": "to destroy completely; to put an end to",
+      "word": "eradicate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Integrate most nearly means:",
+      "choices": [
+        "To combine parts into a whole; to bring groups into equal membership in society",
+        "A deep-seated feeling of aversion or dislike",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Lacking flavor or vigor; dull and uninteresting"
+      ],
+      "correctIndex": 0,
+      "definition": "to combine parts into a whole; to bring groups into equal membership in society",
+      "word": "integrate"
+    },
+    {
+      "question": "She had been _____ for weeks in a way that the doctor eventually named and that she had been attributing to overwork and underperformance \u2014 two things that had nothing to do with what was actually happening.",
+      "choices": [
+        "Conflagration",
+        "Nocturnal",
+        "Listless",
+        "Repercussion"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless",
+      "contextVariant": 3
+    },
+    {
+      "question": "Momentous most nearly means:",
+      "choices": [
+        "An extensive and destructive fire; a large-scale conflict",
+        "Having no particular interest or sympathy; not concerned",
+        "Active at night; occurring during the night",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 3,
+      "definition": "of great importance or significance, especially regarding a decision or event",
+      "word": "momentous"
+    },
+    {
+      "question": "His _____ working habits had been a choice in his twenties and had become a constraint in his forties \u2014 his most productive hours genuinely being the ones after midnight, which aligned poorly with every institution he had to work with.",
+      "choices": [
+        "Nocturnal",
+        "Momentous",
+        "Elucidate",
+        "Urbane"
+      ],
+      "correctIndex": 0,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal",
+      "contextVariant": 3
+    },
+    {
+      "question": "Predilection most nearly means:",
+      "choices": [
+        "A preference or special liking for something",
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "To make something clear; to explain or clarify",
+        "Showing a lack of respect for people or things normally treated with deference"
+      ],
+      "correctIndex": 0,
+      "definition": "a preference or special liking for something",
+      "word": "predilection"
+    },
+    {
+      "question": "Her _____ to the events gave her a perspective that the historians lacked and a blind spot they didn't share \u2014 she knew things they would never know and couldn't see things that she was too close to.",
+      "choices": [
+        "Proximity",
+        "Desiccate",
+        "Urbane",
+        "Integrate"
+      ],
+      "correctIndex": 0,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity",
+      "contextVariant": 3
+    },
+    {
+      "question": "Repercussion most nearly means:",
+      "choices": [
+        "To combine parts into a whole; to bring groups into equal membership in society",
+        "Showing a lack of respect for people or things normally treated with deference",
+        "To destroy completely; to put an end to",
+        "An unintended consequence of an action, typically negative and far-reaching"
+      ],
+      "correctIndex": 3,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion"
+    },
+    {
+      "question": "The essay argues that creative capacity must be actively _____ ed \u2014 that the default direction of sustained creative work is depletion, and that the question of how to _____ is as important as the question of how to produce.",
+      "choices": [
+        "Repercussion",
+        "Pertinent",
+        "Replenish",
+        "Mendacious"
+      ],
+      "correctIndex": 2,
+      "definition": "to fill something up again; to restore a supply",
+      "word": "replenish",
+      "contextVariant": 2
+    },
+    {
+      "question": "Spate most nearly means:",
+      "choices": [
+        "To formally put an end to a system, practice, or institution",
+        "Of great importance or significance, especially regarding a decision or event",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "To make someone legally or morally bound to do something; to do a service for"
+      ],
+      "correctIndex": 2,
+      "definition": "a large number of similar things coming in quick succession; a sudden flood",
+      "word": "spate"
+    },
+    {
+      "question": "He appeared _____ in a way that those who knew him understood was a performance of composure rather than an absence of agitation \u2014 the stillness the product of a discipline rather than an absence of anything to be still about.",
+      "choices": [
+        "Oblige",
+        "Tranquil",
+        "Elucidate",
+        "Antipathy"
+      ],
+      "correctIndex": 1,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil",
+      "contextVariant": 3
+    },
+    {
+      "question": "Urbane most nearly means:",
+      "choices": [
+        "Suave, courteous, and refined in manner",
+        "An extensive and destructive fire; a large-scale conflict",
+        "To remove moisture from; to make completely dry",
+        "Marked with irregular patches of different colors; showing variety or diversity"
+      ],
+      "correctIndex": 0,
+      "definition": "suave, courteous, and refined in manner",
+      "word": "urbane"
+    },
+    {
+      "question": "The _____ surface of the mineral \u2014 the patches of green, white, and gray distributed without apparent pattern \u2014 was the product of differential exposure over thousands of years, each color a record of what it had been exposed to.",
+      "choices": [
+        "Concession",
+        "Variegated",
+        "Listless",
+        "Abolish"
+      ],
+      "correctIndex": 1,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 3
+    }
+  ]
+}

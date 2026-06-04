@@ -1,0 +1,380 @@
+{
+  "day": 117,
+  "questions": [
+    {
+      "question": "Alter most nearly means:",
+      "choices": [
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "To change in character or composition; to modify",
+        "To care for and protect while encouraging growth; to cherish",
+        "To instruct or improve someone morally or intellectually"
+      ],
+      "correctIndex": 1,
+      "definition": "to change in character or composition; to modify",
+      "word": "alter"
+    },
+    {
+      "question": "The proposal was _____ ed three times before the vote \u2014 each revision addressing a specific objection from a specific constituency \u2014 in a process that produced a final version that was better than the original and less coherent, both of which were the typical products of _____ ment.",
+      "choices": [
+        "Amend",
+        "Chagrin",
+        "Cacophonous",
+        "Edify"
+      ],
+      "correctIndex": 0,
+      "definition": "to make minor changes to correct or improve; to alter formally",
+      "word": "amend",
+      "contextVariant": 1
+    },
+    {
+      "question": "Astute most nearly means:",
+      "choices": [
+        "To emphasize; to draw a line under; to make more evident",
+        "Deep respect and reverence; treating someone or something with great honor",
+        "Allowed or permitted, especially by law or rules",
+        "Having an ability to accurately assess situations; shrewd and clever"
+      ],
+      "correctIndex": 3,
+      "definition": "having an ability to accurately assess situations; shrewd and clever",
+      "word": "astute"
+    },
+    {
+      "question": "The _____ solution \u2014 the one that addressed the surface feature of the problem without engaging with its structure \u2014 was attractive because it was available and because the structural solution was hard, and it was adopted for exactly those reasons.",
+      "choices": [
+        "Astute",
+        "Edify",
+        "Correlation",
+        "Facile"
+      ],
+      "correctIndex": 3,
+      "definition": "appearing to be achieved without effort; ignoring the true complexity of an issue",
+      "word": "facile",
+      "contextVariant": 1
+    },
+    {
+      "question": "Fervent most nearly means:",
+      "choices": [
+        "Having or showing great intensity of feeling; ardent",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "A person who donates money and resources to promote human welfare",
+        "To issue a medical prescription; to recommend or authoritatively set down as a rule"
+      ],
+      "correctIndex": 0,
+      "definition": "having or showing great intensity of feeling; ardent",
+      "word": "fervent"
+    },
+    {
+      "question": "The _____ presentation \u2014 the slides precise, the data clearly labeled, the argument sequential without gaps \u2014 communicated before the content did that the person giving it had prepared seriously, which is itself a form of argument about whether the content deserves to be taken seriously.",
+      "choices": [
+        "Relinquish",
+        "Cogent",
+        "Plebeian",
+        "Immaculate"
+      ],
+      "correctIndex": 3,
+      "definition": "perfectly clean or tidy; free from moral wrong; flawless",
+      "word": "immaculate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Nurture most nearly means:",
+      "choices": [
+        "Allowed or permitted, especially by law or rules",
+        "To change in character or composition; to modify",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "To care for and protect while encouraging growth; to cherish"
+      ],
+      "correctIndex": 3,
+      "definition": "to care for and protect while encouraging growth; to cherish",
+      "word": "nurture"
+    },
+    {
+      "question": "The _____ witness refused to answer within the parameters of the question \u2014 insisting on context that the questioner had decided was irrelevant, disputing the framing before answering the substance \u2014 in a way that was both difficult to manage and, occasionally, accurate.",
+      "choices": [
+        "Cogent",
+        "Chagrin",
+        "Plebeian",
+        "Obstreperous"
+      ],
+      "correctIndex": 3,
+      "definition": "noisy and difficult to control; unruly",
+      "word": "obstreperous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Parsimonious most nearly means:",
+      "choices": [
+        "Embarrassment and annoyance because of failure or humiliation",
+        "To instruct or improve someone morally or intellectually",
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "A mutual relationship between two or more things; the degree to which they are related"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively unwilling to spend money or use resources; extremely frugal",
+      "word": "parsimonious"
+    },
+    {
+      "question": "The _____ review \u2014 the language of the review performing the sophistication the critic was claiming to find in the work \u2014 was legible as _____ precisely by the gap between the complexity of the expression and the simplicity of the observation it was delivering.",
+      "choices": [
+        "Relinquish",
+        "Facile",
+        "Pretentious",
+        "Philanthropist"
+      ],
+      "correctIndex": 2,
+      "definition": "attempting to impress by affecting greater importance than is actually possessed",
+      "word": "pretentious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abstract most nearly means:",
+      "choices": [
+        "Embarrassment and annoyance because of failure or humiliation",
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "The occurrence of events by chance in a happy or beneficial way"
+      ],
+      "correctIndex": 1,
+      "definition": "existing in thought but not having physical existence; to extract or summarize",
+      "word": "abstract"
+    },
+    {
+      "question": "The essay examines _____ therapy \u2014 the use of negative stimulus to reduce the appeal of a targeted behavior \u2014 and asks whether the reduction in the behavior reflects a genuine change in preference or a change in the cost-benefit calculation that leaves the underlying preference intact.",
+      "choices": [
+        "Underscore",
+        "Fervent",
+        "Immaculate",
+        "Aversion"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong feeling of dislike or disinclination; a feeling against something",
+      "word": "aversion",
+      "contextVariant": 2
+    },
+    {
+      "question": "Cacophonous most nearly means:",
+      "choices": [
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Involving or producing a harsh, discordant mixture of sounds",
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "Perfectly clean or tidy; free from moral wrong; flawless"
+      ],
+      "correctIndex": 1,
+      "definition": "involving or producing a harsh, discordant mixture of sounds",
+      "word": "cacophonous"
+    },
+    {
+      "question": "His _____ at the error was visible in the care with which he documented and corrected it \u2014 the thoroughness of the correction being proportional to the embarrassment, in a way that produced a better record than an unchagrined correction would have.",
+      "choices": [
+        "Alter",
+        "Facile",
+        "Prescribe",
+        "Chagrin"
+      ],
+      "correctIndex": 3,
+      "definition": "embarrassment and annoyance because of failure or humiliation",
+      "word": "chagrin",
+      "contextVariant": 3
+    },
+    {
+      "question": "Cogent most nearly means:",
+      "choices": [
+        "To emphasize; to draw a line under; to make more evident",
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue",
+        "Noisy and difficult to control; unruly"
+      ],
+      "correctIndex": 1,
+      "definition": "clear, logical, and convincing; compelling an assent or belief",
+      "word": "cogent"
+    },
+    {
+      "question": "He was _____ company in a way that specific \u2014 the ease was earned rather than performed, the interest in others genuine rather than strategic, the humor arising from the situation rather than from a repertoire.",
+      "choices": [
+        "Congenial",
+        "Obstreperous",
+        "Amend",
+        "Relinquish"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasant because suited to one's taste; friendly and agreeable",
+      "word": "congenial",
+      "contextVariant": 3
+    },
+    {
+      "question": "Correlation most nearly means:",
+      "choices": [
+        "To change in character or composition; to modify",
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Of or belonging to the common people; lacking refinement; ordinary"
+      ],
+      "correctIndex": 2,
+      "definition": "a mutual relationship between two or more things; the degree to which they are related",
+      "word": "correlation"
+    },
+    {
+      "question": "The essay examines the _____ ling effect of novel complexity on assessment \u2014 the tendency to attribute depth to things that are intricate, and insight to things that are opaque \u2014 as a cognitive habit that makes sophisticated-looking bad arguments harder to detect than simple bad arguments.",
+      "choices": [
+        "Congenial",
+        "Veneration",
+        "Dazzle",
+        "Immaculate"
+      ],
+      "correctIndex": 2,
+      "definition": "to temporarily blind with bright light; to impress deeply with brilliance",
+      "word": "dazzle",
+      "contextVariant": 2
+    },
+    {
+      "question": "Edify most nearly means:",
+      "choices": [
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "To care for and protect while encouraging growth; to cherish",
+        "To instruct or improve someone morally or intellectually",
+        "Embarrassment and annoyance because of failure or humiliation"
+      ],
+      "correctIndex": 2,
+      "definition": "to instruct or improve someone morally or intellectually",
+      "word": "edify"
+    },
+    {
+      "question": "She was more _____ than she appeared \u2014 the composed exterior concealing a sensitivity to the opinions of people she respected that shaped her decisions in ways she would not have acknowledged if asked.",
+      "choices": [
+        "Serendipity",
+        "Impressionable",
+        "Alter",
+        "Congenial"
+      ],
+      "correctIndex": 1,
+      "definition": "easily influenced; having a character that is readily molded",
+      "word": "impressionable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Permissible most nearly means:",
+      "choices": [
+        "Allowed or permitted, especially by law or rules",
+        "A strong feeling of dislike or disinclination; a feeling against something",
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "To make minor changes to correct or improve; to alter formally"
+      ],
+      "correctIndex": 0,
+      "definition": "allowed or permitted, especially by law or rules",
+      "word": "permissible"
+    },
+    {
+      "question": "She had become a _____ gradually \u2014 the first gifts small and specific, the giving expanding as the understanding of where it was most useful developed \u2014 in a way that made her giving more effective than the large initial gifts of people who gave before they understood the domain.",
+      "choices": [
+        "Philanthropist",
+        "Cogent",
+        "Relinquish",
+        "Serendipity"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who donates money and resources to promote human welfare",
+      "word": "philanthropist",
+      "contextVariant": 3
+    },
+    {
+      "question": "Plebeian most nearly means:",
+      "choices": [
+        "To make minor changes to correct or improve; to alter formally",
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "To care for and protect while encouraging growth; to cherish"
+      ],
+      "correctIndex": 1,
+      "definition": "of or belonging to the common people; lacking refinement; ordinary",
+      "word": "plebeian"
+    },
+    {
+      "question": "The treatment the doctor _____ d was what the guidelines recommended, and the guidelines had been written before the specific variant the patient had was identified, and the variant turned out to respond differently to the recommended treatment.",
+      "choices": [
+        "Impressionable",
+        "Chagrin",
+        "Prescribe",
+        "Cogent"
+      ],
+      "correctIndex": 2,
+      "definition": "to issue a medical prescription; to recommend or authoritatively set down as a rule",
+      "word": "prescribe",
+      "contextVariant": 3
+    },
+    {
+      "question": "Relinquish most nearly means:",
+      "choices": [
+        "Allowed or permitted, especially by law or rules",
+        "To emphasize; to draw a line under; to make more evident",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue"
+      ],
+      "correctIndex": 2,
+      "definition": "to voluntarily give up something; to cease to retain or insist on",
+      "word": "relinquish"
+    },
+    {
+      "question": "The essay examines what makes an institution _____ and finds that reputation is built through consistent behavior over time and destroyed through a combination of specific failures and the institutional response to them \u2014 the response often mattering more than the failure.",
+      "choices": [
+        "Permissible",
+        "Cogent",
+        "Facile",
+        "Reputable"
+      ],
+      "correctIndex": 3,
+      "definition": "having a good reputation; generally regarded as honest and reliable",
+      "word": "reputable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Serendipity most nearly means:",
+      "choices": [
+        "Having or showing great intensity of feeling; ardent",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Noisy and difficult to control; unruly",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue"
+      ],
+      "correctIndex": 1,
+      "definition": "the occurrence of events by chance in a happy or beneficial way",
+      "word": "serendipity"
+    },
+    {
+      "question": "The essay examines the _____ nervous system's response to perceived threat \u2014 the cascade of physiological changes that prepare the body for fight or flight \u2014 as a mechanism evolved for physical danger that operates in contexts where physical response is not the appropriate one.",
+      "choices": [
+        "Congenial",
+        "Underscore",
+        "Sympathetic",
+        "Obstreperous"
+      ],
+      "correctIndex": 2,
+      "definition": "showing compassion; relating to or being connected to another",
+      "word": "sympathetic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Underscore most nearly means:",
+      "choices": [
+        "Embarrassment and annoyance because of failure or humiliation",
+        "Having an ability to accurately assess situations; shrewd and clever",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "To emphasize; to draw a line under; to make more evident"
+      ],
+      "correctIndex": 3,
+      "definition": "to emphasize; to draw a line under; to make more evident",
+      "word": "underscore"
+    },
+    {
+      "question": "She approached the archive with _____ and left with a considerably more complicated relationship to the figure she had come to study \u2014 the gap between the reputation and the record requiring a recalibration of what the _____ was actually for.",
+      "choices": [
+        "Pretentious",
+        "Chagrin",
+        "Edify",
+        "Veneration"
+      ],
+      "correctIndex": 3,
+      "definition": "deep respect and reverence; treating someone or something with great honor",
+      "word": "veneration",
+      "contextVariant": 3
+    }
+  ]
+}

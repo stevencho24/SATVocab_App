@@ -1,0 +1,380 @@
+{
+  "day": 172,
+  "questions": [
+    {
+      "question": "Antagonistic most nearly means:",
+      "choices": [
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "Showing or feeling opposition or hostility; actively opposing",
+        "Appearing to be one thing while actually being another; professed",
+        "The technical equipment needed for a purpose; the structure of an organization"
+      ],
+      "correctIndex": 1,
+      "definition": "showing or feeling opposition or hostility; actively opposing",
+      "word": "antagonistic"
+    },
+    {
+      "question": "The essay argues that the _____ that supports a practice often outlasts the practice itself \u2014 the bureaucracy surviving the program, the institution surviving the mission \u2014 and asks what implications this has for the design of institutions whose purpose is contingent on conditions that will change.",
+      "choices": [
+        "Submissive",
+        "Erratic",
+        "Degenerate",
+        "Apparatus"
+      ],
+      "correctIndex": 3,
+      "definition": "the technical equipment needed for a purpose; the structure of an organization",
+      "word": "apparatus",
+      "contextVariant": 6
+    },
+    {
+      "question": "Attest most nearly means:",
+      "choices": [
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "To provide evidence of; to bear witness to; to affirm as true"
+      ],
+      "correctIndex": 3,
+      "definition": "to provide evidence of; to bear witness to; to affirm as true",
+      "word": "attest"
+    },
+    {
+      "question": "The essay argues that the persistent human use of _____ metaphor \u2014 the sky, the stars, the heavens \u2014 for the highest qualities of human experience reflects not naivety about physics but an accurate intuition about scale: that the largest available frame is the appropriate reference for experiences that exceed ordinary proportion.",
+      "choices": [
+        "Erratic",
+        "Empirical",
+        "Celestial",
+        "Conundrum"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to the sky or outer space; heavenly; sublimely beautiful",
+      "word": "celestial",
+      "contextVariant": 6
+    },
+    {
+      "question": "Choleric most nearly means:",
+      "choices": [
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "Bad-tempered and irritable; easily angered",
+        "Showing strong feeling; forceful; passionate and intense",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful"
+      ],
+      "correctIndex": 1,
+      "definition": "bad-tempered and irritable; easily angered",
+      "word": "choleric"
+    },
+    {
+      "question": "The essay asks whether the conditions _____ to good work are also the conditions _____ to a good life, finding that they overlap substantially but not completely, and that the places where they don't overlap are the places where choices have to be made.",
+      "choices": [
+        "Nefarious",
+        "Conducive",
+        "Submissive",
+        "Apparatus"
+      ],
+      "correctIndex": 1,
+      "definition": "making a certain situation or outcome likely; contributing to a favorable result",
+      "word": "conducive",
+      "contextVariant": 6
+    },
+    {
+      "question": "Conundrum most nearly means:",
+      "choices": [
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "Having lost the qualities normal to its kind; to deteriorate morally",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Wicked or criminal; flagrantly villainous"
+      ],
+      "correctIndex": 0,
+      "definition": "a confusing and difficult problem; a riddle with a pun in the answer",
+      "word": "conundrum"
+    },
+    {
+      "question": "The _____ tissue \u2014 the cells that had lost the characteristics of the healthy version \u2014 were a clinical finding and a metaphor that the essay uses carefully, noting that the biological _____ ion has a specific mechanism that social _____ ion may or may not share.",
+      "choices": [
+        "Degenerate",
+        "Vehement",
+        "Trepidation",
+        "Celestial"
+      ],
+      "correctIndex": 0,
+      "definition": "having lost the qualities normal to its kind; to deteriorate morally",
+      "word": "degenerate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Detached most nearly means:",
+      "choices": [
+        "Separate; not connected; emotionally aloof or objective",
+        "Easy to control or deal with; willing to comply; manageable",
+        "Making a show of being morally superior; self-righteously pious",
+        "Showing strong feeling; forceful; passionate and intense"
+      ],
+      "correctIndex": 0,
+      "definition": "separate; not connected; emotionally aloof or objective",
+      "word": "detached"
+    },
+    {
+      "question": "The essay argues that _____ work is not atheoretical \u2014 that observation is always shaped by a prior framework that determines what counts as a phenomenon and how it should be described \u2014 and that the useful distinction is not between _____ and theoretical but between work that makes its assumptions visible and work that doesn't.",
+      "choices": [
+        "Empirical",
+        "Tractable",
+        "Penury",
+        "Conundrum"
+      ],
+      "correctIndex": 0,
+      "definition": "based on observation or experience rather than theory; verifiable by experiment",
+      "word": "empirical",
+      "contextVariant": 6
+    },
+    {
+      "question": "Ephemeral most nearly means:",
+      "choices": [
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "Thinly dispersed or scattered; not dense; meager",
+        "Lasting for only a short time; transitory",
+        "Making a show of being morally superior; self-righteously pious"
+      ],
+      "correctIndex": 2,
+      "definition": "lasting for only a short time; transitory",
+      "word": "ephemeral"
+    },
+    {
+      "question": "The essay asks whether _____ ness is always a deficit \u2014 whether consistency is always superior to variation \u2014 or whether there are specific contexts in which the _____ response, the one that doesn't follow the expected pattern, is the appropriate one.",
+      "choices": [
+        "Slipshod",
+        "Raconteur",
+        "Erratic",
+        "Oblique"
+      ],
+      "correctIndex": 2,
+      "definition": "not consistent; irregular; unpredictable in behavior or movement",
+      "word": "erratic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Heinous most nearly means:",
+      "choices": [
+        "Utterly odious or wicked; shockingly evil",
+        "A feeling of fear or anxiety about something that may happen; apprehension",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Easy to control or deal with; willing to comply; manageable"
+      ],
+      "correctIndex": 0,
+      "definition": "utterly odious or wicked; shockingly evil",
+      "word": "heinous"
+    },
+    {
+      "question": "He was _____ about his personal life in a way that was consistent enough to be a policy rather than a disposition \u2014 the questions received, answered with something that was not an answer, the conversation moved on.",
+      "choices": [
+        "Inscrutable",
+        "Empirical",
+        "Choleric",
+        "Tractable"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible to understand or interpret; mysterious",
+      "word": "inscrutable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Mesmerize most nearly means:",
+      "choices": [
+        "To provide evidence of; to bear witness to; to affirm as true",
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "To hold the attention of completely; to hypnotize",
+        "Based on observation or experience rather than theory; verifiable by experiment"
+      ],
+      "correctIndex": 2,
+      "definition": "to hold the attention of completely; to hypnotize",
+      "word": "mesmerize"
+    },
+    {
+      "question": "The essay asks whether _____ requires intent \u2014 whether the designation applies only to deliberate harm or also to predictable harm that the actor chose not to prevent \u2014 and finds that the question has significant practical consequences for how responsibility is assigned.",
+      "choices": [
+        "Raconteur",
+        "Erratic",
+        "Antagonistic",
+        "Nefarious"
+      ],
+      "correctIndex": 3,
+      "definition": "wicked or criminal; flagrantly villainous",
+      "word": "nefarious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Oblique most nearly means:",
+      "choices": [
+        "A feeling of fear or anxiety about something that may happen; apprehension",
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "Lasting for only a short time; transitory",
+        "Based on observation or experience rather than theory; verifiable by experiment"
+      ],
+      "correctIndex": 1,
+      "definition": "neither parallel nor perpendicular; not expressed directly; indirect",
+      "word": "oblique"
+    },
+    {
+      "question": "The essay argues that _____ reasons are not always false reasons \u2014 that the stated purpose can be genuine even when it is also convenient \u2014 and that the work of analysis is to determine what the relationship between the _____ and the actual is, rather than to assume that the _____ is always a cover for the actual.",
+      "choices": [
+        "Inscrutable",
+        "Paradigm",
+        "Ostensible",
+        "Choleric"
+      ],
+      "correctIndex": 2,
+      "definition": "appearing to be one thing while actually being another; professed",
+      "word": "ostensible",
+      "contextVariant": 6
+    },
+    {
+      "question": "Paradigm most nearly means:",
+      "choices": [
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "Lasting for only a short time; transitory",
+        "Bad-tempered and irritable; easily angered",
+        "A typical example or pattern; a conceptual framework within which theories are tested"
+      ],
+      "correctIndex": 3,
+      "definition": "a typical example or pattern; a conceptual framework within which theories are tested",
+      "word": "paradigm"
+    },
+    {
+      "question": "The _____ of the archive \u2014 the gaps in the collection, the missing records, the documents that hadn't been preserved \u2014 was the historian's primary obstacle: the absence of evidence being the fact that all other facts had to be organized around.",
+      "choices": [
+        "Degenerate",
+        "Antagonistic",
+        "Penury",
+        "Inscrutable"
+      ],
+      "correctIndex": 2,
+      "definition": "extreme poverty; a very small or inadequate supply",
+      "word": "penury",
+      "contextVariant": 5
+    },
+    {
+      "question": "Preface most nearly means:",
+      "choices": [
+        "Showing or feeling opposition or hostility; actively opposing",
+        "Not aware of the full facts; unintentional",
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "An introduction to a book or speech; to introduce with preliminary remarks"
+      ],
+      "correctIndex": 3,
+      "definition": "an introduction to a book or speech; to introduce with preliminary remarks",
+      "word": "preface"
+    },
+    {
+      "question": "The essay argues that the _____ 's art is not simply entertainment \u2014 that the story that holds attention is a form of argument about what is significant and how things connect \u2014 and that the distinction between the _____ and the analyst is less sharp than the different genres in which they work suggests.",
+      "choices": [
+        "Raconteur",
+        "Apparatus",
+        "Sparse",
+        "Nefarious"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who tells anecdotes in a skillful and amusing way",
+      "word": "raconteur",
+      "contextVariant": 6
+    },
+    {
+      "question": "Sanctimonious most nearly means:",
+      "choices": [
+        "Making a show of being morally superior; self-righteously pious",
+        "To hold the attention of completely; to hypnotize",
+        "Easy to control or deal with; willing to comply; manageable",
+        "The technical equipment needed for a purpose; the structure of an organization"
+      ],
+      "correctIndex": 0,
+      "definition": "making a show of being morally superior; self-righteously pious",
+      "word": "sanctimonious"
+    },
+    {
+      "question": "The essay argues that _____ ness is not always carelessness \u2014 that some _____ work is the product of time pressure, resource constraints, or competing obligations that the assessment of the output doesn't account for \u2014 and that diagnosing the cause matters for determining what intervention would change the outcome.",
+      "choices": [
+        "Nefarious",
+        "Preface",
+        "Degenerate",
+        "Slipshod"
+      ],
+      "correctIndex": 3,
+      "definition": "characterized by lack of care or attention; slovenly and carelessly done",
+      "word": "slipshod",
+      "contextVariant": 6
+    },
+    {
+      "question": "Sparse most nearly means:",
+      "choices": [
+        "Easy to control or deal with; willing to comply; manageable",
+        "Separate; not connected; emotionally aloof or objective",
+        "Thinly dispersed or scattered; not dense; meager",
+        "Having lost the qualities normal to its kind; to deteriorate morally"
+      ],
+      "correctIndex": 2,
+      "definition": "thinly dispersed or scattered; not dense; meager",
+      "word": "sparse"
+    },
+    {
+      "question": "He was _____ in the relationship in ways he didn't recognize as _____ \u2014 the adaptations so gradual and so thoroughly normalized that the baseline against which the submission would have been visible had shifted.",
+      "choices": [
+        "Conundrum",
+        "Sanctimonious",
+        "Submissive",
+        "Nefarious"
+      ],
+      "correctIndex": 2,
+      "definition": "ready to conform to the authority of another; meekly obedient",
+      "word": "submissive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Tractable most nearly means:",
+      "choices": [
+        "Making a show of being morally superior; self-righteously pious",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Easy to control or deal with; willing to comply; manageable",
+        "Ready to conform to the authority of another; meekly obedient"
+      ],
+      "correctIndex": 2,
+      "definition": "easy to control or deal with; willing to comply; manageable",
+      "word": "tractable"
+    },
+    {
+      "question": "The essay argues that _____ is appropriate to situations that warrant it \u2014 that the feeling is calibrated to actual risk, more often than it is acknowledged to be \u2014 and that the culture of confidence, which treats _____ as weakness, systematically underweights the risks that _____ is accurately registering.",
+      "choices": [
+        "Conducive",
+        "Penury",
+        "Trepidation",
+        "Slipshod"
+      ],
+      "correctIndex": 2,
+      "definition": "a feeling of fear or anxiety about something that may happen; apprehension",
+      "word": "trepidation",
+      "contextVariant": 6
+    },
+    {
+      "question": "Unwitting most nearly means:",
+      "choices": [
+        "Not aware of the full facts; unintentional",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Impossible to understand or interpret; mysterious",
+        "Making a certain situation or outcome likely; contributing to a favorable result"
+      ],
+      "correctIndex": 0,
+      "definition": "not aware of the full facts; unintentional",
+      "word": "unwitting"
+    },
+    {
+      "question": "The essay argues that _____ ness is not a reliable indicator of either correctness or commitment \u2014 that it can accompany both genuine conviction and strategic performance \u2014 and that the appropriate response to it is to evaluate the substance of what is being said _____ ly rather than the intensity with which it is said.",
+      "choices": [
+        "Penury",
+        "Mesmerize",
+        "Nefarious",
+        "Vehement"
+      ],
+      "correctIndex": 3,
+      "definition": "showing strong feeling; forceful; passionate and intense",
+      "word": "vehement",
+      "contextVariant": 6
+    }
+  ]
+}

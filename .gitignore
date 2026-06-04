@@ -1,0 +1,3 @@
+# Lesson audio — keep locally; too large for GitHub (install separately or use LFS later)
+*.wav
+old_audio_lessons/

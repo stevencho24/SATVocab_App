@@ -1,0 +1,380 @@
+{
+  "day": 171,
+  "questions": [
+    {
+      "question": "Altruistic most nearly means:",
+      "choices": [
+        "Severely critical of others; fault-finding",
+        "Comparable in certain respects; similar in function but different in origin",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "To come together for a meeting or activity; to summon to assemble"
+      ],
+      "correctIndex": 2,
+      "definition": "showing selfless concern for the well-being of others; unselfish",
+      "word": "altruistic"
+    },
+    {
+      "question": "The essay argues that _____ reasoning is the primary form of moral argument \u2014 that we extend or withhold ethical consideration by comparing cases \u2014 and that the most important skill in moral reasoning is identifying which similarities and differences between cases are morally relevant.",
+      "choices": [
+        "Confound",
+        "Ratify",
+        "Revive",
+        "Analogous"
+      ],
+      "correctIndex": 3,
+      "definition": "comparable in certain respects; similar in function but different in origin",
+      "word": "analogous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Censorious most nearly means:",
+      "choices": [
+        "To pull or twist out of shape; to give a misleading account of",
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "Severely critical of others; fault-finding",
+        "To invent facts in order to deceive; to construct or manufacture"
+      ],
+      "correctIndex": 2,
+      "definition": "severely critical of others; fault-finding",
+      "word": "censorious"
+    },
+    {
+      "question": "The essay asks whether _____ ing and belonging are the same \u2014 whether the adaptation required for membership in a community always involves a loss of something that defined one before the community \u2014 finding that the answer varies by the degree to which the community requires agreement as a condition of membership.",
+      "choices": [
+        "Nostalgia",
+        "Analogous",
+        "Fabricate",
+        "Conform"
+      ],
+      "correctIndex": 3,
+      "definition": "to comply with rules, standards, or expectations; to be similar in form",
+      "word": "conform",
+      "contextVariant": 6
+    },
+    {
+      "question": "Confound most nearly means:",
+      "choices": [
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To call on for authority or as a justification; to summon; to cite"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause surprise or confusion; to mix up; to prove wrong",
+      "word": "confound"
+    },
+    {
+      "question": "The _____ was real but fragile \u2014 genuine agreement on the goal coexisting with disagreements about means that hadn't yet surfaced because the goal was still abstract enough to accommodate multiple incompatible plans for reaching it.",
+      "choices": [
+        "Altruistic",
+        "Consensus",
+        "Jocular",
+        "Potent"
+      ],
+      "correctIndex": 1,
+      "definition": "general agreement; a view held by most members of a group",
+      "word": "consensus",
+      "contextVariant": 4
+    },
+    {
+      "question": "Convene most nearly means:",
+      "choices": [
+        "To invent facts in order to deceive; to construct or manufacture",
+        "To come together for a meeting or activity; to summon to assemble",
+        "To spread throughout and penetrate every part of; to pervade",
+        "Causing harm or damage; injurious to health or well-being"
+      ],
+      "correctIndex": 1,
+      "definition": "to come together for a meeting or activity; to summon to assemble",
+      "word": "convene"
+    },
+    {
+      "question": "The essay argues that _____ ness is a rational response to sustained unrewarded effort and an irrational state to remain in \u2014 that the adaptation to continued failure requires either a revision of the goal or a revision of the effort, and that _____ ness is what persists when neither revision is made.",
+      "choices": [
+        "Ratify",
+        "Ominous",
+        "Dejected",
+        "Invoke"
+      ],
+      "correctIndex": 2,
+      "definition": "feeling sad and dispirited; downcast",
+      "word": "dejected",
+      "contextVariant": 6
+    },
+    {
+      "question": "Deleterious most nearly means:",
+      "choices": [
+        "Not important or significant; of no consequence",
+        "Causing harm or damage; injurious to health or well-being",
+        "General agreement; a view held by most members of a group",
+        "To drive away or scatter; to cause a feeling or belief to disappear"
+      ],
+      "correctIndex": 1,
+      "definition": "causing harm or damage; injurious to health or well-being",
+      "word": "deleterious"
+    },
+    {
+      "question": "The essay argues that _____ ness is not the same as objectivity \u2014 that the absence of visible emotion doesn't guarantee accurate observation, since the emotion that isn't expressed can still shape what is noticed \u2014 and that the useful quality is not _____ ness but the discipline to examine one's reactions rather than act from them unreflectively.",
+      "choices": [
+        "Dispassionate",
+        "Inconsequential",
+        "Analogous",
+        "Distort"
+      ],
+      "correctIndex": 0,
+      "definition": "not influenced by strong emotion; impartial and rational",
+      "word": "dispassionate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Dispel most nearly means:",
+      "choices": [
+        "Having great power or influence; producing a strong effect",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "Severely critical of others; fault-finding"
+      ],
+      "correctIndex": 2,
+      "definition": "to drive away or scatter; to cause a feeling or belief to disappear",
+      "word": "dispel"
+    },
+    {
+      "question": "She _____ ed the emphasis in the retelling \u2014 not the facts, which she reproduced accurately, but the weight she gave each element \u2014 in a way that was technically honest and produced a systematically misleading impression.",
+      "choices": [
+        "Analogous",
+        "Distort",
+        "Dispel",
+        "Confound"
+      ],
+      "correctIndex": 1,
+      "definition": "to pull or twist out of shape; to give a misleading account of",
+      "word": "distort",
+      "contextVariant": 5
+    },
+    {
+      "question": "Evanescent most nearly means:",
+      "choices": [
+        "To restore to life, health, or activity; to bring back",
+        "Diligent, careful, and exact; having moral integrity; very thorough",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "Soon passing out of sight or existence; quickly fading"
+      ],
+      "correctIndex": 3,
+      "definition": "soon passing out of sight or existence; quickly fading",
+      "word": "evanescent"
+    },
+    {
+      "question": "The essay asks what _____ ation tells us about the relationship between truth and the social arrangements that produce what is taken for truth \u2014 noting that the _____ ated version is often more persuasive than the real one, because it has been designed for persuasion in a way that reality hasn't.",
+      "choices": [
+        "Conform",
+        "Wade",
+        "Fabricate",
+        "Inconsequential"
+      ],
+      "correctIndex": 2,
+      "definition": "to invent facts in order to deceive; to construct or manufacture",
+      "word": "fabricate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Ignominy most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "Causing harm or damage; injurious to health or well-being",
+        "Public shame or disgrace; dishonor",
+        "Using more words than needed; wordy and long-winded"
+      ],
+      "correctIndex": 2,
+      "definition": "public shame or disgrace; dishonor",
+      "word": "ignominy"
+    },
+    {
+      "question": "The essay argues that what is classified as _____ often reflects the perspective of the classifier \u2014 that the things that look small from inside a system often don't look small to the people the system is small about.",
+      "choices": [
+        "Conform",
+        "Altruistic",
+        "Verbose",
+        "Inconsequential"
+      ],
+      "correctIndex": 3,
+      "definition": "not important or significant; of no consequence",
+      "word": "inconsequential",
+      "contextVariant": 6
+    },
+    {
+      "question": "Invoke most nearly means:",
+      "choices": [
+        "To express sharp disapproval of; a formal rebuke",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "To call on for authority or as a justification; to summon; to cite",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "to call on for authority or as a justification; to summon; to cite",
+      "word": "invoke"
+    },
+    {
+      "question": "The essay argues that _____ ness in intellectual discourse is undervalued \u2014 that the person who can make an idea funny has understood it in a different way than the person who can only state it \u2014 while acknowledging that humor can also be a way of avoiding the full weight of what one is actually saying.",
+      "choices": [
+        "Dejected",
+        "Jocular",
+        "Scrupulous",
+        "Perfunctory"
+      ],
+      "correctIndex": 1,
+      "definition": "fond of or characterized by joking; playful and humorous",
+      "word": "jocular",
+      "contextVariant": 6
+    },
+    {
+      "question": "Nostalgia most nearly means:",
+      "choices": [
+        "A sentimental longing for the past; a wistful affection for former times",
+        "Feeling sad and dispirited; downcast",
+        "Severely critical of others; fault-finding",
+        "Not influenced by strong emotion; impartial and rational"
+      ],
+      "correctIndex": 0,
+      "definition": "a sentimental longing for the past; a wistful affection for former times",
+      "word": "nostalgia"
+    },
+    {
+      "question": "The essay argues that _____ readings of the present are not always pessimism \u2014 that the ability to read threatening signals accurately is a form of pattern recognition that optimism can suppress, and that the appropriate response to an _____ situation is attention rather than alarm.",
+      "choices": [
+        "Ominous",
+        "Permeate",
+        "Dispassionate",
+        "Ignominy"
+      ],
+      "correctIndex": 0,
+      "definition": "giving the impression that something bad is about to happen; threatening",
+      "word": "ominous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Perfunctory most nearly means:",
+      "choices": [
+        "To come together for a meeting or activity; to summon to assemble",
+        "To restore to life, health, or activity; to bring back",
+        "Public shame or disgrace; dishonor",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 3,
+      "definition": "carried out with minimal effort; routine and without care",
+      "word": "perfunctory"
+    },
+    {
+      "question": "The culture of the organization had been _____ d by the founder's approach \u2014 not through explicit instruction but through the accumulated modeling of what was valued and what was ignored \u2014 in a way that persisted after the founder left.",
+      "choices": [
+        "Permeate",
+        "Ratify",
+        "Verbose",
+        "Nostalgia"
+      ],
+      "correctIndex": 0,
+      "definition": "to spread throughout and penetrate every part of; to pervade",
+      "word": "permeate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Potent most nearly means:",
+      "choices": [
+        "To come together for a meeting or activity; to summon to assemble",
+        "Having great power or influence; producing a strong effect",
+        "Causing harm or damage; injurious to health or well-being",
+        "Feeling sad and dispirited; downcast"
+      ],
+      "correctIndex": 1,
+      "definition": "having great power or influence; producing a strong effect",
+      "word": "potent"
+    },
+    {
+      "question": "He was _____ in his old age not from bitterness but from a reduced tolerance for the compromises that social life required \u2014 the lifetime of small concessions having produced a state in which the next small concession felt unacceptable.",
+      "choices": [
+        "Nostalgia",
+        "Querulous",
+        "Fabricate",
+        "Potent"
+      ],
+      "correctIndex": 1,
+      "definition": "complaining in a petulant or whining manner; habitually complaining",
+      "word": "querulous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Ratify most nearly means:",
+      "choices": [
+        "Showing selfless concern for the well-being of others; unselfish",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "to give formal consent to make something valid; to sign or give formal approval",
+      "word": "ratify"
+    },
+    {
+      "question": "The gentle _____ \u2014 the corrective that maintained the relationship while changing the behavior \u2014 required knowing exactly where the line between the useful and the harmful criticism was, and was harder to deliver than the blunt version.",
+      "choices": [
+        "Convene",
+        "Reprimand",
+        "Deleterious",
+        "Permeate"
+      ],
+      "correctIndex": 1,
+      "definition": "to express sharp disapproval of; a formal rebuke",
+      "word": "reprimand",
+      "contextVariant": 5
+    },
+    {
+      "question": "Revive most nearly means:",
+      "choices": [
+        "Causing harm or damage; injurious to health or well-being",
+        "To restore to life, health, or activity; to bring back",
+        "Complaining in a petulant or whining manner; habitually complaining",
+        "Not important or significant; of no consequence"
+      ],
+      "correctIndex": 1,
+      "definition": "to restore to life, health, or activity; to bring back",
+      "word": "revive"
+    },
+    {
+      "question": "He had been _____ about the records \u2014 the documentation detailed enough to reconstruct every decision and the reasoning behind it \u2014 which had turned out to be the thing that made the subsequent audit survivable.",
+      "choices": [
+        "Nostalgia",
+        "Altruistic",
+        "Consensus",
+        "Scrupulous"
+      ],
+      "correctIndex": 3,
+      "definition": "diligent, careful, and exact; having moral integrity; very thorough",
+      "word": "scrupulous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Verbose most nearly means:",
+      "choices": [
+        "Using more words than needed; wordy and long-winded",
+        "Comparable in certain respects; similar in function but different in origin",
+        "Diligent, careful, and exact; having moral integrity; very thorough",
+        "Complaining in a petulant or whining manner; habitually complaining"
+      ],
+      "correctIndex": 0,
+      "definition": "using more words than needed; wordy and long-winded",
+      "word": "verbose"
+    },
+    {
+      "question": "He _____ d into the controversy not from combativeness but from the conviction that the question was important and that the absence of a clear voice from his perspective was itself shaping the discourse.",
+      "choices": [
+        "Inconsequential",
+        "Ratify",
+        "Verbose",
+        "Wade"
+      ],
+      "correctIndex": 3,
+      "definition": "to walk through water or difficult terrain; to tackle something difficult",
+      "word": "wade",
+      "contextVariant": 4
+    }
+  ]
+}

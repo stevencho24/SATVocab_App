@@ -1,0 +1,380 @@
+{
+  "day": 134,
+  "questions": [
+    {
+      "question": "Abominable most nearly means:",
+      "choices": [
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "Slow to act; intended to cause delay",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "To rescue from loss or destruction; to retrieve what can be saved"
+      ],
+      "correctIndex": 0,
+      "definition": "causing moral revulsion; extremely unpleasant or bad",
+      "word": "abominable"
+    },
+    {
+      "question": "The _____ in the room shifted when the news arrived \u2014 the specific quality of attention changing in a way that wasn't quite visible and was unmistakable \u2014 in the way that emotional states spread through a group through channels that don't have names.",
+      "choices": [
+        "Boon",
+        "Lugubrious",
+        "Transient",
+        "Affect"
+      ],
+      "correctIndex": 3,
+      "definition": "to have an effect on; to touch the feelings of; also: an emotional state",
+      "word": "affect",
+      "contextVariant": 6
+    },
+    {
+      "question": "Anticipate most nearly means:",
+      "choices": [
+        "Well-meaning and kindly; intending to do good",
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "Looking or sounding sad and dismal; excessively mournful",
+        "To regard as probable; to act in advance of; to look forward to"
+      ],
+      "correctIndex": 3,
+      "definition": "to regard as probable; to act in advance of; to look forward to",
+      "word": "anticipate"
+    },
+    {
+      "question": "A _____ leadership style is not the same as a cautious one \u2014 the cautious leader has thought through the risks and is governing their response to them; the _____ leader is being governed by fear rather than governing their response to it.",
+      "choices": [
+        "Apprehensive",
+        "Fallacious",
+        "Magnanimous",
+        "Prolific"
+      ],
+      "correctIndex": 0,
+      "definition": "anxious or fearful that something bad will happen",
+      "word": "apprehensive",
+      "contextVariant": 6
+    },
+    {
+      "question": "Benevolent most nearly means:",
+      "choices": [
+        "Well-meaning and kindly; intending to do good",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "Intended to make less angry or more friendly; seeking peace or agreement",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones"
+      ],
+      "correctIndex": 0,
+      "definition": "well-meaning and kindly; intending to do good",
+      "word": "benevolent"
+    },
+    {
+      "question": "The essay argues that every _____ has a corresponding cost that does not always appear in the same budget line \u2014 that technological _____ s are most reliably evaluated by asking what they enable and what they displace, and taking both seriously.",
+      "choices": [
+        "Boon",
+        "Sardonic",
+        "Anticipate",
+        "Affect"
+      ],
+      "correctIndex": 0,
+      "definition": "a thing that is helpful or beneficial; a blessing or benefit",
+      "word": "boon",
+      "contextVariant": 6
+    },
+    {
+      "question": "Conciliatory most nearly means:",
+      "choices": [
+        "Intended to make less angry or more friendly; seeking peace or agreement",
+        "Looking or sounding sad and dismal; excessively mournful",
+        "To fill something completely; to cause to absorb as much as possible",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones"
+      ],
+      "correctIndex": 0,
+      "definition": "intended to make less angry or more friendly; seeking peace or agreement",
+      "word": "conciliatory"
+    },
+    {
+      "question": "She drew the _____ without being asked: if what he was saying was true about large organizations, it was also true about his department specifically, and his department happened to be the one she was evaluating.",
+      "choices": [
+        "Jaded",
+        "Infuse",
+        "Corollary",
+        "Apprehensive"
+      ],
+      "correctIndex": 2,
+      "definition": "a direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+      "word": "corollary",
+      "contextVariant": 5
+    },
+    {
+      "question": "Cosmopolitan most nearly means:",
+      "choices": [
+        "Anxious or fearful that something bad will happen",
+        "Lasting only for a short time; passing through without settling",
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 3,
+      "definition": "familiar with many countries and cultures; free from local or national limitations",
+      "word": "cosmopolitan"
+    },
+    {
+      "question": "A _____ argument is not necessarily a wrong one \u2014 it may reach a correct conclusion through reasoning that doesn't support it \u2014 but the deficiency matters because a conclusion reached through flawed reasoning remains vulnerable in ways that a well-supported conclusion is not.",
+      "choices": [
+        "Abominable",
+        "Homogeneous",
+        "Platitude",
+        "Deficient"
+      ],
+      "correctIndex": 3,
+      "definition": "not having enough of a required quality; lacking something essential",
+      "word": "deficient",
+      "contextVariant": 6
+    },
+    {
+      "question": "Dilatory most nearly means:",
+      "choices": [
+        "Producing much or many; present in large numbers",
+        "Slow to act; intended to cause delay",
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "Awkward and clumsy in movement or shape"
+      ],
+      "correctIndex": 1,
+      "definition": "slow to act; intended to cause delay",
+      "word": "dilatory"
+    },
+    {
+      "question": "He had built his reputation on refuting _____ arguments in a field where _____ arguments circulated widely \u2014 a valuable service, but one that had made him better at criticism than at construction.",
+      "choices": [
+        "Fallacious",
+        "Affect",
+        "Juxtapose",
+        "Sardonic"
+      ],
+      "correctIndex": 0,
+      "definition": "based on a mistaken belief; misleadingly false",
+      "word": "fallacious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Homogeneous most nearly means:",
+      "choices": [
+        "To place or deal with two things close together for contrasting effect",
+        "Slow to act; intended to cause delay",
+        "Of the same kind; uniform throughout; lacking variety",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 2,
+      "definition": "of the same kind; uniform throughout; lacking variety",
+      "word": "homogeneous"
+    },
+    {
+      "question": "To _____ a space with meaning requires more than decoration \u2014 it requires that the choices visible in the space (what's present, what's absent, how things are arranged) reflect a consistent set of commitments that the people in the space can recognize and locate themselves in relation to.",
+      "choices": [
+        "Ungainly",
+        "Infuse",
+        "Sardonic",
+        "Abominable"
+      ],
+      "correctIndex": 1,
+      "definition": "to fill or pervade with a quality; to steep in liquid to extract properties",
+      "word": "infuse",
+      "contextVariant": 6
+    },
+    {
+      "question": "Jaded most nearly means:",
+      "choices": [
+        "To rescue from loss or destruction; to retrieve what can be saved",
+        "Tired and bored from overexposure to something; cynically weary",
+        "A direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+        "To place or deal with two things close together for contrasting effect"
+      ],
+      "correctIndex": 1,
+      "definition": "tired and bored from overexposure to something; cynically weary",
+      "word": "jaded"
+    },
+    {
+      "question": "The design _____s rough and refined materials \u2014 the concrete next to the marble, the unfinished wood next to the polished steel \u2014 in a way that makes the qualities of each visible that the proximity to the other produces.",
+      "choices": [
+        "Sardonic",
+        "Juxtapose",
+        "Transient",
+        "Anticipate"
+      ],
+      "correctIndex": 1,
+      "definition": "to place or deal with two things close together for contrasting effect",
+      "word": "juxtapose",
+      "contextVariant": 5
+    },
+    {
+      "question": "Lassitude most nearly means:",
+      "choices": [
+        "Physical or mental weariness; lack of energy",
+        "To rescue from loss or destruction; to retrieve what can be saved",
+        "To regard as probable; to act in advance of; to look forward to",
+        "Slow to act; intended to cause delay"
+      ],
+      "correctIndex": 0,
+      "definition": "physical or mental weariness; lack of energy",
+      "word": "lassitude"
+    },
+    {
+      "question": "His _____ performance of disappointment every time someone disagreed with him had initially produced apologies and had, by the time of the conversation in question, produced an exasperation that was the opposite of what he was seeking.",
+      "choices": [
+        "Cosmopolitan",
+        "Abominable",
+        "Mundane",
+        "Lugubrious"
+      ],
+      "correctIndex": 3,
+      "definition": "looking or sounding sad and dismal; excessively mournful",
+      "word": "lugubrious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Magnanimous most nearly means:",
+      "choices": [
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "Looking or sounding sad and dismal; excessively mournful",
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "Generous or forgiving, especially toward a rival or less powerful person"
+      ],
+      "correctIndex": 3,
+      "definition": "generous or forgiving, especially toward a rival or less powerful person",
+      "word": "magnanimous"
+    },
+    {
+      "question": "The essay distinguishes the _____ from the trivial \u2014 the _____ is ordinary, which is not the same as unimportant; the trivial is of low consequence regardless of how ordinary or unusual it is \u2014 a distinction that matters for understanding what deserves attention.",
+      "choices": [
+        "Benevolent",
+        "Mundane",
+        "Salvage",
+        "Rudimentary"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+      "word": "mundane",
+      "contextVariant": 6
+    },
+    {
+      "question": "Platitude most nearly means:",
+      "choices": [
+        "Well-meaning and kindly; intending to do good",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "Slow to act; intended to cause delay",
+        "A remark that has been used so often it has become meaningless; a clich\u00e9"
+      ],
+      "correctIndex": 3,
+      "definition": "a remark that has been used so often it has become meaningless; a clich\u00e9",
+      "word": "platitude"
+    },
+    {
+      "question": "The _____ inventor had filed more patents than most of her colleagues combined, and the distribution of those patents across quality was not as favorable as the quantity suggested \u2014 the best among them being genuinely significant and the rest being the work that the best had required.",
+      "choices": [
+        "Magnanimous",
+        "Serene",
+        "Lassitude",
+        "Prolific"
+      ],
+      "correctIndex": 3,
+      "definition": "producing much or many; present in large numbers",
+      "word": "prolific",
+      "contextVariant": 5
+    },
+    {
+      "question": "Rudimentary most nearly means:",
+      "choices": [
+        "Involving or limited to basic principles; undeveloped or primitive",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "Producing much or many; present in large numbers",
+        "Intended to make less angry or more friendly; seeking peace or agreement"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or limited to basic principles; undeveloped or primitive",
+      "word": "rudimentary"
+    },
+    {
+      "question": "He had _____ d enough from the relationship to feel that it hadn't been a complete waste \u2014 a set of skills, a professional connection, a clearer understanding of what he didn't want from the next one.",
+      "choices": [
+        "Cosmopolitan",
+        "Salvage",
+        "Anticipate",
+        "Sardonic"
+      ],
+      "correctIndex": 1,
+      "definition": "to rescue from loss or destruction; to retrieve what can be saved",
+      "word": "salvage",
+      "contextVariant": 5
+    },
+    {
+      "question": "Sardonic most nearly means:",
+      "choices": [
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+        "Well-meaning and kindly; intending to do good"
+      ],
+      "correctIndex": 0,
+      "definition": "grimly mocking or cynical; dryly humorous in a cutting way",
+      "word": "sardonic"
+    },
+    {
+      "question": "A _____ d color is one in which the pigment has reached maximum intensity \u2014 nothing diluting it, nothing added \u2014 and the visual quality of _____ ion, in both color and experience, is one of total occupation of the available space.",
+      "choices": [
+        "Prolific",
+        "Apprehensive",
+        "Saturate",
+        "Platitude"
+      ],
+      "correctIndex": 2,
+      "definition": "to fill something completely; to cause to absorb as much as possible",
+      "word": "saturate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Serene most nearly means:",
+      "choices": [
+        "Anxious or fearful that something bad will happen",
+        "Calm, peaceful, and untroubled; tranquil",
+        "Familiar with many countries and cultures; free from local or national limitations",
+        "A thing that is helpful or beneficial; a blessing or benefit"
+      ],
+      "correctIndex": 1,
+      "definition": "calm, peaceful, and untroubled; tranquil",
+      "word": "serene"
+    },
+    {
+      "question": "The _____ language of the proclamation was designed for an era when documents were read aloud in public \u2014 the rhythm built for the voice, the syntax requiring breath, the vocabulary chosen to carry across a crowd \u2014 and felt anachronistic in the context of a press release.",
+      "choices": [
+        "Cosmopolitan",
+        "Sardonic",
+        "Sonorous",
+        "Abominable"
+      ],
+      "correctIndex": 2,
+      "definition": "having a pleasingly rich and full sound; using imposing language",
+      "word": "sonorous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Transient most nearly means:",
+      "choices": [
+        "Lasting only for a short time; passing through without settling",
+        "Tired and bored from overexposure to something; cynically weary",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 0,
+      "definition": "lasting only for a short time; passing through without settling",
+      "word": "transient"
+    },
+    {
+      "question": "An _____ negotiation is one where neither party has found the rhythm yet \u2014 the offers too frequent or too infrequent, the pauses falling in the wrong places, the formality and informality mixing in ways that neither side had agreed to \u2014 before the process finds its tempo, if it does.",
+      "choices": [
+        "Rudimentary",
+        "Benevolent",
+        "Magnanimous",
+        "Ungainly"
+      ],
+      "correctIndex": 3,
+      "definition": "awkward and clumsy in movement or shape",
+      "word": "ungainly",
+      "contextVariant": 6
+    }
+  ]
+}

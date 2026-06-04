@@ -1,0 +1,380 @@
+{
+  "day": 54,
+  "questions": [
+    {
+      "question": "Anecdote most nearly means:",
+      "choices": [
+        "Uncertain; indecisive",
+        "A short, interesting story about a real incident",
+        "To replace; to take the place of",
+        "To support or strengthen"
+      ],
+      "correctIndex": 1,
+      "definition": "a short, interesting story about a real incident",
+      "word": "anecdote"
+    },
+    {
+      "question": "Her refusal was _____: no exceptions, no negotiations, no \u2018maybe later.\u2019",
+      "choices": [
+        "Categorical",
+        "Bucolic",
+        "Resolution",
+        "Irresolute"
+      ],
+      "correctIndex": 0,
+      "definition": "absolute; without exceptions; definite",
+      "word": "categorical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deprecate most nearly means:",
+      "choices": [
+        "Full of energy and enthusiasm",
+        "Showy; designed to impress",
+        "To criticize; to express disapproval; to belittle",
+        "Absolute; without exceptions; definite"
+      ],
+      "correctIndex": 2,
+      "definition": "to criticize; to express disapproval; to belittle",
+      "word": "deprecate"
+    },
+    {
+      "question": "She sounded _____ in class, but her written answers showed she understood the material deeply.",
+      "choices": [
+        "Disconcert",
+        "Deprecate",
+        "Diffident",
+        "Insightful"
+      ],
+      "correctIndex": 2,
+      "definition": "shy; lacking self-confidence",
+      "word": "diffident",
+      "contextVariant": 1
+    },
+    {
+      "question": "Egalitarian most nearly means:",
+      "choices": [
+        "To confuse greatly; to puzzle",
+        "Crude; lacking good taste; common",
+        "Showing deep understanding",
+        "Believing in equal rights and opportunities"
+      ],
+      "correctIndex": 3,
+      "definition": "believing in equal rights and opportunities",
+      "word": "egalitarian"
+    },
+    {
+      "question": "Her _____ greeting made new students feel welcomed before the first class even started.",
+      "choices": [
+        "Decadence",
+        "Exuberant",
+        "Irresolute",
+        "Monolithic"
+      ],
+      "correctIndex": 1,
+      "definition": "full of energy and enthusiasm",
+      "word": "exuberant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Monolithic most nearly means:",
+      "choices": [
+        "Massive and uniform; large and unchanging",
+        "Causing sleep; drowsy",
+        "A speech or writing praising someone, often after death",
+        "Uncertain; indecisive"
+      ],
+      "correctIndex": 0,
+      "definition": "massive and uniform; large and unchanging",
+      "word": "monolithic"
+    },
+    {
+      "question": "It was _____ to cut maintenance to save money, because the repairs later cost ten times more.",
+      "choices": [
+        "Lavish",
+        "Monolithic",
+        "Myopic",
+        "Anecdote"
+      ],
+      "correctIndex": 2,
+      "definition": "shortsighted; lacking long-term view",
+      "word": "myopic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ostentatious most nearly means:",
+      "choices": [
+        "Showy; designed to impress",
+        "To replace; to take the place of",
+        "Unreasonably high; excessive",
+        "A short, interesting story about a real incident"
+      ],
+      "correctIndex": 0,
+      "definition": "showy; designed to impress",
+      "word": "ostentatious"
+    },
+    {
+      "question": "With a firm _____, she decided to study thirty minutes a day and actually stuck to it.",
+      "choices": [
+        "Myopic",
+        "Ostentatious",
+        "Monolithic",
+        "Resolution"
+      ],
+      "correctIndex": 3,
+      "definition": "a firm decision; a formal statement; clarity",
+      "word": "resolution",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affinity most nearly means:",
+      "choices": [
+        "A natural liking; a close connection",
+        "Uncertain; indecisive",
+        "To criticize; to express disapproval; to belittle",
+        "A speech or writing praising someone, often after death"
+      ],
+      "correctIndex": 0,
+      "definition": "a natural liking; a close connection",
+      "word": "affinity"
+    },
+    {
+      "question": "Her sudden change of attitude would _____ anyone, especially after weeks of agreement.",
+      "choices": [
+        "Ingenue",
+        "Bewilder",
+        "Supplant",
+        "Modicum"
+      ],
+      "correctIndex": 1,
+      "definition": "to confuse greatly; to puzzle",
+      "word": "bewilder",
+      "contextVariant": 2
+    },
+    {
+      "question": "Bolster most nearly means:",
+      "choices": [
+        "A small amount",
+        "A natural liking; a close connection",
+        "Keenly perceptive; sharp in understanding",
+        "To support or strengthen"
+      ],
+      "correctIndex": 3,
+      "definition": "to support or strengthen",
+      "word": "bolster"
+    },
+    {
+      "question": "His memoir romanticizes a _____ childhood, but he also admits the work was exhausting.",
+      "choices": [
+        "Bucolic",
+        "Ostentatious",
+        "Satirical",
+        "Irresolute"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasantly rural; pastoral",
+      "word": "bucolic",
+      "contextVariant": 3
+    },
+    {
+      "question": "Decadence most nearly means:",
+      "choices": [
+        "A natural liking; a close connection",
+        "To support or strengthen",
+        "Shy; lacking self-confidence",
+        "Moral or cultural decline, often with luxury and excess"
+      ],
+      "correctIndex": 3,
+      "definition": "moral or cultural decline, often with luxury and excess",
+      "word": "decadence"
+    },
+    {
+      "question": "Her calm smile did not _____ the crowd; it made them trust her more.",
+      "choices": [
+        "Disconcert",
+        "Irresolute",
+        "Eulogy",
+        "Insightful"
+      ],
+      "correctIndex": 0,
+      "definition": "to unsettle; to disturb confidence",
+      "word": "disconcert",
+      "contextVariant": 2
+    },
+    {
+      "question": "Eulogy most nearly means:",
+      "choices": [
+        "Full of energy and enthusiasm",
+        "A speech or writing praising someone, often after death",
+        "Keenly perceptive; sharp in understanding",
+        "Shy; lacking self-confidence"
+      ],
+      "correctIndex": 1,
+      "definition": "a speech or writing praising someone, often after death",
+      "word": "eulogy"
+    },
+    {
+      "question": "Rent became _____ after the new development arrived, pushing longtime residents out.",
+      "choices": [
+        "Bucolic",
+        "Affinity",
+        "Fathom",
+        "Exorbitant"
+      ],
+      "correctIndex": 3,
+      "definition": "unreasonably high; excessive",
+      "word": "exorbitant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Fathom most nearly means:",
+      "choices": [
+        "Absolute; without exceptions; definite",
+        "To understand deeply; (also) a measure of depth",
+        "An innocent or naive young woman; a na\u00efve person",
+        "Shy; lacking self-confidence"
+      ],
+      "correctIndex": 1,
+      "definition": "to understand deeply; (also) a measure of depth",
+      "word": "fathom"
+    },
+    {
+      "question": "He wasn\u2019t an _____ anymore; he recognized the trick as soon as the salesman dodged questions.",
+      "choices": [
+        "Categorical",
+        "Insightful",
+        "Bewilder",
+        "Ingenue"
+      ],
+      "correctIndex": 3,
+      "definition": "an innocent or naive young woman; a na\u00efve person",
+      "word": "ingenue",
+      "contextVariant": 3
+    },
+    {
+      "question": "Insightful most nearly means:",
+      "choices": [
+        "To understand deeply; (also) a measure of depth",
+        "A small amount",
+        "A short, interesting story about a real incident",
+        "Showing deep understanding"
+      ],
+      "correctIndex": 3,
+      "definition": "showing deep understanding",
+      "word": "insightful"
+    },
+    {
+      "question": "She was _____ at first, but once she compared the options, the decision became clear.",
+      "choices": [
+        "Decadence",
+        "Lavish",
+        "Irresolute",
+        "Ostentatious"
+      ],
+      "correctIndex": 2,
+      "definition": "uncertain; indecisive",
+      "word": "irresolute",
+      "contextVariant": 3
+    },
+    {
+      "question": "Lavish most nearly means:",
+      "choices": [
+        "Keenly perceptive; sharp in understanding",
+        "A short, interesting story about a real incident",
+        "A natural liking; a close connection",
+        "Very generous or extravagant; abundant"
+      ],
+      "correctIndex": 3,
+      "definition": "very generous or extravagant; abundant",
+      "word": "lavish"
+    },
+    {
+      "question": "She asked for a _____ of privacy after the story spread through the school.",
+      "choices": [
+        "Modicum",
+        "Disconcert",
+        "Bucolic",
+        "Resolution"
+      ],
+      "correctIndex": 0,
+      "definition": "a small amount",
+      "word": "modicum",
+      "contextVariant": 3
+    },
+    {
+      "question": "Perspicacious most nearly means:",
+      "choices": [
+        "Keenly perceptive; sharp in understanding",
+        "Believing in equal rights and opportunities",
+        "Showing deep understanding",
+        "To understand deeply; (also) a measure of depth"
+      ],
+      "correctIndex": 0,
+      "definition": "keenly perceptive; sharp in understanding",
+      "word": "perspicacious"
+    },
+    {
+      "question": "The neighborhood association sent a _____ to the city council about rising noise and traffic.",
+      "choices": [
+        "Decadence",
+        "Egalitarian",
+        "Remonstrance",
+        "Soporific"
+      ],
+      "correctIndex": 2,
+      "definition": "a forceful protest; a strong objection",
+      "word": "remonstrance",
+      "contextVariant": 2
+    },
+    {
+      "question": "Satirical most nearly means:",
+      "choices": [
+        "Using humor or irony to criticize",
+        "A speech or writing praising someone, often after death",
+        "A firm decision; a formal statement; clarity",
+        "Shy; lacking self-confidence"
+      ],
+      "correctIndex": 0,
+      "definition": "using humor or irony to criticize",
+      "word": "satirical"
+    },
+    {
+      "question": "The documentary\u2019s pacing was _____, lingering too long on details without a story thread.",
+      "choices": [
+        "Ingenue",
+        "Eulogy",
+        "Soporific",
+        "Disconcert"
+      ],
+      "correctIndex": 2,
+      "definition": "causing sleep; drowsy",
+      "word": "soporific",
+      "contextVariant": 3
+    },
+    {
+      "question": "Supplant most nearly means:",
+      "choices": [
+        "A natural liking; a close connection",
+        "To support or strengthen",
+        "Massive and uniform; large and unchanging",
+        "To replace; to take the place of"
+      ],
+      "correctIndex": 3,
+      "definition": "to replace; to take the place of",
+      "word": "supplant"
+    },
+    {
+      "question": "The critic called the mansion\u2019s d\u00e9cor _____ because it screamed wealth without any taste.",
+      "choices": [
+        "Egalitarian",
+        "Vulgar",
+        "Remonstrance",
+        "Lavish"
+      ],
+      "correctIndex": 1,
+      "definition": "crude; lacking good taste; common",
+      "word": "vulgar",
+      "contextVariant": 2
+    }
+  ]
+}

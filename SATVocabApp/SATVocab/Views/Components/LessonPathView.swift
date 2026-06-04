@@ -21,6 +21,7 @@ struct LessonPathView: View {
                         group: group,
                         nextLessonIndex: progress.nextLessonIndex,
                         circlesCompleted: progress.circlesCompleted,
+                        debugModeEnabled: progress.debugModeEnabled,
                         onLessonTap: onLessonTap
                     )
                 }
@@ -45,6 +46,7 @@ struct LessonGroupRow: View {
     let group: LessonGroup
     let nextLessonIndex: Int
     let circlesCompleted: Int
+    var debugModeEnabled: Bool = false
     var onLessonTap: (Int) -> Void = { _ in }
 
     var body: some View {
@@ -109,6 +111,8 @@ struct LessonGroupRow: View {
     private func state(for index: Int) -> LessonCircleState {
         if index < circlesCompleted { return .completed }
         if index == nextLessonIndex { return .current }
+        // In debug mode treat all future circles as tappable (shown as "current").
+        if debugModeEnabled { return .current }
         return .upcoming
     }
 }

@@ -1,0 +1,255 @@
+{
+  "day": 59,
+  "questions": [
+    {
+      "question": "Acerbic most nearly means:",
+      "choices": [
+        "Sharp and harsh in tone; biting and acid in speech",
+        "A surprising and previously unknown fact made known",
+        "A person who publicly supports a cause; to publicly recommend",
+        "To present or give as a gift or honor"
+      ],
+      "correctIndex": 0,
+      "definition": "sharp and harsh in tone; biting and acid in speech",
+      "word": "acerbic"
+    },
+    {
+      "question": "She was an _____ for the policy not because she personally benefited from it but because she had seen, in three years of case work, exactly which populations it protected and what happened when it was absent.",
+      "choices": [
+        "Scanty",
+        "Erudite",
+        "Advocate",
+        "Forthright"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who publicly supports a cause; to publicly recommend",
+      "word": "advocate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Betray most nearly means:",
+      "choices": [
+        "To be disloyal to; to reveal secret information harmfully",
+        "Sharp and harsh in tone; biting and acid in speech",
+        "Resolutely firm and unwavering; not changing",
+        "Extremely poor; lacking the basic necessities of life"
+      ],
+      "correctIndex": 0,
+      "definition": "to be disloyal to; to reveal secret information harmfully",
+      "word": "betray"
+    },
+    {
+      "question": "He _____ed without realizing it \u2014 the slow enunciation, the simplified vocabulary, the explanations offered for things nobody had asked about \u2014 a register that communicated, clearly, that he considered the audience limited.",
+      "choices": [
+        "Revelation",
+        "Stark",
+        "Forthright",
+        "Condescend"
+      ],
+      "correctIndex": 3,
+      "definition": "to act as if superior to others; to patronize",
+      "word": "condescend",
+      "contextVariant": 1
+    },
+    {
+      "question": "Destitute most nearly means:",
+      "choices": [
+        "Extremely poor; lacking the basic necessities of life",
+        "A person who publicly supports a cause; to publicly recommend",
+        "An excessive amount of something; to supply or feed to excess",
+        "Direct and outspoken; frank without being rude"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely poor; lacking the basic necessities of life",
+      "word": "destitute"
+    },
+    {
+      "question": "The _____ that the company had known about the defect for eighteen months before the recall changed the public's understanding of the incident from a failure of detection to a decision about disclosure.",
+      "choices": [
+        "Revelation",
+        "Scanty",
+        "Acerbic",
+        "Destitute"
+      ],
+      "correctIndex": 0,
+      "definition": "a surprising and previously unknown fact made known",
+      "word": "revelation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Scanty most nearly means:",
+      "choices": [
+        "Direct and outspoken; frank without being rude",
+        "Extremely poor; lacking the basic necessities of life",
+        "Barely sufficient; meager and less than needed",
+        "Lacking courage; easily frightened; shy"
+      ],
+      "correctIndex": 2,
+      "definition": "barely sufficient; meager and less than needed",
+      "word": "scanty"
+    },
+    {
+      "question": "She was the _____ person in the department who had been present for the original decision, which meant she was the only one who could explain why the current policy contained a provision nobody currently understood.",
+      "choices": [
+        "Advocate",
+        "Sole",
+        "Erudite",
+        "Revelation"
+      ],
+      "correctIndex": 1,
+      "definition": "one and only; existing alone; the underside of a foot or shoe",
+      "word": "sole",
+      "contextVariant": 1
+    },
+    {
+      "question": "Stark most nearly means:",
+      "choices": [
+        "One and only; existing alone; the underside of a foot or shoe",
+        "Barely sufficient; meager and less than needed",
+        "Having great knowledge from study; scholarly and learned",
+        "Harsh and uncompromising; bare and desolate"
+      ],
+      "correctIndex": 3,
+      "definition": "harsh and uncompromising; bare and desolate",
+      "word": "stark"
+    },
+    {
+      "question": "The market had reached a _____ of streaming platforms \u2014 the abundance that had initially felt like liberation was producing, in most subscribers, a paralysis of choice and a sense that there was simultaneously too much and nothing to watch.",
+      "choices": [
+        "Destitute",
+        "Bestow",
+        "Advocate",
+        "Surfeit"
+      ],
+      "correctIndex": 3,
+      "definition": "an excessive amount of something; to supply or feed to excess",
+      "word": "surfeit",
+      "contextVariant": 1
+    },
+    {
+      "question": "Bestow most nearly means:",
+      "choices": [
+        "To present or give as a gift or honor",
+        "A person who publicly supports a cause; to publicly recommend",
+        "Preferring to live in isolation, avoiding other people",
+        "To be disloyal to; to reveal secret information harmfully"
+      ],
+      "correctIndex": 0,
+      "definition": "to present or give as a gift or honor",
+      "word": "bestow"
+    },
+    {
+      "question": "The essay was _____ in a way that helped rather than obstructed, the breadth of reference providing context rather than demonstrating credentials \u2014 learning worn as tool rather than ornament.",
+      "choices": [
+        "Acerbic",
+        "Extol",
+        "Stark",
+        "Erudite"
+      ],
+      "correctIndex": 3,
+      "definition": "having great knowledge from study; scholarly and learned",
+      "word": "erudite",
+      "contextVariant": 2
+    },
+    {
+      "question": "Extol most nearly means:",
+      "choices": [
+        "To force something unwelcome on someone; to take unfair advantage",
+        "Preferring to live in isolation, avoiding other people",
+        "Having great knowledge from study; scholarly and learned",
+        "To praise enthusiastically and highly"
+      ],
+      "correctIndex": 3,
+      "definition": "to praise enthusiastically and highly",
+      "word": "extol"
+    },
+    {
+      "question": "The _____ assessment he gave after the project failed was more useful than any post-mortem meeting could have produced \u2014 he named the decisions that had been wrong, the information that had been withheld, and the warnings that had been ignored.",
+      "choices": [
+        "Scanty",
+        "Extol",
+        "Forthright",
+        "Betray"
+      ],
+      "correctIndex": 2,
+      "definition": "direct and outspoken; frank without being rude",
+      "word": "forthright",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impose most nearly means:",
+      "choices": [
+        "To act as if superior to others; to patronize",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "To force something unwelcome on someone; to take unfair advantage",
+        "Mentally or physically inactive; sluggish"
+      ],
+      "correctIndex": 2,
+      "definition": "to force something unwelcome on someone; to take unfair advantage",
+      "word": "impose"
+    },
+    {
+      "question": "She caught the movement in her _____ vision and turned \u2014 not fast enough to identify what had moved, but fast enough to know that something had been there.",
+      "choices": [
+        "Surfeit",
+        "Peripheral",
+        "Forthright",
+        "Extol"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to the edge; not central to the main point",
+      "word": "peripheral",
+      "contextVariant": 2
+    },
+    {
+      "question": "Reclusive most nearly means:",
+      "choices": [
+        "Preferring to live in isolation, avoiding other people",
+        "Harsh and uncompromising; bare and desolate",
+        "To force something unwelcome on someone; to take unfair advantage",
+        "One and only; existing alone; the underside of a foot or shoe"
+      ],
+      "correctIndex": 0,
+      "definition": "preferring to live in isolation, avoiding other people",
+      "word": "reclusive"
+    },
+    {
+      "question": "He was _____ in his refusal to sign the agreement, not because he was being obstinate but because the specific provision that concerned him had not changed across five drafts and he could not pretend it had.",
+      "choices": [
+        "Impose",
+        "Condescend",
+        "Steadfast",
+        "Torpid"
+      ],
+      "correctIndex": 2,
+      "definition": "resolutely firm and unwavering; not changing",
+      "word": "steadfast",
+      "contextVariant": 2
+    },
+    {
+      "question": "Timid most nearly means:",
+      "choices": [
+        "Sharp and harsh in tone; biting and acid in speech",
+        "Lacking courage; easily frightened; shy",
+        "Relating to the edge; not central to the main point",
+        "To praise enthusiastically and highly"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking courage; easily frightened; shy",
+      "word": "timid"
+    },
+    {
+      "question": "The committee had grown _____ after years of processing the same forms in the same way \u2014 capable of administering the procedure and incapable of questioning whether the procedure still served its original purpose.",
+      "choices": [
+        "Sole",
+        "Timid",
+        "Forthright",
+        "Torpid"
+      ],
+      "correctIndex": 3,
+      "definition": "mentally or physically inactive; sluggish",
+      "word": "torpid",
+      "contextVariant": 2
+    }
+  ]
+}

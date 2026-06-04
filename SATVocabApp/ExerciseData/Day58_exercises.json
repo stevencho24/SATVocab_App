@@ -1,0 +1,255 @@
+{
+  "day": 58,
+  "questions": [
+    {
+      "question": "Bestow most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "To force something unwelcome on someone; to take unfair advantage",
+        "To present or give as a gift or honor",
+        "New and original; not previously known"
+      ],
+      "correctIndex": 2,
+      "definition": "to present or give as a gift or honor",
+      "word": "bestow"
+    },
+    {
+      "question": "Her lectures were genuinely _____ \u2014 drawing on four languages, three centuries, and five disciplines in the course of a single hour \u2014 and the students who could keep up found them exhilarating.",
+      "choices": [
+        "Erudite",
+        "Bestow",
+        "Scorn",
+        "Torpid"
+      ],
+      "correctIndex": 0,
+      "definition": "having great knowledge from study; scholarly and learned",
+      "word": "erudite",
+      "contextVariant": 1
+    },
+    {
+      "question": "Extol most nearly means:",
+      "choices": [
+        "To praise enthusiastically and highly",
+        "Lacking courage; easily frightened; shy",
+        "Resolutely firm and unwavering; not changing",
+        "Cool and distant; not friendly or forthcoming"
+      ],
+      "correctIndex": 0,
+      "definition": "to praise enthusiastically and highly",
+      "word": "extol"
+    },
+    {
+      "question": "She was _____ in a way that some people found refreshing and others found alarming \u2014 she would tell you what she thought before you had decided whether you actually wanted to know.",
+      "choices": [
+        "Forthright",
+        "Temperate",
+        "Extol",
+        "Aria"
+      ],
+      "correctIndex": 0,
+      "definition": "direct and outspoken; frank without being rude",
+      "word": "forthright",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impose most nearly means:",
+      "choices": [
+        "Brilliantly dazzling in appearance; splendid",
+        "To put off to a later time; to yield to another's judgment or authority",
+        "To force something unwelcome on someone; to take unfair advantage",
+        "Direct and outspoken; frank without being rude"
+      ],
+      "correctIndex": 2,
+      "definition": "to force something unwelcome on someone; to take unfair advantage",
+      "word": "impose"
+    },
+    {
+      "question": "The note about the subsidiary's accounting practices was _____ to the main audit finding, but it was precisely the kind of _____ detail that turned out, six months later, to be the center of everything.",
+      "choices": [
+        "Bestow",
+        "Peripheral",
+        "Pious",
+        "Forthright"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to the edge; not central to the main point",
+      "word": "peripheral",
+      "contextVariant": 1
+    },
+    {
+      "question": "Reclusive most nearly means:",
+      "choices": [
+        "Preferring to live in isolation, avoiding other people",
+        "Resolutely firm and unwavering; not changing",
+        "Moderate in behavior or climate; not extreme",
+        "Cool and distant; not friendly or forthcoming"
+      ],
+      "correctIndex": 0,
+      "definition": "preferring to live in isolation, avoiding other people",
+      "word": "reclusive"
+    },
+    {
+      "question": "Her _____ commitment to the project through three rounds of budget cuts, two changes in leadership, and one complete pivot in direction was the primary reason it had survived to completion.",
+      "choices": [
+        "Extol",
+        "Peripheral",
+        "Reclusive",
+        "Steadfast"
+      ],
+      "correctIndex": 3,
+      "definition": "resolutely firm and unwavering; not changing",
+      "word": "steadfast",
+      "contextVariant": 1
+    },
+    {
+      "question": "Timid most nearly means:",
+      "choices": [
+        "To praise enthusiastically and highly",
+        "Lacking courage; easily frightened; shy",
+        "An elaborate solo vocal piece in an opera",
+        "Devoutly religious; making a show of virtue or religion"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking courage; easily frightened; shy",
+      "word": "timid"
+    },
+    {
+      "question": "The heat made the entire city _____ \u2014 movement slowed, businesses extended their lunch breaks, and the streets that should have been crowded at three in the afternoon were nearly empty.",
+      "choices": [
+        "Steadfast",
+        "Defer",
+        "Novel",
+        "Torpid"
+      ],
+      "correctIndex": 3,
+      "definition": "mentally or physically inactive; sluggish",
+      "word": "torpid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aloof most nearly means:",
+      "choices": [
+        "An elaborate solo vocal piece in an opera",
+        "Cool and distant; not friendly or forthcoming",
+        "Lacking courage; easily frightened; shy",
+        "Moderate in behavior or climate; not extreme"
+      ],
+      "correctIndex": 1,
+      "definition": "cool and distant; not friendly or forthcoming",
+      "word": "aloof"
+    },
+    {
+      "question": "The _____ was the emotional center of the opera, the moment the entire structure had been building toward, and the audience who had been restless through the first act went very still when she began.",
+      "choices": [
+        "Convivial",
+        "Aria",
+        "Impose",
+        "Reclusive"
+      ],
+      "correctIndex": 1,
+      "definition": "an elaborate solo vocal piece in an opera",
+      "word": "aria",
+      "contextVariant": 2
+    },
+    {
+      "question": "Convivial most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "Friendly and lively; fond of good company and festivity",
+        "An elaborate solo vocal piece in an opera",
+        "To force something unwelcome on someone; to take unfair advantage"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly and lively; fond of good company and festivity",
+      "word": "convivial"
+    },
+    {
+      "question": "He had always _____ red to her judgment on technical matters, not because he lacked an opinion but because he had learned that her opinion was consistently better than his.",
+      "choices": [
+        "Defer",
+        "Peripheral",
+        "Steadfast",
+        "Aloof"
+      ],
+      "correctIndex": 0,
+      "definition": "to put off to a later time; to yield to another's judgment or authority",
+      "word": "defer",
+      "contextVariant": 2
+    },
+    {
+      "question": "Novel most nearly means:",
+      "choices": [
+        "Resolutely firm and unwavering; not changing",
+        "New and original; not previously known",
+        "To present or give as a gift or honor",
+        "To put off to a later time; to yield to another's judgment or authority"
+      ],
+      "correctIndex": 1,
+      "definition": "new and original; not previously known",
+      "word": "novel"
+    },
+    {
+      "question": "The proposal seemed _____ at first \u2014 a pedestrian freeway running through the middle of downtown \u2014 but the city built it anyway and it became one of its most distinctive features.",
+      "choices": [
+        "Erudite",
+        "Timid",
+        "Outlandish",
+        "Bestow"
+      ],
+      "correctIndex": 2,
+      "definition": "bizarre and strange; strikingly unusual",
+      "word": "outlandish",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pious most nearly means:",
+      "choices": [
+        "Devoutly religious; making a show of virtue or religion",
+        "Bizarre and strange; strikingly unusual",
+        "To present or give as a gift or honor",
+        "To praise enthusiastically and highly"
+      ],
+      "correctIndex": 0,
+      "definition": "devoutly religious; making a show of virtue or religion",
+      "word": "pious"
+    },
+    {
+      "question": "She arrived in a dress that was _____ in the literal sense: it caught and scattered light in a way that made her the visual center of every photograph taken that evening.",
+      "choices": [
+        "Erudite",
+        "Timid",
+        "Novel",
+        "Resplendent"
+      ],
+      "correctIndex": 3,
+      "definition": "brilliantly dazzling in appearance; splendid",
+      "word": "resplendent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Scorn most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "Bizarre and strange; strikingly unusual",
+        "Resolutely firm and unwavering; not changing",
+        "To put off to a later time; to yield to another's judgment or authority"
+      ],
+      "correctIndex": 0,
+      "definition": "open contempt; to treat with contempt or disdain",
+      "word": "scorn"
+    },
+    {
+      "question": "The region's _____ climate made it ideal for growing grapes \u2014 warm enough for ripening but cool enough that the harvest didn't rush, producing a fruit with balanced acidity.",
+      "choices": [
+        "Scorn",
+        "Aria",
+        "Temperate",
+        "Forthright"
+      ],
+      "correctIndex": 2,
+      "definition": "moderate in behavior or climate; not extreme",
+      "word": "temperate",
+      "contextVariant": 2
+    }
+  ]
+}

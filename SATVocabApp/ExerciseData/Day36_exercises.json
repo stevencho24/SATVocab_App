@@ -1,0 +1,130 @@
+{
+  "day": 36,
+  "questions": [
+    {
+      "question": "Aplomb most nearly means:",
+      "choices": [
+        "Wickedness; moral corruption",
+        "Self-confidence and composure, especially under pressure",
+        "Well-chosen and appropriate; apt",
+        "Excessive pride in appearance or achievements"
+      ],
+      "correctIndex": 1,
+      "definition": "self-confidence and composure, especially under pressure",
+      "word": "aplomb"
+    },
+    {
+      "question": "His _____ joke at the memorial stunned the room, as if he had forgotten why everyone was there.",
+      "choices": [
+        "Prosperous",
+        "Callous",
+        "Aplomb",
+        "Turpitude"
+      ],
+      "correctIndex": 1,
+      "definition": "emotionally insensitive; unfeeling",
+      "word": "callous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Calumny most nearly means:",
+      "choices": [
+        "Sleepy; drowsy",
+        "Self-confidence and composure, especially under pressure",
+        "A false and malicious statement; slander",
+        "Successful; thriving, especially financially"
+      ],
+      "correctIndex": 2,
+      "definition": "a false and malicious statement; slander",
+      "word": "calumny"
+    },
+    {
+      "question": "The principal chose to _____ the seniors for vandalizing the gym, even though it meant canceling prom decor plans.",
+      "choices": [
+        "Vanity",
+        "Chastise",
+        "Dictate",
+        "Felicitous"
+      ],
+      "correctIndex": 1,
+      "definition": "to scold or punish severely",
+      "word": "chastise",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dictate most nearly means:",
+      "choices": [
+        "To command; to state for someone to write down",
+        "Well-chosen and appropriate; apt",
+        "Excessive pride in appearance or achievements",
+        "Emotionally insensitive; unfeeling"
+      ],
+      "correctIndex": 0,
+      "definition": "to command; to state for someone to write down",
+      "word": "dictate"
+    },
+    {
+      "question": "The historian\u2019s metaphor was so _____ that even skeptical students finally understood the political shift.",
+      "choices": [
+        "Callous",
+        "Prosperous",
+        "Felicitous",
+        "Aplomb"
+      ],
+      "correctIndex": 2,
+      "definition": "well-chosen and appropriate; apt",
+      "word": "felicitous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prosperous most nearly means:",
+      "choices": [
+        "Sleepy; drowsy",
+        "Emotionally insensitive; unfeeling",
+        "Successful; thriving, especially financially",
+        "Wickedness; moral corruption"
+      ],
+      "correctIndex": 2,
+      "definition": "successful; thriving, especially financially",
+      "word": "prosperous"
+    },
+    {
+      "question": "By the third lecture, the warm room made the entire back row _____, heads nodding over open notebooks.",
+      "choices": [
+        "Calumny",
+        "Felicitous",
+        "Chastise",
+        "Somnolent"
+      ],
+      "correctIndex": 3,
+      "definition": "sleepy; drowsy",
+      "word": "somnolent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Turpitude most nearly means:",
+      "choices": [
+        "Emotionally insensitive; unfeeling",
+        "Sleepy; drowsy",
+        "Wickedness; moral corruption",
+        "To command; to state for someone to write down"
+      ],
+      "correctIndex": 2,
+      "definition": "wickedness; moral corruption",
+      "word": "turpitude"
+    },
+    {
+      "question": "Her _____ showed in the way she checked the camera every few seconds instead of listening to the question.",
+      "choices": [
+        "Dictate",
+        "Somnolent",
+        "Vanity",
+        "Prosperous"
+      ],
+      "correctIndex": 2,
+      "definition": "excessive pride in appearance or achievements",
+      "word": "vanity",
+      "contextVariant": 1
+    }
+  ]
+}

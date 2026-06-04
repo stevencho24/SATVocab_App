@@ -1,0 +1,380 @@
+{
+  "day": 75,
+  "questions": [
+    {
+      "question": "Coerce most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Stubbornly persistent in a course of action",
+        "Easily influenced or changed; able to be shaped",
+        "The forming of an idea or plan; the beginning of something"
+      ],
+      "correctIndex": 0,
+      "definition": "to compel by force or threat; to persuade with pressure",
+      "word": "coerce"
+    },
+    {
+      "question": "Her _____ pursuit of the story over three years \u2014 filing records requests, waiting out rejections, building sources who initially refused to talk \u2014 produced the reporting that ultimately changed the law.",
+      "choices": [
+        "Malleable",
+        "Prevalent",
+        "Imperturbable",
+        "Dogged"
+      ],
+      "correctIndex": 3,
+      "definition": "persistently determined; not giving up easily",
+      "word": "dogged",
+      "contextVariant": 1
+    },
+    {
+      "question": "Founder most nearly means:",
+      "choices": [
+        "To fail completely; to fill with water and sink",
+        "Excessively talkative; rambling in speech",
+        "Stubbornly persistent in a course of action",
+        "Optimistic, especially in difficult situations"
+      ],
+      "correctIndex": 0,
+      "definition": "to fail completely; to fill with water and sink",
+      "word": "founder"
+    },
+    {
+      "question": "She was _____ during the crisis in a way that communicated, clearly, that the situation was manageable \u2014 not by denying its difficulty but by demonstrating, in her own bearing, that difficulty did not require panic.",
+      "choices": [
+        "Decimate",
+        "Pertinacious",
+        "Imperturbable",
+        "Eloquent"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be upset or excited; calm at all times",
+      "word": "imperturbable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Incredulous most nearly means:",
+      "choices": [
+        "Impossible to subdue or defeat; very stubborn",
+        "Unwilling or unable to believe; showing disbelief",
+        "Lacking effort or determination; carelessly lazy",
+        "Overused to the point of losing impact; trite"
+      ],
+      "correctIndex": 1,
+      "definition": "unwilling or unable to believe; showing disbelief",
+      "word": "incredulous"
+    },
+    {
+      "question": "The _____ optimism she maintained through three years of treatment was not denial \u2014 she understood the statistics \u2014 but a refusal to let probability determine her engagement with the present.",
+      "choices": [
+        "Founder",
+        "Augment",
+        "Conception",
+        "Indomitable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to subdue or defeat; very stubborn",
+      "word": "indomitable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Opportune most nearly means:",
+      "choices": [
+        "Well-chosen or well-timed; occurring at a favorable moment",
+        "To destroy a large proportion of; to severely damage",
+        "To make larger or more; to increase",
+        "Unable to be upset or excited; calm at all times"
+      ],
+      "correctIndex": 0,
+      "definition": "well-chosen or well-timed; occurring at a favorable moment",
+      "word": "opportune"
+    },
+    {
+      "question": "The essay argues that _____ cruelty is morally worse than impulsive cruelty not because the outcome differs but because the planning reveals a sustained willingness to harm that the impulse does not.",
+      "choices": [
+        "Conception",
+        "Premeditated",
+        "Inexorable",
+        "Imperturbable"
+      ],
+      "correctIndex": 1,
+      "definition": "planned before it is done; calculated in advance",
+      "word": "premeditated",
+      "contextVariant": 1
+    },
+    {
+      "question": "Spurious most nearly means:",
+      "choices": [
+        "Easily influenced or changed; able to be shaped",
+        "Well-chosen or well-timed; occurring at a favorable moment",
+        "Not genuine; false or fake",
+        "To stop resisting; to give in to demands"
+      ],
+      "correctIndex": 2,
+      "definition": "not genuine; false or fake",
+      "word": "spurious"
+    },
+    {
+      "question": "The eulogy, though heartfelt, tipped into _____ \u2014 the deceased rendered so perfect, so uniformly beloved, so untouched by any human flaw, that the tribute became a stranger to the person it was meant to honor.",
+      "choices": [
+        "Amiable",
+        "Treacle",
+        "Garrulous",
+        "Pertinacious"
+      ],
+      "correctIndex": 1,
+      "definition": "excessive and unpleasant sentimentality",
+      "word": "treacle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Amiable most nearly means:",
+      "choices": [
+        "Friendly and pleasant; good-natured",
+        "Unwilling or unable to believe; showing disbelief",
+        "Showing austerity; lacking luxury and comfort",
+        "Stubbornly persistent in a course of action"
+      ],
+      "correctIndex": 0,
+      "definition": "friendly and pleasant; good-natured",
+      "word": "amiable"
+    },
+    {
+      "question": "The essay examines how technology _____ s human capability and argues that the question is not whether it does but what the augmentation costs \u2014 what atrophies when the tool is always available.",
+      "choices": [
+        "Garrulous",
+        "Malleable",
+        "Denigrate",
+        "Augment"
+      ],
+      "correctIndex": 3,
+      "definition": "to make larger or more; to increase",
+      "word": "augment",
+      "contextVariant": 3
+    },
+    {
+      "question": "Cantankerous most nearly means:",
+      "choices": [
+        "Bad-tempered and argumentative; difficult to deal with",
+        "Easily influenced or changed; able to be shaped",
+        "Excessive and unpleasant sentimentality",
+        "To fail completely; to fill with water and sink"
+      ],
+      "correctIndex": 0,
+      "definition": "bad-tempered and argumentative; difficult to deal with",
+      "word": "cantankerous"
+    },
+    {
+      "question": "He _____d on the secondary provisions but held the line on the core terms, a strategy that gave the other side enough wins to claim partial victory while preserving what actually mattered.",
+      "choices": [
+        "Spurious",
+        "Malleable",
+        "Capitulate",
+        "Cantankerous"
+      ],
+      "correctIndex": 2,
+      "definition": "to stop resisting; to give in to demands",
+      "word": "capitulate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Capricious most nearly means:",
+      "choices": [
+        "Excessively talkative; rambling in speech",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Persistently determined; not giving up easily",
+        "To compel by force or threat; to persuade with pressure"
+      ],
+      "correctIndex": 1,
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "word": "capricious"
+    },
+    {
+      "question": "The essay argues that _____ is the most self-defeating of character flaws, not because it produces bad feelings in others but because it closes off the information that would allow the person to actually improve.",
+      "choices": [
+        "Coerce",
+        "Conceit",
+        "Prevalent",
+        "Sanguine"
+      ],
+      "correctIndex": 1,
+      "definition": "excessive pride; a fanciful or elaborate metaphor",
+      "word": "conceit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conception most nearly means:",
+      "choices": [
+        "Well-chosen or well-timed; occurring at a favorable moment",
+        "Not genuine; false or fake",
+        "The forming of an idea or plan; the beginning of something",
+        "Excessively talkative; rambling in speech"
+      ],
+      "correctIndex": 2,
+      "definition": "the forming of an idea or plan; the beginning of something",
+      "word": "conception"
+    },
+    {
+      "question": "The budget cuts _____ d the research division \u2014 not simply reducing its capacity but eliminating whole programs whose expertise was not distributed elsewhere and could not quickly be rebuilt.",
+      "choices": [
+        "Cantankerous",
+        "Decimate",
+        "Hackneyed",
+        "Pertinacious"
+      ],
+      "correctIndex": 1,
+      "definition": "to destroy a large proportion of; to severely damage",
+      "word": "decimate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Denigrate most nearly means:",
+      "choices": [
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Producing a good effect; beneficial",
+        "To criticize unfairly; to belittle or disparage",
+        "Friendly and pleasant; good-natured"
+      ],
+      "correctIndex": 2,
+      "definition": "to criticize unfairly; to belittle or disparage",
+      "word": "denigrate"
+    },
+    {
+      "question": "She was _____ about the subject not because she had rehearsed but because she had thought about it for years, and the thinking had found its form so completely that the form and the content were inseparable.",
+      "choices": [
+        "Eloquent",
+        "Prevalent",
+        "Indomitable",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "definition": "fluent and persuasive in speaking or writing",
+      "word": "eloquent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Garrulous most nearly means:",
+      "choices": [
+        "To stop resisting; to give in to demands",
+        "Easily influenced or changed; able to be shaped",
+        "Widespread; commonly occurring or existing",
+        "Excessively talkative; rambling in speech"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively talkative; rambling in speech",
+      "word": "garrulous"
+    },
+    {
+      "question": "Her approach to revision was specifically targeted at _____ construction \u2014 she read her draft aloud and flagged every phrase she had heard before, then found the specific detail that would make it hers.",
+      "choices": [
+        "Hackneyed",
+        "Dogged",
+        "Inexorable",
+        "Opportune"
+      ],
+      "correctIndex": 0,
+      "definition": "overused to the point of losing impact; trite",
+      "word": "hackneyed",
+      "contextVariant": 3
+    },
+    {
+      "question": "Inexorable most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "Impossible to stop or prevent; relentlessly continuing",
+        "Planned before it is done; calculated in advance",
+        "Unwilling or unable to believe; showing disbelief"
+      ],
+      "correctIndex": 1,
+      "definition": "impossible to stop or prevent; relentlessly continuing",
+      "word": "inexorable"
+    },
+    {
+      "question": "The essay argues that _____ enforcement of standards is a specific kind of institutional dishonesty \u2014 maintaining the form of a requirement while treating compliance as optional produces the worst features of both having and not having rules.",
+      "choices": [
+        "Lackadaisical",
+        "Spurious",
+        "Cantankerous",
+        "Dogged"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking effort or determination; carelessly lazy",
+      "word": "lackadaisical",
+      "contextVariant": 3
+    },
+    {
+      "question": "Malleable most nearly means:",
+      "choices": [
+        "To stop resisting; to give in to demands",
+        "Unwilling or unable to believe; showing disbelief",
+        "Excessively talkative; rambling in speech",
+        "Easily influenced or changed; able to be shaped"
+      ],
+      "correctIndex": 3,
+      "definition": "easily influenced or changed; able to be shaped",
+      "word": "malleable"
+    },
+    {
+      "question": "The _____ reformer had been filing the same request through the same administrative channel for eleven years, receiving the same form rejection, and resubmitting without any visible reduction in conviction.",
+      "choices": [
+        "Prevalent",
+        "Pertinacious",
+        "Augment",
+        "Capricious"
+      ],
+      "correctIndex": 1,
+      "definition": "stubbornly persistent in a course of action",
+      "word": "pertinacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prevalent most nearly means:",
+      "choices": [
+        "Widespread; commonly occurring or existing",
+        "Excessive and unpleasant sentimentality",
+        "Excessively talkative; rambling in speech",
+        "Impossible to stop or prevent; relentlessly continuing"
+      ],
+      "correctIndex": 0,
+      "definition": "widespread; commonly occurring or existing",
+      "word": "prevalent"
+    },
+    {
+      "question": "The essay argues that a _____ tradition of internal criticism \u2014 of naming what is not working within a movement or institution \u2014 is what prevents the rigidity that eventually makes external criticism irresistible.",
+      "choices": [
+        "Coerce",
+        "Salutary",
+        "Treacle",
+        "Prevalent"
+      ],
+      "correctIndex": 1,
+      "definition": "producing a good effect; beneficial",
+      "word": "salutary",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sanguine most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "Lacking effort or determination; carelessly lazy",
+        "Stubbornly persistent in a course of action",
+        "Showing austerity; lacking luxury and comfort"
+      ],
+      "correctIndex": 0,
+      "definition": "optimistic, especially in difficult situations",
+      "word": "sanguine"
+    },
+    {
+      "question": "The training program was _____ in ways that seemed punishing from outside and, from inside, produced a clarity about what was essential and what wasn't that remained long after the program ended.",
+      "choices": [
+        "Spartan",
+        "Lackadaisical",
+        "Prevalent",
+        "Dogged"
+      ],
+      "correctIndex": 0,
+      "definition": "showing austerity; lacking luxury and comfort",
+      "word": "spartan",
+      "contextVariant": 2
+    }
+  ]
+}

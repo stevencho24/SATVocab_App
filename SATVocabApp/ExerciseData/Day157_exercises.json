@@ -1,0 +1,255 @@
+{
+  "day": 157,
+  "questions": [
+    {
+      "question": "Aggravate most nearly means:",
+      "choices": [
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "Of such extreme beauty or excellence as to inspire awe; elevated in nature",
+        "To make a problem or bad situation worse; to annoy or exasperate",
+        "A person who tells anecdotes in a skillful and amusing way"
+      ],
+      "correctIndex": 2,
+      "definition": "to make a problem or bad situation worse; to annoy or exasperate",
+      "word": "aggravate"
+    },
+    {
+      "question": "The _____ she had documented \u2014 the names, dates, and places going back five generations \u2014 was a different thing from the inheritance: the inheritance being what had actually passed through those generations to her, which was only partly what the documentation contained.",
+      "choices": [
+        "Compatible",
+        "Vehement",
+        "Ancestry",
+        "Muse"
+      ],
+      "correctIndex": 2,
+      "definition": "one's family or ethnic descent; the lineage of a person",
+      "word": "ancestry",
+      "contextVariant": 1
+    },
+    {
+      "question": "Compatible most nearly means:",
+      "choices": [
+        "Able to exist or work together without conflict; consistent with",
+        "To make someone less angry or hostile; to appease or pacify",
+        "One's family or ethnic descent; the lineage of a person",
+        "Thinly dispersed or scattered; not dense; meager"
+      ],
+      "correctIndex": 0,
+      "definition": "able to exist or work together without conflict; consistent with",
+      "word": "compatible"
+    },
+    {
+      "question": "The two issues had become _____ d in the public debate \u2014 each appearing as evidence about the other, neither resolvable without addressing the other \u2014 in a conflation that made both more difficult to address than either would have been on its own.",
+      "choices": [
+        "Ancestry",
+        "Entangle",
+        "Placate",
+        "Somber"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause to become twisted together; to involve in complicated circumstances",
+      "word": "entangle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lament most nearly means:",
+      "choices": [
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "One's family or ethnic descent; the lineage of a person",
+        "To provide evidence of; to bear witness to; to affirm as true",
+        "Showing strong feeling; forceful; passionate and intense"
+      ],
+      "correctIndex": 0,
+      "definition": "to feel or express sorrow or regret; a passionate expression of grief",
+      "word": "lament"
+    },
+    {
+      "question": "The gesture was designed to _____ the critic \u2014 to give her something that would reduce the intensity of the objection \u2014 without changing the substance of what she had been objecting to, and succeeded in the short term and failed over time.",
+      "choices": [
+        "Apparatus",
+        "Mollify",
+        "Lament",
+        "Conundrum"
+      ],
+      "correctIndex": 1,
+      "definition": "to appease or pacify; to reduce the severity of anger or grief",
+      "word": "mollify",
+      "contextVariant": 1
+    },
+    {
+      "question": "Muse most nearly means:",
+      "choices": [
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "Dark or dull in color; having a serious and sad quality",
+        "Thinly dispersed or scattered; not dense; meager",
+        "To think deeply or at length; a person who is a source of artistic inspiration"
+      ],
+      "correctIndex": 3,
+      "definition": "to think deeply or at length; a person who is a source of artistic inspiration",
+      "word": "muse"
+    },
+    {
+      "question": "The concession was designed to _____ the opposition without changing the policy \u2014 the form of responsiveness without the substance \u2014 and succeeded in the short term and failed in the medium term, when the opposition recognized that the concession had not addressed what they had been objecting to.",
+      "choices": [
+        "Apparatus",
+        "Ancestry",
+        "Placate",
+        "Attest"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone less angry or hostile; to appease or pacify",
+      "word": "placate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Somber most nearly means:",
+      "choices": [
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "Dark or dull in color; having a serious and sad quality"
+      ],
+      "correctIndex": 3,
+      "definition": "dark or dull in color; having a serious and sad quality",
+      "word": "somber"
+    },
+    {
+      "question": "The _____ experience \u2014 the one that exceeded the categories available for understanding it, that required a vocabulary the observer didn't have \u2014 was the subject of the essay, which was examining why certain encounters produce this quality and what they share.",
+      "choices": [
+        "Compatible",
+        "Sublime",
+        "Entangle",
+        "Vehement"
+      ],
+      "correctIndex": 1,
+      "definition": "of such extreme beauty or excellence as to inspire awe; elevated in nature",
+      "word": "sublime",
+      "contextVariant": 1
+    },
+    {
+      "question": "Apparatus most nearly means:",
+      "choices": [
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "A person who tells anecdotes in a skillful and amusing way",
+        "To appease or pacify; to reduce the severity of anger or grief",
+        "The technical equipment needed for a purpose; the structure of an organization"
+      ],
+      "correctIndex": 3,
+      "definition": "the technical equipment needed for a purpose; the structure of an organization",
+      "word": "apparatus"
+    },
+    {
+      "question": "The essay examines what it means to _____ \u2014 to affirm something as true on the basis of one's own knowledge \u2014 and asks what the conditions are under which a person can appropriately _____ and what obligations follow from the _____ ation.",
+      "choices": [
+        "Muse",
+        "Attest",
+        "Mollify",
+        "Detached"
+      ],
+      "correctIndex": 1,
+      "definition": "to provide evidence of; to bear witness to; to affirm as true",
+      "word": "attest",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conundrum most nearly means:",
+      "choices": [
+        "To make someone less angry or hostile; to appease or pacify",
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "Showing strong feeling; forceful; passionate and intense",
+        "Appearing to be one thing while actually being another; professed"
+      ],
+      "correctIndex": 1,
+      "definition": "a confusing and difficult problem; a riddle with a pun in the answer",
+      "word": "conundrum"
+    },
+    {
+      "question": "The essay examines _____ professional practice \u2014 the doctor, the judge, the auditor whose effectiveness depends on the absence of the personal investment that would compromise their judgment \u2014 and asks what the _____ ment costs as well as what it provides.",
+      "choices": [
+        "Slipshod",
+        "Sparse",
+        "Lament",
+        "Detached"
+      ],
+      "correctIndex": 3,
+      "definition": "separate; not connected; emotionally aloof or objective",
+      "word": "detached",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ostensible most nearly means:",
+      "choices": [
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "To make a problem or bad situation worse; to annoy or exasperate",
+        "One's family or ethnic descent; the lineage of a person",
+        "Appearing to be one thing while actually being another; professed"
+      ],
+      "correctIndex": 3,
+      "definition": "appearing to be one thing while actually being another; professed",
+      "word": "ostensible"
+    },
+    {
+      "question": "The essay examines the _____ as a figure whose value is social \u2014 the person who can make an event out of an ordinary dinner \u2014 and asks what the narrative skill required for the role has in common with the narrative skill required for written fiction.",
+      "choices": [
+        "Aggravate",
+        "Raconteur",
+        "Compatible",
+        "Attest"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who tells anecdotes in a skillful and amusing way",
+      "word": "raconteur",
+      "contextVariant": 2
+    },
+    {
+      "question": "Slipshod most nearly means:",
+      "choices": [
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "To provide evidence of; to bear witness to; to affirm as true",
+        "Dark or dull in color; having a serious and sad quality"
+      ],
+      "correctIndex": 0,
+      "definition": "characterized by lack of care or attention; slovenly and carelessly done",
+      "word": "slipshod"
+    },
+    {
+      "question": "The essay examines _____ landscapes \u2014 environments where the limited resources impose a specific economy of form \u2014 and finds that the aesthetic produced by _____ ity is related to but distinct from the aesthetic of abundance, each revealing different things about the relationship between life and its conditions.",
+      "choices": [
+        "Somber",
+        "Detached",
+        "Tractable",
+        "Sparse"
+      ],
+      "correctIndex": 3,
+      "definition": "thinly dispersed or scattered; not dense; meager",
+      "word": "sparse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Tractable most nearly means:",
+      "choices": [
+        "Of such extreme beauty or excellence as to inspire awe; elevated in nature",
+        "Able to exist or work together without conflict; consistent with",
+        "Easy to control or deal with; willing to comply; manageable",
+        "To feel or express sorrow or regret; a passionate expression of grief"
+      ],
+      "correctIndex": 2,
+      "definition": "easy to control or deal with; willing to comply; manageable",
+      "word": "tractable"
+    },
+    {
+      "question": "The essay examines _____ political speech \u2014 the intensity that exceeds what the content of the claim would seem to require \u2014 and asks whether the intensity is always disproportionate or whether some circumstances warrant it.",
+      "choices": [
+        "Aggravate",
+        "Muse",
+        "Mollify",
+        "Vehement"
+      ],
+      "correctIndex": 3,
+      "definition": "showing strong feeling; forceful; passionate and intense",
+      "word": "vehement",
+      "contextVariant": 2
+    }
+  ]
+}

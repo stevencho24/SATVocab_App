@@ -1,0 +1,380 @@
+{
+  "day": 109,
+  "questions": [
+    {
+      "question": "Appease most nearly means:",
+      "choices": [
+        "Familiar with many countries and cultures; free from local or national limitations",
+        "To pacify or placate by acceding to demands; to relieve or satisfy",
+        "Having a sharply strong taste or smell; sharply critical or incisive",
+        "Grimly mocking or cynical; dryly humorous in a cutting way"
+      ],
+      "correctIndex": 1,
+      "definition": "to pacify or placate by acceding to demands; to relieve or satisfy",
+      "word": "appease"
+    },
+    {
+      "question": "The two researchers _____ d in a way that was genuinely symmetrical \u2014 each contributing what the other lacked, the combination producing work neither would have reached independently \u2014 rather than the nominally joint work in which one person does the thinking and the other appears on the paper.",
+      "choices": [
+        "Boon",
+        "Cosmopolitan",
+        "Collaborate",
+        "Appease"
+      ],
+      "correctIndex": 2,
+      "definition": "to work jointly on an activity or project",
+      "word": "collaborate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impetuous most nearly means:",
+      "choices": [
+        "Not transparent; not clear or easy to understand; hard to interpret",
+        "A remark that has been used so often it has become meaningless; a clich\u00e9",
+        "Acting or done quickly without thought or care; impulsive",
+        "Physical or mental weariness; lack of energy"
+      ],
+      "correctIndex": 2,
+      "definition": "acting or done quickly without thought or care; impulsive",
+      "word": "impetuous"
+    },
+    {
+      "question": "The document _____ d three people who had not been under investigation \u2014 the paper trail revealing participation that the original investigation had not been looking for \u2014 and changed the scope of what had begun as a narrow inquiry.",
+      "choices": [
+        "Cosmopolitan",
+        "Lugubrious",
+        "Sardonic",
+        "Incriminate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone appear guilty of a crime or wrongdoing",
+      "word": "incriminate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Indignant most nearly means:",
+      "choices": [
+        "To regard as probable; to act in advance of; to look forward to",
+        "Producing much or many; present in large numbers",
+        "Feeling or showing anger at perceived unfair treatment",
+        "To work jointly on an activity or project"
+      ],
+      "correctIndex": 2,
+      "definition": "feeling or showing anger at perceived unfair treatment",
+      "word": "indignant"
+    },
+    {
+      "question": "The decision-making process was _____ in a way that produced suspicion \u2014 not because the decisions were bad, but because the inability to understand how they had been reached made it impossible to evaluate whether they had been made well.",
+      "choices": [
+        "Snide",
+        "Opaque",
+        "Corollary",
+        "Incriminate"
+      ],
+      "correctIndex": 1,
+      "definition": "not transparent; not clear or easy to understand; hard to interpret",
+      "word": "opaque",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pungent most nearly means:",
+      "choices": [
+        "A remark that has been used so often it has become meaningless; a clich\u00e9",
+        "To pacify or placate by acceding to demands; to relieve or satisfy",
+        "Feeling or showing anger at perceived unfair treatment",
+        "Having a sharply strong taste or smell; sharply critical or incisive"
+      ],
+      "correctIndex": 3,
+      "definition": "having a sharply strong taste or smell; sharply critical or incisive",
+      "word": "pungent"
+    },
+    {
+      "question": "Her _____ was not a performance \u2014 it was the consistent alignment between stated values and operational decisions, visible over enough time and in enough circumstances that the people around her had stopped treating it as surprising.",
+      "choices": [
+        "Saturate",
+        "Rectitude",
+        "Appease",
+        "Platitude"
+      ],
+      "correctIndex": 1,
+      "definition": "morally correct behavior or thinking; righteousness",
+      "word": "rectitude",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ruse most nearly means:",
+      "choices": [
+        "Not transparent; not clear or easy to understand; hard to interpret",
+        "Lasting only for a short time; passing through without settling",
+        "Based on a mistaken belief; misleadingly false",
+        "An action intended to deceive someone; a trick or stratagem"
+      ],
+      "correctIndex": 3,
+      "definition": "an action intended to deceive someone; a trick or stratagem",
+      "word": "ruse"
+    },
+    {
+      "question": "The _____ comment \u2014 technically a compliment, functionally a dismissal \u2014 was delivered with enough plausible deniability that the person receiving it had no clean way to respond to what had actually been communicated.",
+      "choices": [
+        "Collaborate",
+        "Homogeneous",
+        "Anticipate",
+        "Snide"
+      ],
+      "correctIndex": 3,
+      "definition": "subtly and unpleasantly critical; making sly, derogatory remarks",
+      "word": "snide",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abominable most nearly means:",
+      "choices": [
+        "To place or deal with two things close together for contrasting effect",
+        "Feeling or showing anger at perceived unfair treatment",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Causing moral revulsion; extremely unpleasant or bad"
+      ],
+      "correctIndex": 3,
+      "definition": "causing moral revulsion; extremely unpleasant or bad",
+      "word": "abominable"
+    },
+    {
+      "question": "He _____ d the delay by building it into the original schedule \u2014 a pessimism his colleagues found excessive and his clients found, when the project was delivered on time, highly professional.",
+      "choices": [
+        "Cosmopolitan",
+        "Anticipate",
+        "Ruse",
+        "Opaque"
+      ],
+      "correctIndex": 1,
+      "definition": "to regard as probable; to act in advance of; to look forward to",
+      "word": "anticipate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Benevolent most nearly means:",
+      "choices": [
+        "To fill something completely; to cause to absorb as much as possible",
+        "Well-meaning and kindly; intending to do good",
+        "Familiar with many countries and cultures; free from local or national limitations",
+        "Acting or done quickly without thought or care; impulsive"
+      ],
+      "correctIndex": 1,
+      "definition": "well-meaning and kindly; intending to do good",
+      "word": "benevolent"
+    },
+    {
+      "question": "The software update was a _____ for heavy users and an imposition on light ones \u2014 the features that made the power user's workflow dramatically more efficient adding a layer of complexity that the casual user had to navigate to get to what they had always been able to do.",
+      "choices": [
+        "Salvage",
+        "Boon",
+        "Impetuous",
+        "Appease"
+      ],
+      "correctIndex": 1,
+      "definition": "a thing that is helpful or beneficial; a blessing or benefit",
+      "word": "boon",
+      "contextVariant": 3
+    },
+    {
+      "question": "Corollary most nearly means:",
+      "choices": [
+        "Well-meaning and kindly; intending to do good",
+        "Producing much or many; present in large numbers",
+        "A direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+        "Physical or mental weariness; lack of energy"
+      ],
+      "correctIndex": 2,
+      "definition": "a direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+      "word": "corollary"
+    },
+    {
+      "question": "Her _____ perspective was the product of years of movement \u2014 through different countries, different institutions, different social worlds \u2014 and it gave her the ability to see any single context from outside it, which was both a professional asset and a source of personal unease.",
+      "choices": [
+        "Indignant",
+        "Cosmopolitan",
+        "Pungent",
+        "Snide"
+      ],
+      "correctIndex": 1,
+      "definition": "familiar with many countries and cultures; free from local or national limitations",
+      "word": "cosmopolitan",
+      "contextVariant": 3
+    },
+    {
+      "question": "Dilatory most nearly means:",
+      "choices": [
+        "To work jointly on an activity or project",
+        "Slow to act; intended to cause delay",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Morally correct behavior or thinking; righteousness"
+      ],
+      "correctIndex": 1,
+      "definition": "slow to act; intended to cause delay",
+      "word": "dilatory"
+    },
+    {
+      "question": "The essay identifies the _____ assumption underlying the policy: that behavior which is correlated with the outcome is causally related to it, and that intervening on the behavior will therefore change the outcome.",
+      "choices": [
+        "Saturate",
+        "Fallacious",
+        "Incriminate",
+        "Impetuous"
+      ],
+      "correctIndex": 1,
+      "definition": "based on a mistaken belief; misleadingly false",
+      "word": "fallacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Homogeneous most nearly means:",
+      "choices": [
+        "A remark that has been used so often it has become meaningless; a clich\u00e9",
+        "Of the same kind; uniform throughout; lacking variety",
+        "A direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+        "Subtly and unpleasantly critical; making sly, derogatory remarks"
+      ],
+      "correctIndex": 1,
+      "definition": "of the same kind; uniform throughout; lacking variety",
+      "word": "homogeneous"
+    },
+    {
+      "question": "The essay _____s the official account of the event with the testimony of the people who experienced it \u2014 not to determine which is true but to map the gap between them, which is itself the phenomenon the essay is examining.",
+      "choices": [
+        "Magnanimous",
+        "Lassitude",
+        "Impetuous",
+        "Juxtapose"
+      ],
+      "correctIndex": 3,
+      "definition": "to place or deal with two things close together for contrasting effect",
+      "word": "juxtapose",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lassitude most nearly means:",
+      "choices": [
+        "Well-meaning and kindly; intending to do good",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Physical or mental weariness; lack of energy",
+        "Feeling or showing anger at perceived unfair treatment"
+      ],
+      "correctIndex": 2,
+      "definition": "physical or mental weariness; lack of energy",
+      "word": "lassitude"
+    },
+    {
+      "question": "The essay reads the _____ quality of the Victorian mourning practices not as excess but as function \u2014 the elaborateness of the ritual providing a structure for grief that modern practices have largely removed without providing anything to replace it.",
+      "choices": [
+        "Lugubrious",
+        "Lassitude",
+        "Prolific",
+        "Platitude"
+      ],
+      "correctIndex": 0,
+      "definition": "looking or sounding sad and dismal; excessively mournful",
+      "word": "lugubrious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Magnanimous most nearly means:",
+      "choices": [
+        "Generous or forgiving, especially toward a rival or less powerful person",
+        "Subtly and unpleasantly critical; making sly, derogatory remarks",
+        "To regard as probable; to act in advance of; to look forward to",
+        "To make someone appear guilty of a crime or wrongdoing"
+      ],
+      "correctIndex": 0,
+      "definition": "generous or forgiving, especially toward a rival or less powerful person",
+      "word": "magnanimous"
+    },
+    {
+      "question": "The essay distinguishes between a _____ and a truth that has become obvious through repetition \u2014 the former was always empty; the latter is genuinely true and has been said enough that it no longer sounds like the discovery it was.",
+      "choices": [
+        "Magnanimous",
+        "Indignant",
+        "Fallacious",
+        "Platitude"
+      ],
+      "correctIndex": 3,
+      "definition": "a remark that has been used so often it has become meaningless; a clich\u00e9",
+      "word": "platitude",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prolific most nearly means:",
+      "choices": [
+        "Based on a mistaken belief; misleadingly false",
+        "Producing much or many; present in large numbers",
+        "Acting or done quickly without thought or care; impulsive",
+        "A direct or natural consequence or result; a proposition that follows with little proof from one already proved"
+      ],
+      "correctIndex": 1,
+      "definition": "producing much or many; present in large numbers",
+      "word": "prolific"
+    },
+    {
+      "question": "The essay examines the _____ of reputation after institutional failure \u2014 what is required, what is possible, and what the people most affected are owed as a condition of the _____ being legitimate rather than merely strategic.",
+      "choices": [
+        "Abominable",
+        "Dilatory",
+        "Impetuous",
+        "Salvage"
+      ],
+      "correctIndex": 3,
+      "definition": "to rescue from loss or destruction; to retrieve what can be saved",
+      "word": "salvage",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sardonic most nearly means:",
+      "choices": [
+        "Subtly and unpleasantly critical; making sly, derogatory remarks",
+        "To work jointly on an activity or project",
+        "To fill something completely; to cause to absorb as much as possible",
+        "Grimly mocking or cynical; dryly humorous in a cutting way"
+      ],
+      "correctIndex": 3,
+      "definition": "grimly mocking or cynical; dryly humorous in a cutting way",
+      "word": "sardonic"
+    },
+    {
+      "question": "The rain had _____ d the ground completely \u2014 every pore occupied, the surface refusing additional water \u2014 so that the subsequent afternoon shower ran off rather than absorbing, channeling into the low points in ways the drier ground would not have produced.",
+      "choices": [
+        "Ruse",
+        "Salvage",
+        "Impetuous",
+        "Saturate"
+      ],
+      "correctIndex": 3,
+      "definition": "to fill something completely; to cause to absorb as much as possible",
+      "word": "saturate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Sonorous most nearly means:",
+      "choices": [
+        "To place or deal with two things close together for contrasting effect",
+        "Lasting only for a short time; passing through without settling",
+        "Not transparent; not clear or easy to understand; hard to interpret",
+        "Having a pleasingly rich and full sound; using imposing language"
+      ],
+      "correctIndex": 3,
+      "definition": "having a pleasingly rich and full sound; using imposing language",
+      "word": "sonorous"
+    },
+    {
+      "question": "The _____ nature of the political advantage \u2014 a majority that would hold for one election and reverse in the next \u2014 made the urgency to legislate understandable and the failure to consider the long-term consequences more difficult to excuse.",
+      "choices": [
+        "Fallacious",
+        "Homogeneous",
+        "Transient",
+        "Cosmopolitan"
+      ],
+      "correctIndex": 2,
+      "definition": "lasting only for a short time; passing through without settling",
+      "word": "transient",
+      "contextVariant": 3
+    }
+  ]
+}

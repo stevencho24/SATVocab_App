@@ -15,9 +15,13 @@ struct ReviewTabView: View {
         LessonGroup.allGroups(totalLessons: totalLessons)
     }
 
-    /// Week indices (0-based) where at least one lesson has been completed.
+    /// Week indices (0-based) where at least one lesson has been completed. Omits review weeks (5, 10, 15, 20, 25).
     private var startedWeekIndices: [Int] {
-        (0..<25).filter { progress.circlesCompleted > $0 * 7 }
+        (0..<25).filter { weekIndex in
+            let weekNumber = weekIndex + 1
+            guard weekNumber % 5 != 0 else { return false }
+            return progress.circlesCompleted > weekIndex * 7
+        }
     }
 
     @State private var selectedWordDefinition: (word: String, definition: String, contextSentence: String?)? = nil
@@ -84,7 +88,9 @@ struct ReviewTabView: View {
         ForEach(start..<end, id: \.self) { lessonIndex in
             let dayInWeek = (lessonIndex % 7) + 1
             let dayKey = "Day \(lessonIndex + 1)"
-            let words = VocabAndTimestampsLoader.words(forDayKey: dayKey) ?? []
+            let words = VocabAndTimestampsLoader.wordsFromWordTimestamps(forDayKey: dayKey)
+                ?? VocabAndTimestampsLoader.words(forDayKey: dayKey)
+                ?? []
 
             Section {
                 wordButtons(words: words, themeColor: themeColor)

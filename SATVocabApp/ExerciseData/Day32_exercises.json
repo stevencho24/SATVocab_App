@@ -1,0 +1,380 @@
+{
+  "day": 32,
+  "questions": [
+    {
+      "question": "Acute most nearly means:",
+      "choices": [
+        "Clever and skillful in action",
+        "Stubbornly refusing to change one's attitude or course",
+        "Sharp or severe; keenly perceptive",
+        "The state of being widely known and celebrated"
+      ],
+      "correctIndex": 2,
+      "definition": "sharp or severe; keenly perceptive",
+      "word": "acute"
+    },
+    {
+      "question": "The gallery thief was _____ enough to bypass motion sensors the manufacturer swore were foolproof, leaving guards studying empty walls and a single smudged fingerprint near the fire exit.",
+      "choices": [
+        "Camaraderie",
+        "Adroit",
+        "Flagrant",
+        "Lucrative"
+      ],
+      "correctIndex": 1,
+      "definition": "clever and skillful in action",
+      "word": "adroit",
+      "contextVariant": 5
+    },
+    {
+      "question": "Camaraderie most nearly means:",
+      "choices": [
+        "Remedy or compensation for a wrong",
+        "Mutual trust and friendship among people who spend time together",
+        "A perfect example; summary of a larger whole",
+        "Showing or suffering from nervous fear"
+      ],
+      "correctIndex": 1,
+      "definition": "mutual trust and friendship among people who spend time together",
+      "word": "camaraderie"
+    },
+    {
+      "question": "Shockingly rare _____ among three feuding city councils finally let pooled emergency funds reach flooded river towns before mold ruined every ground-floor classroom.",
+      "choices": [
+        "Temperament",
+        "Concord",
+        "Contemplate",
+        "Epitome"
+      ],
+      "correctIndex": 1,
+      "definition": "agreement or harmony between people or things",
+      "word": "concord",
+      "contextVariant": 5
+    },
+    {
+      "question": "Contemplate most nearly means:",
+      "choices": [
+        "Ordinary; lacking imagination",
+        "Clever and skillful in action",
+        "Agreement or harmony between people or things",
+        "To look at thoughtfully; to consider carefully"
+      ],
+      "correctIndex": 3,
+      "definition": "to look at thoughtfully; to consider carefully",
+      "word": "contemplate"
+    },
+    {
+      "question": "Readers despised the novel's _____ villain, who stuffed cream puffs between issuing execution orders from a gilt desk overlooking the famine zone.",
+      "choices": [
+        "Detractor",
+        "Corpulent",
+        "Intolerant",
+        "Ludicrous"
+      ],
+      "correctIndex": 1,
+      "definition": "fat; having a large, heavy body",
+      "word": "corpulent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Denunciation most nearly means:",
+      "choices": [
+        "Remedy or compensation for a wrong",
+        "A public condemnation; strong criticism",
+        "Lenient; allowing excessive freedom or pleasure",
+        "Stubbornly refusing to change one's attitude or course"
+      ],
+      "correctIndex": 1,
+      "definition": "a public condemnation; strong criticism",
+      "word": "denunciation"
+    },
+    {
+      "question": "A third year of drought might _____ the irrigation district of surface water before the new reservoir behind the dam even finishes filling.",
+      "choices": [
+        "Tepid",
+        "Deprive",
+        "Corpulent",
+        "Camaraderie"
+      ],
+      "correctIndex": 1,
+      "definition": "to deny someone something essential or desirable",
+      "word": "deprive",
+      "contextVariant": 6
+    },
+    {
+      "question": "Detractor most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "One who belittles or disparages",
+        "To shorten by cutting off a part",
+        "Absurd; ridiculous"
+      ],
+      "correctIndex": 1,
+      "definition": "one who belittles or disparages",
+      "word": "detractor"
+    },
+    {
+      "question": "Workshop peers criticized the draft essay's _____ tone, which veered from sarcastic Twitter cadence to moralizing sermon without signaling the pivot.",
+      "choices": [
+        "Acute",
+        "Discordant",
+        "Concord",
+        "Redress"
+      ],
+      "correctIndex": 1,
+      "definition": "disagreeing or incongruous; harsh-sounding",
+      "word": "discordant",
+      "contextVariant": 6
+    },
+    {
+      "question": "Epitome most nearly means:",
+      "choices": [
+        "Foreign; strikingly unusual",
+        "Showing or suffering from nervous fear",
+        "A perfect example; summary of a larger whole",
+        "To deny someone something essential or desirable"
+      ],
+      "correctIndex": 2,
+      "definition": "a perfect example; summary of a larger whole",
+      "word": "epitome"
+    },
+    {
+      "question": "The skeptical chef dismissed the fusion plate as _____ for its own sake: neon flowers, scorching chilies, no balance, no narrative tying the ingredients to an actual region.",
+      "choices": [
+        "Denunciation",
+        "Deprive",
+        "Ineffable",
+        "Exotic"
+      ],
+      "correctIndex": 3,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Flagrant most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "Agreement or harmony between people or things",
+        "Mutual trust and friendship among people who spend time together",
+        "A public condemnation; strong criticism"
+      ],
+      "correctIndex": 0,
+      "definition": "obviously offensive; glaring",
+      "word": "flagrant"
+    },
+    {
+      "question": "Film study ended with the coach's _____ assessment: the defensive line was consistently slow getting off blocks, without scapegoating rookies by jersey number.",
+      "choices": [
+        "Sagacious",
+        "Corpulent",
+        "Frank",
+        "Temperament"
+      ],
+      "correctIndex": 2,
+      "definition": "honest and direct in speech; plain",
+      "word": "frank",
+      "contextVariant": 6
+    },
+    {
+      "question": "Indulgent most nearly means:",
+      "choices": [
+        "To look at thoughtfully; to consider carefully",
+        "Fat; having a large, heavy body",
+        "Foreign; strikingly unusual",
+        "Lenient; allowing excessive freedom or pleasure"
+      ],
+      "correctIndex": 3,
+      "definition": "lenient; allowing excessive freedom or pleasure",
+      "word": "indulgent"
+    },
+    {
+      "question": "Deployed overseas, their ink-smudged love letters strained toward the _____, abandoning grammar mid-paragraph whenever longing outran the vocabulary their high-school teachers had allowed.",
+      "choices": [
+        "Ineffable",
+        "Timorous",
+        "Concord",
+        "Temperament"
+      ],
+      "correctIndex": 0,
+      "definition": "too great or sacred to be expressed in words",
+      "word": "ineffable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Intolerant most nearly means:",
+      "choices": [
+        "Showing or suffering from nervous fear",
+        "Disagreeing or incongruous; harsh-sounding",
+        "Capable of being touched; real",
+        "Unwilling to accept views or behavior different from one's own"
+      ],
+      "correctIndex": 3,
+      "definition": "unwilling to accept views or behavior different from one's own",
+      "word": "intolerant"
+    },
+    {
+      "question": "Corruption probes mapped how the harbor's _____ smuggling routes\u2014containers labeled 'fish meal'\u2014tempted customs officials who otherwise lived on modest civil-service salaries.",
+      "choices": [
+        "Exotic",
+        "Detractor",
+        "Lucrative",
+        "Deprive"
+      ],
+      "correctIndex": 2,
+      "definition": "producing much profit; profitable",
+      "word": "lucrative",
+      "contextVariant": 6
+    },
+    {
+      "question": "Ludicrous most nearly means:",
+      "choices": [
+        "Honest and direct in speech; plain",
+        "Fat; having a large, heavy body",
+        "Absurd; ridiculous",
+        "Showing or suffering from nervous fear"
+      ],
+      "correctIndex": 2,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous"
+    },
+    {
+      "question": "Department meetings showed how _____ she could be about revising first drafts; colleagues admired her work ethic but groaned when she defended passive verbs as 'literary.'",
+      "choices": [
+        "Ineffable",
+        "Redress",
+        "Obstinate",
+        "Acute"
+      ],
+      "correctIndex": 2,
+      "definition": "stubbornly refusing to change one's attitude or course",
+      "word": "obstinate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Pedestrian most nearly means:",
+      "choices": [
+        "Mutual trust and friendship among people who spend time together",
+        "Showing or suffering from nervous fear",
+        "Ordinary; lacking imagination",
+        "One who belittles or disparages"
+      ],
+      "correctIndex": 2,
+      "definition": "ordinary; lacking imagination",
+      "word": "pedestrian"
+    },
+    {
+      "question": "Dress rehearsal revealed dancers gasping under _____ Baroque costumes: beaded corsets and wire frames that looked magnificent on sketches but weighed more than stage armor.",
+      "choices": [
+        "Lucrative",
+        "Corpulent",
+        "Camaraderie",
+        "Ponderous"
+      ],
+      "correctIndex": 3,
+      "definition": "slow and clumsy because of great weight; dull or labored",
+      "word": "ponderous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Redress most nearly means:",
+      "choices": [
+        "Remedy or compensation for a wrong",
+        "A perfect example; summary of a larger whole",
+        "Capable of being touched; real",
+        "A public condemnation; strong criticism"
+      ],
+      "correctIndex": 0,
+      "definition": "remedy or compensation for a wrong",
+      "word": "redress"
+    },
+    {
+      "question": "Bar-scene _____ mattered little once a viral chorus hook made the band famous overseas, filling DMs with booking offers their old hometown ignored.",
+      "choices": [
+        "Detractor",
+        "Intolerant",
+        "Renown",
+        "Obstinate"
+      ],
+      "correctIndex": 2,
+      "definition": "the state of being widely known and celebrated",
+      "word": "renown",
+      "contextVariant": 6
+    },
+    {
+      "question": "Sagacious most nearly means:",
+      "choices": [
+        "Wise and discerning; shrewd",
+        "Too great or sacred to be expressed in words",
+        "To look at thoughtfully; to consider carefully",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 0,
+      "definition": "wise and discerning; shrewd",
+      "word": "sagacious"
+    },
+    {
+      "question": "Startup counsel warned that the handshake deal lacked _____ delivery deadlines, so neither side could sue for breach when feature slips stretched from quarters into years.",
+      "choices": [
+        "Redress",
+        "Tangible",
+        "Lucrative",
+        "Acute"
+      ],
+      "correctIndex": 1,
+      "definition": "capable of being touched; real",
+      "word": "tangible",
+      "contextVariant": 5
+    },
+    {
+      "question": "Temperament most nearly means:",
+      "choices": [
+        "A person's nature, especially as it affects behavior",
+        "Showing or suffering from nervous fear",
+        "Remedy or compensation for a wrong",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 0,
+      "definition": "a person's nature, especially as it affects behavior",
+      "word": "temperament"
+    },
+    {
+      "question": "At the treaty photo op, the diplomat's _____ handshake\u2014brief eye contact, neutral pressure\u2014signaled neither friendship nor open hostility, only mutual exhaustion and caution.",
+      "choices": [
+        "Tepid",
+        "Adroit",
+        "Truncate",
+        "Discordant"
+      ],
+      "correctIndex": 0,
+      "definition": "lukewarm; lacking enthusiasm or intensity",
+      "word": "tepid",
+      "contextVariant": 6
+    },
+    {
+      "question": "Timorous most nearly means:",
+      "choices": [
+        "Mutual trust and friendship among people who spend time together",
+        "Remedy or compensation for a wrong",
+        "Honest and direct in speech; plain",
+        "Showing or suffering from nervous fear"
+      ],
+      "correctIndex": 3,
+      "definition": "showing or suffering from nervous fear",
+      "word": "timorous"
+    },
+    {
+      "question": "Bulldozers poised at the marsh edge threatened to _____ the wetland buffer, so climate activists filed for a federal injunction hours before concrete pours were scheduled.",
+      "choices": [
+        "Truncate",
+        "Timorous",
+        "Lucrative",
+        "Redress"
+      ],
+      "correctIndex": 0,
+      "definition": "to shorten by cutting off a part",
+      "word": "truncate",
+      "contextVariant": 6
+    }
+  ]
+}

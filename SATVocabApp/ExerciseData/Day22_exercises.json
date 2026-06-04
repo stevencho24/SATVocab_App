@@ -1,0 +1,255 @@
+{
+  "day": 22,
+  "questions": [
+    {
+      "question": "The fever ______ him for a week, leaving stairs an ordeal.",
+      "choices": [
+        "Debilitate",
+        "Implement",
+        "Pedantic",
+        "Precocious"
+      ],
+      "correctIndex": 0,
+      "definition": "to make weak or infirm",
+      "word": "debilitate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Comparable most nearly means:",
+      "choices": [
+        "Absolutely necessary; not dispensable",
+        "To put into effect; a tool or utensil",
+        "A person devoted to luxury and pleasure",
+        "Able to be likened; similar in quality or amount"
+      ],
+      "correctIndex": 3,
+      "definition": "able to be likened; similar in quality or amount",
+      "word": "comparable"
+    },
+    {
+      "question": "The novel's ______ spent fortunes on silk sheets while workers slept in sheds.",
+      "choices": [
+        "Sybarite",
+        "Haphazard",
+        "Comparable",
+        "Pedantic"
+      ],
+      "correctIndex": 0,
+      "definition": "a person devoted to luxury and pleasure",
+      "word": "sybarite",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mitigate most nearly means:",
+      "choices": [
+        "To make someone liable or inclined beforehand",
+        "To put into effect; a tool or utensil",
+        "To make less severe, serious, or painful",
+        "Developed earlier than usual; mature for one's age"
+      ],
+      "correctIndex": 2,
+      "definition": "to make less severe, serious, or painful",
+      "word": "mitigate"
+    },
+    {
+      "question": "The ______ child read newspapers at five and questioned politicians at picnics.",
+      "choices": [
+        "Precocious",
+        "Sybarite",
+        "Pedantic",
+        "Indispensable"
+      ],
+      "correctIndex": 0,
+      "definition": "developed earlier than usual; mature for one's age",
+      "word": "precocious",
+      "contextVariant": 1
+    },
+    {
+      "question": "The district struggled to ______ the new curriculum before standardized tests began.",
+      "choices": [
+        "Implement",
+        "Comparable",
+        "Predispose",
+        "Sybarite"
+      ],
+      "correctIndex": 0,
+      "definition": "to put into effect; a tool or utensil",
+      "word": "implement",
+      "contextVariant": 1
+    },
+    {
+      "question": "Haphazard most nearly means:",
+      "choices": [
+        "To make less severe, serious, or painful",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "To make weak or infirm",
+        "Lacking order or plan; random"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking order or plan; random",
+      "word": "haphazard"
+    },
+    {
+      "question": "Clean water is ______ to surgery; the field hospital rationed every liter.",
+      "choices": [
+        "Implement",
+        "Indispensable",
+        "Debilitate",
+        "Mitigate"
+      ],
+      "correctIndex": 1,
+      "definition": "absolutely necessary; not dispensable",
+      "word": "indispensable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Predispose most nearly means:",
+      "choices": [
+        "To make someone liable or inclined beforehand",
+        "A person devoted to luxury and pleasure",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "To put into effect; a tool or utensil"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone liable or inclined beforehand",
+      "word": "predispose"
+    },
+    {
+      "question": "Pedantic most nearly means:",
+      "choices": [
+        "To make less severe, serious, or painful",
+        "To make weak or infirm",
+        "Developed earlier than usual; mature for one's age",
+        "Overly concerned with minor rules or details; narrowly academic"
+      ],
+      "correctIndex": 3,
+      "definition": "overly concerned with minor rules or details; narrowly academic",
+      "word": "pedantic"
+    },
+    {
+      "question": "Thwart most nearly means:",
+      "choices": [
+        "To oppose successfully; prevent from accomplishing",
+        "Absolutely necessary; not dispensable",
+        "Developed earlier than usual; mature for one's age",
+        "Done openly; not concealed"
+      ],
+      "correctIndex": 0,
+      "definition": "to oppose successfully; prevent from accomplishing",
+      "word": "thwart"
+    },
+    {
+      "question": "Pliable most nearly means:",
+      "choices": [
+        "To make someone liable or inclined beforehand",
+        "To make more efficient by simplifying",
+        "To absolve from blame; officially declare not guilty",
+        "Easily bent; easily influenced"
+      ],
+      "correctIndex": 3,
+      "definition": "easily bent; easily influenced",
+      "word": "pliable"
+    },
+    {
+      "question": "Acid sped the ______ of the sample until only gas remained.",
+      "choices": [
+        "Dissolution",
+        "Exert",
+        "Pedantic",
+        "Sybarite"
+      ],
+      "correctIndex": 0,
+      "definition": "the closing down or dismissal of an assembly or partnership; disintegration",
+      "word": "dissolution",
+      "contextVariant": 2
+    },
+    {
+      "question": "Heed most nearly means:",
+      "choices": [
+        "Absolutely necessary; not dispensable",
+        "To perceive clearly with the mind or senses",
+        "To pay careful attention to",
+        "Done openly; not concealed"
+      ],
+      "correctIndex": 2,
+      "definition": "to pay careful attention to",
+      "word": "heed"
+    },
+    {
+      "question": "His ______ hostility toward the plan made collaboration pointless.",
+      "choices": [
+        "Overt",
+        "Dissolution",
+        "Implement",
+        "Exert"
+      ],
+      "correctIndex": 0,
+      "definition": "done openly; not concealed",
+      "word": "overt",
+      "contextVariant": 2
+    },
+    {
+      "question": "Streamline most nearly means:",
+      "choices": [
+        "To make more efficient by simplifying",
+        "To make weak or infirm",
+        "Able to be likened; similar in quality or amount",
+        "Lacking order or plan; random"
+      ],
+      "correctIndex": 0,
+      "definition": "to make more efficient by simplifying",
+      "word": "streamline"
+    },
+    {
+      "question": "Their ______ glances across the courtroom revealed an affair jurors were not supposed to infer.",
+      "choices": [
+        "Dissolution",
+        "Pliable",
+        "Pedantic",
+        "Surreptitious"
+      ],
+      "correctIndex": 3,
+      "definition": "kept secret, especially because improper",
+      "word": "surreptitious",
+      "contextVariant": 2
+    },
+    {
+      "question": "The inquiry did not ______ the agency; it blamed leadership for ignored warnings.",
+      "choices": [
+        "Pedantic",
+        "Surreptitious",
+        "Indispensable",
+        "Exonerate"
+      ],
+      "correctIndex": 3,
+      "definition": "to absolve from blame; officially declare not guilty",
+      "word": "exonerate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lobbyists ______ pressure on lawmakers through bundled donations and whisper campaigns.",
+      "choices": [
+        "Implement",
+        "Comparable",
+        "Exert",
+        "Dissolution"
+      ],
+      "correctIndex": 2,
+      "definition": "to apply force or influence; to make a physical or mental effort",
+      "word": "exert",
+      "contextVariant": 2
+    },
+    {
+      "question": "Discern most nearly means:",
+      "choices": [
+        "To make less severe, serious, or painful",
+        "Absolutely necessary; not dispensable",
+        "To perceive clearly with the mind or senses",
+        "To put into effect; a tool or utensil"
+      ],
+      "correctIndex": 2,
+      "definition": "to perceive clearly with the mind or senses",
+      "word": "discern"
+    }
+  ]
+}

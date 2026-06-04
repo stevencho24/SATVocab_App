@@ -1,0 +1,380 @@
+{
+  "day": 46,
+  "questions": [
+    {
+      "question": "Culprit most nearly means:",
+      "choices": [
+        "Sociable; enjoying the company of others",
+        "The person responsible for a wrongdoing",
+        "To publicly criticize; to denounce",
+        "Pleasant to taste; acceptable"
+      ],
+      "correctIndex": 1,
+      "definition": "the person responsible for a wrongdoing",
+      "word": "culprit"
+    },
+    {
+      "question": "She is naturally _____, hugging friends goodbye and cheering loudly at their successes.",
+      "choices": [
+        "Derived",
+        "Imperceptible",
+        "Demonstrative",
+        "Palatable"
+      ],
+      "correctIndex": 2,
+      "definition": "openly expressive; showing feelings clearly",
+      "word": "demonstrative",
+      "contextVariant": 1
+    },
+    {
+      "question": "Disdain most nearly means:",
+      "choices": [
+        "To think deeply; to ponder",
+        "Sociable; enjoying the company of others",
+        "Openly expressive; showing feelings clearly",
+        "Contempt; a feeling of scorn"
+      ],
+      "correctIndex": 3,
+      "definition": "contempt; a feeling of scorn",
+      "word": "disdain"
+    },
+    {
+      "question": "As the sun warmed the street, the fog began to _____, revealing houses one by one.",
+      "choices": [
+        "Derived",
+        "Regressive",
+        "Dissipate",
+        "Copious"
+      ],
+      "correctIndex": 2,
+      "definition": "to scatter or disappear; to waste",
+      "word": "dissipate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Gratify most nearly means:",
+      "choices": [
+        "Too slight to be noticed",
+        "Obtained from; developed from a source",
+        "To please; to satisfy",
+        "To publicly criticize; to denounce"
+      ],
+      "correctIndex": 2,
+      "definition": "to please; to satisfy",
+      "word": "gratify"
+    },
+    {
+      "question": "The _____ freshman made friends quickly, introducing himself to everyone at the club fair.",
+      "choices": [
+        "Distract",
+        "Gregarious",
+        "Ruminate",
+        "Palatable"
+      ],
+      "correctIndex": 1,
+      "definition": "sociable; enjoying the company of others",
+      "word": "gregarious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Palatable most nearly means:",
+      "choices": [
+        "To think deeply; to ponder",
+        "Pleasant to taste; acceptable",
+        "Contempt; a feeling of scorn",
+        "Friendly; peaceable"
+      ],
+      "correctIndex": 1,
+      "definition": "pleasant to taste; acceptable",
+      "word": "palatable"
+    },
+    {
+      "question": "The comedian\u2019s _____ language got him removed from the family-friendly stage.",
+      "choices": [
+        "Profane",
+        "Approbation",
+        "Nascent",
+        "Amicable"
+      ],
+      "correctIndex": 0,
+      "definition": "disrespectful toward sacred things; vulgar",
+      "word": "profane",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ruminate most nearly means:",
+      "choices": [
+        "Joking inappropriately; not meant to be taken seriously",
+        "Willing to please; agreeable",
+        "To publicly criticize; to denounce",
+        "To think deeply; to ponder"
+      ],
+      "correctIndex": 3,
+      "definition": "to think deeply; to ponder",
+      "word": "ruminate"
+    },
+    {
+      "question": "The judge\u2019s _____ expression signaled that excuses would not change the sentence.",
+      "choices": [
+        "Stern",
+        "Approbation",
+        "Regressive",
+        "Inexplicable"
+      ],
+      "correctIndex": 0,
+      "definition": "strict and serious; harsh",
+      "word": "stern",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abstain most nearly means:",
+      "choices": [
+        "To destroy completely; to wipe out",
+        "Returning to an earlier, worse state; reversing progress",
+        "To choose not to do something; to refrain",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 2,
+      "definition": "to choose not to do something; to refrain",
+      "word": "abstain"
+    },
+    {
+      "question": "Her email stayed _____ even while disagreeing, which made it easier to find a solution.",
+      "choices": [
+        "Amicable",
+        "Imperceptible",
+        "Complaisant",
+        "Gratify"
+      ],
+      "correctIndex": 0,
+      "definition": "friendly; peaceable",
+      "word": "amicable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Approbation most nearly means:",
+      "choices": [
+        "Sociable; enjoying the company of others",
+        "To publicly criticize; to denounce",
+        "The person responsible for a wrongdoing",
+        "Approval; praise"
+      ],
+      "correctIndex": 3,
+      "definition": "approval; praise",
+      "word": "approbation"
+    },
+    {
+      "question": "She learned to spot a _____ by asking for evidence, not just confident promises.",
+      "choices": [
+        "Disdain",
+        "Charlatan",
+        "Derived",
+        "Copious"
+      ],
+      "correctIndex": 1,
+      "definition": "a fraud; someone who pretends to have expertise",
+      "word": "charlatan",
+      "contextVariant": 2
+    },
+    {
+      "question": "Collusion most nearly means:",
+      "choices": [
+        "Friendly; peaceable",
+        "Joking inappropriately; not meant to be taken seriously",
+        "Just beginning to exist or develop; emerging",
+        "Secret cooperation for a dishonest purpose"
+      ],
+      "correctIndex": 3,
+      "definition": "secret cooperation for a dishonest purpose",
+      "word": "collusion"
+    },
+    {
+      "question": "A _____ smile can hide disagreement, which is why the manager asked for honest feedback.",
+      "choices": [
+        "Amicable",
+        "Obliterate",
+        "Complaisant",
+        "Decry"
+      ],
+      "correctIndex": 2,
+      "definition": "willing to please; agreeable",
+      "word": "complaisant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Contrite most nearly means:",
+      "choices": [
+        "To please; to satisfy",
+        "To draw attention away; to divert",
+        "Strict and serious; harsh",
+        "Genuinely sorry; remorseful"
+      ],
+      "correctIndex": 3,
+      "definition": "genuinely sorry; remorseful",
+      "word": "contrite"
+    },
+    {
+      "question": "After the storm, the river ran with _____ mud, turning the water brown and fast.",
+      "choices": [
+        "Gratify",
+        "Culprit",
+        "Stern",
+        "Copious"
+      ],
+      "correctIndex": 3,
+      "definition": "abundant; plentiful",
+      "word": "copious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Decry most nearly means:",
+      "choices": [
+        "Abundant; plentiful",
+        "Friendly; peaceable",
+        "Just beginning to exist or develop; emerging",
+        "To publicly criticize; to denounce"
+      ],
+      "correctIndex": 3,
+      "definition": "to publicly criticize; to denounce",
+      "word": "decry"
+    },
+    {
+      "question": "The tiny plant seemed to _____ the desert, blooming after months without rain.",
+      "choices": [
+        "Dissipate",
+        "Defy",
+        "Abstain",
+        "Distract"
+      ],
+      "correctIndex": 1,
+      "definition": "to resist openly; to refuse to obey",
+      "word": "defy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Derived most nearly means:",
+      "choices": [
+        "To think deeply; to ponder",
+        "To choose not to do something; to refrain",
+        "Contempt; a feeling of scorn",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 3,
+      "definition": "obtained from; developed from a source",
+      "word": "derived"
+    },
+    {
+      "question": "The surgeon\u2019s _____ movements reduced bleeding and shortened the operation.",
+      "choices": [
+        "Derived",
+        "Amicable",
+        "Dexterous",
+        "Flourish"
+      ],
+      "correctIndex": 2,
+      "definition": "skillful, especially with the hands",
+      "word": "dexterous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Distract most nearly means:",
+      "choices": [
+        "To draw attention away; to divert",
+        "To choose not to do something; to refrain",
+        "Contempt; a feeling of scorn",
+        "To destroy completely; to wipe out"
+      ],
+      "correctIndex": 0,
+      "definition": "to draw attention away; to divert",
+      "word": "distract"
+    },
+    {
+      "question": "The judge warned the lawyer not to be _____ in court, especially with victims in the room.",
+      "choices": [
+        "Culprit",
+        "Nascent",
+        "Collusion",
+        "Facetious"
+      ],
+      "correctIndex": 3,
+      "definition": "joking inappropriately; not meant to be taken seriously",
+      "word": "facetious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Flourish most nearly means:",
+      "choices": [
+        "To publicly criticize; to denounce",
+        "Joking inappropriately; not meant to be taken seriously",
+        "A fraud; someone who pretends to have expertise",
+        "To grow or develop successfully; to thrive"
+      ],
+      "correctIndex": 3,
+      "definition": "to grow or develop successfully; to thrive",
+      "word": "flourish"
+    },
+    {
+      "question": "An _____ tremor rattled the glass just enough to make the dog bark.",
+      "choices": [
+        "Imperceptible",
+        "Demonstrative",
+        "Copious",
+        "Defy"
+      ],
+      "correctIndex": 0,
+      "definition": "too slight to be noticed",
+      "word": "imperceptible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inexplicable most nearly means:",
+      "choices": [
+        "Abundant; plentiful",
+        "Unable to be explained; puzzling",
+        "Just beginning to exist or develop; emerging",
+        "Approval; praise"
+      ],
+      "correctIndex": 1,
+      "definition": "unable to be explained; puzzling",
+      "word": "inexplicable"
+    },
+    {
+      "question": "The scientist could see a _____ pattern in the data before anyone else believed it.",
+      "choices": [
+        "Stern",
+        "Nascent",
+        "Ruminate",
+        "Gregarious"
+      ],
+      "correctIndex": 1,
+      "definition": "just beginning to exist or develop; emerging",
+      "word": "nascent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Obliterate most nearly means:",
+      "choices": [
+        "Joking inappropriately; not meant to be taken seriously",
+        "To destroy completely; to wipe out",
+        "To please; to satisfy",
+        "Skillful, especially with the hands"
+      ],
+      "correctIndex": 1,
+      "definition": "to destroy completely; to wipe out",
+      "word": "obliterate"
+    },
+    {
+      "question": "After months of therapy, the sudden relapse seemed _____, but the counselor reminded her progress isn\u2019t linear.",
+      "choices": [
+        "Demonstrative",
+        "Nascent",
+        "Regressive",
+        "Obliterate"
+      ],
+      "correctIndex": 2,
+      "definition": "returning to an earlier, worse state; reversing progress",
+      "word": "regressive",
+      "contextVariant": 3
+    }
+  ]
+}

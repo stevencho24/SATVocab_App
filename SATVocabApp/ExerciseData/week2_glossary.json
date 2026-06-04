@@ -1,0 +1,457 @@
+{
+  "description": "Definitions and numbered context sentences (1–6) for Week 2 words (Day 8–12 batches). Slot 1 is first exposure; slots 2–6 rotate for review batches in generated Day8–Day14 exercises. Meaning questions use other words' definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "fluid": "smooth and flowing; able to change readily",
+    "undermine": "to weaken gradually or secretly",
+    "acclaim": "enthusiastic public praise",
+    "cohesive": "forming a united whole; sticking together",
+    "fastidious": "very attentive to detail; hard to please",
+    "laconic": "using very few words",
+    "obsequious": "excessively eager to please or obey",
+    "profundity": "great depth of meaning or insight",
+    "connoisseur": "an expert judge in matters of taste",
+    "laborious": "requiring much effort; painstaking",
+    "jubilation": "great joy and celebration",
+    "detrimental": "harmful; causing damage",
+    "morbid": "unhealthily fixated on death or unpleasant topics",
+    "euphemism": "a mild or indirect word substituted for a harsh one",
+    "emulate": "to imitate with effort to equal or surpass",
+    "solemn": "serious and dignified; formal",
+    "divergent": "moving apart; differing from a standard",
+    "abstruse": "hard to understand; obscure",
+    "comprehend": "to grasp mentally; understand fully",
+    "abase": "to lower in rank, prestige, or self-respect",
+    "aesthetic": "relating to beauty or artistic taste",
+    "derogatory": "showing a disrespectful attitude; belittling",
+    "improvident": "not providing for the future; wasteful",
+    "cryptic": "mysterious or obscure in meaning",
+    "incisive": "clear and sharp; penetrating in thought",
+    "staid": "sedate, respectable, and unadventurous",
+    "pervasive": "spreading widely throughout",
+    "speculation": "theory without firm evidence; risky investment",
+    "antiquated": "old-fashioned; out of date",
+    "succinct": "expressed clearly in few words",
+    "rancorous": "characterized by bitter resentment",
+    "incompatible": "unable to exist or work together",
+    "churlish": "rude; mean-spirited",
+    "ribald": "humorously coarse or irreverent",
+    "complacent": "self-satisfied to a fault; smug",
+    "proliferation": "rapid increase in number or spread",
+    "subsidize": "to support financially, often by a government",
+    "despot": "a ruler with absolute, often cruel power",
+    "ingenuous": "innocent or naive; frank",
+    "acquiesce": "to accept or agree without protest",
+    "pedestrian": "ordinary; lacking imagination",
+    "concord": "agreement or harmony between people or things",
+    "flagrant": "obviously offensive; glaring",
+    "ineffable": "too great or sacred to be expressed in words",
+    "adroit": "clever and skillful in action",
+    "tangible": "capable of being touched; real",
+    "exotic": "foreign; strikingly unusual",
+    "ludicrous": "absurd; ridiculous",
+    "detractor": "one who belittles or disparages",
+    "sagacious": "wise and discerning; shrewd"
+  },
+  "contextSentences": {
+    "fluid": {
+      "1": "Under the warm stage lights, the dancer's movements were so _____ that each turn seemed to melt into the next without a visible strain, and even the restless audience fell quiet between phrases.",
+      "2": "During the outdoor jazz set, the guitarist's solo stayed remarkably _____, bending notes in a smooth line so that each phrase arrived like a single breath rather than a chain of separate licks.",
+      "3": "At the peace table, exhausted negotiators kept the day's agenda deliberately _____—flexible on wording, firm on deadlines—so that a fragile ceasefire would not collapse over a petty procedural fight.",
+      "4": "In her studio, surrounded by half-finished canvases of stormy harbors, her brushwork looked effortless and _____, as if the chaos of wind and water obeyed a single continuous motion.",
+      "5": "After the pivot tanked their first product, the startup's strategy remained deliberately _____ enough that engineers could reassign sprints the moment user data showed a sudden shift in demand.",
+      "6": "Buffeted by gusty crosswinds on final approach, the pilot kept the aircraft's path _____ with small, steady corrections until the runway lights steadied dead ahead of the nose."
+    },
+    "undermine": {
+      "1": "Weeks before the first debate, constant rumors on social feeds began to _____ the candidate's support, chipping away at trust among suburban swing voters who had once been enthusiastic.",
+      "2": "Across three quarterly cycles, leaked memos and whispered leaks slowly _____ the CEO's authority until even board members who had backed her rewrite began to question her judgment in public.",
+      "3": "On the overworked night shift, chronic absenteeism began to _____ team morale long before the project officially missed its deadline, leaving dependable workers to cover gaps they had never signed up for.",
+      "4": "Spread through anonymous forums, the rumor was calculated to _____ confidence in the regional bank, encouraging small depositors to line up at branches though regulators insisted reserves were sound.",
+      "5": "For years, poor drainage and frost heave had quietly _____ the farmhouse foundation, weakening load-bearing walls until hairline cracks spidered across the upstairs plaster.",
+      "6": "In her first month, snide asides in staff meetings seemed designed to _____ the new manager's credibility before she could finish a single budget review, as if the team had decided she would fail in advance."
+    },
+    "acclaim": {
+      "1": "Within weeks of publication, the debut novel met with widespread _____, as reviewers in major papers praised it as the year's most daring and structurally original work of fiction.",
+      "2": "After a single season guest-conducting major orchestras, the young musician rose to international _____ when critics wrote, with almost embarrassing enthusiasm, that her debut restored urgency to familiar scores.",
+      "3": "Neighborhood petitions and packed planning hearings showed that local _____ for the community garden was so strong that the city council doubled grant funding within a month of the ribbon cutting.",
+      "4": "Winning the literary prize brought sudden _____, but it also meant talk-show hosts and profile writers felt entitled to dissect her marriage, her childhood, and every old social media post.",
+      "5": "On the festival circuit, the low-budget film earned _____ from overseas audiences and juries before it opened domestically, which gave the distributor leverage to secure a wider theatrical run.",
+      "6": "At the conference keynote, senior scholars reserved their highest _____ for the variorum edition that finally untangled generations of scribal errors in the poet's most obscure manuscripts."
+    },
+    "cohesive": {
+      "1": "After two failed prototypes and a public demo disaster, the engineering team remained surprisingly _____, sticking together long enough to present a single, united recovery plan to a skeptical board.",
+      "2": "During the flood season, the volunteer corps discovered that without a _____ sandbagging plan—clear roles, mapped sectors, and shared radios—crews duplicated effort upstream while dangerous gaps opened near the hospital.",
+      "3": "Graders noted that the long final paper lacked a _____ argument: each paragraph introduced a vivid anecdote, yet none tied back clearly to the thesis about housing policy.",
+      "4": "On a good night in the small club, a truly _____ jazz quartet locks tempo, dynamics, and accent so tightly that listeners forget there are four separate voices onstage.",
+      "5": "The new COO ran leadership workshops aimed at building a more _____ culture—one where product, legal, and sales actually shared customer data instead of guarding spreadsheets like private fortresses.",
+      "6": "Spanning Lagos, Mumbai, and São Paulo, the anthology succeeded because its editor imposed a _____ theme—migration and debt—that linked otherwise disparate stories into a single urgent conversation."
+    },
+    "fastidious": {
+      "1": "At the small press, the lead editor was notoriously _____ about punctuation, checking every comma against house style and rejecting freelance drafts that did not meet her exacting standards.",
+      "2": "Training undergraduates in molecular biology, he was _____ about lab hygiene, wiping down benches and pipettes twice before any RNA sample was allowed near the shared bench space.",
+      "3": "On Savile Row, the elderly _____ tailor measured every seam twice under lamplight, unwilling to let a jacket leave the shop with a crooked lapel that might embarrass a client at a wedding.",
+      "4": "Working nights on the law review, the proofreader was _____ with Bluebook citations, catching misplaced italics and stray commas that busier editors had skimmed past in their haste.",
+      "5": "Thanksgiving guests found her _____ table settings—parallel knives, measured stemware, folded napkins—so intimidating that relatives hesitated to reach for the bread basket.",
+      "6": "Writing her dissertation on wartime ration boards, the historian was _____ about primary sources, refusing to quote colorful anecdotes unless they could be traced to dated memoranda in county archives."
+    },
+    "laconic": {
+      "1": "At the tense press conference, when reporters asked why he had resigned, the commissioner gave a _____ answer—just two flat words—and walked offstage without elaborating.",
+      "2": "Above the timberline, the exhausted ranger's _____ warning—'Ice. Go back.'—saved the day-hikers from a corniced ridge without wasting a second on reassuring small talk.",
+      "3": "On a long book tour, the famously private novelist stayed _____ in broadcast interviews, offering one-word replies that forced journalists to dig for substance between promotional segments.",
+      "4": "Across departments, his internal emails were almost comically _____, listing only ISO dates and file names with no greeting, as if politeness were a bandwidth tax he refused to pay.",
+      "5": "At the reunion banquet, the veteran's _____ toast raised a chipped glass and offered only, 'To those who didn't come home,' leaving the room in silence longer than any speech could have.",
+      "6": "When the activist group pressed for another earmark, the CFO offered a _____ 'No,' slid the revised spreadsheet across the conference table, and waited for someone else to read the red cells."
+    },
+    "obsequious": {
+      "1": "In open-plan meetings, the senior assistant's _____ flattery grated on engineers: he praised every half-baked idea the manager floated, then echoed it back in fresher jargon.",
+      "2": "The summer intern's _____ eagerness—to fetch coffee, rearrange chairs, laugh at stale jokes—annoyed colleagues who believed honest pushback mattered more than performance loyalty.",
+      "3": "At the luxury resort, trainers insisted that staff could be attentive without becoming _____, meeting wealthy guests' real needs without bowing to every petty whim shouted across the marble lobby.",
+      "4": "During quarterly reviews, his _____ agreement with every board proposal—never a caveat, never a risk flag—made him look less like a CFO and more like a courtier trading safety for favor.",
+      "5": "Sunday reviewers mocked the authorized biography's _____ tone, which treated its tech-founder subject like a flawless saint who had never fired anyone or misread a spreadsheet.",
+      "6": "The founder refused to hire executive assistants who sounded _____ on investor calls, preferring professionals who could challenge her calendar and her tone without flinching."
+    },
+    "profundity": {
+      "1": "In literary circles, readers admired the quiet _____ of her quarterly essays, which explored abortion law, elder care, and military service with moral depth rare in short-form journalism.",
+      "2": "Buyers who had loved her early nonfiction expected real _____ from the marketed essay collection but found, between glossy covers, mostly recycled slogans dressed up as continental philosophy.",
+      "3": "After an hour of polished TED-style slides, the lecture's genuine _____ finally emerged in the Q&A, when the exhausted speaker set aside the clicker and answered follow-ups in blunt, humane sentences.",
+      "4": "Reviewers split over whether the novel's meditative _____ justified its glacial pace or merely masked a thin plot that could have been summarized on a napkin.",
+      "5": "Graduate students mistook obscurity for _____, packing conference papers with jargon that hid weaker arguments than their peers' plainspoken drafts.",
+      "6": "Experienced meditation teachers warned retreatants not to chase theatrical mystical _____—visions, cosmic buzzwords—before they could sit twenty minutes without fidgeting at basic bodily attention."
+    },
+    "connoisseur": {
+      "1": "At dawn markets in Fujian, the expat diplomat behaved like a _____ of fine tea, closing his eyes over porcelain cups and naming mountain, elevation, and harvest season from a single sip.",
+      "2": "Collecting 78s from the bebop era, she proved herself a _____ of jazz who could date a session to the month by the drummer's brushwork and the room's stray cough on the master tape.",
+      "3": "Before the estate sale, the auction house flew in a _____ of Asian ceramics capable of separating Song dynasty shards worth insuring from clever Republic-era reproductions polished to look ancient.",
+      "4": "Between court dates, the defense attorney styled himself a _____ of street food, ranking taco trucks on homemade salsas and tortilla char with the seriousness oenophiles reserved for Burgundy.",
+      "5": "Midnight rep screenings revealed that true _____ of film noir argue about venetian-blind lighting and cigarette-shadow geometry the way astronomers argue about disputed exoplanet spectra.",
+      "6": "The music-tech magazine profiled an obsessive _____ of vintage analog synthesizers who kept more than ninety rare keyboards climate-controlled in a Brooklyn basement studio."
+    },
+    "laborious": {
+      "1": "During the audit crunch, Medicaid data entry became a _____ task that required ten-hour shifts of careful typing, because a single transposed digit could delay a patient's coverage for weeks.",
+      "2": "Commissioned by a diaspora archive, translating the crumbling manuscript proved a _____ process: every page demanded cross-checks across three regional dialect dictionaries and fading marginal glosses.",
+      "3": "Filed at the eleventh hour, the appellant's brief was almost cruelly _____ in its detail, listing thousands of exhibits in an order that exhausted clerks trying to verify pagination before oral argument.",
+      "4": "After the levee broke, soybean farmers faced _____ weeks clearing debris, hauling river mud bucket by bucket off fields they would not plant again until inspectors certified the soil safe.",
+      "5": "Rebuilding savings after bankruptcy, she took a deliberately _____ approach to household budgeting, logging every grocery receipt in a spreadsheet instead of relying on ballpark estimates.",
+      "6": "Still running on a 2008 build, the county payroll software made even simple quarterly reports _____: each export demanded a dozen manual clicks through nested dialogs that timed out without warning."
+    },
+    "jubilation": {
+      "1": "When the final whistle blew over the rainy pitch, raw _____ rolled through the upper deck—strangers hugging, beer splashing, chant lyrics half forgotten in the noise of relief.",
+      "2": "Word that all twelve trapped miners were alive sparked street-level _____ in the town square, where families who had kept vigil for days hugged under cheap carnival lights strung by volunteers.",
+      "3": "At three a.m., when the finicky spectrometer finally produced the predicted spike, there was only muted _____ in the lab—mostly exhausted smiles, quiet high-fives, and someone muttering that they still needed replicates.",
+      "4": "Hours after the parade floats had been hosed down, fans' _____ still spilled into downtown intersections, horns honking in chaotic rhythm until police gently reopened cross-traffic.",
+      "5": "Radio anchors read the ceasefire announcement over static, and listeners felt _____ laced with grief for neighbors who would never come home to hear the news.",
+      "6": "When the federal grant letter finally slid under the door, weary staff felt a wave of quiet _____ spread through the nonprofit's cramped office—more relief and tears than shouting, but celebration all the same."
+    },
+    "detrimental": {
+      "1": "Pulling successive all-nighters to finish her portfolio proved deeply _____ to her spring grades: her focus frayed in seminar, and standardized test scores fell far below practice runs.",
+      "2": "Rushed through without rural hearings, the new billing code proved _____ to small clinics, forcing them to hire compliance staff they could not afford on Medicaid reimbursement rates.",
+      "3": "High school coaches who let ace pitchers skip warm-ups ignore how _____ that habit can be: the cumulative strain often surfaces as ligament tears before midsummer travel ball.",
+      "4": "Pediatricians warned parents that constant screen glow before bed can be _____ to healthy sleep architecture, delaying melatonin and the brain's shift into deeper, restorative cycles.",
+      "5": "Employees soon realized the conglomerate merger was _____ to real innovation, burying promising prototypes under legal review layers that rewarded only the safest incremental tweaks.",
+      "6": "Venture blogs celebrated the startup's growth, yet public Twitter spats between its founders proved _____ to the brand, eroding user trust faster than any competitor's feature launch."
+    },
+    "morbid": {
+      "1": "In college, his _____ curiosity led him to collect yellowed crime-scene photos and coroner sketches, a hobby that disturbed roommates who found the binder under his bed.",
+      "2": "Book clubs split over the campus novel's _____ humor: some readers cackled at the funeral-home pranks, others shut the paperback halfway through, nauseated.",
+      "3": "After her first scuba certification, she developed a _____ fascination with North Atlantic shipwrecks, sketching hull plates torn open on cold sand while classmates preferred colorful reefs.",
+      "4": "During CBT sessions, clinicians cautioned him that _____ daydreams—mentally rehearsing bridge collapses and school shootings—were feeding his panic disorder more than venting it.",
+      "5": "Advertisers marveled that the true-crime podcast's _____ tone—chipper host banter layered over autopsy details—drew millions of commuters who swore they hated gore yet never unsubscribed.",
+      "6": "Displayed in a glass cabinet beside the dining table, his _____ collection of Victorian surgical saws and bone drills made vegetarian guests nervous even before the soup course arrived."
+    },
+    "euphemism": {
+      "1": "On the earnings call, executives insisted on calling the layoffs a 'workforce adjustment,' a bloodless _____ meant to soften harsh news for shareholders scanning footnotes for severance costs.",
+      "2": "HR slides labeled the firing a 'career transition opportunity,' a corporate _____ so transparent that junior staff exchanged glances, knowing exactly who would be escorted out by security.",
+      "3": "In the obituary drafted for the morning paper, the hospital chaplain supplied the gentle _____ 'passed peacefully,' though the family privately acknowledged the ICU death had been anything but tranquil.",
+      "4": "After deployments, many veterans rely on grim bureaucratic _____—'neutralized' or 'eliminated' instead of 'killed'—to discuss firefights at the kitchen table without flinching at their own children.",
+      "5": "Facing a skeptical suburb, the city council favored the budget _____ 'revenue enhancement' because blunt talk of a 'tax hike' had tested disastrously in last year's focus groups.",
+      "6": "At ninety-two, her grandmother hated sentimental _____ for aging; she said 'old' and 'dying' plainly at holiday dinners and expected younger relatives to match that honesty."
+    },
+    "emulate": {
+      "1": "At the suburban track club, teenage hurdlers openly tried to _____ their Olympic idols—copying warm-up rituals, diet fads, and spike choices—in the naive hope of matching professional times.",
+      "2": "In her first lab rotation, the postdoc learned to _____ mentors who modeled how to question noisy data in lab meeting without humiliating undergraduates who had pipetted the wrong buffer.",
+      "3": "Venture memos show the logistics startup tried to _____ a dominant rival's hub-and-spoke model but lacked the bonded warehouse capital to match overnight delivery at national scale.",
+      "4": "During college orientation, resident advisers warned first-years not to _____ lifestyle influencers whose apparent wealth flowed from brand sponsorships rather than any durable skill.",
+      "5": "For a decade of conservatory recitals, pianists dutifully tried to _____ Glenn Gould's crisp, almost percussive Bach articulation before accepting they needed an interpretive voice of their own.",
+      "6": "After two cyclist deaths downtown, transportation planners flew to Denmark hoping to _____ Copenhagen's protected bike lanes, importing curb heights and signal timing that had cut injury rates sharply."
+    },
+    "solemn": {
+      "1": "At the veterans' plaza, the rain-soaked ceremony felt intensely _____: no one spoke above a whisper as the honor guard's boots clicked past rows of folded umbrellas.",
+      "2": "When the clerk read the guilty counts, the federal courtroom fell utterly _____; even cynical reporters stopped whispering in the gallery, pens suspended over notebooks.",
+      "3": "After the accident, he gave the widow a _____ promise to finish her husband's community garden project, treating the small favor like a binding oath rather than weekend charity.",
+      "4": "Low clouds and a distant brass band made the harbor memorial feel doubly _____, each muffled note hanging in gray air above families clutching laminated portraits.",
+      "5": "For many first-generation students, commencement was less a party than a _____ handoff—relatives in borrowed suits, financial-aid exit interviews, the moment childhood formally ended in paperwork.",
+      "6": "Staged in a basement conference room, the ceasefire signing was a deliberately _____ affair: no champagne, no flags—only signatures under harsh fluorescent light and the hum of overloaded outlets."
+    },
+    "divergent": {
+      "1": "Released within an hour of each other, the NTSB interim report and the company's internal memo offered wildly _____ conclusions, each moving in opposite directions on what had caused the derailment.",
+      "2": "On the stand, two eyewitness accounts proved so _____—conflicting on jacket color, vehicle speed, and who threw the first punch—that the jury begged the judge for surveillance footage.",
+      "3": "Raised in the same rent-stabilized apartment, the siblings nonetheless followed _____ adult paths—trauma surgery for one, protest murals and eviction defense for the other—yet texted daily.",
+      "4": "Peer-reviewed climate models showed _____ long-range outcomes depending on whether permafrost methane feedback loops were fully parameterized or cautiously dampened.",
+      "5": "Roommates for years, their tastes in weekend film remained wildly _____—slow Iranian dramas versus gory slashers—so compromise meant alternating theaters and swallowing polite groans.",
+      "6": "Below the hydroelectric dam, the silty river splits into _____ side channels, braiding across sun-warmed gravel bars before the braids reunite in a single navigable trough miles downstream."
+    },
+    "abstruse": {
+      "1": "In the graduate seminar, the visiting philosopher's argument was so densely _____ that only two specialists in the front row could track each inferential step without losing the thread.",
+      "2": "The aircraft maintenance manual was deliberately _____—caution symbols, nested warnings—because only certified technicians were meant to follow its hydraulic diagrams without grounding a fleet.",
+      "3": "On RateMyProfessor, undergraduates complained that the logician's dad jokes were as _____ as his lectures on modal logic, leaving the class laughing nervously without understanding the punchlines.",
+      "4": "Across three law reviews, scholars sparred over an _____ liability carve-out buried on page four hundred of the revised trade agreement, disagreeing on whether it voided local environmental suits.",
+      "5": "Retired from finance, he passed evenings on _____ chess puzzles that required weeks of algebraic notation before a single satisfying breakthrough move revealed itself.",
+      "6": "Undergraduate readers found the modernist poem's _____ sea imagery resistant to paraphrase, which was partly why anthologists kept reprinting it beside footnotes that only multiplied interpretations."
+    },
+    "comprehend": {
+      "1": "Under exam conditions, she read the IPCC excerpt three times before she could confidently _____ its main claim about methane feedback—time she could not spare on the rest of the section.",
+      "2": "Archival work in three languages eventually let her _____ how the nineteenth-century famine reshaped migration corridors across the continent in ways census tables alone had obscured.",
+      "3": "During the fraud trial, jurors openly struggled to _____ the forensic accountant's color-coded charts until the defense attorney rebuilt them as plain-language timelines on poster board.",
+      "4": "Reviewing drone footage from headquarters, she could not truly _____ the scale of the bitumen spill until she stood at the riverbank, coughing at the chemical edge in the air.",
+      "5": "Developmental studies show children slowly learn to _____ verbal irony, yet playground sarcasm with layered insults often fools them well into middle school.",
+      "6": "Initialing the security pact at midnight, weary diplomats relied on bilingual aides to _____ every article, knowing mistranslation could strand peacekeepers without rules of engagement."
+    },
+    "abase": {
+      "1": "After two polite rejections from the same hiring manager, he refused to _____ himself a third time by camping in the lobby with coffee and begging for another interview slot.",
+      "2": "Cornered by executives eager for a scandal, the reporter would not _____ himself by repeating rumors he knew were fabricated just to secure a promotion to the investigative desk.",
+      "3": "Broadcast live, the CEO's apology felt calculated to _____ the junior intern publicly, forcing her to accept blame for a forecasting error her director had quietly approved.",
+      "4": "Despite sinking poll numbers, the columnist refused to _____ her ideological rival in print, even when editors dangled bonuses for a nastier takedown of his voting record.",
+      "5": "Kneeling for staged forgiveness beside a sponsor's logo, the talk-show host seemed to _____ himself before millions—an image that shocked viewers who remembered his war-correspondent career.",
+      "6": "Attorneys filed hazing charges detailing how veteran officers forced rookies through rituals meant to _____ them—strip pride with humiliating drills—before rebranding fear as squad loyalty."
+    },
+    "aesthetic": {
+      "1": "At heated preservation hearings, neighbors argued over the _____ of the proposed tower—whether its reflective glass façade belonged anywhere near brick row houses from the 1880s.",
+      "2": "The parks subcommittee clashed for months over the _____ goals of the downtown plaza—some members demanding minimalist concrete 'flex space,' others insisting on shade trees and pollinator beds.",
+      "3": "Her interior portfolio showed an _____ that leaned toward stark lines, poured concrete, and muted color, even when corporate clients begged for crystal chandeliers and brand-colored sparkle.",
+      "4": "Sneering reviewers barely acknowledged the film's lighting and sound-design _____ achievements because the third-act plot holes—time travel with no rules—made them too furious to care.",
+      "5": "Onboarding surveys showed users admired the budgeting app's restrained _____—muted icons, generous whitespace—enough that they forgave occasional lag during receipt uploads.",
+      "6": "Facing a bond cap, competing firms presented three _____ schemes for the library annex, each trying to balance construction bids against the mayor's stubborn taste for curtain-wall glass."
+    },
+    "derogatory": {
+      "1": "The editorial page used openly _____ language to describe the housing reform, belittling tenant organizers as naive idealists who had never signed a payroll check.",
+      "2": "Caught on a hot microphone after overtime, the coach's _____ remarks about the referee's eyesight drew a five-figure fine and a scripted apology aired before the next nationally televised game.",
+      "3": "Editors at the metro daily discovered that slipping _____ nicknames into headlines—mocking a councilwoman's weight—cost the columnist her syndication deal within a week of reader protests.",
+      "4": "The cartoonist insisted the caricature wasn't _____, but immigrant-rights groups read the exaggerated features and speech bubbles as a racial slur and organized a boycott of the paper.",
+      "5": "Updated HR training flagged persistent _____ banter—sexual nicknames, age jokes—as hostile-environment harassment even when longtime employees insisted everyone was 'just kidding around.'",
+      "6": "Teaching units on the 1920s, historians quoted the senator's _____ floor speeches about Southern and Eastern European immigrants to show how openly ethnic bias once aired in Congress."
+    },
+    "improvident": {
+      "1": "Living on freelance patches, his _____ spending—concert tickets, rideshares, impulse gadgets—left no savings for emergencies, so a single transmission repair emptied his checking account.",
+      "2": "Pressured by mortgage debt, an _____ smallholder sold steep hillside timber rights for pennies on the dollar, leaving root systems bare when monsoon rains triggered the landslide neighbors had feared.",
+      "3": "Posting glossy honeymoon photos from three continents, the couple's _____ splurge on suites and seaplanes quietly drained the savings account earmarked for a condo down payment.",
+      "4": "Chronic war and court extravagance left the kingdom's _____ rulers borrowing against uncollected future taxes until foreign creditors finally seized customs houses on the main harbor.",
+      "5": "Dinner companions found him charming but financially _____, tipping sommeliers generously while unopened utility bills yellowed in his desk drawer.",
+      "6": "Industry blogs called the midsize studio _____ for greenlighting three interconnected blockbusters without completion bonds or insurance on its aging action leads."
+    },
+    "cryptic": {
+      "1": "Taped inside the locker, the note contained a _____ message—just a string of primes and dashes—that homicide detectives could not interpret without the victim's old cryptography textbook.",
+      "2": "Mailed from a border town, the postcard carried a single _____ line—'Remember the blue door'—that only one cousin recognized as directions to their grandmother's smuggling hideout.",
+      "3": "Across three rounds of scholarship interviews, her smile remained just _____ enough that panelists argued afterward whether she had been bored, amused, or quietly judging their questions.",
+      "4": "The legacy compiler spat out an _____ error code; bleary engineers spent a full day tracing stack logs before discovering the culprit was a one-character typo in a header path.",
+      "5": "Faded portolan charts included _____ inked symbols—dots, stylized fish, crossed anchors—that apprentice sailors learned to decode like a second alphabet of hazards and freshwater.",
+      "6": "Between grocery lists, he left _____ sticky notes on the fridge—half surreal poems, half chore reminders—which his exasperated roommate photographed and filed under 'performance art.'"
+    },
+    "incisive": {
+      "1": "On the stand, her _____ questions—each built on the last contradiction—cut through the witness's rehearsed evasion until he admitted what had really happened in the alley.",
+      "2": "The Sunday book review was blessedly _____ without being cruel: it named structural flaws that in-house editors had politely ignored for years because the author was a reliable bestseller.",
+      "3": "Televised gavel-to-gavel, her _____ cross-examination exposed gaping holes in the alibi within the first twenty minutes, long before the defense could float an alternate suspect.",
+      "4": "The graduate student's long essay offered an _____ reading of the novel's debt politics, sharper in twelve pages than three competing conference panels that had talked past one another.",
+      "5": "Analysts credited the veteran quarterback's _____ pre-snap decisions—quick audibles, tight throws—for converting brutal third downs late in the playoff game.",
+      "6": "A truly _____ developmental editor can salvage a muddy nonfiction draft with a handful of well-placed cuts, reordered chapters, and one blunt question the author has been avoiding."
+    },
+    "staid": {
+      "1": "Marketing research showed the regional bank still preferred a deliberately _____ image—charcoal suits, hushed branches, conservative TV spots—because retirees associated flashier brands with hidden fees.",
+      "2": "Even as fintech apps promised neon interfaces and lottery-sized returns, the century-old mutual bank leaned on _____ branding—serif logotypes, oak-paneled lobbies—to reassure widows and pension committees.",
+      "3": "Arriving with bright blue hair and a nose ring, she hoped to shock her _____ suburban relatives before the annual reunion photograph on the golf-club lawn.",
+      "4": "On paper the finance conference looked _____—gray suits, hotel ballroom carpeting, endless bottled water—but billion-dollar acquisitions still closed in whispered hallway conversations between sessions.",
+      "5": "Reviewers complained the glossy sequel felt oddly _____ compared with the handheld chaos and jump-cut energy that had made the original indie horror film a cult phenomenon.",
+      "6": "At faculty mixers, his tweed-and-tie _____ demeanor concealed a private taste for harsh noise and microtonal string quartets he discussed only with a few graduate students over late coffee."
+    },
+    "pervasive": {
+      "1": "By the end of the decade, algorithmic social feeds had grown so _____ in teenage life that counselors tracked spikes in self-harm alongside daily screen-time logs.",
+      "2": "After the wildfire season, the acrid smell of smoke became _____ in the aging apartment tower, seeping through supposedly closed windows until laundry and hair carried the same ash note for weeks.",
+      "3": "In the statewide youth survey, self-reported social anxiety proved surprisingly _____, cited more often than grades, sports injuries, or family money stress as a reason for missed school days.",
+      "4": "Investigators concluded bribery was so _____ in the licensing department that honest inspectors assumed refusing cash envelopes would earn them punitive reassignments to night shifts.",
+      "5": "Behind the open-plan desks, the low hum of blade servers was _____ background noise—easy to tune out until a cooling failure silenced it and every engineer looked up at once.",
+      "6": "After the health minister's botched press conference, vaccine doubt grew _____ online, spreading through group chats faster than understaffed public-health teams could publish fact-checked rebuttals."
+    },
+    "speculation": {
+      "1": "Filed under 'analysis,' the column was little more than cocktail-party _____ about which downtown developers would bankroll a celebrity challenger for mayor next year.",
+      "2": "Investors condemned the business tabloid for mixing thin reporting with salacious _____ about the CEO's love life, tanking share prices on rumors no editor could verify.",
+      "3": "Crude futures swung wildly on trader _____ that sanctions on the petrostate might lift, even though diplomats insisted no draft agreement yet existed.",
+      "4": "At the dig site, senior archaeologists dismissed cable-news _____ that the coastal ruin was Atlantis, demanding stratigraphy and carbon dates instead of drone footage.",
+      "5": "His inherited fortune had dwindled through reckless _____ in preclinical biotech startups, most of which burned through Series A cash without ever dosing a patient.",
+      "6": "Morning shows filled dead air with breathless _____ about the royal wedding—designer guesses, guest-list fiction—though the palace released almost no confirmed details."
+    },
+    "antiquated": {
+      "1": "OSHA auditors noted the textile mill still relied on _____ looms and unguarded drive belts that should have been replaced decades earlier, when the original owner fled overseas competition.",
+      "2": "Corrosion finally doomed the factory's _____ catwalk safety rails, failing a surprise inspection and forcing a month-long shutdown that idled two hundred union machinists.",
+      "3": "Suburban districts phased out _____ middle-school typing classes—memorized tab stops on humming electrics—only after parent councils insisted budgets fund coding and robotics labs instead.",
+      "4": "At Thanksgiving, her bluntly _____ views on gender roles—who should cook, who should lead prayer—embarrassed college-age nieces who challenged her in front of the whole table.",
+      "5": "Judges admitted the state wiretap statute remained hopelessly _____ on digital privacy, drafted in an era of landlines before prosecutors could download entire smartphones as evidence.",
+      "6": "Beta testers mocked the startup's _____ administrative interface, comparing its gray dialog boxes and modal nightmares to productivity software once shipped on rainbow floppy disks."
+    },
+    "succinct": {
+      "1": "Shipped with the emergency ventilator kit, the instructions were refreshingly _____: three bolded bullet points that covered assembly, alarm codes, and cleaning—no motivational filler.",
+      "2": "Frustrated by dueling tomes of exhibits, the appellate judge demanded a ruthlessly _____ summary; teams worked overnight to compress a hundred pages into five sworn bullet points.",
+      "3": "Slid under the dean's door, his _____ resignation letter—two courteous sentences citing burnout—left HR scrambling to schedule exit interviews before the accreditation visit.",
+      "4": "Traffic engineers insist good highway signage must be _____: drivers hurtling at seventy miles per hour need to grasp a merge warning in the second before they pass the gantry.",
+      "5": "On the prison workshop wall, the poet's _____ free-verse lines—under twenty words each—carried more emotional weight for inmates than the novelist's sprawling donated paperbacks.",
+      "6": "Mentoring first-year associates, she drilled them to be _____ on client calls, respecting executives who had only five unbroken minutes between back-to-back video meetings."
+    },
+    "rancorous": {
+      "1": "After years of _____ fence-line disputes—barking dogs, leaf blowers at dawn, disputed property pins—the two families no longer exchanged words even at mandatory neighborhood association meetings.",
+      "2": "What began as mutual exhaustion curdled into a _____ divorce: even dividing paperback bookshelves required dueling lawyers, sworn inventories, and a court-appointed appraiser for vinyl records.",
+      "3": "Already tense contract talks turned openly _____ once the conglomerate threatened to freeze pensions retroactively, prompting the union to schedule a strike authorization vote within forty-eight hours.",
+      "4": "Livestream viewers watched the student debate grow so _____ that moderators cut microphones mid-sentence to stop racial insults from spreading across clipped viral clips.",
+      "5": "Monthly civic forums grew _____ after the city's bike-lane pilot pitted bleary suburban commuters against sleep-deprived parents who feared losing street parking in front of daycares.",
+      "6": "County archives revealed _____ feuds between the rival ranching families stretching across three generations of water-rights lawsuits, each judgment spawning a grudge-fueled appeal."
+    },
+    "incompatible": {
+      "1": "After a year of long-distance dating, their work schedules proved fundamentally _____ with any shared vacation: one could travel only during harvest season, the other only between fiscal quarters.",
+      "2": "The rushed district-wide OS update proved _____ with aging label printers, bricking devices in school nurses' offices the same week immunization records were due to the state.",
+      "3": "Engaged but honest, they admitted their life ambitions were emotionally _____: she yearned to restore her grandparents' orchard remotely while he chased promotions in glass downtown towers.",
+      "4": "Transplant coordinators delivered the crushing news that the siblings' blood types were immunologically _____ for a direct donation, forcing a wider, slower search through the national registry.",
+      "5": "On cross, defense counsel proved the cooperating witness's supposed timeline was flatly _____ with time-stamped traffic-camera footage from the bridge approach.",
+      "6": "The undergraduate lab manual warned in red ink that mixing those oxidizers and solvents is thermodynamically _____; a laminated chart beside the cabinet illustrated the expected fireball."
+    },
+    "churlish": {
+      "1": "At the engagement dinner, it was plainly _____ of him to ignore the host's toast and stare at his phone while relatives raised champagne flutes and the couple blushed at speeches.",
+      "2": "She knew it felt _____ to complain about free storm-shelter meals, yet volunteers had served them stone cold three nights running while generators failed in the gymnasium kitchen.",
+      "3": "When residents thanked him for shoveling the communal walk, the retired engineer offered only a _____ grunt, as if basic politeness insulted the seriousness of his snow calculations.",
+      "4": "Emerging writers circulated the critic's _____ tweet dismissing an entire season of debut novels as 'therapy PDFs,' discouraged that a national platform offered sarcasm instead of guidance.",
+      "5": "Sportsmanship codes meant refusing to shake the captain's hand after the semifinal was seen as _____ even by fans of the losing side who had booed the refs all night.",
+      "6": "Holidays later, she still regretted the _____ email she fired off to the neighbor who had left homemade jam on the porch—a snub that echoed down the block longer than the taste of berries."
+    },
+    "ribald": {
+      "1": "Past one a.m., the club comic leaned into _____ crowd-work about TSA pat-downs and ex-spouses, drawing howls from the late-night audience but outraged paragraphs from suburban reviewers.",
+      "2": "Waiting on a frayed mooring line, off-duty sailors swapped _____ sea stories on the pier, laughing loudly enough to startle sleeping gulls and scandalize tourists buying postcards.",
+      "3": "Facing walkouts at previews, the playwright defended her _____ Restoration dialogue as historically accurate to tavern speech, not merely modern shock value dressed in petticoats.",
+      "4": "After parents retreated to RV bunks, the scoutmasters' campfire songs turned cheerfully _____, verses smuggled from infantry units that definitely did not appear in the official handbook.",
+      "5": "Liability lawyers insisted editors tone down the novelist's _____ frontier humor for the high-school paperback, trimming two chapters of brothel banter that had sailed through the adult hardcover.",
+      "6": "Download charts showed the comedy podcast's _____ banter—double entendres about kitchen gadgets—earned a devoted audience and more than one furious email from family-brand advertisers."
+    },
+    "complacent": {
+      "1": "Riding a three-game win streak, the varsity team grew visibly _____, skipping film study and light practices until an unheralded opponent embarrassed them in the conference semifinal.",
+      "2": "Early blowouts made the defending champions _____, so coaches canceled extra drills—until a injury-riddled underdog shot lights-out from the arc on their home floor.",
+      "3": "For years the boutique agency remained _____ about cybersecurity, recycling weak passwords across accounts, until a ransomware breach emptied confidential client creative files onto paste sites.",
+      "4": "On the trail, she warned rally crowds against _____ optimism; headline polls, she insisted, could crater overnight after one debate gaffe or leaked opposition research.",
+      "5": "Municipal social-media accounts joked about moon-crater potholes until the city's _____ attitude vanished the week a bike commuter fractured a wrist and filed a high-profile lawsuit.",
+      "6": "He realized he had grown _____ inside his marriage, assuming affection required no maintenance—no date nights, no real listening—until his partner demanded couples counseling or separate leases."
+    },
+    "proliferation": {
+      "1": "The explosive _____ of consumer drones—under three hundred dollars, GPS-stabilized—raised urgent questions about backyard privacy, wildfire interference, and near-misses around commercial runways.",
+      "2": "After several YouTube stunts buzzed passenger jets, the _____ of hobby drones near hub airports forced regulators to redraw no-fly corridors and mandate remote ID transponders.",
+      "3": "During the outbreak, epidemiologists watched the _____ of vaccine misinformation on encrypted chats outpace understaffed moderators who could barely slow duplicate posts, let alone erase them.",
+      "4": "Cold War diplomats argued the partial test-ban treaty at least slowed the _____ of multi-megaton warheads, though hawks insisted any limit left their rivals secretly ahead.",
+      "5": "Direct-to-consumer marketing after cheap sequencing produced a dizzying _____ of genetic 'wellness' tests whose statistical limits most buyers—and many physicians—barely understood.",
+      "6": "Urban heat-island studies blamed the rapid _____ of reflective glass towers—each marketed as 'smart' density—for roasting downtown sidewalks every summer despite shade maps on planning slides."
+    },
+    "subsidize": {
+      "1": "Facing rural hospital closures, the legislature voted to _____ vanpool and intercity bus routes so aging commuters could reach dialysis and night-shift jobs without fares tripling on private carriers.",
+      "2": "Using federal relief dollars, the state agreed to _____ licensed childcare centers through the recession so laid-off parents could accept retraining slots without leaving toddlers in unsafe informal care.",
+      "3": "Successive farm bills chose to _____ corn and soy through crop insurance and ethanol mandates, indirectly shaping national diets—cheap sweeteners, feedlot beef—far beyond the heartland fields the policy was meant to protect.",
+      "4": "Cash-strapped cities still sometimes _____ billionaire-owned sports arenas, betting that hotel and sales taxes will cover bond debt even when independent auditors warn the math rarely works.",
+      "5": "Brussels climate planners proposed grants to _____ green hydrogen electrolysis plants, hoping to replace coal in steel furnaces before Asian competitors lock in long-term gas contracts.",
+      "6": "The legislature expanded tax-credit scholarships that _____ private religious academies indirectly, a mechanism critics labeled a voucher scheme routed through donors instead of direct public checks."
+    },
+    "despot": {
+      "1": "Within a year of the coup, the uniformed _____ ruled by fear—midnight arrests, censored papers—allowing no legal challenge to decrees rubber-stamped by a captive court.",
+      "2": "After whispered rumors of a palace coup, the aging _____ ordered mass arrests of officers and students alike, trusting terror to keep barracks loyal when paychecks arrived late.",
+      "3": "Investigative podcasts compared the tech CEO to a corner-office _____, surrounded by VPs too scared to deliver bad quarterly news until a short-seller published leaked spreadsheets.",
+      "4": "Revolutionaries toppled the seaside _____ in a week of barricades but then quarreled over ministries, struggling to build tax collection or courts in his violent absence.",
+      "5": "The fantasy novel's gilt-robed _____ feasted in a mirrored hall while drought-stricken peasants beyond the capital walls traded children for sacks of millet.",
+      "6": "Graduate seminars still debate whether each historical _____ begins as a sincere reformer who discovers intimidation and purges pay faster than patiently building rule of law."
+    },
+    "ingenuous": {
+      "1": "Her sunny, _____ trust in strangers—offering rides, sharing apartment codes—worried her parents, who feared she was too frank and easily misled by anyone with a sob story.",
+      "2": "At the press club panel, her _____ question—'Why would anyone cheat on ethics disclosures?'—drew bitter laughter from beat reporters who covered graft daily.",
+      "3": "The robocall scam specifically targeted _____ retirees who believed every official-sounding voice claiming their Social Security number had been 'suspended.'",
+      "4": "Campaign ads cast him as an _____ outsider in a borrowed flannel, though statehouse reporters knew he had lobbied for fracking exemptions behind closed doors for a decade.",
+      "5": "Film critics found the action hero implausibly _____ for a veteran of three wars; he trusted double agents because the screenplay needed a third-act twist more than psychological realism.",
+      "6": "Her _____ faith in peer-reviewed journals lasted until a retracted neuroimaging paper gutted the thesis chapter she had already defended in a job talk."
+    },
+    "acquiesce": {
+      "1": "Privately fuming at the detour, he did not like the road-trip plan but chose to _____ rather than prolong another argument in an overheated minivan full of tired relatives.",
+      "2": "Facing pressure from the campaign manager, she would not _____ to a demand that she apologize for reporting accurate—if politically painful—turnout numbers verified by county clerks.",
+      "3": "After midnight calls from counsel, the exhausted board chose to _____ quietly, signing the hostile merger rather than burn cash fighting institutional shareholders in Delaware court.",
+      "4": "Child psychologists warn that parents who _____ to every tantrum over screen time soon lose control of bedtimes, homework, and any pretense of household rules.",
+      "5": "Outgunned on legal fees, minority partners _____ to punitive buyout terms, knowing protracted litigation would bankrupt their families long before discovery proved fiduciary betrayal.",
+      "6": "The firebrand organizer hated to _____ on principle, yet she held her nose and accepted watered-down tenant protections to keep the fragile citywide coalition from splintering before the vote."
+    },
+    "pedestrian": {
+      "1": "Advance reviews warned that the thriller's plot was disappointingly _____: nothing genuinely surprising happened between the prologue corpse and the epilogue press conference.",
+      "2": "Devoted readers complained the fantasy sequel's arc felt disappointingly _____; by the second act they had predicted every prophecy twist leaked in Reddit spoiler threads.",
+      "3": "Festival critics praised the desert cinematography but dismissed the dialogue as _____ and overloaded with action-movie clichés better suited to a trailer than a two-hour film.",
+      "4": "Gallery openings surprised newcomers when his _____ taste in music—mainstream pop playlists on repeat—clashed with the violent, avant-garde canvases that sold for six figures.",
+      "5": "Slides dense with stock photography made the keynote _____ enough that half the convention hall audience quietly answered email under folding tables.",
+      "6": "Straight out of business school, she feared a _____ career reconciling spreadsheets until a housing nonprofit offered forensic accounting work that felt morally urgent."
+    },
+    "concord": {
+      "1": "Signed on neutral ground, the river treaty established fragile _____ between the former rivals, who pledged to resolve border skirmishes through arbitration instead of artillery duels.",
+      "2": "Along the seasonal trade route, nomadic bands maintained practical _____ for a year—fair barter, shared wells—until drought shrank grazing land and old blood feuds reignited.",
+      "3": "During conservatory juries, master teachers spoke of elusive _____ between ear and hand, that rare hour when études stop feeling like math and start singing without conscious effort.",
+      "4": "The philosopher's long essay sought careful _____ between empirical science and lived faith without flattening either tradition into vague metaphor about 'wonder.'",
+      "5": "Shockingly rare _____ among three feuding city councils finally let pooled emergency funds reach flooded river towns before mold ruined every ground-floor classroom.",
+      "6": "In couples therapy, the clinician framed sustainable _____ not as constant agreement but as workable peace—enough trust to sleep in the same house after hard conversations."
+    },
+    "flagrant": {
+      "1": "The honor committee ruled it a _____ violation of academic integrity to submit essays patched together from uncited online encyclopedia paragraphs, especially after the plagiarism workshop.",
+      "2": "Copying a lab partner's results verbatim—including her typo in the molar mass—was a _____ violation that cost him the entire semester, not just a zero on one report.",
+      "3": "After slow-motion replay on the arena jumbotron, the crew chief assessed a _____ foul: the elbow to the jaw was clearly intentional, not a flailing rebound.",
+      "4": "Forensic auditors uncovered _____ double billing: invoices for overnight security shifts that matched timecards from guards who had never been assigned those addresses.",
+      "5": "Mourners in the front pew considered it _____ disrespect to thumb through glowing texts during the eulogy, though the teenager insisted a family emergency justified the screen light.",
+      "6": "Whistleblower videos documented the refinery's _____ disregard for emissions limits—flares burning off benzene at midnight—yet civil fines still looked trivial beside quarterly profits."
+    },
+    "ineffable": {
+      "1": "Standing on the South Rim at dawn, she tried to describe an almost _____ beauty—layered reds breathing through mist—that her phone's panorama kept flattening into postcard noise.",
+      "2": "Barefoot pilgrims described an _____ calm inside the marble shrine, a pressurized hush that guidebooks kept failing to capture with words like 'serene' or 'holy.'",
+      "3": "After the stillbirth, her grief felt _____ to friends who stood nearby with casseroles, knowing any sentence starting 'at least' would shrink a loss that had no tidy moral.",
+      "4": "In rehearsal, the composer chased an _____ blend of detuned strings and breath noise, trusting audiences would feel the uncanny tension before critics named it in reviews.",
+      "5": "Deployed overseas, their ink-smudged love letters strained toward the _____, abandoning grammar mid-paragraph whenever longing outran the vocabulary their high-school teachers had allowed.",
+      "6": "Lazy reviewers invoked the _____ when praising the art film's opaque ending, though exhausted viewers sometimes wanted narrative clarity more than mystical fog."
+    },
+    "adroit": {
+      "1": "Under surgical microscopes, the attending was famously _____ with angled instruments, completing the delicate arterial switch on a preemie in record time without a blood-transfusion crisis.",
+      "2": "During the union lockout, the federal mediator proved _____ at reframing personal insults hurled across the table as concrete safety concerns both sides could actually negotiate.",
+      "3": "NICU fellows praised her _____ hands: sutures on translucent neonatal skin looked microscopic yet held perfectly through ventilator tweaks parents barely dared to watch.",
+      "4": "Running the campaign field offices, he was less _____ with spreadsheets than with terrified volunteers, so he delegated budget models to quieter partners who thrived in quiet rows.",
+      "5": "The gallery thief was _____ enough to bypass motion sensors the manufacturer swore were foolproof, leaving guards studying empty walls and a single smudged fingerprint near the fire exit.",
+      "6": "Throwing a dinner for rival in-laws, a truly _____ host senses which guest needs a self-deprecating joke to exhale and which needs a quiet corner away from the political arguments."
+    },
+    "tangible": {
+      "1": "After months of zoning fights and grant writing, the mutual-aid group finally produced _____ results: a signed pantry lease, industrial shelving, and freezers humming with donated produce.",
+      "2": "Peer reviewers told the materials lab that after years of computational theory they owed the world some _____ proof—a physical prototype investors could heft in a trade-show booth.",
+      "3": "Cardiac rehab nurses pointed out that the benefits of daily walking became _____ within weeks when home cuffs showed measurably lower morning blood pressure printed on graph paper.",
+      "4": "Therapists cautioned that grief rarely offers _____ milestones; healing often hides in smaller nightmares, slightly steadier meals, and the first day you laugh without guilt.",
+      "5": "Startup counsel warned that the handshake deal lacked _____ delivery deadlines, so neither side could sue for breach when feature slips stretched from quarters into years.",
+      "6": "Burned out on mission statements, the organizer preferred _____ campaign goals—doors knocked, signatures verified—instead of abstract promises to 'shift the narrative.'"
+    },
+    "exotic": {
+      "1": "The conservatory's climate-controlled wing featured _____ orchids trucked from misty highland forests most visitors would never trek through, their petals veined like insect wings.",
+      "2": "APHIS inspectors blocked shipments of _____ grass seeds that heirloom gardeners coveted for rumored drought resistance, citing incomplete pest-risk assessments.",
+      "3": "Clutching phrasebooks, tourists photographed the wet market as _____ spectacle, while retirees in house slippers haggled there daily over persimmons and fish heads for breakfast soup.",
+      "4": "The contemporary choreographer blended gestures some critics labeled _____—Balinese wrists, hip-hop isolations—into a single fluid routine about migration and jet lag.",
+      "5": "The skeptical chef dismissed the fusion plate as _____ for its own sake: neon flowers, scorching chilies, no balance, no narrative tying the ingredients to an actual region.",
+      "6": "Field teams warned that _____ aquarium pets—foot-long plecos, flashy cichlids—dumped into suburban canals during moves could outcompete and scrape native sunfish toward local extinction."
+    },
+    "ludicrous": {
+      "1": "Facing a stack of zeroes, the eighth grader insisted his homework had vanished into another parallel dimension, a claim so _____ that even the stern teacher snorted before assigning detention.",
+      "2": "The scholarship student's cover story—that aliens had tractor-beamed his term paper—was so _____ the AP Lit teacher photocopied it for a unit on unreliable narrators and shifting tone.",
+      "3": "After the municipal water report came back clean, paying six dollars for branded bottled water at the stadium struck her as morally _____ when refill stations stood fifty feet away.",
+      "4": "The supervillain's weather-control scheme was _____ on paper—stealing satellites with zip lines—yet the screenplay treated it as genius because the studio needed a third-act set piece.",
+      "5": "The café owner's Yelp saga peaked when a customer demanded a full refund for an oat latte already drunk, a _____ level of entitlement the baristas screenshot for their group chat.",
+      "6": "Slipping into the high-school reunion, he imagined his _____ disguise—drugstore mustache, mirrored aviators—made him anonymous, but the yearbook editor recognized his laugh in seconds."
+    },
+    "detractor": {
+      "1": "Every bestselling novelist accumulates vocal _____ who insist the prose is overrated sentimental fluff—yet airport paperbacks keep selling through multiple printings.",
+      "2": "Each celebrated scientific breakthrough attracts bitter _____ who insist the discovery was luck, theft of a grad student's idea, or naked hype manufactured by university press offices.",
+      "3": "In the expanded edition, the historian answered her academic _____ in the footnotes—line by line, citation by citation—with an icy patience that unnerved rivals who preferred conference ambushes.",
+      "4": "Opposition researchers acting as the candidate's _____ seized on a single hot-mic gaffe, looping it in thirty-second ads until swing-state undecideds wobbled in tracking polls.",
+      "5": "Anonymous Substack _____ claimed the disaster-relief charity blew donor money on overhead, willfully ignoring audited 990s that showed volunteer labor and in-kind donations.",
+      "6": "Even friendly _____ on the advisory board warned her two-day shipping plan was bold—perhaps recklessly bold—for a first-time founder bootstrapping without a logistics partner."
+    },
+    "sagacious": {
+      "1": "On the first day of trial, the _____ federal judge saw through the defendant's alibi and asked one quiet timeline question that made the lie unravel without her raising her voice.",
+      "2": "Snow already erasing the trail markers, the _____ village elder advised the foreign trekkers to wait out the storm in the stone hut rather than march hungry into the avalanche-prone pass.",
+      "3": "Burnt by yes-men, angel investors sought _____ counsel from advisers willing to torch half the slides in a glossy pitch deck instead of praising imaginary addressable markets.",
+      "4": "Her _____ midnight reading of the acquisition contract caught a buried change-of-control clause that would have triggered nine-figure payouts the acquirer's lawyers hoped exhaustion would hide.",
+      "5": "The novel's _____ first-person narrator sees through flattery at embassy parties, yet still chooses small kindnesses—rides, translated menus—when they cost her almost nothing.",
+      "6": "A genuinely _____ basketball coach benches a scoring star who refuses to pass out of double-teams, protecting long-term team rhythm over short-term headlines and agent phone calls."
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "day": 128,
+  "questions": [
+    {
+      "question": "Animosity most nearly means:",
+      "choices": [
+        "Calm and dignified; to administer a sedative drug to",
+        "Strong hostility; active and deep-seated ill will",
+        "Very weak or slight; of little substance; barely holding together",
+        "Relating to the intellect; intellectual rather than emotional"
+      ],
+      "correctIndex": 1,
+      "definition": "strong hostility; active and deep-seated ill will",
+      "word": "animosity"
+    },
+    {
+      "question": "The _____ provisions of the tax code \u2014 the specific exclusions, the historical exceptions, the rules that made sense only in the context of the political moment that produced them \u2014 were navigable only by specialists who had spent years acquiring the map.",
+      "choices": [
+        "Pernicious",
+        "Boisterous",
+        "Arcane",
+        "Preoccupation"
+      ],
+      "correctIndex": 2,
+      "definition": "known or understood by very few; mysterious and obscure",
+      "word": "arcane",
+      "contextVariant": 1
+    },
+    {
+      "question": "Blasphemous most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Sacrilegious against something held sacred; profanely irreverent",
+        "The state of being holy or sacred; ultimate importance and inviolability"
+      ],
+      "correctIndex": 2,
+      "definition": "sacrilegious against something held sacred; profanely irreverent",
+      "word": "blasphemous"
+    },
+    {
+      "question": "The _____ welcome \u2014 the noise, the movement, the immediate absorption into the group \u2014 was either generous or overwhelming depending on whether the arriving person was looking for that kind of warmth or needed a quieter form of it.",
+      "choices": [
+        "Concede",
+        "Boisterous",
+        "Tenuous",
+        "Preoccupation"
+      ],
+      "correctIndex": 1,
+      "definition": "noisy, energetic, and cheerful; rough and rowdy",
+      "word": "boisterous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Imperious most nearly means:",
+      "choices": [
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "Arrogant and domineering; expecting unquestioning obedience",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Calm and dignified; to administer a sedative drug to"
+      ],
+      "correctIndex": 1,
+      "definition": "arrogant and domineering; expecting unquestioning obedience",
+      "word": "imperious"
+    },
+    {
+      "question": "The research was _____ to most practitioners \u2014 not because they lacked intelligence but because the publication format, the vocabulary, and the paywall combined to make the relevant findings available only to people who were already working within the academic context.",
+      "choices": [
+        "Arcane",
+        "Blasphemous",
+        "Inaccessible",
+        "Mercenary"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be reached or entered; not available or understood by most people",
+      "word": "inaccessible",
+      "contextVariant": 1
+    },
+    {
+      "question": "Innuendo most nearly means:",
+      "choices": [
+        "Very weak or slight; of little substance; barely holding together",
+        "Fearless and adventurous; undaunted in the face of danger",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 2,
+      "definition": "an indirect or subtle reference to something discreditable; an insinuation",
+      "word": "innuendo"
+    },
+    {
+      "question": "The _____ correspondent had reported from twelve conflict zones over twenty years \u2014 not from a lack of fear, which she described as substantial, but from the conviction that the stories needed to be told by someone who was actually there.",
+      "choices": [
+        "Intrepid",
+        "Sedate",
+        "Preoccupation",
+        "Animosity"
+      ],
+      "correctIndex": 0,
+      "definition": "fearless and adventurous; undaunted in the face of danger",
+      "word": "intrepid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ornate most nearly means:",
+      "choices": [
+        "Unable to be reached or entered; not available or understood by most people",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "To hinder or restrain an action or process; to make someone feel constrained"
+      ],
+      "correctIndex": 1,
+      "definition": "elaborately adorned; using many ornaments or intricate design",
+      "word": "ornate"
+    },
+    {
+      "question": "The _____ with the outcome \u2014 the inability to engage with the present because the future was consuming the available attention \u2014 was both the product of caring about the outcome and the mechanism that made the path to the outcome harder.",
+      "choices": [
+        "Concede",
+        "Sedate",
+        "Pernicious",
+        "Preoccupation"
+      ],
+      "correctIndex": 3,
+      "definition": "the state of being absorbed in thought; something that dominates one's mind",
+      "word": "preoccupation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Cerebral most nearly means:",
+      "choices": [
+        "Relating to the intellect; intellectual rather than emotional",
+        "To encourage the development of something; to bring up a child not one's own",
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to the intellect; intellectual rather than emotional",
+      "word": "cerebral"
+    },
+    {
+      "question": "The essay examines when _____ ing is intellectually honest \u2014 when evidence has changed or new arguments have been introduced \u2014 and when it is merely social, a response to pressure rather than to the weight of the counterevidence.",
+      "choices": [
+        "Arcane",
+        "Concede",
+        "Sedate",
+        "Cerebral"
+      ],
+      "correctIndex": 1,
+      "definition": "to admit that something is true or valid after resisting it; to yield or surrender",
+      "word": "concede",
+      "contextVariant": 2
+    },
+    {
+      "question": "Foster most nearly means:",
+      "choices": [
+        "Unable to be reached or entered; not available or understood by most people",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "To encourage the development of something; to bring up a child not one's own",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly"
+      ],
+      "correctIndex": 2,
+      "definition": "to encourage the development of something; to bring up a child not one's own",
+      "word": "foster"
+    },
+    {
+      "question": "The essay examines how surveillance _____ s behavior \u2014 not only the behavior that is surveilled but the behavior that is not, because the person being surveilled changes their behavior across contexts in response to the awareness of being watched.",
+      "choices": [
+        "Mercenary",
+        "Foster",
+        "Inhibit",
+        "Tenuous"
+      ],
+      "correctIndex": 2,
+      "definition": "to hinder or restrain an action or process; to make someone feel constrained",
+      "word": "inhibit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Mercenary most nearly means:",
+      "choices": [
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "Calm and dignified; to administer a sedative drug to",
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "To encourage the development of something; to bring up a child not one's own"
+      ],
+      "correctIndex": 2,
+      "definition": "primarily concerned with money; motivated by greed rather than principle",
+      "word": "mercenary"
+    },
+    {
+      "question": "The essay identifies the _____ aspect of the assumption not as what it claims but as what it makes invisible \u2014 the things that the assumption frames as natural or inevitable rather than as choices, which is where its actual influence on behavior lives.",
+      "choices": [
+        "Pernicious",
+        "Boisterous",
+        "Intrepid",
+        "Sanctity"
+      ],
+      "correctIndex": 0,
+      "definition": "having a harmful effect, especially in a gradual or subtle way; deadly",
+      "word": "pernicious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Putrid most nearly means:",
+      "choices": [
+        "Relating to the intellect; intellectual rather than emotional",
+        "Known or understood by very few; mysterious and obscure",
+        "Calm and dignified; to administer a sedative drug to",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 3,
+      "definition": "decomposed and smelling very bad; morally reprehensible",
+      "word": "putrid"
+    },
+    {
+      "question": "The essay examines the claim to _____ \u2014 the invocation of inviolability, the assertion that this particular thing is beyond negotiation \u2014 and asks what kind of claim it is: empirical, moral, or rhetorical.",
+      "choices": [
+        "Blasphemous",
+        "Inhibit",
+        "Mercenary",
+        "Sanctity"
+      ],
+      "correctIndex": 3,
+      "definition": "the state of being holy or sacred; ultimate importance and inviolability",
+      "word": "sanctity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sedate most nearly means:",
+      "choices": [
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "Calm and dignified; to administer a sedative drug to",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Strong hostility; active and deep-seated ill will"
+      ],
+      "correctIndex": 1,
+      "definition": "calm and dignified; to administer a sedative drug to",
+      "word": "sedate"
+    },
+    {
+      "question": "The essay examines the _____ hold that the new government had on power \u2014 the coalition fragile, the majority narrow, the opposition organized \u2014 and asks what would be possible in the window before the fragility became collapse.",
+      "choices": [
+        "Putrid",
+        "Tenuous",
+        "Animosity",
+        "Arcane"
+      ],
+      "correctIndex": 1,
+      "definition": "very weak or slight; of little substance; barely holding together",
+      "word": "tenuous",
+      "contextVariant": 2
+    }
+  ]
+}

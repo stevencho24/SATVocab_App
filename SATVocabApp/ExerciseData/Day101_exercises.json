@@ -1,0 +1,380 @@
+{
+  "day": 101,
+  "questions": [
+    {
+      "question": "Abstemious most nearly means:",
+      "choices": [
+        "To hinder or obstruct the movement or progress of",
+        "Beyond what is normal or natural; extraordinary",
+        "Showing dedication and careful, persistent work",
+        "Not self-indulgent; restrained, especially in eating and drinking"
+      ],
+      "correctIndex": 3,
+      "definition": "not self-indulgent; restrained, especially in eating and drinking",
+      "word": "abstemious"
+    },
+    {
+      "question": "A population _____ ed to a particular level of service experiences the withdrawal of that service as a loss rather than a return to what it had before \u2014 the standard having shifted until it became the baseline from which reduction is measured.",
+      "choices": [
+        "Accustom",
+        "Decrepit",
+        "Nadir",
+        "Tantamount"
+      ],
+      "correctIndex": 0,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom",
+      "contextVariant": 6
+    },
+    {
+      "question": "Articulate most nearly means:",
+      "choices": [
+        "Able to express ideas clearly and effectively; to express or explain clearly",
+        "To make familiar with something through repeated exposure",
+        "Showing dedication and careful, persistent work",
+        "To hinder or obstruct the movement or progress of"
+      ],
+      "correctIndex": 0,
+      "definition": "able to express ideas clearly and effectively; to express or explain clearly",
+      "word": "articulate"
+    },
+    {
+      "question": "A _____ editor is not one who works quickly but one who works thoroughly \u2014 the hours spent on a single paragraph, the willingness to question what has been accepted, the refusal to let convenience substitute for precision.",
+      "choices": [
+        "Perpetuate",
+        "Accustom",
+        "Assiduous",
+        "Deter"
+      ],
+      "correctIndex": 2,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Catalyst most nearly means:",
+      "choices": [
+        "Something that causes or accelerates change without being permanently affected",
+        "To discourage from doing something through fear or doubt",
+        "The lowest point; the worst moment of a particular situation",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 0,
+      "definition": "something that causes or accelerates change without being permanently affected",
+      "word": "catalyst"
+    },
+    {
+      "question": "The book functions as both _____ and argument: it documents the sequence of events and simultaneously builds a case about what those events demonstrate, trusting that the documentation will carry the argument.",
+      "choices": [
+        "Fortify",
+        "Chronicle",
+        "Articulate",
+        "Catalyst"
+      ],
+      "correctIndex": 1,
+      "definition": "a factual written account of events in order of occurrence",
+      "word": "chronicle",
+      "contextVariant": 5
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "The lowest point; the worst moment of a particular situation",
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "To strengthen against attack or weakness; to reinforce",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 3,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The essay uses the _____ institution as a case study \u2014 an organization that had been significant, had served its purpose, and now existed primarily to justify the continuation of the staff who administered it.",
+      "choices": [
+        "Articulate",
+        "Explosive",
+        "Inherent",
+        "Decrepit"
+      ],
+      "correctIndex": 3,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit",
+      "contextVariant": 6
+    },
+    {
+      "question": "Desultory most nearly means:",
+      "choices": [
+        "To make familiar with something through repeated exposure",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Something that causes or accelerates change without being permanently affected",
+        "Deliberate and unprovoked; merciless; sexually unrestrained"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory"
+    },
+    {
+      "question": "The warning label was designed to _____ casual misuse but not to prevent determined misuse \u2014 the assumption being that the casual misuser was the addressable audience, and that someone determined enough would find a way regardless of the label.",
+      "choices": [
+        "Decrepit",
+        "Hamper",
+        "Deter",
+        "Preternatural"
+      ],
+      "correctIndex": 2,
+      "definition": "to discourage from doing something through fear or doubt",
+      "word": "deter",
+      "contextVariant": 4
+    },
+    {
+      "question": "Disavow most nearly means:",
+      "choices": [
+        "Aggressively greedy; excessively grasping",
+        "A factual written account of events in order of occurrence",
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "To deny any knowledge of or responsibility for; to repudiate"
+      ],
+      "correctIndex": 3,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow"
+    },
+    {
+      "question": "The reaction in the comments was _____ \u2014 within four hours the post had generated more engagement than anything the account had published before \u2014 in a way that had not been predicted by any previous signal and could not be reproduced deliberately afterward.",
+      "choices": [
+        "Hamper",
+        "Explosive",
+        "Decrepit",
+        "Fortify"
+      ],
+      "correctIndex": 1,
+      "definition": "liable to sudden, violent increase or release; tending to cause strong reactions",
+      "word": "explosive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Fortify most nearly means:",
+      "choices": [
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "To strengthen against attack or weakness; to reinforce",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Worn out or ruined because of age or neglect"
+      ],
+      "correctIndex": 1,
+      "definition": "to strengthen against attack or weakness; to reinforce",
+      "word": "fortify"
+    },
+    {
+      "question": "She had grown up with _____ celebrations \u2014 the volume, the color, the excess \u2014 and found the restrained aesthetics of her new professional environment either elegant or affectless, depending on her mood.",
+      "choices": [
+        "Gaudy",
+        "Inimitable",
+        "Fortify",
+        "Deter"
+      ],
+      "correctIndex": 0,
+      "definition": "extravagantly bright or showy in a tasteless way",
+      "word": "gaudy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Hamper most nearly means:",
+      "choices": [
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To hinder or obstruct the movement or progress of",
+        "Able to express ideas clearly and effectively; to express or explain clearly",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection"
+      ],
+      "correctIndex": 1,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper"
+    },
+    {
+      "question": "She had tried to give _____ advice and found that the attempt produced advice that neither party found useful \u2014 the refusal to take a position was read as a failure to engage, and what was intended as neutrality was received as indifference.",
+      "choices": [
+        "Impartial",
+        "Decrepit",
+        "Assiduous",
+        "Explosive"
+      ],
+      "correctIndex": 0,
+      "definition": "treating all competitors equally; not favoring any side; fair",
+      "word": "impartial",
+      "contextVariant": 4
+    },
+    {
+      "question": "Infamous most nearly means:",
+      "choices": [
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "Existing as a natural and permanent part of something",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 1,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous"
+    },
+    {
+      "question": "The process had _____ inefficiencies that optimization could reduce but not eliminate \u2014 because the inefficiencies were consequences of the constraints that made the process do what it needed to do.",
+      "choices": [
+        "Inherent",
+        "Provoke",
+        "Impartial",
+        "Sedulous"
+      ],
+      "correctIndex": 0,
+      "definition": "existing as a natural and permanent part of something",
+      "word": "inherent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inimitable most nearly means:",
+      "choices": [
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "The lowest point; the worst moment of a particular situation",
+        "So distinctive as to be impossible to copy"
+      ],
+      "correctIndex": 3,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable"
+    },
+    {
+      "question": "Her confidence had reached its _____ during the second year \u2014 the gap between what she had expected to be and what she was becoming visible enough to produce real doubt \u2014 and the subsequent recovery was built on a more accurate understanding of her actual starting point.",
+      "choices": [
+        "Decrepit",
+        "Infamous",
+        "Nadir",
+        "Venal"
+      ],
+      "correctIndex": 2,
+      "definition": "the lowest point; the worst moment of a particular situation",
+      "word": "nadir",
+      "contextVariant": 4
+    },
+    {
+      "question": "Perpetuate most nearly means:",
+      "choices": [
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "To make familiar with something through repeated exposure",
+        "To make something continue indefinitely",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 2,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate"
+    },
+    {
+      "question": "She had a _____ of ideas for the first chapter and nothing usable for any subsequent one \u2014 a distribution of creative energy that experience had taught her to manage rather than follow, since beginnings are generative in ways that middles and endings are not.",
+      "choices": [
+        "Nadir",
+        "Deter",
+        "Plethora",
+        "Provoke"
+      ],
+      "correctIndex": 2,
+      "definition": "an excess or overabundance of something",
+      "word": "plethora",
+      "contextVariant": 5
+    },
+    {
+      "question": "Preternatural most nearly means:",
+      "choices": [
+        "Beyond what is normal or natural; extraordinary",
+        "Showing great care, persistence, and effort; diligent",
+        "Treating all competitors equally; not favoring any side; fair",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection"
+      ],
+      "correctIndex": 0,
+      "definition": "beyond what is normal or natural; extraordinary",
+      "word": "preternatural"
+    },
+    {
+      "question": "The discovery _____ d decades of subsequent research \u2014 not because it answered the central question but because it made the central question so much more interesting that the community redirected its collective effort toward it.",
+      "choices": [
+        "Desultory",
+        "Remunerative",
+        "Perpetuate",
+        "Provoke"
+      ],
+      "correctIndex": 3,
+      "definition": "to stimulate a reaction; to deliberately anger or irritate",
+      "word": "provoke",
+      "contextVariant": 5
+    },
+    {
+      "question": "Rapacious most nearly means:",
+      "choices": [
+        "To make familiar with something through repeated exposure",
+        "Aggressively greedy; excessively grasping",
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "So distinctive as to be impossible to copy"
+      ],
+      "correctIndex": 1,
+      "definition": "aggressively greedy; excessively grasping",
+      "word": "rapacious"
+    },
+    {
+      "question": "The transition to a less _____ field was made possible by ten years of savings at a rate that required sustained discipline \u2014 a discipline that had been the point, executed specifically so that the transition would be possible when the opportunity to make it appeared.",
+      "choices": [
+        "Inimitable",
+        "Infamous",
+        "Remunerative",
+        "Articulate"
+      ],
+      "correctIndex": 2,
+      "definition": "financially rewarding; producing profit or payment",
+      "word": "remunerative",
+      "contextVariant": 5
+    },
+    {
+      "question": "Sedulous most nearly means:",
+      "choices": [
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "Something that causes or accelerates change without being permanently affected",
+        "Showing great care, persistence, and effort; diligent",
+        "Showing dedication and careful, persistent work"
+      ],
+      "correctIndex": 3,
+      "definition": "showing dedication and careful, persistent work",
+      "word": "sedulous"
+    },
+    {
+      "question": "The editorial decision to omit the context was _____ to a misrepresentation \u2014 accurate in every particular, false in its implication, a product of the selection that is sometimes more dishonest than fabrication.",
+      "choices": [
+        "Impartial",
+        "Tantamount",
+        "Decrepit",
+        "Sedulous"
+      ],
+      "correctIndex": 1,
+      "definition": "equivalent in seriousness or effect to; virtually the same as",
+      "word": "tantamount",
+      "contextVariant": 4
+    },
+    {
+      "question": "Venal most nearly means:",
+      "choices": [
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "To make familiar with something through repeated exposure",
+        "To strengthen against attack or weakness; to reinforce",
+        "To discourage from doing something through fear or doubt"
+      ],
+      "correctIndex": 0,
+      "definition": "open to bribery; motivated by personal gain at the expense of integrity",
+      "word": "venal"
+    },
+    {
+      "question": "She found the characterization of her spending as _____ both inaccurate and revealing \u2014 the amounts had been large by her previous standards and calibrated, not impulsive, by her current ones \u2014 and the judgment embedded in the word told her something about the judge.",
+      "choices": [
+        "Wanton",
+        "Fortify",
+        "Venal",
+        "Inherent"
+      ],
+      "correctIndex": 0,
+      "definition": "deliberate and unprovoked; merciless; sexually unrestrained",
+      "word": "wanton",
+      "contextVariant": 4
+    }
+  ]
+}

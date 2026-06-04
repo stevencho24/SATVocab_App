@@ -1,0 +1,380 @@
+{
+  "day": 53,
+  "questions": [
+    {
+      "question": "Bewilder most nearly means:",
+      "choices": [
+        "To support or strengthen",
+        "To cover or hide; a cloth covering",
+        "To mislead; to trick into believing something false",
+        "To confuse greatly; to puzzle"
+      ],
+      "correctIndex": 3,
+      "definition": "to confuse greatly; to puzzle",
+      "word": "bewilder"
+    },
+    {
+      "question": "The principal used data to _____ the case for smaller class sizes.",
+      "choices": [
+        "Disprove",
+        "Adhere",
+        "Habituate",
+        "Bolster"
+      ],
+      "correctIndex": 3,
+      "definition": "to support or strengthen",
+      "word": "bolster",
+      "contextVariant": 1
+    },
+    {
+      "question": "Decadence most nearly means:",
+      "choices": [
+        "Ability to float; cheerfulness",
+        "Moral or cultural decline, often with luxury and excess",
+        "To mislead; to trick into believing something false",
+        "A forceful protest; a strong objection"
+      ],
+      "correctIndex": 1,
+      "definition": "moral or cultural decline, often with luxury and excess",
+      "word": "decadence"
+    },
+    {
+      "question": "The unexpected question seemed to _____ him, and he stalled by repeating the prompt.",
+      "choices": [
+        "Disconcert",
+        "Decadence",
+        "Relent",
+        "Bewilder"
+      ],
+      "correctIndex": 0,
+      "definition": "to unsettle; to disturb confidence",
+      "word": "disconcert",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exorbitant most nearly means:",
+      "choices": [
+        "Very careful and precise",
+        "To make accustomed; to condition",
+        "To understand deeply; (also) a measure of depth",
+        "Unreasonably high; excessive"
+      ],
+      "correctIndex": 3,
+      "definition": "unreasonably high; excessive",
+      "word": "exorbitant"
+    },
+    {
+      "question": "She couldn\u2019t _____ why he would lie about something so easy to verify.",
+      "choices": [
+        "Expedite",
+        "Lavish",
+        "Habituate",
+        "Fathom"
+      ],
+      "correctIndex": 3,
+      "definition": "to understand deeply; (also) a measure of depth",
+      "word": "fathom",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lavish most nearly means:",
+      "choices": [
+        "Very generous or extravagant; abundant",
+        "Ability to float; cheerfulness",
+        "Not sincere; pretending to be honest",
+        "To replace; to take the place of"
+      ],
+      "correctIndex": 0,
+      "definition": "very generous or extravagant; abundant",
+      "word": "lavish"
+    },
+    {
+      "question": "Her _____ was polite but firm, explaining why the new rule would punish the wrong students.",
+      "choices": [
+        "Fathom",
+        "Remonstrance",
+        "Bolster",
+        "Propensity"
+      ],
+      "correctIndex": 1,
+      "definition": "a forceful protest; a strong objection",
+      "word": "remonstrance",
+      "contextVariant": 1
+    },
+    {
+      "question": "Supplant most nearly means:",
+      "choices": [
+        "To replace; to take the place of",
+        "To unsettle; to disturb confidence",
+        "To list one by one; to count",
+        "Very careful and precise"
+      ],
+      "correctIndex": 0,
+      "definition": "to replace; to take the place of",
+      "word": "supplant"
+    },
+    {
+      "question": "He made a _____ remark in class, and the teacher stopped the discussion immediately.",
+      "choices": [
+        "Apathy",
+        "Meticulous",
+        "Disprove",
+        "Vulgar"
+      ],
+      "correctIndex": 3,
+      "definition": "crude; lacking good taste; common",
+      "word": "vulgar",
+      "contextVariant": 1
+    },
+    {
+      "question": "Adhere most nearly means:",
+      "choices": [
+        "To replace; to take the place of",
+        "To stick to; to follow closely",
+        "To speed up; to make faster",
+        "To cover or hide; a cloth covering"
+      ],
+      "correctIndex": 1,
+      "definition": "to stick to; to follow closely",
+      "word": "adhere"
+    },
+    {
+      "question": "He felt a strange _____ after the loss, as if grief hadn\u2019t reached him yet.",
+      "choices": [
+        "Decadence",
+        "Apathy",
+        "Buoyancy",
+        "Bolster"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of interest or concern; indifference",
+      "word": "apathy",
+      "contextVariant": 3
+    },
+    {
+      "question": "Buoyancy most nearly means:",
+      "choices": [
+        "Very generous or extravagant; abundant",
+        "Ability to float; cheerfulness",
+        "Moral or cultural decline, often with luxury and excess",
+        "A forceful protest; a strong objection"
+      ],
+      "correctIndex": 1,
+      "definition": "ability to float; cheerfulness",
+      "word": "buoyancy"
+    },
+    {
+      "question": "She was careful not to _____ her teammates with false optimism about the score.",
+      "choices": [
+        "Delude",
+        "Jeopardize",
+        "Gargantuan",
+        "Exquisite"
+      ],
+      "correctIndex": 0,
+      "definition": "to mislead; to trick into believing something false",
+      "word": "delude",
+      "contextVariant": 3
+    },
+    {
+      "question": "Disingenuous most nearly means:",
+      "choices": [
+        "To understand deeply; (also) a measure of depth",
+        "To confuse greatly; to puzzle",
+        "Not sincere; pretending to be honest",
+        "To make accustomed; to condition"
+      ],
+      "correctIndex": 2,
+      "definition": "not sincere; pretending to be honest",
+      "word": "disingenuous"
+    },
+    {
+      "question": "The scientist designed an experiment that could _____ her own hypothesis if results didn\u2019t match.",
+      "choices": [
+        "Remonstrance",
+        "Disprove",
+        "Meticulous",
+        "Adhere"
+      ],
+      "correctIndex": 1,
+      "definition": "to show to be false",
+      "word": "disprove",
+      "contextVariant": 2
+    },
+    {
+      "question": "Enumerate most nearly means:",
+      "choices": [
+        "Extremely beautiful or delicate; excellent",
+        "Very careful and precise",
+        "To make accustomed; to condition",
+        "To list one by one; to count"
+      ],
+      "correctIndex": 3,
+      "definition": "to list one by one; to count",
+      "word": "enumerate"
+    },
+    {
+      "question": "To _____ the repair, the mechanic ordered the part overnight even though it cost more.",
+      "choices": [
+        "Supplant",
+        "Meticulous",
+        "Vulgar",
+        "Expedite"
+      ],
+      "correctIndex": 3,
+      "definition": "to speed up; to make faster",
+      "word": "expedite",
+      "contextVariant": 3
+    },
+    {
+      "question": "Exquisite most nearly means:",
+      "choices": [
+        "Extremely beautiful or delicate; excellent",
+        "A forceful protest; a strong objection",
+        "To understand deeply; (also) a measure of depth",
+        "To put at risk; to endanger"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely beautiful or delicate; excellent",
+      "word": "exquisite"
+    },
+    {
+      "question": "The company earned a _____ profit, yet still claimed it couldn\u2019t afford raises.",
+      "choices": [
+        "Exquisite",
+        "Buoyancy",
+        "Gargantuan",
+        "Lavish"
+      ],
+      "correctIndex": 2,
+      "definition": "enormous; gigantic",
+      "word": "gargantuan",
+      "contextVariant": 3
+    },
+    {
+      "question": "Grim most nearly means:",
+      "choices": [
+        "A natural tendency; inclination",
+        "Calm and peaceful; not easily upset",
+        "To speed up; to make faster",
+        "Serious and gloomy; harsh"
+      ],
+      "correctIndex": 3,
+      "definition": "serious and gloomy; harsh",
+      "word": "grim"
+    },
+    {
+      "question": "If you _____ yourself to constant notifications, quiet can feel uncomfortable at first.",
+      "choices": [
+        "Habituate",
+        "Adhere",
+        "Delude",
+        "Lavish"
+      ],
+      "correctIndex": 0,
+      "definition": "to make accustomed; to condition",
+      "word": "habituate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Jeopardize most nearly means:",
+      "choices": [
+        "Not sincere; pretending to be honest",
+        "Crude; lacking good taste; common",
+        "A natural tendency; inclination",
+        "To put at risk; to endanger"
+      ],
+      "correctIndex": 3,
+      "definition": "to put at risk; to endanger",
+      "word": "jeopardize"
+    },
+    {
+      "question": "The engineer\u2019s _____ planning prevented the launch from failing under pressure.",
+      "choices": [
+        "Adhere",
+        "Remonstrance",
+        "Meticulous",
+        "Exorbitant"
+      ],
+      "correctIndex": 2,
+      "definition": "very careful and precise",
+      "word": "meticulous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Persevere most nearly means:",
+      "choices": [
+        "To list one by one; to count",
+        "Very careful and precise",
+        "To continue despite difficulty",
+        "To show to be false"
+      ],
+      "correctIndex": 2,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "Her _____ expression hid the fact that she was nervous about the interview.",
+      "choices": [
+        "Exquisite",
+        "Placid",
+        "Exorbitant",
+        "Relent"
+      ],
+      "correctIndex": 1,
+      "definition": "calm and peaceful; not easily upset",
+      "word": "placid",
+      "contextVariant": 3
+    },
+    {
+      "question": "Propensity most nearly means:",
+      "choices": [
+        "A natural tendency; inclination",
+        "To unsettle; to disturb confidence",
+        "Serious and gloomy; harsh",
+        "To be full of; to swarm with"
+      ],
+      "correctIndex": 0,
+      "definition": "a natural tendency; inclination",
+      "word": "propensity"
+    },
+    {
+      "question": "The storm did not _____, battering the coast all night with wind and rain.",
+      "choices": [
+        "Apathy",
+        "Adhere",
+        "Relent",
+        "Bewilder"
+      ],
+      "correctIndex": 2,
+      "definition": "to become less strict or intense; to give in",
+      "word": "relent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Shroud most nearly means:",
+      "choices": [
+        "To cover or hide; a cloth covering",
+        "To understand deeply; (also) a measure of depth",
+        "To replace; to take the place of",
+        "To make accustomed; to condition"
+      ],
+      "correctIndex": 0,
+      "definition": "to cover or hide; a cloth covering",
+      "word": "shroud"
+    },
+    {
+      "question": "The market streets _____ed with shoppers, vendors, and the smell of fried food.",
+      "choices": [
+        "Decadence",
+        "Teem",
+        "Placid",
+        "Exquisite"
+      ],
+      "correctIndex": 1,
+      "definition": "to be full of; to swarm with",
+      "word": "teem",
+      "contextVariant": 2
+    }
+  ]
+}

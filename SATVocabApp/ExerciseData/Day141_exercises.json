@@ -1,0 +1,130 @@
+{
+  "day": 141,
+  "questions": [
+    {
+      "question": "Abate most nearly means:",
+      "choices": [
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "To become less intense or widespread; to reduce or subside",
+        "Coming after something in time or order; following",
+        "Too long or slow; boring and monotonous"
+      ],
+      "correctIndex": 1,
+      "definition": "to become less intense or widespread; to reduce or subside",
+      "word": "abate"
+    },
+    {
+      "question": "The _____ failure was not sudden \u2014 the conditions had been accumulating for months, the warnings had been issued and not acted on, the failure itself was the last step in a sequence whose earlier steps had each been individually manageable.",
+      "choices": [
+        "Catastrophic",
+        "Abate",
+        "Precarious",
+        "Wry"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or causing sudden great damage or suffering; disastrous",
+      "word": "catastrophic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Garish most nearly means:",
+      "choices": [
+        "Dependent on circumstances beyond one's control; dangerously uncertain",
+        "Coming after something in time or order; following",
+        "Obtrusively bright and showy; lurid and gaudy",
+        "Dangerously high or steep; done suddenly and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "obtrusively bright and showy; lurid and gaudy",
+      "word": "garish"
+    },
+    {
+      "question": "The _____ financial position \u2014 the narrow margin between solvency and insolvency, the dependence on conditions that were not within the organization's control \u2014 was visible in the annual report to anyone who looked past the narrative summary to the numbers.",
+      "choices": [
+        "Trifle",
+        "Subsequent",
+        "Abate",
+        "Precarious"
+      ],
+      "correctIndex": 3,
+      "definition": "dependent on circumstances beyond one's control; dangerously uncertain",
+      "word": "precarious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Precipitous most nearly means:",
+      "choices": [
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "To become less intense or widespread; to reduce or subside",
+        "Dangerously high or steep; done suddenly and without care",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 2,
+      "definition": "dangerously high or steep; done suddenly and without care",
+      "word": "precipitous"
+    },
+    {
+      "question": "The _____ events confirmed the analysis in ways that the analysis, when made, had not been able to provide for itself \u2014 the passage of time doing the evidential work that the evidence available at the time couldn't do.",
+      "choices": [
+        "Wry",
+        "Subsequent",
+        "Precipitous",
+        "Precarious"
+      ],
+      "correctIndex": 1,
+      "definition": "coming after something in time or order; following",
+      "word": "subsequent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Taunt most nearly means:",
+      "choices": [
+        "Too long or slow; boring and monotonous",
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "To provoke or challenge with cruel or mocking words; a jeering remark",
+        "Involving or causing sudden great damage or suffering; disastrous"
+      ],
+      "correctIndex": 2,
+      "definition": "to provoke or challenge with cruel or mocking words; a jeering remark",
+      "word": "taunt"
+    },
+    {
+      "question": "The _____ process of verification \u2014 each record checked against each other record, each inconsistency followed up, each correction documented \u2014 was what separated reliable knowledge from plausible knowledge, and was exactly what the efficient version of the process had eliminated.",
+      "choices": [
+        "Taunt",
+        "Tedious",
+        "Wry",
+        "Catastrophic"
+      ],
+      "correctIndex": 1,
+      "definition": "too long or slow; boring and monotonous",
+      "word": "tedious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Trifle most nearly means:",
+      "choices": [
+        "To become less intense or widespread; to reduce or subside",
+        "Dependent on circumstances beyond one's control; dangerously uncertain",
+        "A thing of little value or importance; to treat without seriousness",
+        "Involving or causing sudden great damage or suffering; disastrous"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing of little value or importance; to treat without seriousness",
+      "word": "trifle"
+    },
+    {
+      "question": "The _____ acknowledgment of the failure \u2014 the specific humor of someone who had gotten it exactly wrong and knew it \u2014 was more useful than a defensive explanation would have been and produced the goodwill that the defensive explanation would have consumed.",
+      "choices": [
+        "Wry",
+        "Precipitous",
+        "Abate",
+        "Garish"
+      ],
+      "correctIndex": 0,
+      "definition": "using or expressing dry, especially mocking humor; twisted or bent",
+      "word": "wry",
+      "contextVariant": 1
+    }
+  ]
+}

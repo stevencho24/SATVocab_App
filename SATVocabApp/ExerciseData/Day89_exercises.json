@@ -1,0 +1,380 @@
+{
+  "day": 89,
+  "questions": [
+    {
+      "question": "Adversary most nearly means:",
+      "choices": [
+        "So small it can be ignored",
+        "Treacherous; disloyal",
+        "To state firmly; to confirm",
+        "An opponent; an enemy"
+      ],
+      "correctIndex": 3,
+      "definition": "an opponent; an enemy",
+      "word": "adversary"
+    },
+    {
+      "question": "She took the stage not to introduce new arguments but to _____ the shared values her audience had held for decades, reminding them why they had started the organization in the first place.",
+      "choices": [
+        "Affirm",
+        "Affable",
+        "Relish",
+        "Surmise"
+      ],
+      "correctIndex": 0,
+      "definition": "to state firmly; to confirm",
+      "word": "affirm",
+      "contextVariant": 1
+    },
+    {
+      "question": "Blight most nearly means:",
+      "choices": [
+        "To damage or ruin; a harmful condition",
+        "To accuse; to charge with wrongdoing",
+        "So small it can be ignored",
+        "To guess from limited evidence"
+      ],
+      "correctIndex": 0,
+      "definition": "to damage or ruin; a harmful condition",
+      "word": "blight"
+    },
+    {
+      "question": "Her _____ made the feedback unusually easy to receive \u2014 she told him exactly what was wrong, specifically and without softening, and because she was honest she was also credible.",
+      "choices": [
+        "Candor",
+        "Preempt",
+        "Lackluster",
+        "Nebulous"
+      ],
+      "correctIndex": 0,
+      "definition": "honesty; openness",
+      "word": "candor",
+      "contextVariant": 1
+    },
+    {
+      "question": "Canine most nearly means:",
+      "choices": [
+        "Demanding; requiring great effort or precision",
+        "A feeling of guilt or unease about wrongdoing",
+        "To state firmly; to confirm",
+        "Relating to dogs"
+      ],
+      "correctIndex": 3,
+      "definition": "relating to dogs",
+      "word": "canine"
+    },
+    {
+      "question": "The unexpected budget cuts created serious _____ between departments, with each team accusing the others of protecting their own programs at everyone else's expense.",
+      "choices": [
+        "Scarce",
+        "Nebulous",
+        "Encumber",
+        "Discord"
+      ],
+      "correctIndex": 3,
+      "definition": "conflict; lack of harmony",
+      "word": "discord",
+      "contextVariant": 1
+    },
+    {
+      "question": "Frivolous most nearly means:",
+      "choices": [
+        "To burden; to weigh down",
+        "Self-rule; independence",
+        "Dull; without energy",
+        "Not serious; trivial"
+      ],
+      "correctIndex": 3,
+      "definition": "not serious; trivial",
+      "word": "frivolous"
+    },
+    {
+      "question": "The performance was _____ in the worst possible way \u2014 not bad enough to be interesting, just low-energy and half-committed, as if the actors were waiting for the show to be over.",
+      "choices": [
+        "Relish",
+        "Encumber",
+        "Candor",
+        "Lackluster"
+      ],
+      "correctIndex": 3,
+      "definition": "dull; without energy",
+      "word": "lackluster",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ossify most nearly means:",
+      "choices": [
+        "A threat; a danger",
+        "Demanding; requiring great effort or precision",
+        "To become rigid or fixed; to harden",
+        "Not serious; trivial"
+      ],
+      "correctIndex": 2,
+      "definition": "to become rigid or fixed; to harden",
+      "word": "ossify"
+    },
+    {
+      "question": "The flight became violently _____ somewhere over the mountains \u2014 passengers grabbed armrests, luggage rattled in the overhead bins, and a full cup of coffee ended up on someone's lap.",
+      "choices": [
+        "Turbulent",
+        "Audacious",
+        "Menace",
+        "Adversary"
+      ],
+      "correctIndex": 0,
+      "definition": "stormy; chaotic; unstable",
+      "word": "turbulent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affable most nearly means:",
+      "choices": [
+        "Demanding; requiring great effort or precision",
+        "Friendly and easy to talk to",
+        "To become rigid or fixed; to harden",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly and easy to talk to",
+      "word": "affable"
+    },
+    {
+      "question": "It was _____ to challenge the reigning champion in the first round of the tournament rather than waiting for a lower-ranked opponent, but he believed the shock would rattle her.",
+      "choices": [
+        "Audacious",
+        "Compunction",
+        "Negligible",
+        "Perfidious"
+      ],
+      "correctIndex": 0,
+      "definition": "bold; daring",
+      "word": "audacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Autonomy most nearly means:",
+      "choices": [
+        "Self-rule; independence",
+        "To state firmly; to confirm",
+        "A feeling of guilt or unease about wrongdoing",
+        "Relating to dogs"
+      ],
+      "correctIndex": 0,
+      "definition": "self-rule; independence",
+      "word": "autonomy"
+    },
+    {
+      "question": "The essay asks whether executives ever feel _____ when their cost-cutting decisions result in layoffs \u2014 real guilt about real people \u2014 or whether the abstraction of 'headcount' removes the sting.",
+      "choices": [
+        "Exacting",
+        "Compunction",
+        "Frivolous",
+        "Constrain"
+      ],
+      "correctIndex": 1,
+      "definition": "a feeling of guilt or unease about wrongdoing",
+      "word": "compunction",
+      "contextVariant": 3
+    },
+    {
+      "question": "Constrain most nearly means:",
+      "choices": [
+        "Self-rule; independence",
+        "To restrict; to limit; to force",
+        "Relating to dogs",
+        "To damage or ruin; a harmful condition"
+      ],
+      "correctIndex": 1,
+      "definition": "to restrict; to limit; to force",
+      "word": "constrain"
+    },
+    {
+      "question": "She didn't _____ her diagnosis to her employer immediately, waiting until she understood the prognosis herself before deciding how much to share with anyone.",
+      "choices": [
+        "Autonomy",
+        "Compunction",
+        "Disclose",
+        "Nebulous"
+      ],
+      "correctIndex": 2,
+      "definition": "to reveal; to make known",
+      "word": "disclose",
+      "contextVariant": 3
+    },
+    {
+      "question": "Elude most nearly means:",
+      "choices": [
+        "Challenging established beliefs; attacking traditions",
+        "To act before; to prevent by acting first",
+        "To escape; to avoid capture or understanding",
+        "A feeling of guilt or unease about wrongdoing"
+      ],
+      "correctIndex": 2,
+      "definition": "to escape; to avoid capture or understanding",
+      "word": "elude"
+    },
+    {
+      "question": "Years of accumulated debt continued to _____ the family financially, making it impossible to save, impossible to invest, and impossible to respond to any unexpected expense without crisis.",
+      "choices": [
+        "Encumber",
+        "Preempt",
+        "Elude",
+        "Scarce"
+      ],
+      "correctIndex": 0,
+      "definition": "to burden; to weigh down",
+      "word": "encumber",
+      "contextVariant": 2
+    },
+    {
+      "question": "Exacting most nearly means:",
+      "choices": [
+        "A threat; a danger",
+        "Friendly and easy to talk to",
+        "Challenging established beliefs; attacking traditions",
+        "Demanding; requiring great effort or precision"
+      ],
+      "correctIndex": 3,
+      "definition": "demanding; requiring great effort or precision",
+      "word": "exacting"
+    },
+    {
+      "question": "An _____ scientist doesn't attack tradition for sport but asks whether the tradition is actually supported by evidence, and is willing to go where the data leads even if it's unpopular.",
+      "choices": [
+        "Impeach",
+        "Iconoclastic",
+        "Affirm",
+        "Nebulous"
+      ],
+      "correctIndex": 1,
+      "definition": "challenging established beliefs; attacking traditions",
+      "word": "iconoclastic",
+      "contextVariant": 3
+    },
+    {
+      "question": "Impeach most nearly means:",
+      "choices": [
+        "So small it can be ignored",
+        "To escape; to avoid capture or understanding",
+        "Friendly and easy to talk to",
+        "To accuse; to charge with wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "to accuse; to charge with wrongdoing",
+      "word": "impeach"
+    },
+    {
+      "question": "The dog looked intimidating \u2014 large, deep-chested, with a low growl \u2014 but the shelter staff insisted it was not a _____, just an anxious animal that needed a calm home.",
+      "choices": [
+        "Ossify",
+        "Canine",
+        "Menace",
+        "Adversary"
+      ],
+      "correctIndex": 2,
+      "definition": "a threat; a danger",
+      "word": "menace",
+      "contextVariant": 2
+    },
+    {
+      "question": "Nebulous most nearly means:",
+      "choices": [
+        "Vague; unclear",
+        "To damage or ruin; a harmful condition",
+        "Not serious; trivial",
+        "Relating to dogs"
+      ],
+      "correctIndex": 0,
+      "definition": "vague; unclear",
+      "word": "nebulous"
+    },
+    {
+      "question": "After a thorough inspection, they found _____ structural damage: one small crack in a non-load-bearing wall that could be sealed in an afternoon and would never threaten the building.",
+      "choices": [
+        "Constrain",
+        "Frivolous",
+        "Negligible",
+        "Relish"
+      ],
+      "correctIndex": 2,
+      "definition": "so small it can be ignored",
+      "word": "negligible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Perfidious most nearly means:",
+      "choices": [
+        "Treacherous; disloyal",
+        "Friendly and easy to talk to",
+        "Vague; unclear",
+        "To accuse; to charge with wrongdoing"
+      ],
+      "correctIndex": 0,
+      "definition": "treacherous; disloyal",
+      "word": "perfidious"
+    },
+    {
+      "question": "The company published its own audit results before the regulator released them, trying to _____ criticism by demonstrating transparency before they could be accused of hiding anything.",
+      "choices": [
+        "Adversary",
+        "Frivolous",
+        "Preempt",
+        "Ossify"
+      ],
+      "correctIndex": 2,
+      "definition": "to act before; to prevent by acting first",
+      "word": "preempt",
+      "contextVariant": 2
+    },
+    {
+      "question": "Relish most nearly means:",
+      "choices": [
+        "Rare; in short supply",
+        "To enjoy greatly; enjoyment",
+        "Stormy; chaotic; unstable",
+        "To restrict; to limit; to force"
+      ],
+      "correctIndex": 1,
+      "definition": "to enjoy greatly; enjoyment",
+      "word": "relish"
+    },
+    {
+      "question": "Good-paying jobs had become _____ in the region over twenty years as factories closed and nothing replaced them, leaving a generation with credentials but nowhere to apply them.",
+      "choices": [
+        "Relish",
+        "Surmise",
+        "Discord",
+        "Scarce"
+      ],
+      "correctIndex": 3,
+      "definition": "rare; in short supply",
+      "word": "scarce",
+      "contextVariant": 2
+    },
+    {
+      "question": "Subdue most nearly means:",
+      "choices": [
+        "To act before; to prevent by acting first",
+        "Friendly and easy to talk to",
+        "To calm or bring under control; to conquer",
+        "Relating to dogs"
+      ],
+      "correctIndex": 2,
+      "definition": "to calm or bring under control; to conquer",
+      "word": "subdue"
+    },
+    {
+      "question": "He didn't actually know what had gone wrong in the negotiation \u2014 he could only _____ based on the body language he'd observed and the silence that followed the final offer.",
+      "choices": [
+        "Discord",
+        "Canine",
+        "Surmise",
+        "Compunction"
+      ],
+      "correctIndex": 2,
+      "definition": "to guess from limited evidence",
+      "word": "surmise",
+      "contextVariant": 2
+    }
+  ]
+}

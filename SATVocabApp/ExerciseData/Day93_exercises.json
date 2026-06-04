@@ -1,0 +1,255 @@
+{
+  "day": 93,
+  "questions": [
+    {
+      "question": "Alleviate most nearly means:",
+      "choices": [
+        "To make a problem or suffering less severe; to relieve",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "Free from disturbance; calm and peaceful",
+        "To use up or exhaust a supply or resource"
+      ],
+      "correctIndex": 0,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate"
+    },
+    {
+      "question": "The _____ she made on the timeline was tactical \u2014 she knew she could meet it, which made yielding on it cost her nothing, and it created the goodwill that gave her more leverage on the provisions that actually mattered.",
+      "choices": [
+        "Tranquil",
+        "Concession",
+        "Litigious",
+        "Repercussion"
+      ],
+      "correctIndex": 1,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conflagration most nearly means:",
+      "choices": [
+        "Nearness in space, time, or relationship",
+        "Active at night; occurring during the night",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "An extensive and destructive fire; a large-scale conflict"
+      ],
+      "correctIndex": 3,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration"
+    },
+    {
+      "question": "The treatment was _____ in the controlled trial \u2014 reducing symptoms by forty percent compared to placebo \u2014 and considerably less _____ in the general population, where the controlled conditions that produced the result didn't exist.",
+      "choices": [
+        "Concession",
+        "Efficacious",
+        "Variegated",
+        "Alleviate"
+      ],
+      "correctIndex": 1,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Listless most nearly means:",
+      "choices": [
+        "To use up or exhaust a supply or resource",
+        "Nearness in space, time, or relationship",
+        "To make a problem or suffering less severe; to relieve",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless"
+    },
+    {
+      "question": "The _____ quality of the city after midnight \u2014 the changed pace, the specific populations present, the different rules that seemed to apply \u2014 had always interested her in ways that the daytime city did not.",
+      "choices": [
+        "Concession",
+        "Nocturnal",
+        "Alleviate",
+        "Tranquil"
+      ],
+      "correctIndex": 1,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal",
+      "contextVariant": 1
+    },
+    {
+      "question": "Proximity most nearly means:",
+      "choices": [
+        "To use up or exhaust a supply or resource",
+        "Nearness in space, time, or relationship",
+        "Active at night; occurring during the night",
+        "To increase the power or status of; to make appear greater than is the case"
+      ],
+      "correctIndex": 1,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity"
+    },
+    {
+      "question": "The decision had _____ s that extended well beyond the department that made it \u2014 the change in one variable producing adjustments in connected systems that the original decision-makers had not mapped and were not responsible for managing.",
+      "choices": [
+        "Qualification",
+        "Tranquil",
+        "Gluttonous",
+        "Repercussion"
+      ],
+      "correctIndex": 3,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion",
+      "contextVariant": 1
+    },
+    {
+      "question": "Tranquil most nearly means:",
+      "choices": [
+        "An extensive and destructive fire; a large-scale conflict",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "Free from disturbance; calm and peaceful"
+      ],
+      "correctIndex": 3,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil"
+    },
+    {
+      "question": "The _____ political landscape that had emerged after the election \u2014 no bloc with a governing majority, alliances shifting by issue \u2014 required a different kind of legislative skill than the stable majority politics the previous decade had rewarded.",
+      "choices": [
+        "Recrimination",
+        "Variegated",
+        "Repercussion",
+        "Concession"
+      ],
+      "correctIndex": 1,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aggrandize most nearly means:",
+      "choices": [
+        "To increase the power or status of; to make appear greater than is the case",
+        "Free from disturbance; calm and peaceful",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action"
+      ],
+      "correctIndex": 0,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize"
+    },
+    {
+      "question": "The essay argues that _____ political rhetoric is not a stylistic choice but a functional one: it fills the space where specific, falsifiable claims would be vulnerable, replacing them with declarations that sound substantial and can't be checked.",
+      "choices": [
+        "Gluttonous",
+        "Repercussion",
+        "Fraudulent",
+        "Bombastic"
+      ],
+      "correctIndex": 3,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deficit most nearly means:",
+      "choices": [
+        "To use up or exhaust a supply or resource",
+        "An amount by which something falls short; a shortfall",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Excessively greedy, especially in eating and drinking"
+      ],
+      "correctIndex": 1,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit"
+    },
+    {
+      "question": "The essay examines how industrial agriculture _____ s soil nutrients faster than natural processes can replenish them, and asks what the gap between extraction rate and replenishment rate implies about the sustainability of current food production.",
+      "choices": [
+        "Proximity",
+        "Deplete",
+        "Duplicitous",
+        "Deficit"
+      ],
+      "correctIndex": 1,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete",
+      "contextVariant": 2
+    },
+    {
+      "question": "Duplicitous most nearly means:",
+      "choices": [
+        "Free from disturbance; calm and peaceful",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "Obtained or done by deception; deliberately misleading"
+      ],
+      "correctIndex": 2,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous"
+    },
+    {
+      "question": "The claim was _____ in a specific way: not entirely invented, but selectively true in a way that produced a false impression while remaining technically defensible, which is the more sophisticated form of the error.",
+      "choices": [
+        "Alleviate",
+        "Aggrandize",
+        "Repercussion",
+        "Fraudulent"
+      ],
+      "correctIndex": 3,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Gluttonous most nearly means:",
+      "choices": [
+        "Active at night; occurring during the night",
+        "A thing granted or yielded; an admission that something is true",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Excessively greedy, especially in eating and drinking"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous"
+    },
+    {
+      "question": "The essay argues that a _____ society is not necessarily a just one \u2014 the availability of legal recourse is not the same as the equal ability to use it, and the difference is where the inequality actually lives.",
+      "choices": [
+        "Concession",
+        "Fraudulent",
+        "Bombastic",
+        "Litigious"
+      ],
+      "correctIndex": 3,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Qualification most nearly means:",
+      "choices": [
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "An unintended consequence of an action, typically negative and far-reaching"
+      ],
+      "correctIndex": 0,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification"
+    },
+    {
+      "question": "The essay argues that _____ after institutional failure is almost always less useful than analysis \u2014 the former distributes blame, the latter identifies the conditions that would need to change to prevent recurrence.",
+      "choices": [
+        "Bombastic",
+        "Conflagration",
+        "Recrimination",
+        "Gluttonous"
+      ],
+      "correctIndex": 2,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination",
+      "contextVariant": 2
+    }
+  ]
+}

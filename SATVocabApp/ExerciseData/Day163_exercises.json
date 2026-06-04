@@ -1,0 +1,255 @@
+{
+  "day": 163,
+  "questions": [
+    {
+      "question": "Abet most nearly means:",
+      "choices": [
+        "Long life; the long duration of a service, tenure, or period",
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "to encourage or assist someone to do something wrong; to aid in wrongdoing",
+      "word": "abet"
+    },
+    {
+      "question": "She tried to _____ the grieving parent with words that she knew, as she said them, were insufficient \u2014 the insufficiency not a failure of her effort but a property of the situation, which had a depth that language could approach and not reach.",
+      "choices": [
+        "Abet",
+        "Provocative",
+        "Longevity",
+        "Console"
+      ],
+      "correctIndex": 3,
+      "definition": "to comfort someone in distress; an interface or panel for controlling equipment",
+      "word": "console",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deplore most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Long life; the long duration of a service, tenure, or period",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "To feel or express strong disapproval of; to feel or express grief about"
+      ],
+      "correctIndex": 3,
+      "definition": "to feel or express strong disapproval of; to feel or express grief about",
+      "word": "deplore"
+    },
+    {
+      "question": "The _____ of the decision \u2014 the specific quality of how obviously wrong it was in retrospect \u2014 was not obvious at the time, which is the standard property of decisions that later appear as _____ : they are made in conditions that make the eventual outcome unforeseeable.",
+      "choices": [
+        "Undaunted",
+        "Folly",
+        "Efface",
+        "Abet"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of good sense; a costly or absurd undertaking; a foolish act",
+      "word": "folly",
+      "contextVariant": 1
+    },
+    {
+      "question": "Halting most nearly means:",
+      "choices": [
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "Eager or quick to argue or fight; aggressively quarrelsome",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain"
+      ],
+      "correctIndex": 3,
+      "definition": "hesitant; stopping and starting repeatedly; slow and uncertain",
+      "word": "halting"
+    },
+    {
+      "question": "The _____ of the institution \u2014 a century of continuous operation \u2014 was either evidence of its value (it had survived because it served a need) or evidence of its inertia (it had survived because the cost of ending it exceeded the energy of anyone who might have ended it).",
+      "choices": [
+        "Vernacular",
+        "Console",
+        "Eclectic",
+        "Longevity"
+      ],
+      "correctIndex": 3,
+      "definition": "long life; the long duration of a service, tenure, or period",
+      "word": "longevity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Provocative most nearly means:",
+      "choices": [
+        "Experienced indirectly through the feelings or actions of another person",
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "A large-scale violent event that causes great destruction or brings about fundamental change"
+      ],
+      "correctIndex": 2,
+      "definition": "causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+      "word": "provocative"
+    },
+    {
+      "question": "The practice was _____ to her \u2014 the revulsion immediate and physical \u2014 in a response that she recognized as moral intuition and was careful about, because she had learned that strong moral intuitions about unfamiliar practices are unreliable guides to their actual wrongness.",
+      "choices": [
+        "Console",
+        "Halting",
+        "Folly",
+        "Repugnant"
+      ],
+      "correctIndex": 3,
+      "definition": "extremely distasteful; unacceptable; in conflict with",
+      "word": "repugnant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Specious most nearly means:",
+      "choices": [
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "Eager or quick to argue or fight; aggressively quarrelsome",
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Superficially plausible but actually wrong; misleading in appearance"
+      ],
+      "correctIndex": 3,
+      "definition": "superficially plausible but actually wrong; misleading in appearance",
+      "word": "specious"
+    },
+    {
+      "question": "The _____ experience of the reader \u2014 the living through the novel's events without having been in the room \u2014 was the essay's subject: what it is like to undergo an experience through representation, and how it resembles and differs from the thing it is a version of.",
+      "choices": [
+        "Deplore",
+        "Vicarious",
+        "Cataclysm",
+        "Efface"
+      ],
+      "correctIndex": 1,
+      "definition": "experienced indirectly through the feelings or actions of another person",
+      "word": "vicarious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Cataclysm most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "Not intimidated or discouraged by difficulty or danger; resolutely courageous",
+        "Experienced indirectly through the feelings or actions of another person"
+      ],
+      "correctIndex": 0,
+      "definition": "a large-scale violent event that causes great destruction or brings about fundamental change",
+      "word": "cataclysm"
+    },
+    {
+      "question": "The essay examines _____ as a theory of art \u2014 the Aristotelian argument that tragedy purges the emotions it arouses \u2014 and asks whether the theory describes what art actually does or what the people who consume it believe it does.",
+      "choices": [
+        "Vicarious",
+        "Specious",
+        "Catharsis",
+        "Folly"
+      ],
+      "correctIndex": 2,
+      "definition": "the process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+      "word": "catharsis",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conjecture most nearly means:",
+      "choices": [
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "Childishly sulky or bad-tempered; irritably impatient",
+        "Superficially plausible but actually wrong; misleading in appearance"
+      ],
+      "correctIndex": 0,
+      "definition": "an opinion formed without sufficient evidence; to guess or surmise",
+      "word": "conjecture"
+    },
+    {
+      "question": "The essay examines _____ methodologies \u2014 the research practice that draws on qualitative and quantitative methods, on disciplinary frameworks from different fields \u2014 and asks whether the mixing produces insight or incoherence, finding that the answer depends on whether the borrowing is principled.",
+      "choices": [
+        "Specious",
+        "Provocative",
+        "Eclectic",
+        "Petulant"
+      ],
+      "correctIndex": 2,
+      "definition": "deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+      "word": "eclectic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Efface most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act",
+        "To erase or remove something; to make oneself inconspicuous"
+      ],
+      "correctIndex": 3,
+      "definition": "to erase or remove something; to make oneself inconspicuous",
+      "word": "efface"
+    },
+    {
+      "question": "The essay examines _____ leadership \u2014 the executive who responds to disagreement with sulkiness rather than engagement \u2014 and asks whether the _____ ness reflects an emotional immaturity or a strategic use of mood to manage the behavior of subordinates.",
+      "choices": [
+        "Provocative",
+        "Longevity",
+        "Petulant",
+        "Cataclysm"
+      ],
+      "correctIndex": 2,
+      "definition": "childishly sulky or bad-tempered; irritably impatient",
+      "word": "petulant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pugnacious most nearly means:",
+      "choices": [
+        "Eager or quick to argue or fight; aggressively quarrelsome",
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace",
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "Superficially plausible but actually wrong; misleading in appearance"
+      ],
+      "correctIndex": 0,
+      "definition": "eager or quick to argue or fight; aggressively quarrelsome",
+      "word": "pugnacious"
+    },
+    {
+      "question": "The essay examines self-_____ \u2014 the internal criticism that follows a failure or error \u2014 and asks whether it serves the productive function of motivating change or the punitive function of inflicting suffering, finding that the same experience can serve both simultaneously.",
+      "choices": [
+        "Reproach",
+        "Catharsis",
+        "Repugnant",
+        "Console"
+      ],
+      "correctIndex": 0,
+      "definition": "to express disapproval of; criticism for a fault; a source of shame or disgrace",
+      "word": "reproach",
+      "contextVariant": 2
+    },
+    {
+      "question": "Undaunted most nearly means:",
+      "choices": [
+        "Long life; the long duration of a service, tenure, or period",
+        "Not intimidated or discouraged by difficulty or danger; resolutely courageous",
+        "Childishly sulky or bad-tempered; irritably impatient",
+        "To feel or express strong disapproval of; to feel or express grief about"
+      ],
+      "correctIndex": 1,
+      "definition": "not intimidated or discouraged by difficulty or danger; resolutely courageous",
+      "word": "undaunted"
+    },
+    {
+      "question": "The essay examines _____ architecture \u2014 the buildings designed without formal training, using local materials and techniques, to meet specific local needs \u2014 as a record of what a community required and what it knew how to build.",
+      "choices": [
+        "Vernacular",
+        "Longevity",
+        "Repugnant",
+        "Efface"
+      ],
+      "correctIndex": 0,
+      "definition": "the everyday language spoken by ordinary people; architecture native to a region",
+      "word": "vernacular",
+      "contextVariant": 2
+    }
+  ]
+}

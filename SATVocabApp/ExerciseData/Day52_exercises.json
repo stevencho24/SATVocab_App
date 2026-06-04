@@ -1,0 +1,255 @@
+{
+  "day": 52,
+  "questions": [
+    {
+      "question": "Buoyancy most nearly means:",
+      "choices": [
+        "Causing sleep; drowsy",
+        "Ability to float; cheerfulness",
+        "To cover or hide; a cloth covering",
+        "To show to be false"
+      ],
+      "correctIndex": 1,
+      "definition": "ability to float; cheerfulness",
+      "word": "buoyancy"
+    },
+    {
+      "question": "His apology sounded _____, because he smiled while saying he \u2018regretted\u2019 the harm.",
+      "choices": [
+        "Disingenuous",
+        "Persevere",
+        "Soporific",
+        "Grim"
+      ],
+      "correctIndex": 0,
+      "definition": "not sincere; pretending to be honest",
+      "word": "disingenuous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Disprove most nearly means:",
+      "choices": [
+        "Very careful and precise",
+        "To make accustomed; to condition",
+        "A speech or writing praising someone, often after death",
+        "To show to be false"
+      ],
+      "correctIndex": 3,
+      "definition": "to show to be false",
+      "word": "disprove"
+    },
+    {
+      "question": "The forecast was _____: the fire would reach the next town by morning unless the wind changed.",
+      "choices": [
+        "Insightful",
+        "Shroud",
+        "Teem",
+        "Grim"
+      ],
+      "correctIndex": 3,
+      "definition": "serious and gloomy; harsh",
+      "word": "grim",
+      "contextVariant": 1
+    },
+    {
+      "question": "Habituate most nearly means:",
+      "choices": [
+        "Serious and gloomy; harsh",
+        "To make accustomed; to condition",
+        "To show to be false",
+        "An innocent or naive young woman; a na\u00efve person"
+      ],
+      "correctIndex": 1,
+      "definition": "to make accustomed; to condition",
+      "word": "habituate"
+    },
+    {
+      "question": "She is _____ about citations, checking every page number before submitting the paper.",
+      "choices": [
+        "Irresolute",
+        "Meticulous",
+        "Relent",
+        "Modicum"
+      ],
+      "correctIndex": 1,
+      "definition": "very careful and precise",
+      "word": "meticulous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Persevere most nearly means:",
+      "choices": [
+        "Ability to float; cheerfulness",
+        "A small amount",
+        "To show to be false",
+        "To continue despite difficulty"
+      ],
+      "correctIndex": 3,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "After hours of arguing, he finally _____ed and agreed to compromise on the schedule.",
+      "choices": [
+        "Disprove",
+        "Relent",
+        "Satirical",
+        "Habituate"
+      ],
+      "correctIndex": 1,
+      "definition": "to become less strict or intense; to give in",
+      "word": "relent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Shroud most nearly means:",
+      "choices": [
+        "An innocent or naive young woman; a na\u00efve person",
+        "To show to be false",
+        "To be full of; to swarm with",
+        "To cover or hide; a cloth covering"
+      ],
+      "correctIndex": 3,
+      "definition": "to cover or hide; a cloth covering",
+      "word": "shroud"
+    },
+    {
+      "question": "In spring the pond begins to _____ with tadpoles, insects, and tiny fish.",
+      "choices": [
+        "Grim",
+        "Habituate",
+        "Disprove",
+        "Teem"
+      ],
+      "correctIndex": 3,
+      "definition": "to be full of; to swarm with",
+      "word": "teem",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affinity most nearly means:",
+      "choices": [
+        "To show to be false",
+        "Causing sleep; drowsy",
+        "A natural liking; a close connection",
+        "A speech or writing praising someone, often after death"
+      ],
+      "correctIndex": 2,
+      "definition": "a natural liking; a close connection",
+      "word": "affinity"
+    },
+    {
+      "question": "The painting\u2019s _____ scene\u2014sheep, hills, and a creek\u2014felt like an escape from city noise.",
+      "choices": [
+        "Habituate",
+        "Bucolic",
+        "Disprove",
+        "Relent"
+      ],
+      "correctIndex": 1,
+      "definition": "pleasantly rural; pastoral",
+      "word": "bucolic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Eulogy most nearly means:",
+      "choices": [
+        "A small amount",
+        "A speech or writing praising someone, often after death",
+        "Pleasantly rural; pastoral",
+        "Keenly perceptive; sharp in understanding"
+      ],
+      "correctIndex": 1,
+      "definition": "a speech or writing praising someone, often after death",
+      "word": "eulogy"
+    },
+    {
+      "question": "She played the _____ on stage\u2014wide-eyed, sincere, and easy for others to manipulate.",
+      "choices": [
+        "Irresolute",
+        "Disprove",
+        "Ingenue",
+        "Bucolic"
+      ],
+      "correctIndex": 2,
+      "definition": "an innocent or naive young woman; a na\u00efve person",
+      "word": "ingenue",
+      "contextVariant": 2
+    },
+    {
+      "question": "Insightful most nearly means:",
+      "choices": [
+        "Keenly perceptive; sharp in understanding",
+        "A natural liking; a close connection",
+        "Showing deep understanding",
+        "An innocent or naive young woman; a na\u00efve person"
+      ],
+      "correctIndex": 2,
+      "definition": "showing deep understanding",
+      "word": "insightful"
+    },
+    {
+      "question": "An _____ leader can stall a team, because nobody knows which direction will be chosen.",
+      "choices": [
+        "Disingenuous",
+        "Bucolic",
+        "Relent",
+        "Irresolute"
+      ],
+      "correctIndex": 3,
+      "definition": "uncertain; indecisive",
+      "word": "irresolute",
+      "contextVariant": 2
+    },
+    {
+      "question": "Modicum most nearly means:",
+      "choices": [
+        "Ability to float; cheerfulness",
+        "Using humor or irony to criticize",
+        "Causing sleep; drowsy",
+        "A small amount"
+      ],
+      "correctIndex": 3,
+      "definition": "a small amount",
+      "word": "modicum"
+    },
+    {
+      "question": "Her _____ reading of the poem caught the irony that most students missed.",
+      "choices": [
+        "Teem",
+        "Affinity",
+        "Perspicacious",
+        "Buoyancy"
+      ],
+      "correctIndex": 2,
+      "definition": "keenly perceptive; sharp in understanding",
+      "word": "perspicacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Satirical most nearly means:",
+      "choices": [
+        "Uncertain; indecisive",
+        "An innocent or naive young woman; a na\u00efve person",
+        "To become less strict or intense; to give in",
+        "Using humor or irony to criticize"
+      ],
+      "correctIndex": 3,
+      "definition": "using humor or irony to criticize",
+      "word": "satirical"
+    },
+    {
+      "question": "Warm tea can have a mildly _____ effect, making it easier to fall asleep.",
+      "choices": [
+        "Teem",
+        "Ingenue",
+        "Soporific",
+        "Grim"
+      ],
+      "correctIndex": 2,
+      "definition": "causing sleep; drowsy",
+      "word": "soporific",
+      "contextVariant": 2
+    }
+  ]
+}

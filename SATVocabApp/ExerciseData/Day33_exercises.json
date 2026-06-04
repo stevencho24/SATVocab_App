@@ -1,0 +1,380 @@
+{
+  "day": 33,
+  "questions": [
+    {
+      "question": "Anachronistic most nearly means:",
+      "choices": [
+        "Expressing praise; full of compliments",
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Outstandingly bad; shocking",
+        "To perceive clearly with the mind or senses"
+      ],
+      "correctIndex": 1,
+      "definition": "belonging to a period other than that being portrayed; old-fashioned",
+      "word": "anachronistic"
+    },
+    {
+      "question": "Theoretical physicists still seek a mathematically _____ framework linking general relativity with quantum field behavior without blowing up in infinities.",
+      "choices": [
+        "Anachronistic",
+        "Heed",
+        "Sobriety",
+        "Coherent"
+      ],
+      "correctIndex": 3,
+      "definition": "logical and consistent; forming a unified whole",
+      "word": "coherent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Compendious most nearly means:",
+      "choices": [
+        "Containing all necessary information concisely",
+        "Unable to make decisions quickly or confidently",
+        "Logical and consistent; forming a unified whole",
+        "Outstandingly bad; shocking"
+      ],
+      "correctIndex": 0,
+      "definition": "containing all necessary information concisely",
+      "word": "compendious"
+    },
+    {
+      "question": "During the election, undecided voters struggled to _____ authentic footage from AI-generated clips that mimicked candidates' voices and lip sync unnervingly well.",
+      "choices": [
+        "Exert",
+        "Egregious",
+        "Discern",
+        "Streamline"
+      ],
+      "correctIndex": 2,
+      "definition": "to perceive clearly with the mind or senses",
+      "word": "discern",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disperse most nearly means:",
+      "choices": [
+        "To scatter or spread widely; to drive away",
+        "The state of being sober; seriousness or gravity",
+        "Traveling from place to place; walking about",
+        "To withdraw a statement or belief formally"
+      ],
+      "correctIndex": 0,
+      "definition": "to scatter or spread widely; to drive away",
+      "word": "disperse"
+    },
+    {
+      "question": "Finite-element modeling predicted gradual _____ of the helmet foam under repeated helmet-to-helmet impacts, informing recall decisions the league tried to delay.",
+      "choices": [
+        "Restless",
+        "Pliable",
+        "Dissolution",
+        "Sobriety"
+      ],
+      "correctIndex": 2,
+      "definition": "the closing down or dismissal of an assembly or partnership; disintegration",
+      "word": "dissolution",
+      "contextVariant": 5
+    },
+    {
+      "question": "Egregious most nearly means:",
+      "choices": [
+        "Outstandingly bad; shocking",
+        "To perceive clearly with the mind or senses",
+        "Deserving censure or condemnation",
+        "The closing down or dismissal of an assembly or partnership; disintegration"
+      ],
+      "correctIndex": 0,
+      "definition": "outstandingly bad; shocking",
+      "word": "egregious"
+    },
+    {
+      "question": "Behind the feeder, the ruby-throated hummingbird proved a _____ target for the wildlife photographer's telephoto, darting through bokeh faster than autofocus could decide.",
+      "choices": [
+        "Exert",
+        "Compendious",
+        "Elusive",
+        "Dissolution"
+      ],
+      "correctIndex": 2,
+      "definition": "difficult to find, catch, or achieve",
+      "word": "elusive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Exert most nearly means:",
+      "choices": [
+        "Done openly; not concealed",
+        "To examine closely and critically",
+        "To absolve from blame; officially declare not guilty",
+        "To apply force or influence; to make a physical or mental effort"
+      ],
+      "correctIndex": 3,
+      "definition": "to apply force or influence; to make a physical or mental effort",
+      "word": "exert"
+    },
+    {
+      "question": "Grainy security video could not _____ everyone milling outside the stadium brawl; prosecutors charged only faces the footage captured throwing punches.",
+      "choices": [
+        "Exert",
+        "Quirk",
+        "Pliable",
+        "Exonerate"
+      ],
+      "correctIndex": 3,
+      "definition": "to absolve from blame; officially declare not guilty",
+      "word": "exonerate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Feasible most nearly means:",
+      "choices": [
+        "To make legally null and void; to cancel out",
+        "To examine closely and critically",
+        "Possible to do easily or conveniently; practical",
+        "Logical and consistent; forming a unified whole"
+      ],
+      "correctIndex": 2,
+      "definition": "possible to do easily or conveniently; practical",
+      "word": "feasible"
+    },
+    {
+      "question": "City traffic engineers insist drivers must _____ striped crosswalks near elementary schools where children bolt between double-parked buses.",
+      "choices": [
+        "Egregious",
+        "Heed",
+        "Scrutinize",
+        "Exonerate"
+      ],
+      "correctIndex": 1,
+      "definition": "to pay careful attention to",
+      "word": "heed",
+      "contextVariant": 5
+    },
+    {
+      "question": "Indecisive most nearly means:",
+      "choices": [
+        "Containing all necessary information concisely",
+        "Done openly; not concealed",
+        "Unable to make decisions quickly or confidently",
+        "To rise above or go beyond the limits of"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to make decisions quickly or confidently",
+      "word": "indecisive"
+    },
+    {
+      "question": "_____ volunteers in rubber boots sandbagged the suburban levee through the night, passing coffee and ibuprofen as the river gauge ticked toward record crests.",
+      "choices": [
+        "Recant",
+        "Indefatigable",
+        "Elusive",
+        "Exert"
+      ],
+      "correctIndex": 1,
+      "definition": "persisting tirelessly; incapable of being worn down",
+      "word": "indefatigable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Knack most nearly means:",
+      "choices": [
+        "A special skill or habit; a clever way of doing something",
+        "To apply force or influence; to make a physical or mental effort",
+        "To oppose successfully; prevent from accomplishing",
+        "Unable to make decisions quickly or confidently"
+      ],
+      "correctIndex": 0,
+      "definition": "a special skill or habit; a clever way of doing something",
+      "word": "knack"
+    },
+    {
+      "question": "Her fiercely _____ letter of recommendation\u2014calling the intern 'the finest undergraduate researcher I have trained'\u2014helped him land a competitive NSF fellowship.",
+      "choices": [
+        "Indecisive",
+        "Quirk",
+        "Laudatory",
+        "Streamline"
+      ],
+      "correctIndex": 2,
+      "definition": "expressing praise; full of compliments",
+      "word": "laudatory",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nullify most nearly means:",
+      "choices": [
+        "To make legally null and void; to cancel out",
+        "Expressing praise; full of compliments",
+        "The state of being sober; seriousness or gravity",
+        "A peculiar trait or habit; a sudden twist"
+      ],
+      "correctIndex": 0,
+      "definition": "to make legally null and void; to cancel out",
+      "word": "nullify"
+    },
+    {
+      "question": "Commercial satellites recorded _____ missile tests the regime had denied in state media, uploading contrails and launch-flare timestamps for analysts worldwide.",
+      "choices": [
+        "Quirk",
+        "Overt",
+        "Scrutinize",
+        "Transcend"
+      ],
+      "correctIndex": 1,
+      "definition": "done openly; not concealed",
+      "word": "overt",
+      "contextVariant": 5
+    },
+    {
+      "question": "Peripatetic most nearly means:",
+      "choices": [
+        "To withdraw a statement or belief formally",
+        "To apply force or influence; to make a physical or mental effort",
+        "Traveling from place to place; walking about",
+        "Unable to make decisions quickly or confidently"
+      ],
+      "correctIndex": 2,
+      "definition": "traveling from place to place; walking about",
+      "word": "peripatetic"
+    },
+    {
+      "question": "Voir dire notes showed defense attorneys seeking emotionally _____ jurors who might sympathize with a defendant's abusive childhood narrative.",
+      "choices": [
+        "Peripatetic",
+        "Dissolution",
+        "Exert",
+        "Pliable"
+      ],
+      "correctIndex": 3,
+      "definition": "easily bent; easily influenced",
+      "word": "pliable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Quirk most nearly means:",
+      "choices": [
+        "A peculiar trait or habit; a sudden twist",
+        "Easily bent; easily influenced",
+        "To rise above or go beyond the limits of",
+        "The state of being sober; seriousness or gravity"
+      ],
+      "correctIndex": 0,
+      "definition": "a peculiar trait or habit; a sudden twist",
+      "word": "quirk"
+    },
+    {
+      "question": "Journal ethics boards insist scientists who _____ published findings must bring reproducible new data, not just fear of tenure committees or Twitter pile-ons.",
+      "choices": [
+        "Surreptitious",
+        "Recant",
+        "Pliable",
+        "Transcend"
+      ],
+      "correctIndex": 1,
+      "definition": "to withdraw a statement or belief formally",
+      "word": "recant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reprehensible most nearly means:",
+      "choices": [
+        "Persisting tirelessly; incapable of being worn down",
+        "Deserving censure or condemnation",
+        "A peculiar trait or habit; a sudden twist",
+        "To make more efficient by simplifying"
+      ],
+      "correctIndex": 1,
+      "definition": "deserving censure or condemnation",
+      "word": "reprehensible"
+    },
+    {
+      "question": "The adolescent husky remained _____ until a five-mile trail run finally emptied the mischief from its legs and the shrieking from the living room.",
+      "choices": [
+        "Peripatetic",
+        "Quirk",
+        "Pliable",
+        "Restless"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to rest or relax; constantly in motion",
+      "word": "restless",
+      "contextVariant": 4
+    },
+    {
+      "question": "Scrutinize most nearly means:",
+      "choices": [
+        "Easily bent; easily influenced",
+        "To examine closely and critically",
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Kept secret, especially because improper"
+      ],
+      "correctIndex": 1,
+      "definition": "to examine closely and critically",
+      "word": "scrutinize"
+    },
+    {
+      "question": "Despite tabloid headlines demanding celebrity spectacle, judges praised the jury's deliberative _____ when it convicted the producer without a single leaked quote.",
+      "choices": [
+        "Sobriety",
+        "Overt",
+        "Indefatigable",
+        "Restless"
+      ],
+      "correctIndex": 0,
+      "definition": "the state of being sober; seriousness or gravity",
+      "word": "sobriety",
+      "contextVariant": 4
+    },
+    {
+      "question": "Streamline most nearly means:",
+      "choices": [
+        "Possible to do easily or conveniently; practical",
+        "Outstandingly bad; shocking",
+        "Easily bent; easily influenced",
+        "To make more efficient by simplifying"
+      ],
+      "correctIndex": 3,
+      "definition": "to make more efficient by simplifying",
+      "word": "streamline"
+    },
+    {
+      "question": "Campaign finance filings later revealed she maintained a _____ friendship\u2014weekend hikes, encrypted chats\u2014with the rival party's chief strategist during the runoff.",
+      "choices": [
+        "Indefatigable",
+        "Heed",
+        "Peripatetic",
+        "Surreptitious"
+      ],
+      "correctIndex": 3,
+      "definition": "kept secret, especially because improper",
+      "word": "surreptitious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Thwart most nearly means:",
+      "choices": [
+        "To oppose successfully; prevent from accomplishing",
+        "Possible to do easily or conveniently; practical",
+        "Persisting tirelessly; incapable of being worn down",
+        "To apply force or influence; to make a physical or mental effort"
+      ],
+      "correctIndex": 0,
+      "definition": "to oppose successfully; prevent from accomplishing",
+      "word": "thwart"
+    },
+    {
+      "question": "The producer bragged that the album's lead single _____ genre labels, borrowing equally from jazz harmony, Appalachian folk, and Berlin electronica.",
+      "choices": [
+        "Overt",
+        "Transcend",
+        "Streamline",
+        "Exonerate"
+      ],
+      "correctIndex": 1,
+      "definition": "to rise above or go beyond the limits of",
+      "word": "transcend",
+      "contextVariant": 5
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "day": 41,
+  "questions": [
+    {
+      "question": "Abbreviate most nearly means:",
+      "choices": [
+        "To shorten a word or text",
+        "To create or perform without preparation",
+        "To imitate closely, often to ridicule or copy",
+        "To fill or inspire with a quality or feeling"
+      ],
+      "correctIndex": 0,
+      "definition": "to shorten a word or text",
+      "word": "abbreviate"
+    },
+    {
+      "question": "Their stories were in _____: both described the same sequence of events from different angles.",
+      "choices": [
+        "Lucid",
+        "Bemuse",
+        "Accord",
+        "Felicitous"
+      ],
+      "correctIndex": 2,
+      "definition": "agreement; harmony",
+      "word": "accord",
+      "contextVariant": 2
+    },
+    {
+      "question": "Adamant most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "Unyielding; refusing to change one\u2019s mind",
+        "A contrast between expectation and reality; a meaning opposite to what is said",
+        "Unnecessary; more than needed"
+      ],
+      "correctIndex": 1,
+      "definition": "unyielding; refusing to change one\u2019s mind",
+      "word": "adamant"
+    },
+    {
+      "question": "Her apology didn\u2019t erase the harm, but it did _____ some of the anger in the room.",
+      "choices": [
+        "Turpitude",
+        "Ameliorate",
+        "Revere",
+        "Bemuse"
+      ],
+      "correctIndex": 1,
+      "definition": "to make better; to improve",
+      "word": "ameliorate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Aplomb most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "Emotionally insensitive; unfeeling",
+        "Self-confidence and composure, especially under pressure",
+        "Someone who held a position before another; earlier version"
+      ],
+      "correctIndex": 2,
+      "definition": "self-confidence and composure, especially under pressure",
+      "word": "aplomb"
+    },
+    {
+      "question": "The instructions were written so poorly that they _____d even experienced technicians.",
+      "choices": [
+        "Contend",
+        "Incongruous",
+        "Bemuse",
+        "Prosperous"
+      ],
+      "correctIndex": 2,
+      "definition": "to confuse; to bewilder",
+      "word": "bemuse",
+      "contextVariant": 3
+    },
+    {
+      "question": "Beneficiary most nearly means:",
+      "choices": [
+        "To approve of or allow (something wrong) to continue",
+        "A person who receives benefits or profits",
+        "To create or perform without preparation",
+        "Pointless; incapable of producing results"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who receives benefits or profits",
+      "word": "beneficiary"
+    },
+    {
+      "question": "The receptionist wasn\u2019t trying to be rude; her _____ tone came from handling angry callers all morning.",
+      "choices": [
+        "Felicitous",
+        "Incongruous",
+        "Brusque",
+        "Predecessor"
+      ],
+      "correctIndex": 2,
+      "definition": "abrupt and blunt in manner",
+      "word": "brusque",
+      "contextVariant": 2
+    },
+    {
+      "question": "Cadence most nearly means:",
+      "choices": [
+        "Emotionally insensitive; unfeeling",
+        "A rhythmic flow of sounds; beat",
+        "Abrupt and blunt in manner",
+        "Agreement; harmony"
+      ],
+      "correctIndex": 1,
+      "definition": "a rhythmic flow of sounds; beat",
+      "word": "cadence"
+    },
+    {
+      "question": "The judge criticized the defendant\u2019s _____ lack of remorse during sentencing.",
+      "choices": [
+        "Imbue",
+        "Calumny",
+        "Callous",
+        "Intractable"
+      ],
+      "correctIndex": 2,
+      "definition": "emotionally insensitive; unfeeling",
+      "word": "callous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Calumny most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "A false and malicious statement; slander",
+        "To imitate closely, often to ridicule or copy",
+        "To scold or punish severely"
+      ],
+      "correctIndex": 1,
+      "definition": "a false and malicious statement; slander",
+      "word": "calumny"
+    },
+    {
+      "question": "Online commenters were quick to _____ the company for its tone-deaf ad campaign.",
+      "choices": [
+        "Turpitude",
+        "Incongruous",
+        "Chastise",
+        "Colloquial"
+      ],
+      "correctIndex": 2,
+      "definition": "to scold or punish severely",
+      "word": "chastise",
+      "contextVariant": 4
+    },
+    {
+      "question": "Colloquial most nearly means:",
+      "choices": [
+        "To imitate closely, often to ridicule or copy",
+        "To make better; to improve",
+        "Informal; conversational",
+        "Abrupt and blunt in manner"
+      ],
+      "correctIndex": 2,
+      "definition": "informal; conversational",
+      "word": "colloquial"
+    },
+    {
+      "question": "By staying silent, he seemed to _____ the cruel joke, and his friend noticed.",
+      "choices": [
+        "Chastise",
+        "Condone",
+        "Improvise",
+        "Incompetent"
+      ],
+      "correctIndex": 1,
+      "definition": "to approve of or allow (something wrong) to continue",
+      "word": "condone",
+      "contextVariant": 2
+    },
+    {
+      "question": "Contend most nearly means:",
+      "choices": [
+        "To argue; to struggle or compete",
+        "Someone who held a position before another; earlier version",
+        "Well-chosen and appropriate; apt",
+        "A false and malicious statement; slander"
+      ],
+      "correctIndex": 0,
+      "definition": "to argue; to struggle or compete",
+      "word": "contend"
+    },
+    {
+      "question": "Her parents didn\u2019t _____ her choices; they asked questions and let her decide.",
+      "choices": [
+        "Dictate",
+        "Accord",
+        "Contend",
+        "Vanity"
+      ],
+      "correctIndex": 0,
+      "definition": "to command; to state for someone to write down",
+      "word": "dictate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Felicitous most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "Well-chosen and appropriate; apt",
+        "Delicate or hard to notice; not obvious",
+        "To decrease gradually; to diminish"
+      ],
+      "correctIndex": 1,
+      "definition": "well-chosen and appropriate; apt",
+      "word": "felicitous"
+    },
+    {
+      "question": "Without evidence, the protest felt _____, but it still drew attention to the issue.",
+      "choices": [
+        "Accord",
+        "Revere",
+        "Futile",
+        "Mimic"
+      ],
+      "correctIndex": 2,
+      "definition": "pointless; incapable of producing results",
+      "word": "futile",
+      "contextVariant": 2
+    },
+    {
+      "question": "Imbue most nearly means:",
+      "choices": [
+        "Pointless; incapable of producing results",
+        "To imitate closely, often to ridicule or copy",
+        "Informal; conversational",
+        "To fill or inspire with a quality or feeling"
+      ],
+      "correctIndex": 3,
+      "definition": "to fill or inspire with a quality or feeling",
+      "word": "imbue"
+    },
+    {
+      "question": "He tried to _____ an apology, but it sounded rehearsed and made things worse.",
+      "choices": [
+        "Dictate",
+        "Improvise",
+        "Vanity",
+        "Beneficiary"
+      ],
+      "correctIndex": 1,
+      "definition": "to create or perform without preparation",
+      "word": "improvise",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incompetent most nearly means:",
+      "choices": [
+        "Abrupt and blunt in manner",
+        "Annoying; irritating",
+        "Pointless; incapable of producing results",
+        "Not having the necessary skill; incapable"
+      ],
+      "correctIndex": 3,
+      "definition": "not having the necessary skill; incapable",
+      "word": "incompetent"
+    },
+    {
+      "question": "The modern glass tower looked _____ beside the century-old brick homes.",
+      "choices": [
+        "Prosperous",
+        "Incongruous",
+        "Contend",
+        "Subtle"
+      ],
+      "correctIndex": 1,
+      "definition": "out of place; not matching",
+      "word": "incongruous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Indubitable most nearly means:",
+      "choices": [
+        "To forbid officially; to outlaw",
+        "To approve of or allow (something wrong) to continue",
+        "To create or perform without preparation",
+        "Impossible to doubt; unquestionable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to doubt; unquestionable",
+      "word": "indubitable"
+    },
+    {
+      "question": "Her migraines were _____; no treatment worked for more than a week.",
+      "choices": [
+        "Felicitous",
+        "Futile",
+        "Intractable",
+        "Superfluous"
+      ],
+      "correctIndex": 2,
+      "definition": "hard to control or solve; stubborn",
+      "word": "intractable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Irksome most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "Annoying; irritating",
+        "To confuse; to bewilder",
+        "Clear and easy to understand"
+      ],
+      "correctIndex": 1,
+      "definition": "annoying; irritating",
+      "word": "irksome"
+    },
+    {
+      "question": "There\u2019s a quiet _____ in complaining about technology on a smartphone.",
+      "choices": [
+        "Cadence",
+        "Intractable",
+        "Bemuse",
+        "Irony"
+      ],
+      "correctIndex": 3,
+      "definition": "a contrast between expectation and reality; a meaning opposite to what is said",
+      "word": "irony",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lucid most nearly means:",
+      "choices": [
+        "Unyielding; refusing to change one\u2019s mind",
+        "Informal; conversational",
+        "Clear and easy to understand",
+        "To confuse; to bewilder"
+      ],
+      "correctIndex": 2,
+      "definition": "clear and easy to understand",
+      "word": "lucid"
+    },
+    {
+      "question": "The counterfeit bill tried to _____ the watermark, but under light the fake was obvious.",
+      "choices": [
+        "Condone",
+        "Aplomb",
+        "Imbue",
+        "Mimic"
+      ],
+      "correctIndex": 3,
+      "definition": "to imitate closely, often to ridicule or copy",
+      "word": "mimic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Predecessor most nearly means:",
+      "choices": [
+        "Excessive pride in appearance or achievements",
+        "Someone who held a position before another; earlier version",
+        "Annoying; irritating",
+        "Hard to control or solve; stubborn"
+      ],
+      "correctIndex": 1,
+      "definition": "someone who held a position before another; earlier version",
+      "word": "predecessor"
+    },
+    {
+      "question": "The judge refused to _____ the book, arguing that censorship solves no underlying problem.",
+      "choices": [
+        "Futile",
+        "Proscribe",
+        "Felicitous",
+        "Wane"
+      ],
+      "correctIndex": 1,
+      "definition": "to forbid officially; to outlaw",
+      "word": "proscribe",
+      "contextVariant": 4
+    },
+    {
+      "question": "Prosperous most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "To make better; to improve",
+        "Successful; thriving, especially financially",
+        "A rhythmic flow of sounds; beat"
+      ],
+      "correctIndex": 2,
+      "definition": "successful; thriving, especially financially",
+      "word": "prosperous"
+    },
+    {
+      "question": "She didn\u2019t need to _____ every detail; one clear summary was enough.",
+      "choices": [
+        "Intractable",
+        "Colloquial",
+        "Recapitulate",
+        "Bemuse"
+      ],
+      "correctIndex": 2,
+      "definition": "to summarize; to restate briefly",
+      "word": "recapitulate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Revere most nearly means:",
+      "choices": [
+        "Pointless; incapable of producing results",
+        "Clear and easy to understand",
+        "A rhythmic flow of sounds; beat",
+        "To respect deeply; to venerate"
+      ],
+      "correctIndex": 3,
+      "definition": "to respect deeply; to venerate",
+      "word": "revere"
+    },
+    {
+      "question": "She resented the _____ culture that rewarded flattery more than competence.",
+      "choices": [
+        "Servile",
+        "Contend",
+        "Colloquial",
+        "Chastise"
+      ],
+      "correctIndex": 0,
+      "definition": "excessively submissive; overly eager to please",
+      "word": "servile",
+      "contextVariant": 3
+    },
+    {
+      "question": "Somnolent most nearly means:",
+      "choices": [
+        "To forbid officially; to outlaw",
+        "To approve of or allow (something wrong) to continue",
+        "Successful; thriving, especially financially",
+        "Sleepy; drowsy"
+      ],
+      "correctIndex": 3,
+      "definition": "sleepy; drowsy",
+      "word": "somnolent"
+    },
+    {
+      "question": "His argument relied on a _____ distinction between correlation and causation.",
+      "choices": [
+        "Vanity",
+        "Felicitous",
+        "Irksome",
+        "Subtle"
+      ],
+      "correctIndex": 3,
+      "definition": "delicate or hard to notice; not obvious",
+      "word": "subtle",
+      "contextVariant": 3
+    },
+    {
+      "question": "Superfluous most nearly means:",
+      "choices": [
+        "A person who receives benefits or profits",
+        "Agreement; harmony",
+        "Informal; conversational",
+        "Unnecessary; more than needed"
+      ],
+      "correctIndex": 3,
+      "definition": "unnecessary; more than needed",
+      "word": "superfluous"
+    },
+    {
+      "question": "The committee argued whether personal _____ should disqualify a candidate from public office.",
+      "choices": [
+        "Somnolent",
+        "Turpitude",
+        "Cadence",
+        "Bemuse"
+      ],
+      "correctIndex": 1,
+      "definition": "wickedness; moral corruption",
+      "word": "turpitude",
+      "contextVariant": 4
+    },
+    {
+      "question": "Vanity most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "To argue; to struggle or compete",
+        "Someone who held a position before another; earlier version",
+        "Excessive pride in appearance or achievements"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive pride in appearance or achievements",
+      "word": "vanity"
+    },
+    {
+      "question": "Support for the proposal didn\u2019t vanish overnight; it slowly _____ as costs became clearer.",
+      "choices": [
+        "Cadence",
+        "Incompetent",
+        "Wane",
+        "Improvise"
+      ],
+      "correctIndex": 2,
+      "definition": "to decrease gradually; to diminish",
+      "word": "wane",
+      "contextVariant": 4
+    }
+  ]
+}

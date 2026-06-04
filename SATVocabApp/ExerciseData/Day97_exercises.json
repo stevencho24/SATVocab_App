@@ -1,0 +1,505 @@
+{
+  "day": 97,
+  "questions": [
+    {
+      "question": "Aggrandize most nearly means:",
+      "choices": [
+        "Obtained or done by deception; deliberately misleading",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Not telling the truth; lying",
+        "To prosper and flourish; to grow vigorously"
+      ],
+      "correctIndex": 1,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize"
+    },
+    {
+      "question": "The design was intended to _____ the pedestrian crowding at the intersection by distributing the flow \u2014 a solution that had worked in the model and had produced unexpected behaviors in the actual population that had not been in the model.",
+      "choices": [
+        "Dilapidated",
+        "Efficacious",
+        "Deficit",
+        "Alleviate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Antipathy most nearly means:",
+      "choices": [
+        "To reduce in strength, force, or value; to weaken",
+        "Obtained or done by deception; deliberately misleading",
+        "Conciseness and exactness of expression; shortness of time",
+        "A deep-seated feeling of aversion or dislike"
+      ],
+      "correctIndex": 3,
+      "definition": "a deep-seated feeling of aversion or dislike",
+      "word": "antipathy"
+    },
+    {
+      "question": "The essay examines how institutions _____ radical ideas \u2014 not by rejecting them but by incorporating them in forms that have been modified enough to accommodate the institution's existing commitments, producing something that resembles the original while doing less of what the original was designed to do.",
+      "choices": [
+        "Proximity",
+        "Listless",
+        "Irreverent",
+        "Attenuate"
+      ],
+      "correctIndex": 3,
+      "definition": "to reduce in strength, force, or value; to weaken",
+      "word": "attenuate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Audible most nearly means:",
+      "choices": [
+        "To make someone legally or morally bound to do something; to do a service for",
+        "Free from disturbance; calm and peaceful",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Able to be heard; loud enough to be perceived"
+      ],
+      "correctIndex": 3,
+      "definition": "able to be heard; loud enough to be perceived",
+      "word": "audible"
+    },
+    {
+      "question": "The _____ measures imposed by the international agreement produced exactly the political conditions that made repayment least likely \u2014 a pattern well documented in economic history and consistently underweighted in the design of the agreements.",
+      "choices": [
+        "Fraudulent",
+        "Austere",
+        "Qualification",
+        "Conflagration"
+      ],
+      "correctIndex": 1,
+      "definition": "severe in manner; plain and simple without adornment",
+      "word": "austere",
+      "contextVariant": 3
+    },
+    {
+      "question": "Belligerent most nearly means:",
+      "choices": [
+        "Deceitful and two-faced; saying one thing while intending another",
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "Able to be heard; loud enough to be perceived",
+        "To use up or exhaust a supply or resource"
+      ],
+      "correctIndex": 1,
+      "definition": "hostile and aggressive; engaged in a state of war or conflict",
+      "word": "belligerent"
+    },
+    {
+      "question": "He had been _____ in his twenties in a way that had been attributed to youth, and was _____ in his fifties in a way that had become his identity \u2014 the inflation having expanded with the role rather than diminished with age.",
+      "choices": [
+        "Concession",
+        "Nocturnal",
+        "Repeal",
+        "Bombastic"
+      ],
+      "correctIndex": 3,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Brevity most nearly means:",
+      "choices": [
+        "In a state of disrepair or ruin through neglect",
+        "Not telling the truth; lying",
+        "Conciseness and exactness of expression; shortness of time",
+        "To make someone legally or morally bound to do something; to do a service for"
+      ],
+      "correctIndex": 2,
+      "definition": "conciseness and exactness of expression; shortness of time",
+      "word": "brevity"
+    },
+    {
+      "question": "The _____ stand at the stadium had been a family business for twenty years \u2014 the specific smell of it, the specific family that ran it, the specific products sold there \u2014 until the stadium renovated and the franchise went to a national chain.",
+      "choices": [
+        "Audible",
+        "Qualification",
+        "Concession",
+        "Dilapidated"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conflagration most nearly means:",
+      "choices": [
+        "To make something clear; to explain or clarify",
+        "A countercharge or accusation made in response to being accused",
+        "To make a problem or suffering less severe; to relieve",
+        "An extensive and destructive fire; a large-scale conflict"
+      ],
+      "correctIndex": 3,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration"
+    },
+    {
+      "question": "The budget _____ was not the result of unexpected expenditure \u2014 every line item had been anticipated \u2014 but of revenue projections that had been optimistic in ways that the people making them had flagged and the people approving them had ignored.",
+      "choices": [
+        "Proximity",
+        "Deficit",
+        "Conflagration",
+        "Litigious"
+      ],
+      "correctIndex": 1,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit",
+      "contextVariant": 4
+    },
+    {
+      "question": "Demolish most nearly means:",
+      "choices": [
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Hostile and aggressive; engaged in a state of war or conflict"
+      ],
+      "correctIndex": 1,
+      "definition": "to pull or knock down a building; to overwhelmingly defeat",
+      "word": "demolish"
+    },
+    {
+      "question": "She returned from the conference _____ d rather than energized \u2014 the social intensity of three days of continuous performance having consumed more than the professional stimulation had replenished.",
+      "choices": [
+        "Pertinent",
+        "Repeal",
+        "Irreverent",
+        "Deplete"
+      ],
+      "correctIndex": 3,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deride most nearly means:",
+      "choices": [
+        "A countercharge or accusation made in response to being accused",
+        "To express contempt for; to ridicule or mock",
+        "Free from disturbance; calm and peaceful",
+        "To reduce in strength, force, or value; to weaken"
+      ],
+      "correctIndex": 1,
+      "definition": "to express contempt for; to ridicule or mock",
+      "word": "deride"
+    },
+    {
+      "question": "The _____ state of the rental property was documented in photographs taken the day she moved in, which was the only reason she had any argument at all when the landlord attempted to attribute the damage to her tenancy.",
+      "choices": [
+        "Nocturnal",
+        "Dilapidated",
+        "Tranquil",
+        "Pertinent"
+      ],
+      "correctIndex": 1,
+      "definition": "in a state of disrepair or ruin through neglect",
+      "word": "dilapidated",
+      "contextVariant": 3
+    },
+    {
+      "question": "Duplicitous most nearly means:",
+      "choices": [
+        "Deceitful and two-faced; saying one thing while intending another",
+        "To revoke or annul an official law or agreement",
+        "In a state of disrepair or ruin through neglect",
+        "A countercharge or accusation made in response to being accused"
+      ],
+      "correctIndex": 0,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous"
+    },
+    {
+      "question": "The _____ communication style \u2014 direct, specific, actionable \u2014 was something she had developed against a background of working in environments where communication tended to be indirect, vague, and aspirational.",
+      "choices": [
+        "Variegated",
+        "Elucidate",
+        "Efficacious",
+        "Qualification"
+      ],
+      "correctIndex": 2,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Elucidate most nearly means:",
+      "choices": [
+        "To make a problem or suffering less severe; to relieve",
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "A thing granted or yielded; an admission that something is true",
+        "To make something clear; to explain or clarify"
+      ],
+      "correctIndex": 3,
+      "definition": "to make something clear; to explain or clarify",
+      "word": "elucidate"
+    },
+    {
+      "question": "She discovered the _____ billing not by detecting anything unusual but by comparing the itemized bill against the service record \u2014 a comparison the firm had not expected any client to make.",
+      "choices": [
+        "Fraudulent",
+        "Listless",
+        "Trenchant",
+        "Deplete"
+      ],
+      "correctIndex": 0,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Gluttonous most nearly means:",
+      "choices": [
+        "To make something clear; to explain or clarify",
+        "Excessively greedy, especially in eating and drinking",
+        "A person who dislikes and distrusts other people generally",
+        "Nearness in space, time, or relationship"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous"
+    },
+    {
+      "question": "The essay argues that _____ institutions are worse than hostile ones \u2014 hostility at least acknowledges the person as a subject whose opposition matters, while indifference denies them the significance that hostility would grant.",
+      "choices": [
+        "Indifferent",
+        "Thrive",
+        "Antipathy",
+        "Recrimination"
+      ],
+      "correctIndex": 0,
+      "definition": "having no particular interest or sympathy; not concerned",
+      "word": "indifferent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Insipid most nearly means:",
+      "choices": [
+        "Lacking flavor or vigor; dull and uninteresting",
+        "A thing granted or yielded; an admission that something is true",
+        "A person who dislikes and distrusts other people generally",
+        "Nearness in space, time, or relationship"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking flavor or vigor; dull and uninteresting",
+      "word": "insipid"
+    },
+    {
+      "question": "The essay argues that _____ humor directed at power serves a political function that respectful engagement cannot \u2014 that it denaturalizes authority by refusing to treat its conventions as obligatory, which is the first step toward treating its decisions as contestable.",
+      "choices": [
+        "Misanthrope",
+        "Concession",
+        "Irreverent",
+        "Litigious"
+      ],
+      "correctIndex": 2,
+      "definition": "showing a lack of respect for people or things normally treated with deference",
+      "word": "irreverent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Listless most nearly means:",
+      "choices": [
+        "Excessively greedy, especially in eating and drinking",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "Relevant or applicable to a particular matter",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless"
+    },
+    {
+      "question": "He was _____ about his intellectual property in ways that had initially seemed principled and increasingly seemed to be preventing the kind of collaboration that would actually advance the work he was claiming to protect.",
+      "choices": [
+        "Litigious",
+        "Concession",
+        "Thrive",
+        "Proximity"
+      ],
+      "correctIndex": 0,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mendacious most nearly means:",
+      "choices": [
+        "To revoke or annul an official law or agreement",
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "Successful in producing the desired result; effective",
+        "Not telling the truth; lying"
+      ],
+      "correctIndex": 3,
+      "definition": "not telling the truth; lying",
+      "word": "mendacious"
+    },
+    {
+      "question": "The essay argues that _____ y is a disappointed form of idealism \u2014 that the people most hostile to humanity are often those who had expected the most from it and whose hostility is proportional to the gap between expectation and experience.",
+      "choices": [
+        "Misanthrope",
+        "Oblige",
+        "Trenchant",
+        "Recrimination"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who dislikes and distrusts other people generally",
+      "word": "misanthrope",
+      "contextVariant": 2
+    },
+    {
+      "question": "Nocturnal most nearly means:",
+      "choices": [
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "To express contempt for; to ridicule or mock",
+        "To revoke or annul an official law or agreement",
+        "Active at night; occurring during the night"
+      ],
+      "correctIndex": 3,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal"
+    },
+    {
+      "question": "The essay examines the sense in which social norms _____ \u2014 not legally, but through the diffuse mechanisms of expectation, reputation, and the cost of visible nonconformity \u2014 and asks whether this kind of _____ ation is a form of freedom or its absence.",
+      "choices": [
+        "Oblige",
+        "Irreverent",
+        "Pertinent",
+        "Recrimination"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone legally or morally bound to do something; to do a service for",
+      "word": "oblige",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pertinent most nearly means:",
+      "choices": [
+        "Relevant or applicable to a particular matter",
+        "A deep-seated feeling of aversion or dislike",
+        "To make someone legally or morally bound to do something; to do a service for",
+        "Vigorous and incisive in expression; penetratingly sharp"
+      ],
+      "correctIndex": 0,
+      "definition": "relevant or applicable to a particular matter",
+      "word": "pertinent"
+    },
+    {
+      "question": "The property values reflected _____ to specific amenities \u2014 the school, the park, the transit \u2014 in a distribution that made the desirable neighborhood's desirability self-reinforcing, since those who could afford _____ to the amenities were also those who could maintain the amenities.",
+      "choices": [
+        "Nocturnal",
+        "Audible",
+        "Deplete",
+        "Proximity"
+      ],
+      "correctIndex": 3,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Qualification most nearly means:",
+      "choices": [
+        "Not telling the truth; lying",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Conciseness and exactness of expression; shortness of time"
+      ],
+      "correctIndex": 1,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification"
+    },
+    {
+      "question": "She refused to engage in _____, not because she had nothing to allege but because she had calculated that anything she said would be used to shift attention from the original question, which she preferred to keep in focus.",
+      "choices": [
+        "Qualification",
+        "Deplete",
+        "Deride",
+        "Recrimination"
+      ],
+      "correctIndex": 3,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination",
+      "contextVariant": 4
+    },
+    {
+      "question": "Repeal most nearly means:",
+      "choices": [
+        "To increase the power or status of; to make appear greater than is the case",
+        "To make someone legally or morally bound to do something; to do a service for",
+        "To revoke or annul an official law or agreement",
+        "To reduce in strength, force, or value; to weaken"
+      ],
+      "correctIndex": 2,
+      "definition": "to revoke or annul an official law or agreement",
+      "word": "repeal"
+    },
+    {
+      "question": "The international _____ s of the domestic policy decision had not been considered during the policy's design, which was the usual relationship between domestic politics and foreign policy.",
+      "choices": [
+        "Belligerent",
+        "Aggrandize",
+        "Repercussion",
+        "Bombastic"
+      ],
+      "correctIndex": 2,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion",
+      "contextVariant": 4
+    },
+    {
+      "question": "Thrive most nearly means:",
+      "choices": [
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "Free from disturbance; calm and peaceful",
+        "To prosper and flourish; to grow vigorously",
+        "To make something clear; to explain or clarify"
+      ],
+      "correctIndex": 2,
+      "definition": "to prosper and flourish; to grow vigorously",
+      "word": "thrive"
+    },
+    {
+      "question": "The _____ surface of the lake was deceptive \u2014 the stillness above produced by conditions below that were anything but, the current moving in ways that made the lake hazardous for swimmers who had read the surface as a guide.",
+      "choices": [
+        "Nocturnal",
+        "Proximity",
+        "Tranquil",
+        "Variegated"
+      ],
+      "correctIndex": 2,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil",
+      "contextVariant": 4
+    },
+    {
+      "question": "Trenchant most nearly means:",
+      "choices": [
+        "Successful in producing the desired result; effective",
+        "In a state of disrepair or ruin through neglect",
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "Nearness in space, time, or relationship"
+      ],
+      "correctIndex": 2,
+      "definition": "vigorous and incisive in expression; penetratingly sharp",
+      "word": "trenchant"
+    },
+    {
+      "question": "Her reading was _____ by temperament \u2014 she moved between philosophy, fiction, natural history, and biography without hierarchy, finding each useful in ways the others weren't.",
+      "choices": [
+        "Variegated",
+        "Mendacious",
+        "Belligerent",
+        "Repeal"
+      ],
+      "correctIndex": 0,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 4
+    }
+  ]
+}

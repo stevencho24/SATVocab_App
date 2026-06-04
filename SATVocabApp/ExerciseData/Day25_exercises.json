@@ -1,0 +1,380 @@
+{
+  "day": 25,
+  "questions": [
+    {
+      "question": "The ______ point of the speech was buried under twenty minutes of jokes.",
+      "choices": [
+        "Ebullient",
+        "Salient",
+        "Illicit",
+        "Sporadic"
+      ],
+      "correctIndex": 1,
+      "definition": "most noticeable or important; projecting",
+      "word": "salient",
+      "contextVariant": 1
+    },
+    {
+      "question": "Disputatious most nearly means:",
+      "choices": [
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "Mental calmness and composure, especially in difficult situations",
+        "Fond of arguing; inclined to dispute",
+        "Occurring irregularly; scattered"
+      ],
+      "correctIndex": 2,
+      "definition": "fond of arguing; inclined to dispute",
+      "word": "disputatious"
+    },
+    {
+      "question": "Veracious most nearly means:",
+      "choices": [
+        "A gap or violation; to break through",
+        "A person who cultivates an area of interest superficially; amateur",
+        "Truthful; honest",
+        "Occurring irregularly; scattered"
+      ],
+      "correctIndex": 2,
+      "definition": "truthful; honest",
+      "word": "veracious"
+    },
+    {
+      "question": "Ebullient most nearly means:",
+      "choices": [
+        "Forbidden by law, rules, or custom",
+        "Truthful; honest",
+        "Mental calmness and composure, especially in difficult situations",
+        "Cheerful and full of energy; bubbling with enthusiasm"
+      ],
+      "correctIndex": 3,
+      "definition": "cheerful and full of energy; bubbling with enthusiasm",
+      "word": "ebullient"
+    },
+    {
+      "question": "Breach most nearly means:",
+      "choices": [
+        "A gap or violation; to break through",
+        "Truthful; honest",
+        "A person who cultivates an area of interest superficially; amateur",
+        "Forbidden by law, rules, or custom"
+      ],
+      "correctIndex": 0,
+      "definition": "a gap or violation; to break through",
+      "word": "breach"
+    },
+    {
+      "question": "Sporadic most nearly means:",
+      "choices": [
+        "Occurring irregularly; scattered",
+        "A gap or violation; to break through",
+        "Forbidden by law, rules, or custom",
+        "Cheerful and full of energy; bubbling with enthusiasm"
+      ],
+      "correctIndex": 0,
+      "definition": "occurring irregularly; scattered",
+      "word": "sporadic"
+    },
+    {
+      "question": "Critics dismissed him as a ______ who collected instruments he could barely tune.",
+      "choices": [
+        "Illicit",
+        "Sporadic",
+        "Veracious",
+        "Dilettante"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who cultivates an area of interest superficially; amateur",
+      "word": "dilettante",
+      "contextVariant": 1
+    },
+    {
+      "question": "The law relied on ______ language that modern judges struggled to interpret.",
+      "choices": [
+        "Equanimity",
+        "Archaic",
+        "Salient",
+        "Sporadic"
+      ],
+      "correctIndex": 1,
+      "definition": "very old or old-fashioned",
+      "word": "archaic",
+      "contextVariant": 1
+    },
+    {
+      "question": "The surgeon's ______ reassured the team when monitors screamed alarms.",
+      "choices": [
+        "Dilettante",
+        "Equanimity",
+        "Salient",
+        "Archaic"
+      ],
+      "correctIndex": 1,
+      "definition": "mental calmness and composure, especially in difficult situations",
+      "word": "equanimity",
+      "contextVariant": 1
+    },
+    {
+      "question": "______ trade in antiquities funds looting of unguarded dig sites.",
+      "choices": [
+        "Disputatious",
+        "Veracious",
+        "Illicit",
+        "Ebullient"
+      ],
+      "correctIndex": 2,
+      "definition": "forbidden by law, rules, or custom",
+      "word": "illicit",
+      "contextVariant": 1
+    },
+    {
+      "question": "The favoritism was ______, yet HR claimed policies were followed.",
+      "choices": [
+        "Debilitate",
+        "Blatant",
+        "Nomadic",
+        "Sporadic"
+      ],
+      "correctIndex": 1,
+      "definition": "obvious and offensive; brazen",
+      "word": "blatant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obtuse most nearly means:",
+      "choices": [
+        "Able to cure; relating to healing",
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "To make less severe, serious, or painful"
+      ],
+      "correctIndex": 2,
+      "definition": "annoyingly insensitive or slow to understand; blunt angle",
+      "word": "obtuse"
+    },
+    {
+      "question": "Her ______ reply saved the deal before investors walked away.",
+      "choices": [
+        "Sporadic",
+        "Veracious",
+        "Prompt",
+        "Blatant"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause or bring about; done without delay",
+      "word": "prompt",
+      "contextVariant": 2
+    },
+    {
+      "question": "The treaty was signed but never ______, so borders stayed tense.",
+      "choices": [
+        "Veracious",
+        "Implement",
+        "Implausible",
+        "Sporadic"
+      ],
+      "correctIndex": 1,
+      "definition": "to put into effect; a tool or utensil",
+      "word": "implement",
+      "contextVariant": 3
+    },
+    {
+      "question": "Suppress most nearly means:",
+      "choices": [
+        "Forbidden by law, rules, or custom",
+        "Unlikely to be true; unconvincing",
+        "To put down by force; to prevent expression",
+        "A person devoted to luxury and pleasure"
+      ],
+      "correctIndex": 2,
+      "definition": "to put down by force; to prevent expression",
+      "word": "suppress"
+    },
+    {
+      "question": "The judge wore ______ robes that brushed the steps as she climbed.",
+      "choices": [
+        "Voluminous",
+        "Sporadic",
+        "Equanimity",
+        "Pedantic"
+      ],
+      "correctIndex": 0,
+      "definition": "occupying much space; large in quantity",
+      "word": "voluminous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Moratorium most nearly means:",
+      "choices": [
+        "Fond of arguing; inclined to dispute",
+        "A temporary prohibition or suspension",
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "Able to cure; relating to healing"
+      ],
+      "correctIndex": 1,
+      "definition": "a temporary prohibition or suspension",
+      "word": "moratorium"
+    },
+    {
+      "question": "The movie's twist felt ______ even within its cartoon logic.",
+      "choices": [
+        "Implausible",
+        "Genuflect",
+        "Archaic",
+        "Dilettante"
+      ],
+      "correctIndex": 0,
+      "definition": "unlikely to be true; unconvincing",
+      "word": "implausible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Budget cuts ______ the agency until inspectors quit in frustration.",
+      "choices": [
+        "Blatant",
+        "Veracious",
+        "Dilettante",
+        "Debilitate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make weak or infirm",
+      "word": "debilitate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Comparable most nearly means:",
+      "choices": [
+        "Occupying much space; large in quantity",
+        "Able to be likened; similar in quality or amount",
+        "Forbidden by law, rules, or custom",
+        "Developed earlier than usual; mature for one's age"
+      ],
+      "correctIndex": 1,
+      "definition": "able to be likened; similar in quality or amount",
+      "word": "comparable"
+    },
+    {
+      "question": "The vine bore ______ fruit, ripening weeks ahead of neighboring plots.",
+      "choices": [
+        "Veracious",
+        "Prompt",
+        "Pedantic",
+        "Precocious"
+      ],
+      "correctIndex": 3,
+      "definition": "developed earlier than usual; mature for one's age",
+      "word": "precocious",
+      "contextVariant": 3
+    },
+    {
+      "question": "The old debugger felt ______ until a junior engineer rebuilt the toolchain.",
+      "choices": [
+        "Indispensable",
+        "Dilettante",
+        "Illicit",
+        "Equanimity"
+      ],
+      "correctIndex": 0,
+      "definition": "absolutely necessary; not dispensable",
+      "word": "indispensable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Antibiotics are not ______ for viral infections, yet patients still demand them.",
+      "choices": [
+        "Debilitate",
+        "Curative",
+        "Disputatious",
+        "Indispensable"
+      ],
+      "correctIndex": 1,
+      "definition": "able to cure; relating to healing",
+      "word": "curative",
+      "contextVariant": 2
+    },
+    {
+      "question": "Critics called the mayor a ______ for approving stadium luxury boxes during a budget crisis.",
+      "choices": [
+        "Implement",
+        "Sporadic",
+        "Pedantic",
+        "Sybarite"
+      ],
+      "correctIndex": 3,
+      "definition": "a person devoted to luxury and pleasure",
+      "word": "sybarite",
+      "contextVariant": 3
+    },
+    {
+      "question": "Nomadic most nearly means:",
+      "choices": [
+        "Able to be likened; similar in quality or amount",
+        "Truthful; honest",
+        "To make less severe, serious, or painful",
+        "Living by moving from place to place; roaming"
+      ],
+      "correctIndex": 3,
+      "definition": "living by moving from place to place; roaming",
+      "word": "nomadic"
+    },
+    {
+      "question": "Genuflect most nearly means:",
+      "choices": [
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "To make less severe, serious, or painful",
+        "A gap or violation; to break through",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 3,
+      "definition": "to lower one's body by bending one knee to the ground, especially in worship",
+      "word": "genuflect"
+    },
+    {
+      "question": "Predispose most nearly means:",
+      "choices": [
+        "A gap or violation; to break through",
+        "To make less severe, serious, or painful",
+        "Mental calmness and composure, especially in difficult situations",
+        "To make someone liable or inclined beforehand"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone liable or inclined beforehand",
+      "word": "predispose"
+    },
+    {
+      "question": "Pedantic most nearly means:",
+      "choices": [
+        "Forbidden by law, rules, or custom",
+        "Very old or old-fashioned",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "Most noticeable or important; projecting"
+      ],
+      "correctIndex": 2,
+      "definition": "overly concerned with minor rules or details; narrowly academic",
+      "word": "pedantic"
+    },
+    {
+      "question": "Mitigate most nearly means:",
+      "choices": [
+        "Obvious and offensive; brazen",
+        "To make less severe, serious, or painful",
+        "Truthful; honest",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 1,
+      "definition": "to make less severe, serious, or painful",
+      "word": "mitigate"
+    },
+    {
+      "question": "Haphazard most nearly means:",
+      "choices": [
+        "To put into effect; a tool or utensil",
+        "To cause or bring about; done without delay",
+        "To put down by force; to prevent expression",
+        "Lacking order or plan; random"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking order or plan; random",
+      "word": "haphazard"
+    }
+  ]
+}

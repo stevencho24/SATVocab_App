@@ -1,0 +1,380 @@
+{
+  "day": 173,
+  "questions": [
+    {
+      "question": "Affluent most nearly means:",
+      "choices": [
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "Of such extreme beauty or excellence as to inspire awe; elevated in nature",
+        "Having a great deal of money; wealthy; prosperous"
+      ],
+      "correctIndex": 3,
+      "definition": "having a great deal of money; wealthy; prosperous",
+      "word": "affluent"
+    },
+    {
+      "question": "The coverage _____ d the controversy rather than clarifying it \u2014 the media's relationship to conflict producing more of the thing it was reporting on \u2014 in the specific loop that makes certain stories self-perpetuating.",
+      "choices": [
+        "Apostasy",
+        "Aggravate",
+        "Ascetic",
+        "Intrinsic"
+      ],
+      "correctIndex": 1,
+      "definition": "to make a problem or bad situation worse; to annoy or exasperate",
+      "word": "aggravate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Ancestry most nearly means:",
+      "choices": [
+        "Able to exist or work together without conflict; consistent with",
+        "One's family or ethnic descent; the lineage of a person",
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "Treating sexual matters in an indecent way; obscenely titillating"
+      ],
+      "correctIndex": 1,
+      "definition": "one's family or ethnic descent; the lineage of a person",
+      "word": "ancestry"
+    },
+    {
+      "question": "He had been accused of _____ for revising a position he had held publicly \u2014 the accusation that changing one's mind was a betrayal of the people who had agreed with the original position \u2014 and the accusation revealed something about what his community expected from intellectual commitments.",
+      "choices": [
+        "Somber",
+        "Apostasy",
+        "Effusive",
+        "Compatible"
+      ],
+      "correctIndex": 1,
+      "definition": "the abandonment or renunciation of a religious or political belief",
+      "word": "apostasy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ascetic most nearly means:",
+      "choices": [
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Dark or dull in color; having a serious and sad quality",
+        "Belonging naturally; essential to the nature of something; inherent",
+        "Skillful and quick in movements; neatly and dexterously performed"
+      ],
+      "correctIndex": 0,
+      "definition": "practicing severe self-discipline; leading a life of austere self-denial",
+      "word": "ascetic"
+    },
+    {
+      "question": "He found that time _____ d the acute grief into something more chronic \u2014 still present, but no longer requiring the same continuous attention \u2014 in a change that was relief and loss simultaneously.",
+      "choices": [
+        "Assuage",
+        "Intrinsic",
+        "Apostasy",
+        "Premature"
+      ],
+      "correctIndex": 0,
+      "definition": "to make an unpleasant feeling less intense; to soothe or satisfy",
+      "word": "assuage",
+      "contextVariant": 5
+    },
+    {
+      "question": "Bias most nearly means:",
+      "choices": [
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "A disproportionate weight in favor of or against one thing; prejudice",
+        "Belonging naturally; essential to the nature of something; inherent",
+        "To cause to become twisted together; to involve in complicated circumstances"
+      ],
+      "correctIndex": 1,
+      "definition": "a disproportionate weight in favor of or against one thing; prejudice",
+      "word": "bias"
+    },
+    {
+      "question": "The evidence was _____ with both hypotheses \u2014 consistent with each, not distinguishing between them \u2014 and the challenge was designing a test whose result would be compatible with one and not the other.",
+      "choices": [
+        "Reprove",
+        "Voluble",
+        "Compatible",
+        "Deft"
+      ],
+      "correctIndex": 2,
+      "definition": "able to exist or work together without conflict; consistent with",
+      "word": "compatible",
+      "contextVariant": 5
+    },
+    {
+      "question": "Deft most nearly means:",
+      "choices": [
+        "A modest view of one's own importance; freedom from pride or arrogance",
+        "To make an unpleasant feeling less intense; to soothe or satisfy",
+        "Skillful and quick in movements; neatly and dexterously performed",
+        "Expressing gratitude or emotion in an unrestrained way; gushing"
+      ],
+      "correctIndex": 2,
+      "definition": "skillful and quick in movements; neatly and dexterously performed",
+      "word": "deft"
+    },
+    {
+      "question": "The _____ expression \u2014 the face offering nothing about the state behind it \u2014 was either a constitutional feature of the person's presentation or a trained discipline, and the essay examines both possibilities.",
+      "choices": [
+        "Compatible",
+        "Deft",
+        "Devoid",
+        "Somber"
+      ],
+      "correctIndex": 2,
+      "definition": "entirely lacking or free from something; completely without",
+      "word": "devoid",
+      "contextVariant": 4
+    },
+    {
+      "question": "Effusive most nearly means:",
+      "choices": [
+        "Expressing gratitude or emotion in an unrestrained way; gushing",
+        "Speaking fluently and at length; using or containing too many words",
+        "One's family or ethnic descent; the lineage of a person",
+        "To make a problem or bad situation worse; to annoy or exasperate"
+      ],
+      "correctIndex": 0,
+      "definition": "expressing gratitude or emotion in an unrestrained way; gushing",
+      "word": "effusive"
+    },
+    {
+      "question": "The controversy had _____ d the project \u2014 the energy that should have gone into the work going into the management of the controversy \u2014 and the project showed the _____ ment in its pace and its quality.",
+      "choices": [
+        "Enervate",
+        "Lament",
+        "Effusive",
+        "Compatible"
+      ],
+      "correctIndex": 0,
+      "definition": "to weaken; to cause to feel drained of energy or vitality",
+      "word": "enervate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Entangle most nearly means:",
+      "choices": [
+        "A feeling or state of intense excitement and happiness",
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "One's family or ethnic descent; the lineage of a person",
+        "To make an unpleasant feeling less intense; to soothe or satisfy"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause to become twisted together; to involve in complicated circumstances",
+      "word": "entangle"
+    },
+    {
+      "question": "The _____ was pharmacological \u2014 the specific neurochemical state produced by the substance \u2014 and the essay was careful to distinguish the state from the experience, asking whether the _____ that is artificially produced is the same _____ that occurs without the substance.",
+      "choices": [
+        "Evoke",
+        "Euphoria",
+        "Assuage",
+        "Aggravate"
+      ],
+      "correctIndex": 1,
+      "definition": "a feeling or state of intense excitement and happiness",
+      "word": "euphoria",
+      "contextVariant": 4
+    },
+    {
+      "question": "Evoke most nearly means:",
+      "choices": [
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "Inciting or causing rebellion against the authority of a state",
+        "To make a problem or bad situation worse; to annoy or exasperate"
+      ],
+      "correctIndex": 0,
+      "definition": "to bring or recall to the conscious mind; to summon a feeling or response",
+      "word": "evoke"
+    },
+    {
+      "question": "The _____ with which he accepted correction \u2014 the specific quality of receiving the information without defensiveness \u2014 was what made him worth correcting, and the absence of it in other members of the team was why the corrections that would have been useful were withheld.",
+      "choices": [
+        "Enervate",
+        "Humility",
+        "Sublime",
+        "Deft"
+      ],
+      "correctIndex": 1,
+      "definition": "a modest view of one's own importance; freedom from pride or arrogance",
+      "word": "humility",
+      "contextVariant": 4
+    },
+    {
+      "question": "Insinuate most nearly means:",
+      "choices": [
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "To suggest or hint in an indirect way; to introduce gradually or craftily",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Dark or dull in color; having a serious and sad quality"
+      ],
+      "correctIndex": 1,
+      "definition": "to suggest or hint in an indirect way; to introduce gradually or craftily",
+      "word": "insinuate"
+    },
+    {
+      "question": "The _____ difficulty of the problem \u2014 the difficulty that was in the structure of the problem rather than in the limitations of the current approach to it \u2014 was the reason the essay's optimism about solving it was qualified.",
+      "choices": [
+        "Intrinsic",
+        "Entangle",
+        "Euphoria",
+        "Evoke"
+      ],
+      "correctIndex": 0,
+      "definition": "belonging naturally; essential to the nature of something; inherent",
+      "word": "intrinsic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Lament most nearly means:",
+      "choices": [
+        "A feeling or state of intense excitement and happiness",
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "One's family or ethnic descent; the lineage of a person",
+        "To appease or pacify; to reduce the severity of anger or grief"
+      ],
+      "correctIndex": 1,
+      "definition": "to feel or express sorrow or regret; a passionate expression of grief",
+      "word": "lament"
+    },
+    {
+      "question": "The _____ passage in the middle of the otherwise spare poem was the one that readers quoted \u2014 the sound irresistible, the meaning dense \u2014 in a moment where the poet had allowed the music to run ahead of the meaning.",
+      "choices": [
+        "Seditious",
+        "Entangle",
+        "Mellifluous",
+        "Enervate"
+      ],
+      "correctIndex": 2,
+      "definition": "pleasingly smooth and musical in sound; sweet-sounding",
+      "word": "mellifluous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Mollify most nearly means:",
+      "choices": [
+        "To appease or pacify; to reduce the severity of anger or grief",
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "To suggest or hint in an indirect way; to introduce gradually or craftily",
+        "Pleasingly smooth and musical in sound; sweet-sounding"
+      ],
+      "correctIndex": 0,
+      "definition": "to appease or pacify; to reduce the severity of anger or grief",
+      "word": "mollify"
+    },
+    {
+      "question": "The relationship between the artist and the _____ \u2014 the source of inspiration and the person who receives it \u2014 was less like the traditional image of passive gift and more like an argument, in which the _____ offered resistance that the art was responding to.",
+      "choices": [
+        "Mollify",
+        "Premature",
+        "Compatible",
+        "Muse"
+      ],
+      "correctIndex": 3,
+      "definition": "to think deeply or at length; a person who is a source of artistic inspiration",
+      "word": "muse",
+      "contextVariant": 5
+    },
+    {
+      "question": "Placate most nearly means:",
+      "choices": [
+        "A feeling or state of intense excitement and happiness",
+        "To make someone less angry or hostile; to appease or pacify",
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "To make an unpleasant feeling less intense; to soothe or satisfy"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone less angry or hostile; to appease or pacify",
+      "word": "placate"
+    },
+    {
+      "question": "She had been accused of _____ ness in a previous assessment that had turned out to be accurate \u2014 the accusation of _____ ness being made before the evidence was complete \u2014 and the experience had made her more resistant to the accusation than she would otherwise have been.",
+      "choices": [
+        "Voluble",
+        "Devoid",
+        "Enervate",
+        "Premature"
+      ],
+      "correctIndex": 3,
+      "definition": "occurring or done before the usual or proper time; too early",
+      "word": "premature",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reprove most nearly means:",
+      "choices": [
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "Speaking fluently and at length; using or containing too many words",
+        "Able to exist or work together without conflict; consistent with",
+        "To express disapproval of; to rebuke or scold gently"
+      ],
+      "correctIndex": 3,
+      "definition": "to express disapproval of; to rebuke or scold gently",
+      "word": "reprove"
+    },
+    {
+      "question": "The _____ speculation about the public figure's private life \u2014 the information unprovable, the interest in it primarily prurient \u2014 was the form of coverage that the figure found most invasive and most difficult to respond to, because any response amplified the material.",
+      "choices": [
+        "Seditious",
+        "Sublime",
+        "Muse",
+        "Salacious"
+      ],
+      "correctIndex": 3,
+      "definition": "treating sexual matters in an indecent way; obscenely titillating",
+      "word": "salacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Seditious most nearly means:",
+      "choices": [
+        "Inciting or causing rebellion against the authority of a state",
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "A feeling or state of intense excitement and happiness",
+        "One's family or ethnic descent; the lineage of a person"
+      ],
+      "correctIndex": 0,
+      "definition": "inciting or causing rebellion against the authority of a state",
+      "word": "seditious"
+    },
+    {
+      "question": "He wore the _____ expression that the occasion required without wearing it to the point where it became a performance \u2014 the specific calibration of registering seriousness without dramatizing it.",
+      "choices": [
+        "Aggravate",
+        "Evoke",
+        "Euphoria",
+        "Somber"
+      ],
+      "correctIndex": 3,
+      "definition": "dark or dull in color; having a serious and sad quality",
+      "word": "somber",
+      "contextVariant": 5
+    },
+    {
+      "question": "Sublime most nearly means:",
+      "choices": [
+        "To make a problem or bad situation worse; to annoy or exasperate",
+        "One's family or ethnic descent; the lineage of a person",
+        "To appease or pacify; to reduce the severity of anger or grief",
+        "Of such extreme beauty or excellence as to inspire awe; elevated in nature"
+      ],
+      "correctIndex": 3,
+      "definition": "of such extreme beauty or excellence as to inspire awe; elevated in nature",
+      "word": "sublime"
+    },
+    {
+      "question": "He was _____ in his first language and laconic in his second \u2014 the ease of the native tongue producing a fluency that the acquired one didn't, the acquired one producing a compression that the native one's ease made unnecessary.",
+      "choices": [
+        "Sublime",
+        "Assuage",
+        "Voluble",
+        "Premature"
+      ],
+      "correctIndex": 2,
+      "definition": "speaking fluently and at length; using or containing too many words",
+      "word": "voluble",
+      "contextVariant": 5
+    }
+  ]
+}

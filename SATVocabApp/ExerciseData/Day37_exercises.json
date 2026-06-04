@@ -1,0 +1,255 @@
+{
+  "day": 37,
+  "questions": [
+    {
+      "question": "Contend most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "To argue; to struggle or compete",
+        "Successful; thriving, especially financially",
+        "Wickedness; moral corruption"
+      ],
+      "correctIndex": 1,
+      "definition": "to argue; to struggle or compete",
+      "word": "contend"
+    },
+    {
+      "question": "When the microphone died, she had to _____ by projecting her voice and moving closer to the audience.",
+      "choices": [
+        "Intractable",
+        "Somnolent",
+        "Dictate",
+        "Improvise"
+      ],
+      "correctIndex": 3,
+      "definition": "to create or perform without preparation",
+      "word": "improvise",
+      "contextVariant": 1
+    },
+    {
+      "question": "Incompetent most nearly means:",
+      "choices": [
+        "A false and malicious statement; slander",
+        "To create or perform without preparation",
+        "To argue; to struggle or compete",
+        "Not having the necessary skill; incapable"
+      ],
+      "correctIndex": 3,
+      "definition": "not having the necessary skill; incapable",
+      "word": "incompetent"
+    },
+    {
+      "question": "The fingerprint evidence was _____, leaving the defense to argue only about motive.",
+      "choices": [
+        "Indubitable",
+        "Prosperous",
+        "Mimic",
+        "Recapitulate"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible to doubt; unquestionable",
+      "word": "indubitable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Intractable most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "Hard to control or solve; stubborn",
+        "Successful; thriving, especially financially",
+        "To imitate closely, often to ridicule or copy"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to control or solve; stubborn",
+      "word": "intractable"
+    },
+    {
+      "question": "The comedian could _____ the governor\u2019s voice so perfectly that the crowd recognized it instantly.",
+      "choices": [
+        "Wane",
+        "Mimic",
+        "Incompetent",
+        "Contend"
+      ],
+      "correctIndex": 1,
+      "definition": "to imitate closely, often to ridicule or copy",
+      "word": "mimic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Proscribe most nearly means:",
+      "choices": [
+        "A false and malicious statement; slander",
+        "To forbid officially; to outlaw",
+        "Impossible to doubt; unquestionable",
+        "Emotionally insensitive; unfeeling"
+      ],
+      "correctIndex": 1,
+      "definition": "to forbid officially; to outlaw",
+      "word": "proscribe"
+    },
+    {
+      "question": "Before the vote, the chair asked the analyst to _____ the main findings in two minutes.",
+      "choices": [
+        "Revere",
+        "Mimic",
+        "Recapitulate",
+        "Calumny"
+      ],
+      "correctIndex": 2,
+      "definition": "to summarize; to restate briefly",
+      "word": "recapitulate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Revere most nearly means:",
+      "choices": [
+        "To summarize; to restate briefly",
+        "Emotionally insensitive; unfeeling",
+        "To imitate closely, often to ridicule or copy",
+        "To respect deeply; to venerate"
+      ],
+      "correctIndex": 3,
+      "definition": "to respect deeply; to venerate",
+      "word": "revere"
+    },
+    {
+      "question": "As the novelty wore off, enthusiasm began to _____, and attendance at meetings dropped each week.",
+      "choices": [
+        "Proscribe",
+        "Wane",
+        "Felicitous",
+        "Turpitude"
+      ],
+      "correctIndex": 1,
+      "definition": "to decrease gradually; to diminish",
+      "word": "wane",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aplomb most nearly means:",
+      "choices": [
+        "To command; to state for someone to write down",
+        "Emotionally insensitive; unfeeling",
+        "Hard to control or solve; stubborn",
+        "Self-confidence and composure, especially under pressure"
+      ],
+      "correctIndex": 3,
+      "definition": "self-confidence and composure, especially under pressure",
+      "word": "aplomb"
+    },
+    {
+      "question": "The company\u2019s _____ layoffs by email left workers feeling disposable and unheard.",
+      "choices": [
+        "Somnolent",
+        "Incompetent",
+        "Indubitable",
+        "Callous"
+      ],
+      "correctIndex": 3,
+      "definition": "emotionally insensitive; unfeeling",
+      "word": "callous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Calumny most nearly means:",
+      "choices": [
+        "Impossible to doubt; unquestionable",
+        "Self-confidence and composure, especially under pressure",
+        "To decrease gradually; to diminish",
+        "A false and malicious statement; slander"
+      ],
+      "correctIndex": 3,
+      "definition": "a false and malicious statement; slander",
+      "word": "calumny"
+    },
+    {
+      "question": "She didn\u2019t just correct the mistake\u2014she publicly _____ him in the meeting, which made everyone uncomfortable.",
+      "choices": [
+        "Incompetent",
+        "Chastise",
+        "Contend",
+        "Aplomb"
+      ],
+      "correctIndex": 1,
+      "definition": "to scold or punish severely",
+      "word": "chastise",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dictate most nearly means:",
+      "choices": [
+        "To respect deeply; to venerate",
+        "Excessive pride in appearance or achievements",
+        "To argue; to struggle or compete",
+        "To command; to state for someone to write down"
+      ],
+      "correctIndex": 3,
+      "definition": "to command; to state for someone to write down",
+      "word": "dictate"
+    },
+    {
+      "question": "Her timing was _____: she offered encouragement right when the team was ready to quit.",
+      "choices": [
+        "Dictate",
+        "Contend",
+        "Vanity",
+        "Felicitous"
+      ],
+      "correctIndex": 3,
+      "definition": "well-chosen and appropriate; apt",
+      "word": "felicitous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prosperous most nearly means:",
+      "choices": [
+        "To create or perform without preparation",
+        "Sleepy; drowsy",
+        "Successful; thriving, especially financially",
+        "Impossible to doubt; unquestionable"
+      ],
+      "correctIndex": 2,
+      "definition": "successful; thriving, especially financially",
+      "word": "prosperous"
+    },
+    {
+      "question": "After a double shift at the hospital, he sounded _____ on the phone and kept losing his train of thought.",
+      "choices": [
+        "Chastise",
+        "Vanity",
+        "Somnolent",
+        "Intractable"
+      ],
+      "correctIndex": 2,
+      "definition": "sleepy; drowsy",
+      "word": "somnolent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Turpitude most nearly means:",
+      "choices": [
+        "Wickedness; moral corruption",
+        "To decrease gradually; to diminish",
+        "Well-chosen and appropriate; apt",
+        "To forbid officially; to outlaw"
+      ],
+      "correctIndex": 0,
+      "definition": "wickedness; moral corruption",
+      "word": "turpitude"
+    },
+    {
+      "question": "He mistook _____ for confidence, but compliments never satisfied him for long.",
+      "choices": [
+        "Aplomb",
+        "Incompetent",
+        "Wane",
+        "Vanity"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive pride in appearance or achievements",
+      "word": "vanity",
+      "contextVariant": 2
+    }
+  ]
+}

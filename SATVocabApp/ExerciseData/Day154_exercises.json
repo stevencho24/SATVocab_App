@@ -1,0 +1,630 @@
+{
+  "day": 154,
+  "questions": [
+    {
+      "question": "Altruistic most nearly means:",
+      "choices": [
+        "To hold the attention of completely; to hypnotize",
+        "Spoken or done without preparation; improvised",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation"
+      ],
+      "correctIndex": 2,
+      "definition": "showing selfless concern for the well-being of others; unselfish",
+      "word": "altruistic"
+    },
+    {
+      "question": "The _____ structure of the two arguments \u2014 the same logical form applied to different content \u2014 was either evidence that the form was sound (both arguments were good) or evidence that the form was problematic (both arguments shared the same flaw).",
+      "choices": [
+        "Defunct",
+        "Verbose",
+        "Ratify",
+        "Analogous"
+      ],
+      "correctIndex": 3,
+      "definition": "comparable in certain respects; similar in function but different in origin",
+      "word": "analogous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Antagonistic most nearly means:",
+      "choices": [
+        "Complaining in a petulant or whining manner; habitually complaining",
+        "Showing or feeling opposition or hostility; actively opposing",
+        "To hold the attention of completely; to hypnotize",
+        "A sentimental longing for the past; a wistful affection for former times"
+      ],
+      "correctIndex": 1,
+      "definition": "showing or feeling opposition or hostility; actively opposing",
+      "word": "antagonistic"
+    },
+    {
+      "question": "The _____ that his mentor had described as character-building had been, in his experience, simply devastating \u2014 and the gap between the description and the experience told him something about whose formation the description had been designed for.",
+      "choices": [
+        "Distort",
+        "Deleterious",
+        "Calamity",
+        "Consensus"
+      ],
+      "correctIndex": 2,
+      "definition": "an event causing great harm or damage; a serious disaster",
+      "word": "calamity",
+      "contextVariant": 5
+    },
+    {
+      "question": "Censorious most nearly means:",
+      "choices": [
+        "Severely critical of others; fault-finding",
+        "Causing harm or damage; injurious to health or well-being",
+        "Using more words than needed; wordy and long-winded",
+        "General agreement; a view held by most members of a group"
+      ],
+      "correctIndex": 0,
+      "definition": "severely critical of others; fault-finding",
+      "word": "censorious"
+    },
+    {
+      "question": "She was _____ about inefficiency in a way that her team had come to understand as signal \u2014 the specific quality of the anger being diagnostic of what she cared about, and the team having learned to read it as information.",
+      "choices": [
+        "Dispel",
+        "Potent",
+        "Altruistic",
+        "Choleric"
+      ],
+      "correctIndex": 3,
+      "definition": "bad-tempered and irritable; easily angered",
+      "word": "choleric",
+      "contextVariant": 3
+    },
+    {
+      "question": "Conform most nearly means:",
+      "choices": [
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "To comply with rules, standards, or expectations; to be similar in form",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Having lost the qualities normal to its kind; to deteriorate morally"
+      ],
+      "correctIndex": 1,
+      "definition": "to comply with rules, standards, or expectations; to be similar in form",
+      "word": "conform"
+    },
+    {
+      "question": "The two categories were _____ ed in the popular account \u2014 treated as the same thing when they were related but distinct \u2014 and the _____ ion produced exactly the policy errors that maintaining the distinction would have prevented.",
+      "choices": [
+        "Extemporaneous",
+        "Ominous",
+        "Deleterious",
+        "Confound"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause surprise or confusion; to mix up; to prove wrong",
+      "word": "confound",
+      "contextVariant": 5
+    },
+    {
+      "question": "Consensus most nearly means:",
+      "choices": [
+        "Spoken or done without preparation; improvised",
+        "Having great power or influence; producing a strong effect",
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "General agreement; a view held by most members of a group"
+      ],
+      "correctIndex": 3,
+      "definition": "general agreement; a view held by most members of a group",
+      "word": "consensus"
+    },
+    {
+      "question": "She _____ d the working group not to reach a decision \u2014 the decision had already been made \u2014 but to create the conditions under which the people who would implement it could ask the questions that the decision had generated.",
+      "choices": [
+        "Penury",
+        "Convene",
+        "Defunct",
+        "Altruistic"
+      ],
+      "correctIndex": 1,
+      "definition": "to come together for a meeting or activity; to summon to assemble",
+      "word": "convene",
+      "contextVariant": 4
+    },
+    {
+      "question": "Curtail most nearly means:",
+      "choices": [
+        "Ready to conform to the authority of another; meekly obedient",
+        "To restore to life, health, or activity; to bring back",
+        "To reduce in extent or quantity; to impose a restriction on",
+        "Not important or significant; of no consequence"
+      ],
+      "correctIndex": 2,
+      "definition": "to reduce in extent or quantity; to impose a restriction on",
+      "word": "curtail"
+    },
+    {
+      "question": "The _____ protocol \u2014 the procedure that had governed the process for a decade \u2014 was still being followed by the people who had been trained in it, in the absence of any instruction that it had been replaced, producing work that met an obsolete standard.",
+      "choices": [
+        "Defunct",
+        "Potent",
+        "Scrupulous",
+        "Inscrutable"
+      ],
+      "correctIndex": 0,
+      "definition": "no longer existing or functioning; dead or inoperative",
+      "word": "defunct",
+      "contextVariant": 5
+    },
+    {
+      "question": "Degenerate most nearly means:",
+      "choices": [
+        "Complaining in a petulant or whining manner; habitually complaining",
+        "Having great power or influence; producing a strong effect",
+        "Diligent, careful, and exact; having moral integrity; very thorough",
+        "Having lost the qualities normal to its kind; to deteriorate morally"
+      ],
+      "correctIndex": 3,
+      "definition": "having lost the qualities normal to its kind; to deteriorate morally",
+      "word": "degenerate"
+    },
+    {
+      "question": "He found it impossible to appear _____ \u2014 the face doing what the face did regardless of the internal state \u2014 in a misalignment that produced consistent misreadings of his emotional state by people who could see the face and not the state.",
+      "choices": [
+        "Verbose",
+        "Dejected",
+        "Reprimand",
+        "Ratify"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling sad and dispirited; downcast",
+      "word": "dejected",
+      "contextVariant": 5
+    },
+    {
+      "question": "Deleterious most nearly means:",
+      "choices": [
+        "Causing harm or damage; injurious to health or well-being",
+        "Diligent, careful, and exact; having moral integrity; very thorough",
+        "To call on for authority or as a justification; to summon; to cite",
+        "Soon passing out of sight or existence; quickly fading"
+      ],
+      "correctIndex": 0,
+      "definition": "causing harm or damage; injurious to health or well-being",
+      "word": "deleterious"
+    },
+    {
+      "question": "The _____ tone of the evaluation \u2014 clinical, precise, without the enthusiasm or disappointment that a less _____ reader would have registered \u2014 was either the right approach to the material or evidence that the evaluator had not engaged with it fully.",
+      "choices": [
+        "Inscrutable",
+        "Defunct",
+        "Dispassionate",
+        "Altruistic"
+      ],
+      "correctIndex": 2,
+      "definition": "not influenced by strong emotion; impartial and rational",
+      "word": "dispassionate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Dispel most nearly means:",
+      "choices": [
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful",
+        "To pull or twist out of shape; to give a misleading account of"
+      ],
+      "correctIndex": 1,
+      "definition": "to drive away or scatter; to cause a feeling or belief to disappear",
+      "word": "dispel"
+    },
+    {
+      "question": "Grief _____ s perception \u2014 the world looking different in the presence of loss, the colors flatter, the sounds more intrusive, the ordinary pleasures less available \u2014 in a way that is accurate about the changed conditions rather than a failure of perception.",
+      "choices": [
+        "Distort",
+        "Potent",
+        "Revive",
+        "Altruistic"
+      ],
+      "correctIndex": 0,
+      "definition": "to pull or twist out of shape; to give a misleading account of",
+      "word": "distort",
+      "contextVariant": 4
+    },
+    {
+      "question": "Evanescent most nearly means:",
+      "choices": [
+        "Showing selfless concern for the well-being of others; unselfish",
+        "Having great power or influence; producing a strong effect",
+        "Soon passing out of sight or existence; quickly fading",
+        "Not important or significant; of no consequence"
+      ],
+      "correctIndex": 2,
+      "definition": "soon passing out of sight or existence; quickly fading",
+      "word": "evanescent"
+    },
+    {
+      "question": "He was not prepared for the question and gave an _____ answer that, when he reviewed the recording, was more accurate than the prepared answer would have been \u2014 the absence of preparation having removed the editing that would have made it more careful and less true.",
+      "choices": [
+        "Extemporaneous",
+        "Dejected",
+        "Invoke",
+        "Conform"
+      ],
+      "correctIndex": 0,
+      "definition": "spoken or done without preparation; improvised",
+      "word": "extemporaneous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Fabricate most nearly means:",
+      "choices": [
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "Complaining in a petulant or whining manner; habitually complaining",
+        "Neither parallel nor perpendicular; not expressed directly; indirect"
+      ],
+      "correctIndex": 1,
+      "definition": "to invent facts in order to deceive; to construct or manufacture",
+      "word": "fabricate"
+    },
+    {
+      "question": "He had been _____ d by the experience \u2014 not destroyed, but reduced to a scale that was more accurate than the self-assessment he had carried before it \u2014 and the recalibration turned out to be useful in ways that the uncorrected self-assessment had been preventing.",
+      "choices": [
+        "Distort",
+        "Humble",
+        "Evanescent",
+        "Dejected"
+      ],
+      "correctIndex": 1,
+      "definition": "not proud or arrogant; modest; to lower in rank or self-estimation",
+      "word": "humble",
+      "contextVariant": 5
+    },
+    {
+      "question": "Ignominy most nearly means:",
+      "choices": [
+        "Not aware of the full facts; unintentional",
+        "To call on for authority or as a justification; to summon; to cite",
+        "To spread throughout and penetrate every part of; to pervade",
+        "Public shame or disgrace; dishonor"
+      ],
+      "correctIndex": 3,
+      "definition": "public shame or disgrace; dishonor",
+      "word": "ignominy"
+    },
+    {
+      "question": "He treated the objection as _____ \u2014 a detail that didn't affect the main argument \u2014 and the objection turned out to be precisely the thing that the main argument depended on.",
+      "choices": [
+        "Penury",
+        "Inconsequential",
+        "Analogous",
+        "Unwitting"
+      ],
+      "correctIndex": 1,
+      "definition": "not important or significant; of no consequence",
+      "word": "inconsequential",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inscrutable most nearly means:",
+      "choices": [
+        "A sentimental longing for the past; a wistful affection for former times",
+        "Impossible to understand or interpret; mysterious",
+        "Having great power or influence; producing a strong effect",
+        "Having or showing a lack of thought or intelligence; empty of meaning"
+      ],
+      "correctIndex": 1,
+      "definition": "impossible to understand or interpret; mysterious",
+      "word": "inscrutable"
+    },
+    {
+      "question": "He was _____ about his success in a way that had been charming at twenty and had calcified by forty into a manner that closed the professional doors it used to open.",
+      "choices": [
+        "Insolent",
+        "Querulous",
+        "Submissive",
+        "Preface"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a rude and arrogant lack of respect; presumptuously disrespectful",
+      "word": "insolent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Invoke most nearly means:",
+      "choices": [
+        "To call on for authority or as a justification; to summon; to cite",
+        "Having lost the qualities normal to its kind; to deteriorate morally",
+        "To come together for a meeting or activity; to summon to assemble",
+        "To hold the attention of completely; to hypnotize"
+      ],
+      "correctIndex": 0,
+      "definition": "to call on for authority or as a justification; to summon; to cite",
+      "word": "invoke"
+    },
+    {
+      "question": "She adopted a _____ tone in the email \u2014 the carefully calibrated lightness that allowed her to say something critical without triggering the defensive response that the same substance delivered seriously would have produced.",
+      "choices": [
+        "Revive",
+        "Invoke",
+        "Jocular",
+        "Permeate"
+      ],
+      "correctIndex": 2,
+      "definition": "fond of or characterized by joking; playful and humorous",
+      "word": "jocular",
+      "contextVariant": 5
+    },
+    {
+      "question": "Mesmerize most nearly means:",
+      "choices": [
+        "Not aware of the full facts; unintentional",
+        "Impossible to understand or interpret; mysterious",
+        "To hold the attention of completely; to hypnotize",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "to hold the attention of completely; to hypnotize",
+      "word": "mesmerize"
+    },
+    {
+      "question": "She felt _____ ia for a time she hadn't lived through \u2014 the specific longing for a period she knew only from accounts and images \u2014 in a form of _____ ia that the essay treats as the reconstruction of an imagined past rather than the memory of an actual one.",
+      "choices": [
+        "Novelty",
+        "Revive",
+        "Calamity",
+        "Nostalgia"
+      ],
+      "correctIndex": 3,
+      "definition": "a sentimental longing for the past; a wistful affection for former times",
+      "word": "nostalgia",
+      "contextVariant": 3
+    },
+    {
+      "question": "Novelty most nearly means:",
+      "choices": [
+        "Fond of or characterized by joking; playful and humorous",
+        "Comparable in certain respects; similar in function but different in origin",
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "The quality of being new and original; a new or unfamiliar thing"
+      ],
+      "correctIndex": 3,
+      "definition": "the quality of being new and original; a new or unfamiliar thing",
+      "word": "novelty"
+    },
+    {
+      "question": "She preferred the _____ method in difficult negotiations \u2014 establishing context, building toward the point, allowing the other party to arrive at the conclusion rather than presenting it \u2014 and used the direct method only when the _____ one had failed or wasn't available.",
+      "choices": [
+        "Dispassionate",
+        "Oblique",
+        "Calamity",
+        "Degenerate"
+      ],
+      "correctIndex": 1,
+      "definition": "neither parallel nor perpendicular; not expressed directly; indirect",
+      "word": "oblique",
+      "contextVariant": 3
+    },
+    {
+      "question": "Ominous most nearly means:",
+      "choices": [
+        "Ready to conform to the authority of another; meekly obedient",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Impossible to understand or interpret; mysterious",
+        "Recklessly extravagant; having no moral restraint; dissolute"
+      ],
+      "correctIndex": 1,
+      "definition": "giving the impression that something bad is about to happen; threatening",
+      "word": "ominous"
+    },
+    {
+      "question": "The intellectual _____ of the field \u2014 the small budget, the limited positions, the restricted resources \u2014 was not the obstacle it appeared to be, because the constraints had produced a culture of resourcefulness that abundance in adjacent fields hadn't.",
+      "choices": [
+        "Consensus",
+        "Penury",
+        "Humble",
+        "Novelty"
+      ],
+      "correctIndex": 1,
+      "definition": "extreme poverty; a very small or inadequate supply",
+      "word": "penury",
+      "contextVariant": 3
+    },
+    {
+      "question": "Perfunctory most nearly means:",
+      "choices": [
+        "Causing harm or damage; injurious to health or well-being",
+        "Not aware of the full facts; unintentional",
+        "Ready to conform to the authority of another; meekly obedient",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 3,
+      "definition": "carried out with minimal effort; routine and without care",
+      "word": "perfunctory"
+    },
+    {
+      "question": "The smell _____ d the building in a way that distinguished it from every other building \u2014 the specific combination of materials, age, and use having produced an olfactory signature that returned anyone who had spent time in it to the experience of having been there.",
+      "choices": [
+        "Permeate",
+        "Novelty",
+        "Nostalgia",
+        "Consensus"
+      ],
+      "correctIndex": 0,
+      "definition": "to spread throughout and penetrate every part of; to pervade",
+      "word": "permeate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Potent most nearly means:",
+      "choices": [
+        "Showing selfless concern for the well-being of others; unselfish",
+        "Having great power or influence; producing a strong effect",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation"
+      ],
+      "correctIndex": 1,
+      "definition": "having great power or influence; producing a strong effect",
+      "word": "potent"
+    },
+    {
+      "question": "She _____ d the difficult observation with the context that made it legible \u2014 not to soften the observation but to prevent the context-free version from producing the misunderstanding that the context prevented.",
+      "choices": [
+        "Penury",
+        "Preface",
+        "Reprimand",
+        "Unwitting"
+      ],
+      "correctIndex": 1,
+      "definition": "an introduction to a book or speech; to introduce with preliminary remarks",
+      "word": "preface",
+      "contextVariant": 3
+    },
+    {
+      "question": "Profligate most nearly means:",
+      "choices": [
+        "Ready to conform to the authority of another; meekly obedient",
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "Soon passing out of sight or existence; quickly fading"
+      ],
+      "correctIndex": 1,
+      "definition": "recklessly extravagant; having no moral restraint; dissolute",
+      "word": "profligate"
+    },
+    {
+      "question": "The _____ tone of the letter \u2014 the accumulation of grievances, the repeated return to the same complaints, the absence of any question or request \u2014 communicated that the writer was not looking for a response but for the experience of being heard.",
+      "choices": [
+        "Potent",
+        "Ignominy",
+        "Defunct",
+        "Querulous"
+      ],
+      "correctIndex": 3,
+      "definition": "complaining in a petulant or whining manner; habitually complaining",
+      "word": "querulous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ratify most nearly means:",
+      "choices": [
+        "To restore to life, health, or activity; to bring back",
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "Not influenced by strong emotion; impartial and rational",
+        "Ready to conform to the authority of another; meekly obedient"
+      ],
+      "correctIndex": 1,
+      "definition": "to give formal consent to make something valid; to sign or give formal approval",
+      "word": "ratify"
+    },
+    {
+      "question": "He _____ ed the team member privately in a way that addressed the behavior without making the person the behavior in the eyes of the people who hadn't been in the room \u2014 a practice that distinguished the act from the person in a way that public _____ makes structurally impossible.",
+      "choices": [
+        "Choleric",
+        "Humble",
+        "Conform",
+        "Reprimand"
+      ],
+      "correctIndex": 3,
+      "definition": "to express sharp disapproval of; a formal rebuke",
+      "word": "reprimand",
+      "contextVariant": 4
+    },
+    {
+      "question": "Revive most nearly means:",
+      "choices": [
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "Soon passing out of sight or existence; quickly fading",
+        "Not influenced by strong emotion; impartial and rational",
+        "To restore to life, health, or activity; to bring back"
+      ],
+      "correctIndex": 3,
+      "definition": "to restore to life, health, or activity; to bring back",
+      "word": "revive"
+    },
+    {
+      "question": "The _____ avoidance of the conflict of interest \u2014 the withdrawal from every decision in which he had a financial stake \u2014 was either principled (the standard should be maintained regardless of whether it changes the outcome) or excessive (the stake was small and the withdrawal created its own problems).",
+      "choices": [
+        "Invoke",
+        "Preface",
+        "Scrupulous",
+        "Ignominy"
+      ],
+      "correctIndex": 2,
+      "definition": "diligent, careful, and exact; having moral integrity; very thorough",
+      "word": "scrupulous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Submissive most nearly means:",
+      "choices": [
+        "Showing or feeling opposition or hostility; actively opposing",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "A sentimental longing for the past; a wistful affection for former times",
+        "Ready to conform to the authority of another; meekly obedient"
+      ],
+      "correctIndex": 3,
+      "definition": "ready to conform to the authority of another; meekly obedient",
+      "word": "submissive"
+    },
+    {
+      "question": "She had been an _____ instrument of the policy she had thought she was implementing \u2014 the gap between the stated purpose and the actual purpose having been invisible to her at the level at which she was operating.",
+      "choices": [
+        "Unwitting",
+        "Inscrutable",
+        "Dispel",
+        "Calamity"
+      ],
+      "correctIndex": 0,
+      "definition": "not aware of the full facts; unintentional",
+      "word": "unwitting",
+      "contextVariant": 3
+    },
+    {
+      "question": "Vacuous most nearly means:",
+      "choices": [
+        "A sentimental longing for the past; a wistful affection for former times",
+        "The quality of being new and original; a new or unfamiliar thing",
+        "No longer existing or functioning; dead or inoperative",
+        "Having or showing a lack of thought or intelligence; empty of meaning"
+      ],
+      "correctIndex": 3,
+      "definition": "having or showing a lack of thought or intelligence; empty of meaning",
+      "word": "vacuous"
+    },
+    {
+      "question": "The _____ answer \u2014 the one that covered every possible interpretation of the question, every relevant caveat, every adjacent consideration \u2014 was more informative than the short answer and considerably less useful, because the useful information was buried.",
+      "choices": [
+        "Unwitting",
+        "Defunct",
+        "Verbose",
+        "Preface"
+      ],
+      "correctIndex": 2,
+      "definition": "using more words than needed; wordy and long-winded",
+      "word": "verbose",
+      "contextVariant": 4
+    },
+    {
+      "question": "Voracious most nearly means:",
+      "choices": [
+        "Showing or feeling opposition or hostility; actively opposing",
+        "Having a very eager appetite; consuming large amounts greedily",
+        "A sentimental longing for the past; a wistful affection for former times",
+        "To invent facts in order to deceive; to construct or manufacture"
+      ],
+      "correctIndex": 1,
+      "definition": "having a very eager appetite; consuming large amounts greedily",
+      "word": "voracious"
+    },
+    {
+      "question": "The investigator _____ d into the conflicting accounts \u2014 each witness's version internally consistent, no two versions consistent with each other \u2014 looking for the facts that all versions agreed on as the only reliable ground.",
+      "choices": [
+        "Invoke",
+        "Dispel",
+        "Wade",
+        "Altruistic"
+      ],
+      "correctIndex": 2,
+      "definition": "to walk through water or difficult terrain; to tackle something difficult",
+      "word": "wade",
+      "contextVariant": 3
+    }
+  ]
+}

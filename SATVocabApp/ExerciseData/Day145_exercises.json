@@ -1,0 +1,380 @@
+{
+  "day": 145,
+  "questions": [
+    {
+      "question": "Burgeon most nearly means:",
+      "choices": [
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "To begin to grow or increase rapidly; to flourish"
+      ],
+      "correctIndex": 3,
+      "definition": "to begin to grow or increase rapidly; to flourish",
+      "word": "burgeon"
+    },
+    {
+      "question": "The question was _____ ed not with a lie but with a true answer to a slightly different question \u2014 a technique that required the questioner to notice the substitution and to decide whether to accept the _____ ion or insist on the original question.",
+      "choices": [
+        "Deflect",
+        "Taciturn",
+        "Truculent",
+        "Progenitor"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause something to change direction; to turn aside an attack or criticism",
+      "word": "deflect",
+      "contextVariant": 1
+    },
+    {
+      "question": "Extricate most nearly means:",
+      "choices": [
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "Demonstrating aggression; inclined or eager to fight",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "To free from constraint or difficulty; to disentangle"
+      ],
+      "correctIndex": 3,
+      "definition": "to free from constraint or difficulty; to disentangle",
+      "word": "extricate"
+    },
+    {
+      "question": "The coalition began to _____ at the edges \u2014 the less committed members drifting away, the more committed members becoming more rigidly identified with the cause \u2014 in the pattern that follows any sustained mobilization that hasn't produced the change it organized around.",
+      "choices": [
+        "Fray",
+        "Lionize",
+        "Licentious",
+        "Prominent"
+      ],
+      "correctIndex": 0,
+      "definition": "a battle or fight; to unravel or become worn at the edge; to strain",
+      "word": "fray",
+      "contextVariant": 1
+    },
+    {
+      "question": "Indiscriminate most nearly means:",
+      "choices": [
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Demonstrating aggression; inclined or eager to fight",
+        "Eager to argue or fight; defiant and aggressive",
+        "Done at random or without careful judgment; not making distinctions"
+      ],
+      "correctIndex": 3,
+      "definition": "done at random or without careful judgment; not making distinctions",
+      "word": "indiscriminate"
+    },
+    {
+      "question": "The novel's _____ protagonist was either a critique of the moral framework being violated or a celebration of freedom from it, and the essay argues that the ambiguity is the point \u2014 that the moral judgment the reader brings to the character is part of what the novel is examining.",
+      "choices": [
+        "Penchant",
+        "Licentious",
+        "Precipitate",
+        "Munificent"
+      ],
+      "correctIndex": 1,
+      "definition": "promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+      "word": "licentious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lionize most nearly means:",
+      "choices": [
+        "Eager to argue or fight; defiant and aggressive",
+        "Done at random or without careful judgment; not making distinctions",
+        "To free from constraint or difficulty; to disentangle",
+        "To treat someone as a celebrity; to give great attention to"
+      ],
+      "correctIndex": 3,
+      "definition": "to treat someone as a celebrity; to give great attention to",
+      "word": "lionize"
+    },
+    {
+      "question": "The essay traces the _____ s of the movement \u2014 not the founders as they are remembered but the earlier thinkers, writers, and organizers whose work made the founders possible \u2014 in a genealogy that changes what the founding moment looks like.",
+      "choices": [
+        "Progenitor",
+        "Agile",
+        "Pensive",
+        "Rescind"
+      ],
+      "correctIndex": 0,
+      "definition": "a person or thing from which a person or group is descended; an originator",
+      "word": "progenitor",
+      "contextVariant": 1
+    },
+    {
+      "question": "Soliloquy most nearly means:",
+      "choices": [
+        "Done at random or without careful judgment; not making distinctions",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers"
+      ],
+      "correctIndex": 3,
+      "definition": "an act of speaking one's thoughts aloud when alone or regardless of hearers",
+      "word": "soliloquy"
+    },
+    {
+      "question": "The _____ expert spoke twice during the three-hour meeting and said, in both instances, the sentence that changed what the meeting concluded \u2014 a demonstration of the specific leverage that can be achieved through strategic withholding of speech.",
+      "choices": [
+        "Indiscriminate",
+        "Truculent",
+        "Taciturn",
+        "Penchant"
+      ],
+      "correctIndex": 2,
+      "definition": "reserved or uncommunicative in speech; saying little",
+      "word": "taciturn",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abridge most nearly means:",
+      "choices": [
+        "To shorten a book or text without losing the sense; to curtail rights",
+        "To treat someone as a celebrity; to give great attention to",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Eager to argue or fight; defiant and aggressive"
+      ],
+      "correctIndex": 0,
+      "definition": "to shorten a book or text without losing the sense; to curtail rights",
+      "word": "abridge"
+    },
+    {
+      "question": "The essay examines _____ thinking \u2014 the ability to move between levels of abstraction, between domains, between frameworks \u2014 as a cognitive capacity that is distinct from domain expertise and that complements it rather than substituting for it.",
+      "choices": [
+        "Extricate",
+        "Notorious",
+        "Agile",
+        "Truculent"
+      ],
+      "correctIndex": 2,
+      "definition": "able to move quickly and easily; alert and adaptable in thought",
+      "word": "agile",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ascertain most nearly means:",
+      "choices": [
+        "A strong inclination or liking; a tendency toward something",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "To find out for certain; to determine through investigation"
+      ],
+      "correctIndex": 3,
+      "definition": "to find out for certain; to determine through investigation",
+      "word": "ascertain"
+    },
+    {
+      "question": "The essay examines what _____ s experts \u2014 the specific category of problem that expertise doesn't help with, or actively impedes, because the expert's models are more developed in the domain where they don't apply than in the domain where they do.",
+      "choices": [
+        "Truculent",
+        "Prosaic",
+        "Baffle",
+        "Progenitor"
+      ],
+      "correctIndex": 2,
+      "definition": "to perplex or confuse; to restrain or regulate the flow of something",
+      "word": "baffle",
+      "contextVariant": 2
+    },
+    {
+      "question": "Bellicose most nearly means:",
+      "choices": [
+        "A battle or fight; to unravel or become worn at the edge; to strain",
+        "Demonstrating aggression; inclined or eager to fight",
+        "Just begun and not fully formed or developed; undeveloped",
+        "To find out for certain; to determine through investigation"
+      ],
+      "correctIndex": 1,
+      "definition": "demonstrating aggression; inclined or eager to fight",
+      "word": "bellicose"
+    },
+    {
+      "question": "The essay examines _____ ness as a social position rather than a psychological state \u2014 the ability to be _____ depending on conditions (secure income, stable housing, functional relationships) that are not equally available, which means that the disposition is partly a privilege.",
+      "choices": [
+        "Indiscriminate",
+        "Carefree",
+        "Deflect",
+        "Rescind"
+      ],
+      "correctIndex": 1,
+      "definition": "free from anxiety or responsibility; unconcerned",
+      "word": "carefree",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inchoate most nearly means:",
+      "choices": [
+        "To begin to grow or increase rapidly; to flourish",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "Just begun and not fully formed or developed; undeveloped",
+        "Done at random or without careful judgment; not making distinctions"
+      ],
+      "correctIndex": 2,
+      "definition": "just begun and not fully formed or developed; undeveloped",
+      "word": "inchoate"
+    },
+    {
+      "question": "The essay examines _____ patronage not as charity but as power \u2014 the ability to decide what is funded being the ability to decide what is possible, and the conditions on the gift being the mechanism through which the patron's preferences shape the activity they enable.",
+      "choices": [
+        "Indiscriminate",
+        "Rescind",
+        "Pensive",
+        "Munificent"
+      ],
+      "correctIndex": 3,
+      "definition": "very generous in giving; larger or more than enough",
+      "word": "munificent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Notorious most nearly means:",
+      "choices": [
+        "Free from anxiety or responsibility; unconcerned",
+        "To treat someone as a celebrity; to give great attention to",
+        "A strong inclination or liking; a tendency toward something",
+        "Famous for a bad quality or deed; well-known for negative reasons"
+      ],
+      "correctIndex": 3,
+      "definition": "famous for a bad quality or deed; well-known for negative reasons",
+      "word": "notorious"
+    },
+    {
+      "question": "The essay examines the _____ of the field for certain kinds of explanation \u2014 the theoretical frameworks that the community finds satisfying regardless of the evidence \u2014 as a form of taste that shapes what findings are recognized as significant.",
+      "choices": [
+        "Bellicose",
+        "Inchoate",
+        "Penchant",
+        "Extricate"
+      ],
+      "correctIndex": 2,
+      "definition": "a strong inclination or liking; a tendency toward something",
+      "word": "penchant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pensive most nearly means:",
+      "choices": [
+        "Reserved or uncommunicative in speech; saying little",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "To free from constraint or difficulty; to disentangle"
+      ],
+      "correctIndex": 2,
+      "definition": "engaged in serious thought; thoughtful in a melancholic way",
+      "word": "pensive"
+    },
+    {
+      "question": "The _____ decision \u2014 made without the information that a week's patience would have provided \u2014 was regretted not for the outcome, which was acceptable, but for the process, which had not been adequate to the importance of what had been decided.",
+      "choices": [
+        "Deflect",
+        "Precipitate",
+        "Prominent",
+        "Fray"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause something to happen suddenly or prematurely; hasty; a substance deposited",
+      "word": "precipitate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Prominent most nearly means:",
+      "choices": [
+        "A strong inclination or liking; a tendency toward something",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Important or well-known; jutting out or projecting; easily noticed"
+      ],
+      "correctIndex": 3,
+      "definition": "important or well-known; jutting out or projecting; easily noticed",
+      "word": "prominent"
+    },
+    {
+      "question": "The essay examines _____ language in poetry \u2014 the deliberate use of the ordinary, the flat, the unornamented \u2014 as a specific rhetorical choice that produces effects that heightened language cannot, because the contrast is the instrument.",
+      "choices": [
+        "Abridge",
+        "Truculent",
+        "Prosaic",
+        "Indiscriminate"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking imagination or vitality; commonplace and unromantic",
+      "word": "prosaic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Quiescent most nearly means:",
+      "choices": [
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "A battle or fight; to unravel or become worn at the edge; to strain",
+        "Demonstrating aggression; inclined or eager to fight",
+        "In a state of inactivity or dormancy; quiet and at rest"
+      ],
+      "correctIndex": 3,
+      "definition": "in a state of inactivity or dormancy; quiet and at rest",
+      "word": "quiescent"
+    },
+    {
+      "question": "The essay _____ s its central claim at each stage of the argument \u2014 not through repetition for its own sake but through the application of the claim to progressively more difficult cases \u2014 in a structure that enacts the argument about how understanding is built.",
+      "choices": [
+        "Inchoate",
+        "Bellicose",
+        "Licentious",
+        "Reiterate"
+      ],
+      "correctIndex": 3,
+      "definition": "to say or do again or repeatedly; to repeat for clarity or emphasis",
+      "word": "reiterate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Rescind most nearly means:",
+      "choices": [
+        "Done at random or without careful judgment; not making distinctions",
+        "A strong inclination or liking; a tendency toward something",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Famous for a bad quality or deed; well-known for negative reasons"
+      ],
+      "correctIndex": 2,
+      "definition": "to revoke, cancel, or repeal a law, order, or agreement",
+      "word": "rescind"
+    },
+    {
+      "question": "She _____ d at the sound \u2014 the body responding before the mind had determined whether the response was warranted \u2014 and spent the subsequent seconds recalibrating from the physiological state the _____ had produced to the actual conditions of the room.",
+      "choices": [
+        "Startle",
+        "Extricate",
+        "Inchoate",
+        "Quiescent"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause to feel sudden shock or alarm; to move or jump suddenly",
+      "word": "startle",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tenacious most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "A strong inclination or liking; a tendency toward something"
+      ],
+      "correctIndex": 1,
+      "definition": "not readily relinquishing a position or opinion; persistent and determined",
+      "word": "tenacious"
+    },
+    {
+      "question": "The essay examines _____ negotiating behavior and asks whether it is effective \u2014 whether the aggression produces better outcomes than a less confrontational approach would \u2014 finding that the answer depends on what the other party's alternatives are.",
+      "choices": [
+        "Abridge",
+        "Reiterate",
+        "Truculent",
+        "Carefree"
+      ],
+      "correctIndex": 2,
+      "definition": "eager to argue or fight; defiant and aggressive",
+      "word": "truculent",
+      "contextVariant": 2
+    }
+  ]
+}

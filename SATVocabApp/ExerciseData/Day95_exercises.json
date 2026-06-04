@@ -1,0 +1,380 @@
+{
+  "day": 95,
+  "questions": [
+    {
+      "question": "Abolish most nearly means:",
+      "choices": [
+        "Of great importance or significance, especially regarding a decision or event",
+        "To formally put an end to a system, practice, or institution",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "To increase the power or status of; to make appear greater than is the case"
+      ],
+      "correctIndex": 1,
+      "definition": "to formally put an end to a system, practice, or institution",
+      "word": "abolish"
+    },
+    {
+      "question": "The heat had _____ d the soil completely \u2014 the surface cracked, the subsurface powder \u2014 in a way that made the next rain both anticipated and dangerous, since the hardened surface could not absorb quickly and would channel the water instead.",
+      "choices": [
+        "Desiccate",
+        "Dilapidated",
+        "Deride",
+        "Litigious"
+      ],
+      "correctIndex": 0,
+      "definition": "to remove moisture from; to make completely dry",
+      "word": "desiccate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Diminutive most nearly means:",
+      "choices": [
+        "An amount by which something falls short; a shortfall",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "To express contempt for; to ridicule or mock"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely or unusually small; denoting a word implying smallness",
+      "word": "diminutive"
+    },
+    {
+      "question": "The program had succeeded in _____ ing the disease from two of the three regions where it had been endemic \u2014 a success that created pressure to extend the campaign and a temptation to declare victory before the third region had been addressed.",
+      "choices": [
+        "Eradicate",
+        "Recrimination",
+        "Desiccate",
+        "Momentous"
+      ],
+      "correctIndex": 0,
+      "definition": "to destroy completely; to put an end to",
+      "word": "eradicate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Integrate most nearly means:",
+      "choices": [
+        "Severe in manner; plain and simple without adornment",
+        "To fill something up again; to restore a supply",
+        "Conciseness and exactness of expression; shortness of time",
+        "To combine parts into a whole; to bring groups into equal membership in society"
+      ],
+      "correctIndex": 3,
+      "definition": "to combine parts into a whole; to bring groups into equal membership in society",
+      "word": "integrate"
+    },
+    {
+      "question": "The _____ decision had been made in a fifteen-minute conversation, with no formal process, by two people who had the authority to make it \u2014 a disproportion between the gravity of the outcome and the deliberateness of the process that the post-mortem documented.",
+      "choices": [
+        "Belligerent",
+        "Litigious",
+        "Momentous",
+        "Demolish"
+      ],
+      "correctIndex": 2,
+      "definition": "of great importance or significance, especially regarding a decision or event",
+      "word": "momentous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Predilection most nearly means:",
+      "choices": [
+        "To fill something up again; to restore a supply",
+        "To destroy completely; to put an end to",
+        "Conciseness and exactness of expression; shortness of time",
+        "A preference or special liking for something"
+      ],
+      "correctIndex": 3,
+      "definition": "a preference or special liking for something",
+      "word": "predilection"
+    },
+    {
+      "question": "She _____ ed her energy not through rest alone \u2014 rest was necessary but insufficient \u2014 but through the specific combination of rest, contact with people she didn't have to perform for, and work that was absorbing rather than obligatory.",
+      "choices": [
+        "Replenish",
+        "Brevity",
+        "Audible",
+        "Predilection"
+      ],
+      "correctIndex": 0,
+      "definition": "to fill something up again; to restore a supply",
+      "word": "replenish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Spate most nearly means:",
+      "choices": [
+        "A preference or special liking for something",
+        "To destroy completely; to put an end to",
+        "In a state of disrepair or ruin through neglect",
+        "A large number of similar things coming in quick succession; a sudden flood"
+      ],
+      "correctIndex": 3,
+      "definition": "a large number of similar things coming in quick succession; a sudden flood",
+      "word": "spate"
+    },
+    {
+      "question": "The _____ diplomat moved between the competing delegations with the ease of someone who had internalized the social grammar of every room he entered \u2014 adapting tone, register, and posture in ways that no one experienced as calculated.",
+      "choices": [
+        "Thrive",
+        "Urbane",
+        "Bombastic",
+        "Eradicate"
+      ],
+      "correctIndex": 1,
+      "definition": "suave, courteous, and refined in manner",
+      "word": "urbane",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aggrandize most nearly means:",
+      "choices": [
+        "To prosper and flourish; to grow vigorously",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action"
+      ],
+      "correctIndex": 2,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize"
+    },
+    {
+      "question": "The sigh was barely _____ and completely unmissable \u2014 the specific calibration of a sound meant to be heard by one person and plausibly deniable to the rest of the room.",
+      "choices": [
+        "Bombastic",
+        "Audible",
+        "Brevity",
+        "Thrive"
+      ],
+      "correctIndex": 1,
+      "definition": "able to be heard; loud enough to be perceived",
+      "word": "audible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Austere most nearly means:",
+      "choices": [
+        "In a state of disrepair or ruin through neglect",
+        "To express contempt for; to ridicule or mock",
+        "Severe in manner; plain and simple without adornment",
+        "To prosper and flourish; to grow vigorously"
+      ],
+      "correctIndex": 2,
+      "definition": "severe in manner; plain and simple without adornment",
+      "word": "austere"
+    },
+    {
+      "question": "The essay examines _____ diplomacy \u2014 the use of aggressive posturing as a negotiating strategy \u2014 and asks when the strategy produces concessions and when it produces the opposite, noting that the conditions for each outcome are specific and frequently confused.",
+      "choices": [
+        "Replenish",
+        "Belligerent",
+        "Gluttonous",
+        "Spate"
+      ],
+      "correctIndex": 1,
+      "definition": "hostile and aggressive; engaged in a state of war or conflict",
+      "word": "belligerent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Bombastic most nearly means:",
+      "choices": [
+        "To destroy completely; to put an end to",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "A condition that must be met; a statement that limits or modifies a claim"
+      ],
+      "correctIndex": 1,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic"
+    },
+    {
+      "question": "The essay praises _____ not as an aesthetic value but as an ethical one \u2014 every unnecessary word is a charge on the reader's time, and treating the reader's time as expendable is a form of disrespect.",
+      "choices": [
+        "Eradicate",
+        "Duplicitous",
+        "Brevity",
+        "Belligerent"
+      ],
+      "correctIndex": 2,
+      "definition": "conciseness and exactness of expression; shortness of time",
+      "word": "brevity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deficit most nearly means:",
+      "choices": [
+        "To use up or exhaust a supply or resource",
+        "An amount by which something falls short; a shortfall",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Excessively greedy, especially in eating and drinking"
+      ],
+      "correctIndex": 1,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit"
+    },
+    {
+      "question": "The essay was _____ hed in review not because the findings were wrong but because the methodology used to reach them was inappropriate for the question \u2014 a distinction the authors had not made explicit and the reviewer would not let pass.",
+      "choices": [
+        "Urbane",
+        "Demolish",
+        "Deficit",
+        "Trenchant"
+      ],
+      "correctIndex": 1,
+      "definition": "to pull or knock down a building; to overwhelmingly defeat",
+      "word": "demolish",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deplete most nearly means:",
+      "choices": [
+        "An amount by which something falls short; a shortfall",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+        "To use up or exhaust a supply or resource",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 2,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete"
+    },
+    {
+      "question": "The essay argues that _____ ing a position rather than engaging it is a reliable signal that the person doing the deriding cannot engage it \u2014 that contempt is a substitute for argument that tends to appear when the argument is unavailable.",
+      "choices": [
+        "Deride",
+        "Eradicate",
+        "Litigious",
+        "Replenish"
+      ],
+      "correctIndex": 0,
+      "definition": "to express contempt for; to ridicule or mock",
+      "word": "deride",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dilapidated most nearly means:",
+      "choices": [
+        "In a state of disrepair or ruin through neglect",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 0,
+      "definition": "in a state of disrepair or ruin through neglect",
+      "word": "dilapidated"
+    },
+    {
+      "question": "She was _____ not in the dramatic sense but in the ordinary one: presenting herself differently to different audiences in ways that required careful management of who knew what, until the management became more effortful than any single honest position would have been.",
+      "choices": [
+        "Trenchant",
+        "Momentous",
+        "Spate",
+        "Duplicitous"
+      ],
+      "correctIndex": 3,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Fraudulent most nearly means:",
+      "choices": [
+        "To formally put an end to a system, practice, or institution",
+        "To combine parts into a whole; to bring groups into equal membership in society",
+        "Obtained or done by deception; deliberately misleading",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 2,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent"
+    },
+    {
+      "question": "He was _____ about professional development in the way of people who have confused acquiring knowledge with applying it \u2014 the courses, the books, the certificates accumulating without being integrated into changed practice.",
+      "choices": [
+        "Repeal",
+        "Brevity",
+        "Gluttonous",
+        "Recrimination"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Litigious most nearly means:",
+      "choices": [
+        "Suave, courteous, and refined in manner",
+        "To remove moisture from; to make completely dry",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 2,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious"
+    },
+    {
+      "question": "He met every formal _____ for the position and was not the right person for it, which raised the question \u2014 one the hiring process consistently failed to answer \u2014 of what the formal qualifications were actually measuring.",
+      "choices": [
+        "Abolish",
+        "Momentous",
+        "Qualification",
+        "Dilapidated"
+      ],
+      "correctIndex": 2,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification",
+      "contextVariant": 3
+    },
+    {
+      "question": "Recrimination most nearly means:",
+      "choices": [
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "Of great importance or significance, especially regarding a decision or event",
+        "Severe in manner; plain and simple without adornment",
+        "A countercharge or accusation made in response to being accused"
+      ],
+      "correctIndex": 3,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination"
+    },
+    {
+      "question": "The essay examines the politics of _____ \u2014 the asymmetry between the energy required to establish a policy and the energy required to eliminate it \u2014 and argues that this asymmetry systematically favors the persistence of bad policy over its correction.",
+      "choices": [
+        "Eradicate",
+        "Repeal",
+        "Austere",
+        "Replenish"
+      ],
+      "correctIndex": 1,
+      "definition": "to revoke or annul an official law or agreement",
+      "word": "repeal",
+      "contextVariant": 2
+    },
+    {
+      "question": "Thrive most nearly means:",
+      "choices": [
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "To remove moisture from; to make completely dry",
+        "To prosper and flourish; to grow vigorously",
+        "Extremely or unusually small; denoting a word implying smallness"
+      ],
+      "correctIndex": 2,
+      "definition": "to prosper and flourish; to grow vigorously",
+      "word": "thrive"
+    },
+    {
+      "question": "Her _____ observations about the project's failures were valued precisely because they came from someone who had also worked on the project \u2014 the insider's knowledge combined with the outsider's willingness to say the uncomfortable thing.",
+      "choices": [
+        "Repeal",
+        "Abolish",
+        "Litigious",
+        "Trenchant"
+      ],
+      "correctIndex": 3,
+      "definition": "vigorous and incisive in expression; penetratingly sharp",
+      "word": "trenchant",
+      "contextVariant": 2
+    }
+  ]
+}

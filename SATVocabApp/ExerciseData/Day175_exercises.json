@@ -1,0 +1,255 @@
+{
+  "day": 175,
+  "questions": [
+    {
+      "question": "Acrid most nearly means:",
+      "choices": [
+        "To make a formal judgment on a disputed matter; to act as a judge",
+        "Having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+        "The presence of something in only small or insufficient quantities; scarcity",
+        "To support or strengthen; a projecting support of stone or brick against a wall"
+      ],
+      "correctIndex": 1,
+      "definition": "having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+      "word": "acrid"
+    },
+    {
+      "question": "The _____ negotiator \u2014 the person who could find the terms that each party could accept without either party's feeling that they had accepted less than they needed \u2014 was valuable precisely because the skill was rare.",
+      "choices": [
+        "Attribute",
+        "Buttress",
+        "Cultivate",
+        "Adept"
+      ],
+      "correctIndex": 3,
+      "definition": "very skilled or proficient at something; a person who is skilled at something",
+      "word": "adept",
+      "contextVariant": 4
+    },
+    {
+      "question": "Adjudicate most nearly means:",
+      "choices": [
+        "Tending to talk a great deal; very talkative",
+        "Not representative of a type or group; deviating from what is expected",
+        "To make a formal judgment on a disputed matter; to act as a judge",
+        "To publicly declare something wrong or evil; to inform against someone"
+      ],
+      "correctIndex": 2,
+      "definition": "to make a formal judgment on a disputed matter; to act as a judge",
+      "word": "adjudicate"
+    },
+    {
+      "question": "The _____ climb \u2014 the trail that required more than three hours for what the map suggested was a short distance \u2014 was the experience the essay was using to examine the relationship between estimated and actual difficulty: what produces the underestimation and what it costs.",
+      "choices": [
+        "Attribute",
+        "Arduous",
+        "Beguile",
+        "Buttress"
+      ],
+      "correctIndex": 1,
+      "definition": "involving or requiring great effort; very difficult and tiring",
+      "word": "arduous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Attribute most nearly means:",
+      "choices": [
+        "Happening by accident or chance rather than design; having a lucky quality",
+        "A quality or feature regarded as characteristic; to regard something as caused by",
+        "To speak or act in an evasive way; to avoid making a direct statement",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern"
+      ],
+      "correctIndex": 1,
+      "definition": "a quality or feature regarded as characteristic; to regard something as caused by",
+      "word": "attribute"
+    },
+    {
+      "question": "The _____ childhood \u2014 the unusual circumstances that shaped the person \u2014 was used in the biography as an explanation for the qualities that made the subject significant, in a narrative move that the essay found both useful and potentially misleading.",
+      "choices": [
+        "Presumptuous",
+        "Atypical",
+        "Nonchalant",
+        "Fortuitous"
+      ],
+      "correctIndex": 1,
+      "definition": "not representative of a type or group; deviating from what is expected",
+      "word": "atypical",
+      "contextVariant": 4
+    },
+    {
+      "question": "Beguile most nearly means:",
+      "choices": [
+        "To make a formal judgment on a disputed matter; to act as a judge",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "The presence of something in only small or insufficient quantities; scarcity",
+        "Failing to observe the limits of what is permitted; excessively bold"
+      ],
+      "correctIndex": 1,
+      "definition": "to charm or enchant; to trick or mislead; to help time pass pleasantly",
+      "word": "beguile"
+    },
+    {
+      "question": "She _____ ed her position with the testimony of people whose authority would be visible to the audience she was addressing \u2014 the evidence being persuasive not only because of its content but because of its source.",
+      "choices": [
+        "Presumptuous",
+        "Buttress",
+        "Pristine",
+        "Cultivate"
+      ],
+      "correctIndex": 1,
+      "definition": "to support or strengthen; a projecting support of stone or brick against a wall",
+      "word": "buttress",
+      "contextVariant": 4
+    },
+    {
+      "question": "Consummate most nearly means:",
+      "choices": [
+        "To support or strengthen; a projecting support of stone or brick against a wall",
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+        "To make a formal judgment on a disputed matter; to act as a judge",
+        "Involving or requiring great effort; very difficult and tiring"
+      ],
+      "correctIndex": 1,
+      "definition": "showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+      "word": "consummate"
+    },
+    {
+      "question": "The organization _____ d the relationship with the community not as a strategic exercise but because the community relationship was a condition of the organization's ability to do what it existed to do.",
+      "choices": [
+        "Atypical",
+        "Cultivate",
+        "Beguile",
+        "Buttress"
+      ],
+      "correctIndex": 1,
+      "definition": "to grow or develop something; to prepare for growing; to try to acquire a quality",
+      "word": "cultivate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Denounce most nearly means:",
+      "choices": [
+        "Very skilled or proficient at something; a person who is skilled at something",
+        "Involving or requiring great effort; very difficult and tiring",
+        "To publicly declare something wrong or evil; to inform against someone",
+        "To make a formal judgment on a disputed matter; to act as a judge"
+      ],
+      "correctIndex": 2,
+      "definition": "to publicly declare something wrong or evil; to inform against someone",
+      "word": "denounce"
+    },
+    {
+      "question": "The _____ timing \u2014 the opportunity presenting itself at exactly the moment when she was available to take it \u2014 was either luck or the product of a sustained readiness that made her available when opportunities arrived.",
+      "choices": [
+        "Cultivate",
+        "Presumptuous",
+        "Adept",
+        "Fortuitous"
+      ],
+      "correctIndex": 3,
+      "definition": "happening by accident or chance rather than design; having a lucky quality",
+      "word": "fortuitous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Interminable most nearly means:",
+      "choices": [
+        "Happening by accident or chance rather than design; having a lucky quality",
+        "Not representative of a type or group; deviating from what is expected",
+        "Endless or seemingly endless; tediously long",
+        "Involving or requiring great effort; very difficult and tiring"
+      ],
+      "correctIndex": 2,
+      "definition": "endless or seemingly endless; tediously long",
+      "word": "interminable"
+    },
+    {
+      "question": "The _____ dinner guest \u2014 the person whose conversation was interesting for the first hour and whose _____ ness became noticeable in the second \u2014 was the essay's starting case for the difference between the substance of speech and its quantity.",
+      "choices": [
+        "Fortuitous",
+        "Loquacious",
+        "Buttress",
+        "Atypical"
+      ],
+      "correctIndex": 1,
+      "definition": "tending to talk a great deal; very talkative",
+      "word": "loquacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nonchalant most nearly means:",
+      "choices": [
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "To support or strengthen; a projecting support of stone or brick against a wall",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete"
+      ],
+      "correctIndex": 2,
+      "definition": "feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+      "word": "nonchalant"
+    },
+    {
+      "question": "The _____ of his emotional vocabulary \u2014 the few words he had for states that required many \u2014 produced the experience of being perpetually approximate in his self-understanding, the thing he was feeling always close to but not exactly the word he had for it.",
+      "choices": [
+        "Fortuitous",
+        "Loquacious",
+        "Paucity",
+        "Cultivate"
+      ],
+      "correctIndex": 2,
+      "definition": "the presence of something in only small or insufficient quantities; scarcity",
+      "word": "paucity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Presumptuous most nearly means:",
+      "choices": [
+        "Involving or requiring great effort; very difficult and tiring",
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "In its original condition; unspoiled; clean and fresh",
+        "The presence of something in only small or insufficient quantities; scarcity"
+      ],
+      "correctIndex": 1,
+      "definition": "failing to observe the limits of what is permitted; excessively bold",
+      "word": "presumptuous"
+    },
+    {
+      "question": "The politician _____ d with such practiced fluency that the _____ ation was difficult to identify in the moment \u2014 the appearance of forthrightness (the volume of speech, the specific detail) concealing the absence of a direct answer.",
+      "choices": [
+        "Prevaricate",
+        "Paucity",
+        "Fortuitous",
+        "Adjudicate"
+      ],
+      "correctIndex": 0,
+      "definition": "to speak or act in an evasive way; to avoid making a direct statement",
+      "word": "prevaricate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pristine most nearly means:",
+      "choices": [
+        "To speak or act in an evasive way; to avoid making a direct statement",
+        "In its original condition; unspoiled; clean and fresh",
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "Not representative of a type or group; deviating from what is expected"
+      ],
+      "correctIndex": 1,
+      "definition": "in its original condition; unspoiled; clean and fresh",
+      "word": "pristine"
+    },
+    {
+      "question": "The _____ framing of the survey \u2014 the questionnaire that assumed the respondent would agree with the premise \u2014 produced a _____ dataset, the assumptions built into the questions having organized the responses around the assumptions.",
+      "choices": [
+        "Supercilious",
+        "Acrid",
+        "Nonchalant",
+        "Loquacious"
+      ],
+      "correctIndex": 0,
+      "definition": "behaving as though one is superior to others; disdainfully proud",
+      "word": "supercilious",
+      "contextVariant": 4
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "day": 167,
+  "questions": [
+    {
+      "question": "Abet most nearly means:",
+      "choices": [
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "To make something sacred; to formally dedicate to a religious or divine purpose",
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "To erase or remove something; to make oneself inconspicuous"
+      ],
+      "correctIndex": 0,
+      "definition": "to encourage or assist someone to do something wrong; to aid in wrongdoing",
+      "word": "abet"
+    },
+    {
+      "question": "The essay examines _____ exchanges in public discourse \u2014 the communications that are bitter in tone, cutting in substance \u2014 and asks whether the _____ ness serves the argument (the sharpness is appropriate to the wrongness of the target) or undermines it (the _____ ness shapes the reception in ways that prevent the argument from being heard).",
+      "choices": [
+        "Acrid",
+        "Cultivate",
+        "Specious",
+        "Nonchalant"
+      ],
+      "correctIndex": 0,
+      "definition": "having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+      "word": "acrid",
+      "contextVariant": 2
+    },
+    {
+      "question": "Acumen most nearly means:",
+      "choices": [
+        "Not exactly known; vague; not settled or decided",
+        "The ability to make good judgments; keen insight and mental sharpness",
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown",
+        "To follow a winding path; to talk or write at length in a wandering fashion"
+      ],
+      "correctIndex": 1,
+      "definition": "the ability to make good judgments; keen insight and mental sharpness",
+      "word": "acumen"
+    },
+    {
+      "question": "The essay examines _____ cases in research \u2014 the subjects, specimens, or events that don't fit the pattern \u2014 and asks whether they are best understood as noise to be filtered or as signals that the pattern is incomplete.",
+      "choices": [
+        "Atypical",
+        "Cataclysm",
+        "Abet",
+        "Consummate"
+      ],
+      "correctIndex": 0,
+      "definition": "not representative of a type or group; deviating from what is expected",
+      "word": "atypical",
+      "contextVariant": 2
+    },
+    {
+      "question": "Beguile most nearly means:",
+      "choices": [
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality",
+        "A large-scale violent event that causes great destruction or brings about fundamental change"
+      ],
+      "correctIndex": 0,
+      "definition": "to charm or enchant; to trick or mislead; to help time pass pleasantly",
+      "word": "beguile"
+    },
+    {
+      "question": "The essay examines _____ ing as a rhetorical strategy \u2014 the accumulation of supporting material for a claim that is already established \u2014 and asks whether the _____ ing serves the argument or conceals a concern about the argument's adequacy.",
+      "choices": [
+        "Buttress",
+        "Consecrate",
+        "Atypical",
+        "Comprehensive"
+      ],
+      "correctIndex": 0,
+      "definition": "to support or strengthen; a projecting support of stone or brick against a wall",
+      "word": "buttress",
+      "contextVariant": 2
+    },
+    {
+      "question": "Cataclysm most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Not connected with or relevant to something; not applicable",
+        "Having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+        "To make something sacred; to formally dedicate to a religious or divine purpose"
+      ],
+      "correctIndex": 0,
+      "definition": "a large-scale violent event that causes great destruction or brings about fundamental change",
+      "word": "cataclysm"
+    },
+    {
+      "question": "The _____ of the confession \u2014 the relief following the disclosure of what had been held \u2014 was real as an experience and complicated as a moral matter, because the relief was the confessor's and the disclosed thing was someone else's story.",
+      "choices": [
+        "Abet",
+        "Petulant",
+        "Catharsis",
+        "Comprehensive"
+      ],
+      "correctIndex": 2,
+      "definition": "the process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+      "word": "catharsis",
+      "contextVariant": 4
+    },
+    {
+      "question": "Comprehensive most nearly means:",
+      "choices": [
+        "Complete; including all or nearly all elements; thorough in scope",
+        "Eager or quick to argue or fight; aggressively quarrelsome",
+        "To make something sacred; to formally dedicate to a religious or divine purpose",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience"
+      ],
+      "correctIndex": 0,
+      "definition": "complete; including all or nearly all elements; thorough in scope",
+      "word": "comprehensive"
+    },
+    {
+      "question": "The historical _____ \u2014 the account of what had probably happened in the absence of documentary evidence \u2014 was the best the historian could do and was clearly labeled as such, and the essay's concern was that it was being cited, in subsequent accounts, as established fact.",
+      "choices": [
+        "Conjecture",
+        "Buttress",
+        "Convoluted",
+        "Nonchalant"
+      ],
+      "correctIndex": 0,
+      "definition": "an opinion formed without sufficient evidence; to guess or surmise",
+      "word": "conjecture",
+      "contextVariant": 4
+    },
+    {
+      "question": "Consecrate most nearly means:",
+      "choices": [
+        "To make something sacred; to formally dedicate to a religious or divine purpose",
+        "Having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+        "To erase or remove something; to make oneself inconspicuous"
+      ],
+      "correctIndex": 0,
+      "definition": "to make something sacred; to formally dedicate to a religious or divine purpose",
+      "word": "consecrate"
+    },
+    {
+      "question": "The _____ ing function of art \u2014 the way certain works reduce the isolation of difficult experience by demonstrating that the experience is not unique \u2014 was what she valued most about the novels she returned to in difficult periods.",
+      "choices": [
+        "Console",
+        "Undaunted",
+        "Repugnant",
+        "Specious"
+      ],
+      "correctIndex": 0,
+      "definition": "to comfort someone in distress; an interface or panel for controlling equipment",
+      "word": "console",
+      "contextVariant": 4
+    },
+    {
+      "question": "Consummate most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "To support or strengthen; a projecting support of stone or brick against a wall",
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete"
+      ],
+      "correctIndex": 3,
+      "definition": "showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+      "word": "consummate"
+    },
+    {
+      "question": "She found the argument _____ not because the logic was bad \u2014 the logic was valid \u2014 but because the path from premises to conclusion passed through so many intermediate steps that the connection between the beginning and the end was invisible to anyone who hadn't followed every step.",
+      "choices": [
+        "Pristine",
+        "Folly",
+        "Convoluted",
+        "Pinnacle"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely complex and difficult to follow; having many coils or twists",
+      "word": "convoluted",
+      "contextVariant": 3
+    },
+    {
+      "question": "Cultivate most nearly means:",
+      "choices": [
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "Superficially plausible but actually wrong; misleading in appearance",
+        "Not connected with or relevant to something; not applicable",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality"
+      ],
+      "correctIndex": 3,
+      "definition": "to grow or develop something; to prepare for growing; to try to acquire a quality",
+      "word": "cultivate"
+    },
+    {
+      "question": "The essay examines _____ ing as a political act \u2014 the public identification of a person or practice as wrong \u2014 and asks what the _____ iation accomplishes beyond the expression of disapproval: whether it produces change, whether it distributes accountability, whether it serves the people who have been harmed.",
+      "choices": [
+        "Halting",
+        "Convoluted",
+        "Denounce",
+        "Pugnacious"
+      ],
+      "correctIndex": 2,
+      "definition": "to publicly declare something wrong or evil; to inform against someone",
+      "word": "denounce",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deplore most nearly means:",
+      "choices": [
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "Eager or quick to argue or fight; aggressively quarrelsome",
+        "Not exactly known; vague; not settled or decided",
+        "Extremely distasteful; unacceptable; in conflict with"
+      ],
+      "correctIndex": 0,
+      "definition": "to feel or express strong disapproval of; to feel or express grief about",
+      "word": "deplore"
+    },
+    {
+      "question": "The _____ background of the founding team \u2014 the combination of engineering, art history, and social work \u2014 was either the thing that made their approach distinctive or the reason the approach had no coherent basis.",
+      "choices": [
+        "Denounce",
+        "Buttress",
+        "Provocative",
+        "Eclectic"
+      ],
+      "correctIndex": 3,
+      "definition": "deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+      "word": "eclectic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Efface most nearly means:",
+      "choices": [
+        "To erase or remove something; to make oneself inconspicuous",
+        "Superficially plausible but actually wrong; misleading in appearance",
+        "To be a sign or warning of something about to happen; to foreshadow",
+        "The ability to make good judgments; keen insight and mental sharpness"
+      ],
+      "correctIndex": 0,
+      "definition": "to erase or remove something; to make oneself inconspicuous",
+      "word": "efface"
+    },
+    {
+      "question": "The architectural _____ \u2014 the structure built for pleasure rather than use, the ornamental building that served no practical function \u2014 was the essay's starting image: the deliberate expenditure of resources on something that had only the justification of being wanted.",
+      "choices": [
+        "Conjecture",
+        "Folly",
+        "Reproach",
+        "Cataclysm"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of good sense; a costly or absurd undertaking; a foolish act",
+      "word": "folly",
+      "contextVariant": 4
+    },
+    {
+      "question": "Halting most nearly means:",
+      "choices": [
+        "Experienced indirectly through the feelings or actions of another person",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "Childishly sulky or bad-tempered; irritably impatient"
+      ],
+      "correctIndex": 1,
+      "definition": "hesitant; stopping and starting repeatedly; slow and uncertain",
+      "word": "halting"
+    },
+    {
+      "question": "She was comfortable with _____ ate answers \u2014 with 'probably', 'tends to', 'in most but not all cases' \u2014 in a way that her interviewers, who wanted definite answers, sometimes experienced as evasion rather than accuracy.",
+      "choices": [
+        "Portend",
+        "Irrelevant",
+        "Petulant",
+        "Indeterminate"
+      ],
+      "correctIndex": 3,
+      "definition": "not exactly known; vague; not settled or decided",
+      "word": "indeterminate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Irrelevant most nearly means:",
+      "choices": [
+        "Childishly sulky or bad-tempered; irritably impatient",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "Not connected with or relevant to something; not applicable"
+      ],
+      "correctIndex": 3,
+      "definition": "not connected with or relevant to something; not applicable",
+      "word": "irrelevant"
+    },
+    {
+      "question": "The study of _____ \u2014 of what produces long life in populations \u2014 had yielded findings that the researchers found difficult to communicate without implying that the outcomes were more controllable than the evidence supported.",
+      "choices": [
+        "Consummate",
+        "Convoluted",
+        "Longevity",
+        "Efface"
+      ],
+      "correctIndex": 2,
+      "definition": "long life; the long duration of a service, tenure, or period",
+      "word": "longevity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Meander most nearly means:",
+      "choices": [
+        "Not representative of a type or group; deviating from what is expected",
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "A large-scale violent event that causes great destruction or brings about fundamental change"
+      ],
+      "correctIndex": 2,
+      "definition": "to follow a winding path; to talk or write at length in a wandering fashion",
+      "word": "meander"
+    },
+    {
+      "question": "The essay examines _____ ance as a social style \u2014 the studied casualness, the affect of being undisturbed \u2014 and asks whether the _____ ance reflects the internal state or is a presentation strategy that may or may not correspond to it.",
+      "choices": [
+        "Undaunted",
+        "Nonchalant",
+        "Pugnacious",
+        "Petulant"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+      "word": "nonchalant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obscure most nearly means:",
+      "choices": [
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "Childishly sulky or bad-tempered; irritably impatient",
+        "Extremely distasteful; unacceptable; in conflict with"
+      ],
+      "correctIndex": 0,
+      "definition": "not discovered or known; unclear; to keep from being seen; minor and unknown",
+      "word": "obscure"
+    },
+    {
+      "question": "The _____ tweet \u2014 the expression of irritation at an inconvenience too minor to warrant public complaint \u2014 was the form of communication that his team had learned to manage by treating it as information about his state rather than a directive.",
+      "choices": [
+        "Catharsis",
+        "Undaunted",
+        "Petulant",
+        "Atypical"
+      ],
+      "correctIndex": 2,
+      "definition": "childishly sulky or bad-tempered; irritably impatient",
+      "word": "petulant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pinnacle most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "The highest point; a small pointed turret; the most successful point of something",
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "To feel or express strong disapproval of; to feel or express grief about"
+      ],
+      "correctIndex": 1,
+      "definition": "the highest point; a small pointed turret; the most successful point of something",
+      "word": "pinnacle"
+    },
+    {
+      "question": "The symptoms _____ ed the severity that the subsequent course confirmed \u2014 the specific combination of signs that the practitioner recognized as indicating the trajectory \u2014 in an early reading that changed the intervention while there was still time to intervene.",
+      "choices": [
+        "Portend",
+        "Consummate",
+        "Indeterminate",
+        "Abet"
+      ],
+      "correctIndex": 0,
+      "definition": "to be a sign or warning of something about to happen; to foreshadow",
+      "word": "portend",
+      "contextVariant": 3
+    },
+    {
+      "question": "Presumptuous most nearly means:",
+      "choices": [
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "Complete; including all or nearly all elements; thorough in scope",
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "Extremely complex and difficult to follow; having many coils or twists"
+      ],
+      "correctIndex": 2,
+      "definition": "failing to observe the limits of what is permitted; excessively bold",
+      "word": "presumptuous"
+    },
+    {
+      "question": "The essay examines _____ environments \u2014 the places that have not been altered by human activity \u2014 and asks what they preserve and what the concept of _____ ness implies about the relationship between human presence and degradation.",
+      "choices": [
+        "Efface",
+        "Comprehensive",
+        "Pristine",
+        "Acumen"
+      ],
+      "correctIndex": 2,
+      "definition": "in its original condition; unspoiled; clean and fresh",
+      "word": "pristine",
+      "contextVariant": 2
+    },
+    {
+      "question": "Provocative most nearly means:",
+      "choices": [
+        "The ability to make good judgments; keen insight and mental sharpness",
+        "To erase or remove something; to make oneself inconspicuous",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought"
+      ],
+      "correctIndex": 3,
+      "definition": "causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+      "word": "provocative"
+    },
+    {
+      "question": "The _____ negotiating style had worked in the specific market context in which he had developed it \u2014 where toughness was rewarded and concession was read as weakness \u2014 and was producing consistently poor results in the context he was now operating in.",
+      "choices": [
+        "Deplore",
+        "Pinnacle",
+        "Indeterminate",
+        "Pugnacious"
+      ],
+      "correctIndex": 3,
+      "definition": "eager or quick to argue or fight; aggressively quarrelsome",
+      "word": "pugnacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reproach most nearly means:",
+      "choices": [
+        "Long life; the long duration of a service, tenure, or period",
+        "To support or strengthen; a projecting support of stone or brick against a wall",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace"
+      ],
+      "correctIndex": 3,
+      "definition": "to express disapproval of; criticism for a fault; a source of shame or disgrace",
+      "word": "reproach"
+    },
+    {
+      "question": "The _____ conditions \u2014 the specific features of the environment that made the people working in it understand viscerally what was wrong \u2014 were documented in the inspection report in language whose precision was designed to make the _____ ness available to readers who hadn't been present.",
+      "choices": [
+        "Repugnant",
+        "Indeterminate",
+        "Pugnacious",
+        "Consummate"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely distasteful; unacceptable; in conflict with",
+      "word": "repugnant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Specious most nearly means:",
+      "choices": [
+        "Superficially plausible but actually wrong; misleading in appearance",
+        "Not connected with or relevant to something; not applicable",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "To make something sacred; to formally dedicate to a religious or divine purpose"
+      ],
+      "correctIndex": 0,
+      "definition": "superficially plausible but actually wrong; misleading in appearance",
+      "word": "specious"
+    },
+    {
+      "question": "The _____ explorer \u2014 the historical figure who continued into conditions that had stopped every previous expedition \u2014 was either the model of the quality the school was named for or evidence of the specific failure mode that the quality could produce.",
+      "choices": [
+        "Efface",
+        "Irrelevant",
+        "Undaunted",
+        "Deplore"
+      ],
+      "correctIndex": 2,
+      "definition": "not intimidated or discouraged by difficulty or danger; resolutely courageous",
+      "word": "undaunted",
+      "contextVariant": 4
+    },
+    {
+      "question": "Vernacular most nearly means:",
+      "choices": [
+        "Long life; the long duration of a service, tenure, or period",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act"
+      ],
+      "correctIndex": 2,
+      "definition": "the everyday language spoken by ordinary people; architecture native to a region",
+      "word": "vernacular"
+    },
+    {
+      "question": "The _____ pleasure of the spectator \u2014 the enjoyment of the risk, the effort, the achievement of the person being watched \u2014 was part of what made the event worth attending, and the essay was examining what the _____ ness added to the pleasure and what it subtracted.",
+      "choices": [
+        "Halting",
+        "Acumen",
+        "Atypical",
+        "Vicarious"
+      ],
+      "correctIndex": 3,
+      "definition": "experienced indirectly through the feelings or actions of another person",
+      "word": "vicarious",
+      "contextVariant": 4
+    }
+  ]
+}

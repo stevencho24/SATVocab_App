@@ -1,0 +1,630 @@
+{
+  "day": 126,
+  "questions": [
+    {
+      "question": "Abhor most nearly means:",
+      "choices": [
+        "To regard with disgust and hatred; to detest",
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "Gentle and kind; not harmful; favorable"
+      ],
+      "correctIndex": 0,
+      "definition": "to regard with disgust and hatred; to detest",
+      "word": "abhor"
+    },
+    {
+      "question": "She held herself _____ by a standard she had set in advance \u2014 not the approval of others, but a specific criterion she had articulated before the decision, against which she could evaluate the outcome \u2014 a practice that made self-assessment less susceptible to convenient revision.",
+      "choices": [
+        "Paragon",
+        "Rouse",
+        "Anonymous",
+        "Accountable"
+      ],
+      "correctIndex": 3,
+      "definition": "required to explain or justify one's actions; responsible to others",
+      "word": "accountable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Ambivalent most nearly means:",
+      "choices": [
+        "To seek approval through flattery or excessive eagerness to please",
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Having mixed or contradictory feelings about something",
+        "Deserving blame or censure; responsible for a fault or wrong"
+      ],
+      "correctIndex": 2,
+      "definition": "having mixed or contradictory feelings about something",
+      "word": "ambivalent"
+    },
+    {
+      "question": "The _____ figure in the painting \u2014 the one in motion, the one whose posture implied an action that was about to happen \u2014 drew the eye away from the more technically accomplished still figures, which the painter had probably intended.",
+      "choices": [
+        "Poignant",
+        "Gauche",
+        "Culpable",
+        "Animated"
+      ],
+      "correctIndex": 3,
+      "definition": "lively and vigorous; full of energy and enthusiasm",
+      "word": "animated",
+      "contextVariant": 4
+    },
+    {
+      "question": "Anonymous most nearly means:",
+      "choices": [
+        "A solution or remedy for all difficulties; a cure-all",
+        "Showing excessive self-importance; pretentiously grand in manner",
+        "Not identified by name; lacking distinctive character",
+        "To assume as a basis for reasoning; a fundamental premise"
+      ],
+      "correctIndex": 2,
+      "definition": "not identified by name; lacking distinctive character",
+      "word": "anonymous"
+    },
+    {
+      "question": "To _____ is not simply to want \u2014 wanting is passive, _____ ing implies direction and effort \u2014 and the distinction matters for understanding which desires are likely to produce action and which are likely to remain in the register of the wished-for.",
+      "choices": [
+        "Paragon",
+        "Induce",
+        "Poignant",
+        "Aspire"
+      ],
+      "correctIndex": 3,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire",
+      "contextVariant": 5
+    },
+    {
+      "question": "Benign most nearly means:",
+      "choices": [
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Gentle and kind; not harmful; favorable",
+        "Ready to accept control or instruction; submissive and obedient",
+        "Required to explain or justify one's actions; responsible to others"
+      ],
+      "correctIndex": 1,
+      "definition": "gentle and kind; not harmful; favorable",
+      "word": "benign"
+    },
+    {
+      "question": "She found the _____ audience response \u2014 the talking during the performance, the departure before it ended \u2014 worse than a hostile response, because hostility implied engagement and this didn't.",
+      "choices": [
+        "Inept",
+        "Boorish",
+        "Accountable",
+        "Hedonist"
+      ],
+      "correctIndex": 1,
+      "definition": "rough and bad-mannered; lacking refinement or sensitivity",
+      "word": "boorish",
+      "contextVariant": 5
+    },
+    {
+      "question": "Commendable most nearly means:",
+      "choices": [
+        "Gentle and kind; not harmful; favorable",
+        "Rough and bad-mannered; lacking refinement or sensitivity",
+        "To refuse to accept or be associated with; to reject as wrong",
+        "Deserving praise; worthy of approval or admiration"
+      ],
+      "correctIndex": 3,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable"
+    },
+    {
+      "question": "The _____ of regulations governing the practice \u2014 layer upon layer added over decades, each addressing a specific problem without reference to what the others were doing \u2014 had produced a compliance burden that the original legislative intent hadn't contemplated.",
+      "choices": [
+        "Conglomeration",
+        "Induce",
+        "Converge",
+        "Frugal"
+      ],
+      "correctIndex": 0,
+      "definition": "a mass or mixture of various things collected or grouped together",
+      "word": "conglomeration",
+      "contextVariant": 5
+    },
+    {
+      "question": "Contemptuous most nearly means:",
+      "choices": [
+        "Showing contempt; scornful and disrespectful",
+        "To criticize harshly; to reprimand severely",
+        "Required to explain or justify one's actions; responsible to others",
+        "A state of physical or mental inactivity; lethargy or sluggishness"
+      ],
+      "correctIndex": 0,
+      "definition": "showing contempt; scornful and disrespectful",
+      "word": "contemptuous"
+    },
+    {
+      "question": "The paths _____ d at the summit \u2014 the hikers who had started from different trailheads arriving at the same point, their different experiences of the mountain producing different accounts of the same landscape.",
+      "choices": [
+        "Torpor",
+        "Plausible",
+        "Aspire",
+        "Converge"
+      ],
+      "correctIndex": 3,
+      "definition": "to tend to meet at a point; to come together from different directions",
+      "word": "converge",
+      "contextVariant": 3
+    },
+    {
+      "question": "Convince most nearly means:",
+      "choices": [
+        "Lacking skill or ability; not suitable or appropriate",
+        "To cause someone to believe firmly; to persuade by argument or evidence",
+        "A large impressive building; a complex system or organization",
+        "Deserving blame or censure; responsible for a fault or wrong"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause someone to believe firmly; to persuade by argument or evidence",
+      "word": "convince"
+    },
+    {
+      "question": "The _____ ing testimony arrived from an unexpected source \u2014 someone who had no relationship with the primary witness and no reason to support the account \u2014 and this independence was what gave the _____ ation its evidential weight.",
+      "choices": [
+        "Frugal",
+        "Paragon",
+        "Convince",
+        "Corroborate"
+      ],
+      "correctIndex": 3,
+      "definition": "to confirm or give support to a statement or finding",
+      "word": "corroborate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Culpable most nearly means:",
+      "choices": [
+        "Of or relating to motion; characterized by movement and activity",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "To criticize harshly; to reprimand severely"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable"
+    },
+    {
+      "question": "She was _____ about the initiative not because she had examined it and found it wanting but because she had developed a prior category \u2014 'initiatives like this one' \u2014 and was applying the category without engaging with the specifics.",
+      "choices": [
+        "Cynical",
+        "Rouse",
+        "Unflappable",
+        "Prestigious"
+      ],
+      "correctIndex": 0,
+      "definition": "distrustful of human sincerity or goodness; skeptical of motives",
+      "word": "cynical",
+      "contextVariant": 3
+    },
+    {
+      "question": "Depravity most nearly means:",
+      "choices": [
+        "Not identified by name; lacking distinctive character",
+        "Of or relating to motion; characterized by movement and activity",
+        "Moral corruption; wickedness or extreme immorality",
+        "Of imposing height; aloof; noble in character or ambition"
+      ],
+      "correctIndex": 2,
+      "definition": "moral corruption; wickedness or extreme immorality",
+      "word": "depravity"
+    },
+    {
+      "question": "She was not _____ \u2014 she was strategic, which looked like _____ ness from outside because the strategy required silence in specific contexts and the contexts were the ones that were visible.",
+      "choices": [
+        "Repudiate",
+        "Lofty",
+        "Paragon",
+        "Docile"
+      ],
+      "correctIndex": 3,
+      "definition": "ready to accept control or instruction; submissive and obedient",
+      "word": "docile",
+      "contextVariant": 4
+    },
+    {
+      "question": "Edifice most nearly means:",
+      "choices": [
+        "The ability to understand something instinctively without conscious reasoning",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "A person who believes pleasure is the chief good in life",
+        "A large impressive building; a complex system or organization"
+      ],
+      "correctIndex": 3,
+      "definition": "a large impressive building; a complex system or organization",
+      "word": "edifice"
+    },
+    {
+      "question": "The training was designed to help practitioners _____ with patients from different cultural backgrounds \u2014 not to produce shared experience but to develop the imaginative extension that allows different experiences to be understood.",
+      "choices": [
+        "Induce",
+        "Repudiate",
+        "Empathize",
+        "Prestigious"
+      ],
+      "correctIndex": 2,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize",
+      "contextVariant": 5
+    },
+    {
+      "question": "Fawn most nearly means:",
+      "choices": [
+        "To seek approval through flattery or excessive eagerness to please",
+        "Having sharp powers of judgment; astute and clever",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "Showing excessive self-importance; pretentiously grand in manner"
+      ],
+      "correctIndex": 0,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn"
+    },
+    {
+      "question": "His _____ habits had allowed him to accumulate, over twenty years, the reserve that now made the risk he was taking possible \u2014 the savings not the goal but the condition for pursuing the goal.",
+      "choices": [
+        "Torpor",
+        "Frugal",
+        "Ambivalent",
+        "Hedonist"
+      ],
+      "correctIndex": 1,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal",
+      "contextVariant": 5
+    },
+    {
+      "question": "Gauche most nearly means:",
+      "choices": [
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "To assume as a basis for reasoning; a fundamental premise",
+        "To tend to meet at a point; to come together from different directions",
+        "Lacking skill or ability; not suitable or appropriate"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking social grace; awkward and unsophisticated in manner",
+      "word": "gauche"
+    },
+    {
+      "question": "She was not a _____ \u2014 she was someone who had decided, deliberately, that the ratio of pleasure to other goods in her life had been too low for too long and had corrected it \u2014 which is a different relationship to pleasure than _____ ism implies.",
+      "choices": [
+        "Corroborate",
+        "Hedonist",
+        "Uproar",
+        "Edifice"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who believes pleasure is the chief good in life",
+      "word": "hedonist",
+      "contextVariant": 3
+    },
+    {
+      "question": "Impede most nearly means:",
+      "choices": [
+        "To tend to meet at a point; to come together from different directions",
+        "Required to explain or justify one's actions; responsible to others",
+        "Remaining calm in difficult situations; not easily upset",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 3,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede"
+    },
+    {
+      "question": "He was _____ d to participate by an argument he found compelling and by circumstances he found uncomfortable, in a combination whose relative contribution to the decision he couldn't separate afterward.",
+      "choices": [
+        "Depravity",
+        "Induce",
+        "Benign",
+        "Panacea"
+      ],
+      "correctIndex": 1,
+      "definition": "to succeed in persuading someone; to bring about or give rise to",
+      "word": "induce",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inept most nearly means:",
+      "choices": [
+        "Having mixed or contradictory feelings about something",
+        "To obstruct or hinder progress; to delay or prevent",
+        "Lacking skill or ability; not suitable or appropriate",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking skill or ability; not suitable or appropriate",
+      "word": "inept"
+    },
+    {
+      "question": "He trusted his _____ about markets to the extent that it was accurate in familiar territory and not to the extent that it was accurate in unfamiliar territory, a calibration that required knowing the boundary between the two, which was the hard part.",
+      "choices": [
+        "Convince",
+        "Plausible",
+        "Intuition",
+        "Hedonist"
+      ],
+      "correctIndex": 2,
+      "definition": "the ability to understand something instinctively without conscious reasoning",
+      "word": "intuition",
+      "contextVariant": 3
+    },
+    {
+      "question": "Kinetic most nearly means:",
+      "choices": [
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "Of or relating to motion; characterized by movement and activity",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 1,
+      "definition": "of or relating to motion; characterized by movement and activity",
+      "word": "kinetic"
+    },
+    {
+      "question": "He was _____ ed for the error in ways that were disproportionate to the error \u2014 the public severity of the response reflecting the frustration of a broader failure being channeled into a specific and available target.",
+      "choices": [
+        "Lambast",
+        "Postulate",
+        "Poignant",
+        "Uproar"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize harshly; to reprimand severely",
+      "word": "lambast",
+      "contextVariant": 5
+    },
+    {
+      "question": "Lofty most nearly means:",
+      "choices": [
+        "Of imposing height; aloof; noble in character or ambition",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Seemingly reasonable or probable; appearing valid or acceptable"
+      ],
+      "correctIndex": 0,
+      "definition": "of imposing height; aloof; noble in character or ambition",
+      "word": "lofty"
+    },
+    {
+      "question": "The _____ optimism of the early days \u2014 the assumption that good intentions would translate into good outcomes \u2014 was replaced by a more calibrated hope that retained the original commitment while building in the skepticism that the original version had lacked.",
+      "choices": [
+        "Paragon",
+        "Cynical",
+        "Naive",
+        "Benign"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking experience, wisdom, or judgment; unsophisticated",
+      "word": "naive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Opulent most nearly means:",
+      "choices": [
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "A large impressive building; a complex system or organization",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 2,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent"
+    },
+    {
+      "question": "He rejected the _____ framing of the proposal \u2014 the claim that this approach would solve everything \u2014 while finding the underlying approach genuinely promising for the specific problems it had actually been tested against.",
+      "choices": [
+        "Gauche",
+        "Pompous",
+        "Panacea",
+        "Reservation"
+      ],
+      "correctIndex": 2,
+      "definition": "a solution or remedy for all difficulties; a cure-all",
+      "word": "panacea",
+      "contextVariant": 5
+    },
+    {
+      "question": "Paragon most nearly means:",
+      "choices": [
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "To criticize harshly; to reprimand severely",
+        "A doubt or misgiving; an area set aside for a particular purpose"
+      ],
+      "correctIndex": 0,
+      "definition": "a model of excellence; a person or thing regarded as a perfect example",
+      "word": "paragon"
+    },
+    {
+      "question": "He was _____ about his health to an extent that the doctors found unusual and that, on three occasions, had caught things that would not have been caught otherwise \u2014 the persistence being the one factor that the standard care protocol didn't provide.",
+      "choices": [
+        "Repudiate",
+        "Fawn",
+        "Animated",
+        "Persistent"
+      ],
+      "correctIndex": 3,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Plausible most nearly means:",
+      "choices": [
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "Showing excessive self-importance; pretentiously grand in manner",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "A doubt or misgiving; an area set aside for a particular purpose"
+      ],
+      "correctIndex": 0,
+      "definition": "seemingly reasonable or probable; appearing valid or acceptable",
+      "word": "plausible"
+    },
+    {
+      "question": "The _____ quality of the small object \u2014 the cup, the key, the piece of paper with handwriting \u2014 was the weight it carried that no monetary value could account for and that other people couldn't see from the outside.",
+      "choices": [
+        "Postulate",
+        "Poignant",
+        "Opulent",
+        "Benign"
+      ],
+      "correctIndex": 1,
+      "definition": "evoking a keen sense of sadness or regret; deeply moving",
+      "word": "poignant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pompous most nearly means:",
+      "choices": [
+        "A solution or remedy for all difficulties; a cure-all",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "Showing excessive self-importance; pretentiously grand in manner",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 2,
+      "definition": "showing excessive self-importance; pretentiously grand in manner",
+      "word": "pompous"
+    },
+    {
+      "question": "She _____ d a relationship between the two variables that subsequent work confirmed \u2014 the conjecture having preceded the evidence, the evidence having been sought because the conjecture existed \u2014 in the way that hypotheses precede the tests that evaluate them.",
+      "choices": [
+        "Slight",
+        "Rouse",
+        "Postulate",
+        "Intuition"
+      ],
+      "correctIndex": 2,
+      "definition": "to assume as a basis for reasoning; a fundamental premise",
+      "word": "postulate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Prestigious most nearly means:",
+      "choices": [
+        "A person who believes pleasure is the chief good in life",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 3,
+      "definition": "having high status; respected and admired for quality or achievement",
+      "word": "prestigious"
+    },
+    {
+      "question": "The _____ ed uncertainty \u2014 months of waiting for a decision that would have taken two weeks to make if it had been treated as a priority \u2014 was more damaging to the team's functioning than the decision itself, whichever way it went.",
+      "choices": [
+        "Edifice",
+        "Prolong",
+        "Induce",
+        "Converge"
+      ],
+      "correctIndex": 1,
+      "definition": "to extend the duration of something; to lengthen in time",
+      "word": "prolong",
+      "contextVariant": 5
+    },
+    {
+      "question": "Repudiate most nearly means:",
+      "choices": [
+        "Of or relating to motion; characterized by movement and activity",
+        "Having high status; respected and admired for quality or achievement",
+        "To refuse to accept or be associated with; to reject as wrong",
+        "To tend to meet at a point; to come together from different directions"
+      ],
+      "correctIndex": 2,
+      "definition": "to refuse to accept or be associated with; to reject as wrong",
+      "word": "repudiate"
+    },
+    {
+      "question": "He expressed his _____ s about the merger formally and voted for it anyway \u2014 the _____ s on the record, the vote in support of the majority position \u2014 a separation between stated concern and operative decision that turned out to be important when the merger produced the problems he had predicted.",
+      "choices": [
+        "Anonymous",
+        "Convince",
+        "Accountable",
+        "Reservation"
+      ],
+      "correctIndex": 3,
+      "definition": "a doubt or misgiving; an area set aside for a particular purpose",
+      "word": "reservation",
+      "contextVariant": 3
+    },
+    {
+      "question": "Rouse most nearly means:",
+      "choices": [
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "Remaining calm in difficult situations; not easily upset",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause to stir from sleep or inactivity; to awaken or excite",
+      "word": "rouse"
+    },
+    {
+      "question": "The _____ negotiator identified the other party's actual priority \u2014 not what they said they wanted but what they would accept \u2014 early in the process, and organized the negotiation around satisfying that priority in exchange for what she needed.",
+      "choices": [
+        "Paragon",
+        "Hedonist",
+        "Shrewd",
+        "Commendable"
+      ],
+      "correctIndex": 2,
+      "definition": "having sharp powers of judgment; astute and clever",
+      "word": "shrewd",
+      "contextVariant": 4
+    },
+    {
+      "question": "Slight most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "To seek approval through flattery or excessive eagerness to please",
+        "To treat without proper respect; small in degree or amount; an insult"
+      ],
+      "correctIndex": 3,
+      "definition": "to treat without proper respect; small in degree or amount; an insult",
+      "word": "slight"
+    },
+    {
+      "question": "She pulled herself out of the creative _____ not through discipline but through a change of environment \u2014 the new context activating the same capacity that the familiar context had made unavailable.",
+      "choices": [
+        "Conglomeration",
+        "Uproar",
+        "Torpor",
+        "Ambivalent"
+      ],
+      "correctIndex": 2,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor",
+      "contextVariant": 5
+    },
+    {
+      "question": "Unflappable most nearly means:",
+      "choices": [
+        "Remaining calm in difficult situations; not easily upset",
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 0,
+      "definition": "remaining calm in difficult situations; not easily upset",
+      "word": "unflappable"
+    },
+    {
+      "question": "The _____ in the meeting room \u2014 the simultaneous objections, the raised voices, the breakdown of the format that had held the previous three meetings together \u2014 was the moment at which the facilitator understood that the process had missed something important.",
+      "choices": [
+        "Empathize",
+        "Induce",
+        "Uproar",
+        "Converge"
+      ],
+      "correctIndex": 2,
+      "definition": "a loud and impassioned noise or disturbance; public commotion",
+      "word": "uproar",
+      "contextVariant": 3
+    }
+  ]
+}

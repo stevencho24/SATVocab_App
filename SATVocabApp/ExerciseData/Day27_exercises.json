@@ -1,0 +1,505 @@
+{
+  "day": 27,
+  "questions": [
+    {
+      "question": "Suppress most nearly means:",
+      "choices": [
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To put down by force; to prevent expression",
+        "To limit narrowly; to draw a line around",
+        "Annoyingly insensitive or slow to understand; blunt angle"
+      ],
+      "correctIndex": 1,
+      "definition": "to put down by force; to prevent expression",
+      "word": "suppress"
+    },
+    {
+      "question": "Concur most nearly means:",
+      "choices": [
+        "A story told about past experiences; the act of remembering",
+        "To claim without proof; assert",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To agree; happen together"
+      ],
+      "correctIndex": 3,
+      "definition": "to agree; happen together",
+      "word": "concur"
+    },
+    {
+      "question": "Manifest most nearly means:",
+      "choices": [
+        "Able to be likened; similar in quality or amount",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "Angry and bitter",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 3,
+      "definition": "to display or show plainly; clear; a shipping list",
+      "word": "manifest"
+    },
+    {
+      "question": "______ tweets between campaigns alarmed voters who wanted policy debates.",
+      "choices": [
+        "Prompt",
+        "Voluminous",
+        "Caress",
+        "Acrimonious"
+      ],
+      "correctIndex": 3,
+      "definition": "angry and bitter",
+      "word": "acrimonious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Effect most nearly means:",
+      "choices": [
+        "To lower one's body by bending one knee to the ground, especially in worship",
+        "Obvious and offensive; brazen",
+        "A result or consequence; (verb) to bring about",
+        "Occupying much space; large in quantity"
+      ],
+      "correctIndex": 2,
+      "definition": "a result or consequence; (verb) to bring about",
+      "word": "effect"
+    },
+    {
+      "question": "______ correspondence buried the clue detectives needed for months.",
+      "choices": [
+        "Implausible",
+        "Debilitate",
+        "Voluminous",
+        "Pedantic"
+      ],
+      "correctIndex": 2,
+      "definition": "occupying much space; large in quantity",
+      "word": "voluminous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Her ______ wit charmed adults and annoyed classmates.",
+      "choices": [
+        "Reminiscence",
+        "Caress",
+        "Inane",
+        "Precocious"
+      ],
+      "correctIndex": 3,
+      "definition": "developed earlier than usual; mature for one's age",
+      "word": "precocious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Therapists cautioned that ______ can distort trauma into neat narratives.",
+      "choices": [
+        "Unpredictable",
+        "Genuflect",
+        "Reminiscence",
+        "Haphazard"
+      ],
+      "correctIndex": 2,
+      "definition": "a story told about past experiences; the act of remembering",
+      "word": "reminiscence",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nomadic most nearly means:",
+      "choices": [
+        "To cause or bring about; done without delay",
+        "To limit narrowly; to draw a line around",
+        "Living by moving from place to place; roaming",
+        "Angry and bitter"
+      ],
+      "correctIndex": 2,
+      "definition": "living by moving from place to place; roaming",
+      "word": "nomadic"
+    },
+    {
+      "question": "He dismissed the rumor as ______ gossip spread by bored interns.",
+      "choices": [
+        "Inane",
+        "Nomadic",
+        "Blatant",
+        "Paramount"
+      ],
+      "correctIndex": 0,
+      "definition": "silly; lacking sense",
+      "word": "inane",
+      "contextVariant": 2
+    },
+    {
+      "question": "Illegible most nearly means:",
+      "choices": [
+        "Impossible or nearly impossible to read",
+        "Living by moving from place to place; roaming",
+        "A deep, persistent sadness; gloomy",
+        "To make someone liable or inclined beforehand"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible or nearly impossible to read",
+      "word": "illegible"
+    },
+    {
+      "question": "The treaty was legal ______ designed to delay enforcement indefinitely.",
+      "choices": [
+        "Acrimonious",
+        "Prompt",
+        "Artifice",
+        "Concur"
+      ],
+      "correctIndex": 2,
+      "definition": "clever trickery; skillful contrivance",
+      "word": "artifice",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mitigate most nearly means:",
+      "choices": [
+        "A deep, persistent sadness; gloomy",
+        "To make less severe, serious, or painful",
+        "To put into effect; a tool or utensil",
+        "Traveling from place to place; wandering"
+      ],
+      "correctIndex": 1,
+      "definition": "to make less severe, serious, or painful",
+      "word": "mitigate"
+    },
+    {
+      "question": "The novel's ______ ending left readers staring out windows.",
+      "choices": [
+        "Haphazard",
+        "Eschew",
+        "Melancholy",
+        "Caress"
+      ],
+      "correctIndex": 2,
+      "definition": "a deep, persistent sadness; gloomy",
+      "word": "melancholy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obtuse most nearly means:",
+      "choices": [
+        "To touch gently and lovingly",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "Silly; lacking sense",
+        "Feeling or showing sorrow and regret for wrongdoing"
+      ],
+      "correctIndex": 1,
+      "definition": "annoyingly insensitive or slow to understand; blunt angle",
+      "word": "obtuse"
+    },
+    {
+      "question": "He told a ______ lie on camera, smiling as if truth were irrelevant.",
+      "choices": [
+        "Unpredictable",
+        "Blatant",
+        "Exasperate",
+        "Implement"
+      ],
+      "correctIndex": 1,
+      "definition": "obvious and offensive; brazen",
+      "word": "blatant",
+      "contextVariant": 3
+    },
+    {
+      "question": "Moratorium most nearly means:",
+      "choices": [
+        "To agree; happen together",
+        "Absolutely necessary; not dispensable",
+        "More important than anything else; supreme",
+        "A temporary prohibition or suspension"
+      ],
+      "correctIndex": 3,
+      "definition": "a temporary prohibition or suspension",
+      "word": "moratorium"
+    },
+    {
+      "question": "Predispose most nearly means:",
+      "choices": [
+        "Obvious and offensive; brazen",
+        "To make someone liable or inclined beforehand",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To put into effect; a tool or utensil"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone liable or inclined beforehand",
+      "word": "predispose"
+    },
+    {
+      "question": "The violinist ______ the strings so softly the note barely arrived.",
+      "choices": [
+        "Acrimonious",
+        "Comparable",
+        "Itinerant",
+        "Caress"
+      ],
+      "correctIndex": 3,
+      "definition": "to touch gently and lovingly",
+      "word": "caress",
+      "contextVariant": 4
+    },
+    {
+      "question": "Unpredictable most nearly means:",
+      "choices": [
+        "Not able to be predicted; uncertain",
+        "To deliberately avoid; abstain from",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "A deep, persistent sadness; gloomy"
+      ],
+      "correctIndex": 0,
+      "definition": "not able to be predicted; uncertain",
+      "word": "unpredictable"
+    },
+    {
+      "question": "Trust is ______ to any partnership that survives a downturn.",
+      "choices": [
+        "Indispensable",
+        "Melancholy",
+        "Penitent",
+        "Suppress"
+      ],
+      "correctIndex": 0,
+      "definition": "absolutely necessary; not dispensable",
+      "word": "indispensable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Eminent most nearly means:",
+      "choices": [
+        "Absolutely necessary; not dispensable",
+        "Obvious and offensive; brazen",
+        "To put into effect; a tool or utensil",
+        "Famous and respected within a profession"
+      ],
+      "correctIndex": 3,
+      "definition": "famous and respected within a profession",
+      "word": "eminent"
+    },
+    {
+      "question": "The surgeon chose a blunt ______ to reduce tissue damage.",
+      "choices": [
+        "Mitigate",
+        "Precocious",
+        "Effect",
+        "Implement"
+      ],
+      "correctIndex": 3,
+      "definition": "to put into effect; a tool or utensil",
+      "word": "implement",
+      "contextVariant": 4
+    },
+    {
+      "question": "Loyalty to family felt ______ until the subpoena arrived.",
+      "choices": [
+        "Acrimonious",
+        "Manifest",
+        "Indispensable",
+        "Paramount"
+      ],
+      "correctIndex": 3,
+      "definition": "more important than anything else; supreme",
+      "word": "paramount",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pedantic most nearly means:",
+      "choices": [
+        "Famous and respected within a profession",
+        "To make weak or infirm",
+        "To irritate intensely; frustrate",
+        "Overly concerned with minor rules or details; narrowly academic"
+      ],
+      "correctIndex": 3,
+      "definition": "overly concerned with minor rules or details; narrowly academic",
+      "word": "pedantic"
+    },
+    {
+      "question": "The community ______s alcohol, hosting dances with sparkling cider.",
+      "choices": [
+        "Obtuse",
+        "Eschew",
+        "Eminent",
+        "Melancholy"
+      ],
+      "correctIndex": 1,
+      "definition": "to deliberately avoid; abstain from",
+      "word": "eschew",
+      "contextVariant": 2
+    },
+    {
+      "question": "She denied being a ______; the spa weekend was her first splurge in years.",
+      "choices": [
+        "Debilitate",
+        "Eminent",
+        "Sybarite",
+        "Pedantic"
+      ],
+      "correctIndex": 2,
+      "definition": "a person devoted to luxury and pleasure",
+      "word": "sybarite",
+      "contextVariant": 4
+    },
+    {
+      "question": "Itinerant most nearly means:",
+      "choices": [
+        "Traveling from place to place; wandering",
+        "A person devoted to luxury and pleasure",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "To make weak or infirm"
+      ],
+      "correctIndex": 0,
+      "definition": "traveling from place to place; wandering",
+      "word": "itinerant"
+    },
+    {
+      "question": "She sought ______ conversation more than advice after the diagnosis.",
+      "choices": [
+        "Artifice",
+        "Effect",
+        "Curative",
+        "Indispensable"
+      ],
+      "correctIndex": 2,
+      "definition": "able to cure; relating to healing",
+      "word": "curative",
+      "contextVariant": 3
+    },
+    {
+      "question": "Circumscribe most nearly means:",
+      "choices": [
+        "To limit narrowly; to draw a line around",
+        "Angry and bitter",
+        "To touch gently and lovingly",
+        "To use selfishly or unethically; a bold or heroic act"
+      ],
+      "correctIndex": 0,
+      "definition": "to limit narrowly; to draw a line around",
+      "word": "circumscribe"
+    },
+    {
+      "question": "The puppy's chewing ______ her until training finally stuck.",
+      "choices": [
+        "Suppress",
+        "Artifice",
+        "Exasperate",
+        "Reminiscence"
+      ],
+      "correctIndex": 2,
+      "definition": "to irritate intensely; frustrate",
+      "word": "exasperate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Guilt ______ him to confess though lawyers advised silence.",
+      "choices": [
+        "Obtuse",
+        "Precocious",
+        "Prompt",
+        "Concur"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause or bring about; done without delay",
+      "word": "prompt",
+      "contextVariant": 3
+    },
+    {
+      "question": "The virus ______ bat populations, cascading through insect populations next.",
+      "choices": [
+        "Allege",
+        "Debilitate",
+        "Itinerant",
+        "Manifest"
+      ],
+      "correctIndex": 1,
+      "definition": "to make weak or infirm",
+      "word": "debilitate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Exploit most nearly means:",
+      "choices": [
+        "A result or consequence; (verb) to bring about",
+        "To use selfishly or unethically; a bold or heroic act",
+        "Able to be likened; similar in quality or amount",
+        "A deep, persistent sadness; gloomy"
+      ],
+      "correctIndex": 1,
+      "definition": "to use selfishly or unethically; a bold or heroic act",
+      "word": "exploit"
+    },
+    {
+      "question": "Penitent most nearly means:",
+      "choices": [
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "More important than anything else; supreme",
+        "A deep, persistent sadness; gloomy",
+        "Living by moving from place to place; roaming"
+      ],
+      "correctIndex": 0,
+      "definition": "feeling or showing sorrow and regret for wrongdoing",
+      "word": "penitent"
+    },
+    {
+      "question": "Tabloids ______ affairs that celebrities deny with lawyers on speed dial.",
+      "choices": [
+        "Nomadic",
+        "Precocious",
+        "Allege",
+        "Mitigate"
+      ],
+      "correctIndex": 2,
+      "definition": "to claim without proof; assert",
+      "word": "allege",
+      "contextVariant": 2
+    },
+    {
+      "question": "Haphazard most nearly means:",
+      "choices": [
+        "To limit narrowly; to draw a line around",
+        "Lacking order or plan; random",
+        "Angry and bitter",
+        "Annoyingly insensitive or slow to understand; blunt angle"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking order or plan; random",
+      "word": "haphazard"
+    },
+    {
+      "question": "Genuflect most nearly means:",
+      "choices": [
+        "To use selfishly or unethically; a bold or heroic act",
+        "Not able to be predicted; uncertain",
+        "Absolutely necessary; not dispensable",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 3,
+      "definition": "to lower one's body by bending one knee to the ground, especially in worship",
+      "word": "genuflect"
+    },
+    {
+      "question": "Comparable most nearly means:",
+      "choices": [
+        "Able to be likened; similar in quality or amount",
+        "A story told about past experiences; the act of remembering",
+        "Living by moving from place to place; roaming",
+        "Lacking order or plan; random"
+      ],
+      "correctIndex": 0,
+      "definition": "able to be likened; similar in quality or amount",
+      "word": "comparable"
+    },
+    {
+      "question": "Critics found the happy ending ______ after such relentless tragedy.",
+      "choices": [
+        "Suppress",
+        "Precocious",
+        "Implausible",
+        "Penitent"
+      ],
+      "correctIndex": 2,
+      "definition": "unlikely to be true; unconvincing",
+      "word": "implausible",
+      "contextVariant": 3
+    }
+  ]
+}

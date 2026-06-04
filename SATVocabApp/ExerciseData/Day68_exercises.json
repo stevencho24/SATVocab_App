@@ -1,0 +1,380 @@
+{
+  "day": 68,
+  "questions": [
+    {
+      "question": "Anecdote most nearly means:",
+      "choices": [
+        "To make accustomed; to condition",
+        "To understand deeply; (also) a measure of depth",
+        "Moral or cultural decline, often with luxury and excess",
+        "A short, interesting story about a real incident"
+      ],
+      "correctIndex": 3,
+      "definition": "a short, interesting story about a real incident",
+      "word": "anecdote"
+    },
+    {
+      "question": "He was _____ed by the question, because it assumed facts he had never heard before.",
+      "choices": [
+        "Bolster",
+        "Buoyancy",
+        "Ostentatious",
+        "Bewilder"
+      ],
+      "correctIndex": 3,
+      "definition": "to confuse greatly; to puzzle",
+      "word": "bewilder",
+      "contextVariant": 4
+    },
+    {
+      "question": "Bolster most nearly means:",
+      "choices": [
+        "To make accustomed; to condition",
+        "To support or strengthen",
+        "Unreasonably high; excessive",
+        "Very generous or extravagant; abundant"
+      ],
+      "correctIndex": 1,
+      "definition": "to support or strengthen",
+      "word": "bolster"
+    },
+    {
+      "question": "His natural _____ can sound careless, but it often hides hard work.",
+      "choices": [
+        "Fathom",
+        "Ostentatious",
+        "Buoyancy",
+        "Persevere"
+      ],
+      "correctIndex": 2,
+      "definition": "ability to float; cheerfulness",
+      "word": "buoyancy",
+      "contextVariant": 5
+    },
+    {
+      "question": "Categorical most nearly means:",
+      "choices": [
+        "Moral or cultural decline, often with luxury and excess",
+        "Serious and gloomy; harsh",
+        "Absolute; without exceptions; definite",
+        "A firm decision; a formal statement; clarity"
+      ],
+      "correctIndex": 2,
+      "definition": "absolute; without exceptions; definite",
+      "word": "categorical"
+    },
+    {
+      "question": "He worried that constant upgrades created a culture of _____ where nothing was ever \u2018enough.\u2019",
+      "choices": [
+        "Ostentatious",
+        "Decadence",
+        "Grim",
+        "Exorbitant"
+      ],
+      "correctIndex": 1,
+      "definition": "moral or cultural decline, often with luxury and excess",
+      "word": "decadence",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deprecate most nearly means:",
+      "choices": [
+        "To support or strengthen",
+        "To make accustomed; to condition",
+        "To criticize; to express disapproval; to belittle",
+        "To show to be false"
+      ],
+      "correctIndex": 2,
+      "definition": "to criticize; to express disapproval; to belittle",
+      "word": "deprecate"
+    },
+    {
+      "question": "The interview began with a _____ tone, but she grew more confident as she explained her work.",
+      "choices": [
+        "Deprecate",
+        "Disconcert",
+        "Anecdote",
+        "Diffident"
+      ],
+      "correctIndex": 3,
+      "definition": "shy; lacking self-confidence",
+      "word": "diffident",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disconcert most nearly means:",
+      "choices": [
+        "Very careful and precise",
+        "To unsettle; to disturb confidence",
+        "Showy; designed to impress",
+        "Ability to float; cheerfulness"
+      ],
+      "correctIndex": 1,
+      "definition": "to unsettle; to disturb confidence",
+      "word": "disconcert"
+    },
+    {
+      "question": "The essay calls the argument _____ because it cherry-picks facts and ignores the rest.",
+      "choices": [
+        "Anecdote",
+        "Fathom",
+        "Disingenuous",
+        "Grim"
+      ],
+      "correctIndex": 2,
+      "definition": "not sincere; pretending to be honest",
+      "word": "disingenuous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disprove most nearly means:",
+      "choices": [
+        "To show to be false",
+        "To cover or hide; a cloth covering",
+        "Serious and gloomy; harsh",
+        "To be full of; to swarm with"
+      ],
+      "correctIndex": 0,
+      "definition": "to show to be false",
+      "word": "disprove"
+    },
+    {
+      "question": "The essay argues that truly _____ policies require more than slogans\u2014they require enforcement.",
+      "choices": [
+        "Egalitarian",
+        "Buoyancy",
+        "Habituate",
+        "Deprecate"
+      ],
+      "correctIndex": 0,
+      "definition": "believing in equal rights and opportunities",
+      "word": "egalitarian",
+      "contextVariant": 5
+    },
+    {
+      "question": "Exorbitant most nearly means:",
+      "choices": [
+        "To support or strengthen",
+        "To understand deeply; (also) a measure of depth",
+        "To continue despite difficulty",
+        "Unreasonably high; excessive"
+      ],
+      "correctIndex": 3,
+      "definition": "unreasonably high; excessive",
+      "word": "exorbitant"
+    },
+    {
+      "question": "His _____ confidence sometimes annoyed teammates, but it also kept spirits up.",
+      "choices": [
+        "Exuberant",
+        "Lavish",
+        "Myopic",
+        "Buoyancy"
+      ],
+      "correctIndex": 0,
+      "definition": "full of energy and enthusiasm",
+      "word": "exuberant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Fathom most nearly means:",
+      "choices": [
+        "Very careful and precise",
+        "To criticize; to express disapproval; to belittle",
+        "To understand deeply; (also) a measure of depth",
+        "Showy; designed to impress"
+      ],
+      "correctIndex": 2,
+      "definition": "to understand deeply; (also) a measure of depth",
+      "word": "fathom"
+    },
+    {
+      "question": "She tried to stay hopeful, but the numbers looked _____ and kept getting worse.",
+      "choices": [
+        "Exorbitant",
+        "Remonstrance",
+        "Grim",
+        "Myopic"
+      ],
+      "correctIndex": 2,
+      "definition": "serious and gloomy; harsh",
+      "word": "grim",
+      "contextVariant": 5
+    },
+    {
+      "question": "Habituate most nearly means:",
+      "choices": [
+        "To make accustomed; to condition",
+        "Shortsighted; lacking long-term view",
+        "A firm decision; a formal statement; clarity",
+        "To support or strengthen"
+      ],
+      "correctIndex": 0,
+      "definition": "to make accustomed; to condition",
+      "word": "habituate"
+    },
+    {
+      "question": "He received a _____ scholarship that covered tuition, housing, and even books.",
+      "choices": [
+        "Lavish",
+        "Decadence",
+        "Remonstrance",
+        "Disingenuous"
+      ],
+      "correctIndex": 0,
+      "definition": "very generous or extravagant; abundant",
+      "word": "lavish",
+      "contextVariant": 4
+    },
+    {
+      "question": "Meticulous most nearly means:",
+      "choices": [
+        "Showy; designed to impress",
+        "To replace; to take the place of",
+        "Very careful and precise",
+        "Unreasonably high; excessive"
+      ],
+      "correctIndex": 2,
+      "definition": "very careful and precise",
+      "word": "meticulous"
+    },
+    {
+      "question": "The novel portrays a _____ government that crushes dissent by controlling information.",
+      "choices": [
+        "Egalitarian",
+        "Monolithic",
+        "Bolster",
+        "Bewilder"
+      ],
+      "correctIndex": 1,
+      "definition": "massive and uniform; large and unchanging",
+      "word": "monolithic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Myopic most nearly means:",
+      "choices": [
+        "To replace; to take the place of",
+        "Full of energy and enthusiasm",
+        "Shortsighted; lacking long-term view",
+        "Crude; lacking good taste; common"
+      ],
+      "correctIndex": 2,
+      "definition": "shortsighted; lacking long-term view",
+      "word": "myopic"
+    },
+    {
+      "question": "An _____ donation announcement can help fundraising, but it can also feel like self-promotion.",
+      "choices": [
+        "Resolution",
+        "Diffident",
+        "Shroud",
+        "Ostentatious"
+      ],
+      "correctIndex": 3,
+      "definition": "showy; designed to impress",
+      "word": "ostentatious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Persevere most nearly means:",
+      "choices": [
+        "To understand deeply; (also) a measure of depth",
+        "To continue despite difficulty",
+        "To confuse greatly; to puzzle",
+        "Very generous or extravagant; abundant"
+      ],
+      "correctIndex": 1,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "His criticism didn\u2019t _____, and the constant pressure exhausted the team.",
+      "choices": [
+        "Myopic",
+        "Persevere",
+        "Relent",
+        "Deprecate"
+      ],
+      "correctIndex": 2,
+      "definition": "to become less strict or intense; to give in",
+      "word": "relent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Remonstrance most nearly means:",
+      "choices": [
+        "Absolute; without exceptions; definite",
+        "Crude; lacking good taste; common",
+        "Not sincere; pretending to be honest",
+        "A forceful protest; a strong objection"
+      ],
+      "correctIndex": 3,
+      "definition": "a forceful protest; a strong objection",
+      "word": "remonstrance"
+    },
+    {
+      "question": "The conflict ended not with victory but with a quiet _____ that both sides needed to cooperate.",
+      "choices": [
+        "Resolution",
+        "Teem",
+        "Disprove",
+        "Disingenuous"
+      ],
+      "correctIndex": 0,
+      "definition": "a firm decision; a formal statement; clarity",
+      "word": "resolution",
+      "contextVariant": 5
+    },
+    {
+      "question": "Shroud most nearly means:",
+      "choices": [
+        "To understand deeply; (also) a measure of depth",
+        "Ability to float; cheerfulness",
+        "To unsettle; to disturb confidence",
+        "To cover or hide; a cloth covering"
+      ],
+      "correctIndex": 3,
+      "definition": "to cover or hide; a cloth covering",
+      "word": "shroud"
+    },
+    {
+      "question": "The challenger aimed to _____ the incumbent by focusing on local issues voters cared about.",
+      "choices": [
+        "Habituate",
+        "Supplant",
+        "Deprecate",
+        "Meticulous"
+      ],
+      "correctIndex": 1,
+      "definition": "to replace; to take the place of",
+      "word": "supplant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Teem most nearly means:",
+      "choices": [
+        "Absolute; without exceptions; definite",
+        "To support or strengthen",
+        "Shy; lacking self-confidence",
+        "To be full of; to swarm with"
+      ],
+      "correctIndex": 3,
+      "definition": "to be full of; to swarm with",
+      "word": "teem"
+    },
+    {
+      "question": "The ad felt _____, using tragedy to sell a product as if grief were a marketing tool.",
+      "choices": [
+        "Categorical",
+        "Disingenuous",
+        "Monolithic",
+        "Vulgar"
+      ],
+      "correctIndex": 3,
+      "definition": "crude; lacking good taste; common",
+      "word": "vulgar",
+      "contextVariant": 4
+    }
+  ]
+}

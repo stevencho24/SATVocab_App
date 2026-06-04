@@ -1,0 +1,505 @@
+{
+  "day": 132,
+  "questions": [
+    {
+      "question": "Accolade most nearly means:",
+      "choices": [
+        "Not able to be corrected or reformed; having bad habits that cannot be changed",
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "Known or understood by very few; mysterious and obscure",
+        "An award or privilege granted as recognition of excellence"
+      ],
+      "correctIndex": 3,
+      "definition": "an award or privilege granted as recognition of excellence",
+      "word": "accolade"
+    },
+    {
+      "question": "Her feelings about the outcome were genuinely _____ \u2014 not uncertain, not mixed in the sense of some positive and some negative, but _____ in the sense that the same outcome was both what she had wanted and not what she had wanted, simultaneously.",
+      "choices": [
+        "Clandestine",
+        "Temerity",
+        "Inhibit",
+        "Ambiguous"
+      ],
+      "correctIndex": 3,
+      "definition": "open to more than one interpretation; not having one obvious meaning",
+      "word": "ambiguous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Animosity most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "Dirty and unpleasant; showing a lack of moral standards",
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "To leave the main subject temporarily in speech or writing"
+      ],
+      "correctIndex": 0,
+      "definition": "strong hostility; active and deep-seated ill will",
+      "word": "animosity"
+    },
+    {
+      "question": "She had acquired _____ knowledge of the region's microbrewery culture over fifteen years \u2014 not the general knowledge available to any interested person but the specific, detailed knowledge that required sustained contact and that organized the experience of the place in a way that surface familiarity didn't.",
+      "choices": [
+        "Refute",
+        "Enthrall",
+        "Arcane",
+        "Zealous"
+      ],
+      "correctIndex": 2,
+      "definition": "known or understood by very few; mysterious and obscure",
+      "word": "arcane",
+      "contextVariant": 4
+    },
+    {
+      "question": "Auspicious most nearly means:",
+      "choices": [
+        "Unable to be reached or entered; not available or understood by most people",
+        "Conducive to success; giving or suggesting a favorable start",
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "Elaborately adorned; using many ornaments or intricate design"
+      ],
+      "correctIndex": 1,
+      "definition": "conducive to success; giving or suggesting a favorable start",
+      "word": "auspicious"
+    },
+    {
+      "question": "The _____ quality of the satire was its power and its limitation \u2014 it could reach people who were already skeptical and could not reach people for whom the thing being satirized was genuinely sacred, because satire that doesn't share the sacred's frame can't operate within it.",
+      "choices": [
+        "Refute",
+        "Blasphemous",
+        "Cerebral",
+        "Innuendo"
+      ],
+      "correctIndex": 1,
+      "definition": "sacrilegious against something held sacred; profanely irreverent",
+      "word": "blasphemous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Boisterous most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "To yearn to possess something belonging to someone else",
+        "Kept secret, especially because it would not be approved of",
+        "Noisy, energetic, and cheerful; rough and rowdy"
+      ],
+      "correctIndex": 3,
+      "definition": "noisy, energetic, and cheerful; rough and rowdy",
+      "word": "boisterous"
+    },
+    {
+      "question": "The _____ pleasure of solving the formal problem \u2014 the specific satisfaction of finding an elegant solution to a well-posed question \u2014 was the thing that had drawn him into the field and that the applied work of the field often didn't provide.",
+      "choices": [
+        "Prudent",
+        "Cerebral",
+        "Incorrigible",
+        "Putrid"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to the intellect; intellectual rather than emotional",
+      "word": "cerebral",
+      "contextVariant": 4
+    },
+    {
+      "question": "Clandestine most nearly means:",
+      "choices": [
+        "To capture the fascinated attention of; to enchant",
+        "Excessive confidence or boldness; audacity",
+        "Kept secret, especially because it would not be approved of",
+        "Very weak or slight; of little substance; barely holding together"
+      ],
+      "correctIndex": 2,
+      "definition": "kept secret, especially because it would not be approved of",
+      "word": "clandestine"
+    },
+    {
+      "question": "The negotiation reached a point where both parties needed to _____ something \u2014 not because either was wrong but because both had interests that could only be served by an agreement, and an agreement required movement.",
+      "choices": [
+        "Prudent",
+        "Incorrigible",
+        "Animosity",
+        "Concede"
+      ],
+      "correctIndex": 3,
+      "definition": "to admit that something is true or valid after resisting it; to yield or surrender",
+      "word": "concede",
+      "contextVariant": 4
+    },
+    {
+      "question": "Covet most nearly means:",
+      "choices": [
+        "To yearn to possess something belonging to someone else",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Originating or occurring naturally in a particular place; native",
+        "Excessive confidence or boldness; audacity"
+      ],
+      "correctIndex": 0,
+      "definition": "to yearn to possess something belonging to someone else",
+      "word": "covet"
+    },
+    {
+      "question": "The _____ of the organization \u2014 the statement of mission and values that it made publicly \u2014 was tested every time a decision was made under pressure, and the tests over ten years had produced a pattern that was either consistent with the _____ or not, depending on which decisions you counted.",
+      "choices": [
+        "Sanctity",
+        "Disconsolate",
+        "Boisterous",
+        "Credo"
+      ],
+      "correctIndex": 3,
+      "definition": "a statement of the beliefs or aims that guide a person's actions; a creed",
+      "word": "credo",
+      "contextVariant": 3
+    },
+    {
+      "question": "Digress most nearly means:",
+      "choices": [
+        "To leave the main subject temporarily in speech or writing",
+        "Fearless and adventurous; undaunted in the face of danger",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Arrogant and domineering; expecting unquestioning obedience"
+      ],
+      "correctIndex": 0,
+      "definition": "to leave the main subject temporarily in speech or writing",
+      "word": "digress"
+    },
+    {
+      "question": "She was _____ after the loss in a way that she found surprising \u2014 she had expected sadness, had not expected the specific quality of hopelessness that made the sadness feel permanent \u2014 and the surprise was itself part of what needed to be managed.",
+      "choices": [
+        "Covet",
+        "Mercenary",
+        "Intrepid",
+        "Disconsolate"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be comforted; deeply unhappy",
+      "word": "disconsolate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Enthrall most nearly means:",
+      "choices": [
+        "To capture the fascinated attention of; to enchant",
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "Sullen and ill-tempered; gloomy and unsociable"
+      ],
+      "correctIndex": 0,
+      "definition": "to capture the fascinated attention of; to enchant",
+      "word": "enthrall"
+    },
+    {
+      "question": "She had been _____ ed by the institution in a way that she understood only in retrospect \u2014 the specific investments, the attention, the opportunities extended beyond what her formal role required \u2014 as a form of development that the institution had made without naming.",
+      "choices": [
+        "Foster",
+        "Inaccessible",
+        "Mercenary",
+        "Ornate"
+      ],
+      "correctIndex": 0,
+      "definition": "to encourage the development of something; to bring up a child not one's own",
+      "word": "foster",
+      "contextVariant": 4
+    },
+    {
+      "question": "Imperious most nearly means:",
+      "choices": [
+        "Arrogant and domineering; expecting unquestioning obedience",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "Sacrilegious against something held sacred; profanely irreverent",
+        "Acting with or showing care and thought for the future"
+      ],
+      "correctIndex": 0,
+      "definition": "arrogant and domineering; expecting unquestioning obedience",
+      "word": "imperious"
+    },
+    {
+      "question": "The summit had been _____ all winter and became accessible in the first week of June \u2014 the specific window between the ice and the heat narrow enough that most people who attempted it did so in that window.",
+      "choices": [
+        "Ornate",
+        "Sedate",
+        "Digress",
+        "Inaccessible"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be reached or entered; not available or understood by most people",
+      "word": "inaccessible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Inapt most nearly means:",
+      "choices": [
+        "Conducive to success; giving or suggesting a favorable start",
+        "Not suitable or appropriate; not apt or fitting",
+        "Sacrilegious against something held sacred; profanely irreverent",
+        "Primarily concerned with money; motivated by greed rather than principle"
+      ],
+      "correctIndex": 1,
+      "definition": "not suitable or appropriate; not apt or fitting",
+      "word": "inapt"
+    },
+    {
+      "question": "The essay examines the _____ institution \u2014 the one that has not changed despite sustained external pressure and internal critique \u2014 and asks whether the _____ ness reflects stability (the institution is right and the pressure is wrong) or pathology (the institution cannot process the information that would enable change).",
+      "choices": [
+        "Incorrigible",
+        "Digress",
+        "Clandestine",
+        "Concede"
+      ],
+      "correctIndex": 0,
+      "definition": "not able to be corrected or reformed; having bad habits that cannot be changed",
+      "word": "incorrigible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Indigenous most nearly means:",
+      "choices": [
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "Relating to the intellect; intellectual rather than emotional",
+        "Originating or occurring naturally in a particular place; native",
+        "Primarily concerned with money; motivated by greed rather than principle"
+      ],
+      "correctIndex": 2,
+      "definition": "originating or occurring naturally in a particular place; native",
+      "word": "indigenous"
+    },
+    {
+      "question": "She was _____ ed in that context in ways she wasn't in others \u2014 the specific combination of people, roles, and stakes creating a version of herself that had less access to her actual capacity than the conditions she worked well in.",
+      "choices": [
+        "Inhibit",
+        "Foster",
+        "Inaccessible",
+        "Ornate"
+      ],
+      "correctIndex": 0,
+      "definition": "to hinder or restrain an action or process; to make someone feel constrained",
+      "word": "inhibit",
+      "contextVariant": 4
+    },
+    {
+      "question": "Innuendo most nearly means:",
+      "choices": [
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "Unable to be comforted; deeply unhappy",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 1,
+      "definition": "an indirect or subtle reference to something discreditable; an insinuation",
+      "word": "innuendo"
+    },
+    {
+      "question": "The _____ quality of the founders \u2014 the willingness to begin something in conditions of genuine uncertainty \u2014 was something that the institution commemorated and had, over time, systematically selected against, because institutional stability and institutional _____ ness are different values.",
+      "choices": [
+        "Clandestine",
+        "Inapt",
+        "Intrepid",
+        "Covet"
+      ],
+      "correctIndex": 2,
+      "definition": "fearless and adventurous; undaunted in the face of danger",
+      "word": "intrepid",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mercenary most nearly means:",
+      "choices": [
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "Strong hostility; active and deep-seated ill will",
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "To admit that something is true or valid after resisting it; to yield or surrender"
+      ],
+      "correctIndex": 2,
+      "definition": "primarily concerned with money; motivated by greed rather than principle",
+      "word": "mercenary"
+    },
+    {
+      "question": "The essay examines _____ ness in literary protagonists \u2014 the brooding, the withdrawal, the sustained minor key \u2014 and asks whether it functions as a character trait, a narrative device, or an invitation to examine the conditions that produce it.",
+      "choices": [
+        "Animosity",
+        "Arcane",
+        "Concede",
+        "Morose"
+      ],
+      "correctIndex": 3,
+      "definition": "sullen and ill-tempered; gloomy and unsociable",
+      "word": "morose",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ornate most nearly means:",
+      "choices": [
+        "Relating to the intellect; intellectual rather than emotional",
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Unable to be reached or entered; not available or understood by most people"
+      ],
+      "correctIndex": 2,
+      "definition": "elaborately adorned; using many ornaments or intricate design",
+      "word": "ornate"
+    },
+    {
+      "question": "The _____ quality of the habit was its invisibility \u2014 the behavior automatic enough that it didn't require decision, the harm incremental enough that no single instance was alarming, the cumulative damage visible only in retrospect.",
+      "choices": [
+        "Inaccessible",
+        "Pernicious",
+        "Digress",
+        "Foster"
+      ],
+      "correctIndex": 1,
+      "definition": "having a harmful effect, especially in a gradual or subtle way; deadly",
+      "word": "pernicious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Preoccupation most nearly means:",
+      "choices": [
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Acting with or showing care and thought for the future"
+      ],
+      "correctIndex": 1,
+      "definition": "the state of being absorbed in thought; something that dominates one's mind",
+      "word": "preoccupation"
+    },
+    {
+      "question": "The essay examines _____ governance \u2014 the attention to long-term consequences, the willingness to incur short-term costs for long-term gains, the management of risk \u2014 and asks what institutional conditions make _____ governance possible, finding that most conditions reward the opposite.",
+      "choices": [
+        "Prudent",
+        "Putrid",
+        "Indigenous",
+        "Digress"
+      ],
+      "correctIndex": 0,
+      "definition": "acting with or showing care and thought for the future",
+      "word": "prudent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Putrid most nearly means:",
+      "choices": [
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "Sullen and ill-tempered; gloomy and unsociable",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "To encourage the development of something; to bring up a child not one's own"
+      ],
+      "correctIndex": 2,
+      "definition": "decomposed and smelling very bad; morally reprehensible",
+      "word": "putrid"
+    },
+    {
+      "question": "The essay examines the _____ political meeting \u2014 the interruptions, the chanting, the refusal of the norms that make deliberative procedure possible \u2014 as a form of political expression that the norms of formal debate were designed to exclude.",
+      "choices": [
+        "Raucous",
+        "Inaccessible",
+        "Accolade",
+        "Tenuous"
+      ],
+      "correctIndex": 0,
+      "definition": "making or constituting a disturbingly harsh or loud noise",
+      "word": "raucous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Refute most nearly means:",
+      "choices": [
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "An award or privilege granted as recognition of excellence",
+        "Known or understood by very few; mysterious and obscure",
+        "The state of being absorbed in thought; something that dominates one's mind"
+      ],
+      "correctIndex": 0,
+      "definition": "to prove a statement or person to be wrong; to deny or contradict",
+      "word": "refute"
+    },
+    {
+      "question": "The _____ of the process \u2014 the conviction that how something is decided matters as much as what is decided \u2014 was the position she held consistently and that most of the people she worked with held selectively.",
+      "choices": [
+        "Concede",
+        "Blasphemous",
+        "Foster",
+        "Sanctity"
+      ],
+      "correctIndex": 3,
+      "definition": "the state of being holy or sacred; ultimate importance and inviolability",
+      "word": "sanctity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Seclude most nearly means:",
+      "choices": [
+        "Acting with or showing care and thought for the future",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "To keep someone away from other people; to isolate",
+        "To hinder or restrain an action or process; to make someone feel constrained"
+      ],
+      "correctIndex": 2,
+      "definition": "to keep someone away from other people; to isolate",
+      "word": "seclude"
+    },
+    {
+      "question": "The _____ tone of the official response \u2014 measured, distant, carefully unprovocative \u2014 communicated that the institution was managing the situation rather than feeling it, which was accurate and was the worst possible communication for the people who had needed something different.",
+      "choices": [
+        "Sedate",
+        "Inaccessible",
+        "Accolade",
+        "Digress"
+      ],
+      "correctIndex": 0,
+      "definition": "calm and dignified; to administer a sedative drug to",
+      "word": "sedate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Squalid most nearly means:",
+      "choices": [
+        "Unable to be reached or entered; not available or understood by most people",
+        "To encourage the development of something; to bring up a child not one's own",
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "Dirty and unpleasant; showing a lack of moral standards"
+      ],
+      "correctIndex": 3,
+      "definition": "dirty and unpleasant; showing a lack of moral standards",
+      "word": "squalid"
+    },
+    {
+      "question": "She had the _____ to submit the proposal to the most competitive program available rather than the most accessible one \u2014 a decision that was either appropriate ambition or miscalibrated confidence and that she would know the answer to in six weeks.",
+      "choices": [
+        "Credo",
+        "Preoccupation",
+        "Temerity",
+        "Imperious"
+      ],
+      "correctIndex": 2,
+      "definition": "excessive confidence or boldness; audacity",
+      "word": "temerity",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tenuous most nearly means:",
+      "choices": [
+        "Very weak or slight; of little substance; barely holding together",
+        "A statement of the beliefs or aims that guide a person's actions; a creed",
+        "Kept secret, especially because it would not be approved of",
+        "Having or showing great energy or enthusiasm in pursuit of a cause"
+      ],
+      "correctIndex": 0,
+      "definition": "very weak or slight; of little substance; barely holding together",
+      "word": "tenuous"
+    },
+    {
+      "question": "The essay examines _____ advocacy \u2014 the passionate, sustained commitment to a cause that makes the advocate willing to absorb costs that calibrated self-interest would avoid \u2014 and asks whether the _____ ness is an asset or a liability to the cause.",
+      "choices": [
+        "Seclude",
+        "Foster",
+        "Zealous",
+        "Morose"
+      ],
+      "correctIndex": 2,
+      "definition": "having or showing great energy or enthusiasm in pursuit of a cause",
+      "word": "zealous",
+      "contextVariant": 2
+    }
+  ]
+}

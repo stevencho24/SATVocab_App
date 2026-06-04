@@ -1,0 +1,380 @@
+{
+  "day": 18,
+  "questions": [
+    {
+      "question": "Laudatory most nearly means:",
+      "choices": [
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Expressing praise; full of compliments",
+        "To withdraw a statement or belief formally",
+        "Outstandingly bad; shocking"
+      ],
+      "correctIndex": 1,
+      "definition": "expressing praise; full of compliments",
+      "word": "laudatory"
+    },
+    {
+      "question": "Continuity nerds freeze-framed the fantasy battle and spotted an ______ digital watch on a knight's wrist—a mistake interns usually catch before Blu-ray release.",
+      "choices": [
+        "Recant",
+        "Restless",
+        "Anachronistic",
+        "Elusive"
+      ],
+      "correctIndex": 2,
+      "definition": "belonging to a period other than that being portrayed; old-fashioned",
+      "word": "anachronistic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Coherent most nearly means:",
+      "choices": [
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Logical and consistent; forming a unified whole",
+        "The state of being sober; seriousness or gravity",
+        "Expressing praise; full of compliments"
+      ],
+      "correctIndex": 1,
+      "definition": "logical and consistent; forming a unified whole",
+      "word": "coherent"
+    },
+    {
+      "question": "Facing perjury charges and family bankruptcy, the cooperating witness chose to ______ her grand-jury testimony, throwing the racketeering trial into procedural chaos.",
+      "choices": [
+        "Sobriety",
+        "Recant",
+        "Scrutinize",
+        "Restless"
+      ],
+      "correctIndex": 1,
+      "definition": "to withdraw a statement or belief formally",
+      "word": "recant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Egregious most nearly means:",
+      "choices": [
+        "Expressing praise; full of compliments",
+        "Difficult to find, catch, or achieve",
+        "Outstandingly bad; shocking",
+        "Belonging to a period other than that being portrayed; old-fashioned"
+      ],
+      "correctIndex": 2,
+      "definition": "outstandingly bad; shocking",
+      "word": "egregious"
+    },
+    {
+      "question": "______ legs syndrome kept the insomniac engineer pacing his apartment until three in the morning, long after he'd shut the laptop on unfinished code.",
+      "choices": [
+        "Quirk",
+        "Laudatory",
+        "Restless",
+        "Recant"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to rest or relax; constantly in motion",
+      "word": "restless",
+      "contextVariant": 1
+    },
+    {
+      "question": "Grand jury testimony showed the truth remained ______: each witness remembered the nightclub shooting's sequence differently, as if the security tape had been overwritten by fear.",
+      "choices": [
+        "Scrutinize",
+        "Coherent",
+        "Elusive",
+        "Laudatory"
+      ],
+      "correctIndex": 2,
+      "definition": "difficult to find, catch, or achieve",
+      "word": "elusive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Scrutinize most nearly means:",
+      "choices": [
+        "Expressing praise; full of compliments",
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "A peculiar trait or habit; a sudden twist",
+        "To examine closely and critically"
+      ],
+      "correctIndex": 3,
+      "definition": "to examine closely and critically",
+      "word": "scrutinize"
+    },
+    {
+      "question": "Roommates teased her harmless ______: alphabetizing spice jars others tossed onto the rack in whatever order fit after grocery runs.",
+      "choices": [
+        "Recant",
+        "Anachronistic",
+        "Quirk",
+        "Sobriety"
+      ],
+      "correctIndex": 2,
+      "definition": "a peculiar trait or habit; a sudden twist",
+      "word": "quirk",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sobriety most nearly means:",
+      "choices": [
+        "A peculiar trait or habit; a sudden twist",
+        "The state of being sober; seriousness or gravity",
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Logical and consistent; forming a unified whole"
+      ],
+      "correctIndex": 1,
+      "definition": "the state of being sober; seriousness or gravity",
+      "word": "sobriety"
+    },
+    {
+      "question": "Obstinate most nearly means:",
+      "choices": [
+        "Possible to do easily or conveniently; practical",
+        "Expressing praise; full of compliments",
+        "Producing much profit; profitable",
+        "Stubbornly refusing to change one's attitude or course"
+      ],
+      "correctIndex": 3,
+      "definition": "stubbornly refusing to change one's attitude or course",
+      "word": "obstinate"
+    },
+    {
+      "question": "Indefatigable most nearly means:",
+      "choices": [
+        "To deny someone something essential or desirable",
+        "A public condemnation; strong criticism",
+        "Persisting tirelessly; incapable of being worn down",
+        "Producing much profit; profitable"
+      ],
+      "correctIndex": 2,
+      "definition": "persisting tirelessly; incapable of being worn down",
+      "word": "indefatigable"
+    },
+    {
+      "question": "Nullify most nearly means:",
+      "choices": [
+        "To make legally null and void; to cancel out",
+        "Deserving censure or condemnation",
+        "Stubbornly refusing to change one's attitude or course",
+        "A special skill or habit; a clever way of doing something"
+      ],
+      "correctIndex": 0,
+      "definition": "to make legally null and void; to cancel out",
+      "word": "nullify"
+    },
+    {
+      "question": "Clerks on the appellate panel praised the amicus brief for its rare ______ clarity: every page advanced a distinct argument, with no throat-clearing repetition.",
+      "choices": [
+        "Indecisive",
+        "Sobriety",
+        "Egregious",
+        "Compendious"
+      ],
+      "correctIndex": 3,
+      "definition": "containing all necessary information concisely",
+      "word": "compendious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Along the baseboard, the mouse's ______ movements—freeze, dart, freeze—betrayed its terror of the hawk's sliding shadow across the kitchen linoleum.",
+      "choices": [
+        "Timorous",
+        "Peripatetic",
+        "Elusive",
+        "Reprehensible"
+      ],
+      "correctIndex": 0,
+      "definition": "showing or suffering from nervous fear",
+      "word": "timorous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Lucrative most nearly means:",
+      "choices": [
+        "Lukewarm; lacking enthusiasm or intensity",
+        "Producing much profit; profitable",
+        "To make legally null and void; to cancel out",
+        "Slow and clumsy because of great weight; dull or labored"
+      ],
+      "correctIndex": 1,
+      "definition": "producing much profit; profitable",
+      "word": "lucrative"
+    },
+    {
+      "question": "Temperament most nearly means:",
+      "choices": [
+        "Difficult to find, catch, or achieve",
+        "Traveling from place to place; walking about",
+        "Unable to rest or relax; constantly in motion",
+        "A person's nature, especially as it affects behavior"
+      ],
+      "correctIndex": 3,
+      "definition": "a person's nature, especially as it affects behavior",
+      "word": "temperament"
+    },
+    {
+      "question": "Read at the veterans' library, the poem was a quiet ______ of war—mourning conscripts and nurses alike—without praising any flag or pretending victory had cleansed the blood.",
+      "choices": [
+        "Indecisive",
+        "Temperament",
+        "Tepid",
+        "Denunciation"
+      ],
+      "correctIndex": 3,
+      "definition": "a public condemnation; strong criticism",
+      "word": "denunciation",
+      "contextVariant": 3
+    },
+    {
+      "question": "Paralyzed by nutrition blogs, he stood ______ in the organic cereal aisle until clerks dimmed the lights for closing.",
+      "choices": [
+        "Nullify",
+        "Timorous",
+        "Elusive",
+        "Indecisive"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to make decisions quickly or confidently",
+      "word": "indecisive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Enterprise software ______ sales reps know airport lounge Wi-Fi passwords better than their own apartment mailbox combinations.",
+      "choices": [
+        "Indulgent",
+        "Peripatetic",
+        "Knack",
+        "Nullify"
+      ],
+      "correctIndex": 1,
+      "definition": "traveling from place to place; walking about",
+      "word": "peripatetic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Autumn wind ______ fireweed seeds across the charred hillside, beginning a slow ecological recovery observers would photograph year after year for regrowth studies.",
+      "choices": [
+        "Nullify",
+        "Disperse",
+        "Ponderous",
+        "Recant"
+      ],
+      "correctIndex": 1,
+      "definition": "to scatter or spread widely; to drive away",
+      "word": "disperse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Knack most nearly means:",
+      "choices": [
+        "A special skill or habit; a clever way of doing something",
+        "To deny someone something essential or desirable",
+        "Lenient; allowing excessive freedom or pleasure",
+        "A person's nature, especially as it affects behavior"
+      ],
+      "correctIndex": 0,
+      "definition": "a special skill or habit; a clever way of doing something",
+      "word": "knack"
+    },
+    {
+      "question": "Genre bloggers dismissed the bestseller as ______ fantasy: every problem vanished through inherited magic, with no meaningful sacrifice from the chosen heir.",
+      "choices": [
+        "Compendious",
+        "Knack",
+        "Indulgent",
+        "Temperament"
+      ],
+      "correctIndex": 2,
+      "definition": "lenient; allowing excessive freedom or pleasure",
+      "word": "indulgent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Transcend most nearly means:",
+      "choices": [
+        "To rise above or go beyond the limits of",
+        "Traveling from place to place; walking about",
+        "Lenient; allowing excessive freedom or pleasure",
+        "Unable to make decisions quickly or confidently"
+      ],
+      "correctIndex": 0,
+      "definition": "to rise above or go beyond the limits of",
+      "word": "transcend"
+    },
+    {
+      "question": "Deprive most nearly means:",
+      "choices": [
+        "A special skill or habit; a clever way of doing something",
+        "To deny someone something essential or desirable",
+        "Possible to do easily or conveniently; practical",
+        "A peculiar trait or habit; a sudden twist"
+      ],
+      "correctIndex": 1,
+      "definition": "to deny someone something essential or desirable",
+      "word": "deprive"
+    },
+    {
+      "question": "After the sales-tax shortfall, the transit authority was forced to ______ rural loop buses that farmworkers and night nurses had relied on for decades.",
+      "choices": [
+        "Anachronistic",
+        "Coherent",
+        "Denunciation",
+        "Truncate"
+      ],
+      "correctIndex": 3,
+      "definition": "to shorten by cutting off a part",
+      "word": "truncate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Reprehensible most nearly means:",
+      "choices": [
+        "Expressing praise; full of compliments",
+        "Outstandingly bad; shocking",
+        "Containing all necessary information concisely",
+        "Deserving censure or condemnation"
+      ],
+      "correctIndex": 3,
+      "definition": "deserving censure or condemnation",
+      "word": "reprehensible"
+    },
+    {
+      "question": "Tepid most nearly means:",
+      "choices": [
+        "Traveling from place to place; walking about",
+        "Possible to do easily or conveniently; practical",
+        "Lukewarm; lacking enthusiasm or intensity",
+        "Unable to rest or relax; constantly in motion"
+      ],
+      "correctIndex": 2,
+      "definition": "lukewarm; lacking enthusiasm or intensity",
+      "word": "tepid"
+    },
+    {
+      "question": "Visa paperwork moved at a ______ pace inside the bureaucracy, vanishing between departments for months while families missed school starts and surgeries.",
+      "choices": [
+        "Recant",
+        "Compendious",
+        "Ponderous",
+        "Sobriety"
+      ],
+      "correctIndex": 2,
+      "definition": "slow and clumsy because of great weight; dull or labored",
+      "word": "ponderous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Rural districts decided a four-day school week was only ______ after transportation reprogrammed buses, cafeterias staggered bulk meals, and parents secured Friday childcare cooperatives.",
+      "choices": [
+        "Anachronistic",
+        "Elusive",
+        "Sobriety",
+        "Feasible"
+      ],
+      "correctIndex": 3,
+      "definition": "possible to do easily or conveniently; practical",
+      "word": "feasible",
+      "contextVariant": 2
+    }
+  ]
+}

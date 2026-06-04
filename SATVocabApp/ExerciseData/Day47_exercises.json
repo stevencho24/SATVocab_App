@@ -1,0 +1,380 @@
+{
+  "day": 47,
+  "questions": [
+    {
+      "question": "Abrasive most nearly means:",
+      "choices": [
+        "To correct; to make right",
+        "To take back; to withdraw a statement",
+        "Familiar and comfortable with a topic",
+        "Harsh or irritating; rough"
+      ],
+      "correctIndex": 3,
+      "definition": "harsh or irritating; rough",
+      "word": "abrasive"
+    },
+    {
+      "question": "He tried to _____ the age restriction by using his older brother\u2019s ID, but the bouncer noticed immediately.",
+      "choices": [
+        "Insidious",
+        "Profane",
+        "Rationale",
+        "Circumvent"
+      ],
+      "correctIndex": 3,
+      "definition": "to get around by strategy or trickery",
+      "word": "circumvent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Competent most nearly means:",
+      "choices": [
+        "A crack or split, often deep",
+        "Provoking anger or strong reactions; irritating",
+        "Capable; having the necessary skill",
+        "Disrespectful toward sacred things; vulgar"
+      ],
+      "correctIndex": 2,
+      "definition": "capable; having the necessary skill",
+      "word": "competent"
+    },
+    {
+      "question": "A deep _____ opened in the sidewalk after the earthquake, wide enough to swallow a bicycle tire.",
+      "choices": [
+        "Fissure",
+        "Judicious",
+        "Circumvent",
+        "Embellish"
+      ],
+      "correctIndex": 0,
+      "definition": "a crack or split, often deep",
+      "word": "fissure",
+      "contextVariant": 1
+    },
+    {
+      "question": "Flippant most nearly means:",
+      "choices": [
+        "Capable; having the necessary skill",
+        "Reasoning; the underlying justification",
+        "To scatter or disappear; to waste",
+        "Not showing serious thought; casually disrespectful"
+      ],
+      "correctIndex": 3,
+      "definition": "not showing serious thought; casually disrespectful",
+      "word": "flippant"
+    },
+    {
+      "question": "The headline was so _____ that it triggered angry calls before anyone read the actual article.",
+      "choices": [
+        "Palatable",
+        "Pacify",
+        "Inflammatory",
+        "Abrasive"
+      ],
+      "correctIndex": 2,
+      "definition": "provoking anger or strong reactions; irritating",
+      "word": "inflammatory",
+      "contextVariant": 1
+    },
+    {
+      "question": "Insidious most nearly means:",
+      "choices": [
+        "Stealthily harmful; gradually dangerous",
+        "Strict and serious; harsh",
+        "Very small; tiny",
+        "Honesty; strong moral principles; wholeness"
+      ],
+      "correctIndex": 0,
+      "definition": "stealthily harmful; gradually dangerous",
+      "word": "insidious"
+    },
+    {
+      "question": "Even when nobody was watching, she acted with _____, returning the extra change to the cashier.",
+      "choices": [
+        "Insidious",
+        "Embellish",
+        "Palatable",
+        "Integrity"
+      ],
+      "correctIndex": 3,
+      "definition": "honesty; strong moral principles; wholeness",
+      "word": "integrity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mirth most nearly means:",
+      "choices": [
+        "Not showing serious thought; casually disrespectful",
+        "Disrespectful toward sacred things; vulgar",
+        "Reasoning; the underlying justification",
+        "Joy; amusement; laughter"
+      ],
+      "correctIndex": 3,
+      "definition": "joy; amusement; laughter",
+      "word": "mirth"
+    },
+    {
+      "question": "Their _____ pushed both schools to train harder, but it also sparked ugly insults online.",
+      "choices": [
+        "Stern",
+        "Rivalry",
+        "Circumvent",
+        "Pacify"
+      ],
+      "correctIndex": 1,
+      "definition": "competition between opponents",
+      "word": "rivalry",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conversant most nearly means:",
+      "choices": [
+        "Familiar and comfortable with a topic",
+        "To decorate; to add details, sometimes exaggerating",
+        "Sociable; enjoying the company of others",
+        "To think deeply; to ponder"
+      ],
+      "correctIndex": 0,
+      "definition": "familiar and comfortable with a topic",
+      "word": "conversant"
+    },
+    {
+      "question": "The teacher reminded the class not to blame a single _____ when many small choices led to the mess.",
+      "choices": [
+        "Circumvent",
+        "Rectify",
+        "Culprit",
+        "Insidious"
+      ],
+      "correctIndex": 2,
+      "definition": "the person responsible for a wrongdoing",
+      "word": "culprit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Demonstrative most nearly means:",
+      "choices": [
+        "To please; to satisfy",
+        "Openly expressive; showing feelings clearly",
+        "A crack or split, often deep",
+        "To scatter or disappear; to waste"
+      ],
+      "correctIndex": 1,
+      "definition": "openly expressive; showing feelings clearly",
+      "word": "demonstrative"
+    },
+    {
+      "question": "Her _____ for gossip made her leave the room whenever the conversation turned cruel.",
+      "choices": [
+        "Dissipate",
+        "Embellish",
+        "Palatable",
+        "Disdain"
+      ],
+      "correctIndex": 3,
+      "definition": "contempt; a feeling of scorn",
+      "word": "disdain",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dissipate most nearly means:",
+      "choices": [
+        "Competition between opponents",
+        "Contempt; a feeling of scorn",
+        "Flawless; without fault",
+        "To scatter or disappear; to waste"
+      ],
+      "correctIndex": 3,
+      "definition": "to scatter or disappear; to waste",
+      "word": "dissipate"
+    },
+    {
+      "question": "She warned her brother not to _____ the report, because exaggeration would ruin credibility.",
+      "choices": [
+        "Embellish",
+        "Truce",
+        "Rectify",
+        "Stern"
+      ],
+      "correctIndex": 0,
+      "definition": "to decorate; to add details, sometimes exaggerating",
+      "word": "embellish",
+      "contextVariant": 3
+    },
+    {
+      "question": "Gratify most nearly means:",
+      "choices": [
+        "To please; to satisfy",
+        "Very small; tiny",
+        "Openly expressive; showing feelings clearly",
+        "To decorate; to add details, sometimes exaggerating"
+      ],
+      "correctIndex": 0,
+      "definition": "to please; to satisfy",
+      "word": "gratify"
+    },
+    {
+      "question": "She\u2019s usually _____, but after the long week she wanted silence and a book.",
+      "choices": [
+        "Gregarious",
+        "Retract",
+        "Demonstrative",
+        "Gratify"
+      ],
+      "correctIndex": 0,
+      "definition": "sociable; enjoying the company of others",
+      "word": "gregarious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Competition between opponents",
+        "Stealthily harmful; gradually dangerous",
+        "A temporary agreement to stop fighting",
+        "Flawless; without fault"
+      ],
+      "correctIndex": 3,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "The judge praised the jury\u2019s _____ evaluation of evidence instead of emotion.",
+      "choices": [
+        "Culprit",
+        "Disdain",
+        "Judicious",
+        "Circumvent"
+      ],
+      "correctIndex": 2,
+      "definition": "showing good judgment; wise",
+      "word": "judicious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Minute most nearly means:",
+      "choices": [
+        "Reasoning; the underlying justification",
+        "To calm down; to bring peace to",
+        "Flawless; without fault",
+        "Very small; tiny"
+      ],
+      "correctIndex": 3,
+      "definition": "very small; tiny",
+      "word": "minute"
+    },
+    {
+      "question": "The treaty aimed to _____ the region by setting clear borders and monitoring violations.",
+      "choices": [
+        "Pacify",
+        "Fissure",
+        "Integrity",
+        "Retract"
+      ],
+      "correctIndex": 0,
+      "definition": "to calm down; to bring peace to",
+      "word": "pacify",
+      "contextVariant": 3
+    },
+    {
+      "question": "Palatable most nearly means:",
+      "choices": [
+        "Contempt; a feeling of scorn",
+        "Flawless; without fault",
+        "Pleasant to taste; acceptable",
+        "Competition between opponents"
+      ],
+      "correctIndex": 2,
+      "definition": "pleasant to taste; acceptable",
+      "word": "palatable"
+    },
+    {
+      "question": "She found the graffiti _____, not clever, because it mocked a memorial.",
+      "choices": [
+        "Retract",
+        "Demonstrative",
+        "Rivalry",
+        "Profane"
+      ],
+      "correctIndex": 3,
+      "definition": "disrespectful toward sacred things; vulgar",
+      "word": "profane",
+      "contextVariant": 2
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "Reasoning; the underlying justification",
+        "A crack or split, often deep",
+        "Disrespectful toward sacred things; vulgar",
+        "Provoking anger or strong reactions; irritating"
+      ],
+      "correctIndex": 0,
+      "definition": "reasoning; the underlying justification",
+      "word": "rationale"
+    },
+    {
+      "question": "To _____ the damage, the city replaced the broken pipe and tested water quality daily.",
+      "choices": [
+        "Inflammatory",
+        "Rivalry",
+        "Disdain",
+        "Rectify"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct; to make right",
+      "word": "rectify",
+      "contextVariant": 3
+    },
+    {
+      "question": "Retract most nearly means:",
+      "choices": [
+        "Harsh or irritating; rough",
+        "To take back; to withdraw a statement",
+        "Contempt; a feeling of scorn",
+        "Disrespectful toward sacred things; vulgar"
+      ],
+      "correctIndex": 1,
+      "definition": "to take back; to withdraw a statement",
+      "word": "retract"
+    },
+    {
+      "question": "He would _____ on every small mistake, turning minor errors into reasons to doubt himself.",
+      "choices": [
+        "Gregarious",
+        "Impeccable",
+        "Ruminate",
+        "Flippant"
+      ],
+      "correctIndex": 2,
+      "definition": "to think deeply; to ponder",
+      "word": "ruminate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Stern most nearly means:",
+      "choices": [
+        "Disrespectful toward sacred things; vulgar",
+        "To correct; to make right",
+        "Strict and serious; harsh",
+        "To decorate; to add details, sometimes exaggerating"
+      ],
+      "correctIndex": 2,
+      "definition": "strict and serious; harsh",
+      "word": "stern"
+    },
+    {
+      "question": "A snowstorm forced a brief _____ in the campaign, as volunteers stayed home.",
+      "choices": [
+        "Truce",
+        "Disdain",
+        "Conversant",
+        "Pacify"
+      ],
+      "correctIndex": 0,
+      "definition": "a temporary agreement to stop fighting",
+      "word": "truce",
+      "contextVariant": 3
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "day": 146,
+  "questions": [
+    {
+      "question": "Abate most nearly means:",
+      "choices": [
+        "A person or thing from which a person or group is descended; an originator",
+        "To become less intense or widespread; to reduce or subside",
+        "Reserved or uncommunicative in speech; saying little",
+        "To revoke, cancel, or repeal a law, order, or agreement"
+      ],
+      "correctIndex": 1,
+      "definition": "to become less intense or widespread; to reduce or subside",
+      "word": "abate"
+    },
+    {
+      "question": "She had _____ d the process \u2014 the required steps compressed, the timeline shortened \u2014 in a way that satisfied the form of the requirement and not its function, and the outcome reflected the function that had been skipped.",
+      "choices": [
+        "Abridge",
+        "Trifle",
+        "Precarious",
+        "Extricate"
+      ],
+      "correctIndex": 0,
+      "definition": "to shorten a book or text without losing the sense; to curtail rights",
+      "word": "abridge",
+      "contextVariant": 4
+    },
+    {
+      "question": "Amplify most nearly means:",
+      "choices": [
+        "To increase the volume, size, or effect of; to add detail to",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "To shorten a book or text without losing the sense; to curtail rights",
+        "Using or expressing dry, especially mocking humor; twisted or bent"
+      ],
+      "correctIndex": 0,
+      "definition": "to increase the volume, size, or effect of; to add detail to",
+      "word": "amplify"
+    },
+    {
+      "question": "She had a _____ streak that emerged specifically in situations where her authority was questioned \u2014 not in general, not toward everyone, but in that specific trigger \u2014 in a pattern that told her supervisors something specific about what she was protecting.",
+      "choices": [
+        "Amplify",
+        "Taunt",
+        "Taciturn",
+        "Bellicose"
+      ],
+      "correctIndex": 3,
+      "definition": "demonstrating aggression; inclined or eager to fight",
+      "word": "bellicose",
+      "contextVariant": 4
+    },
+    {
+      "question": "Burgeon most nearly means:",
+      "choices": [
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "To begin to grow or increase rapidly; to flourish",
+        "Not readily relinquishing a position or opinion; persistent and determined"
+      ],
+      "correctIndex": 2,
+      "definition": "to begin to grow or increase rapidly; to flourish",
+      "word": "burgeon"
+    },
+    {
+      "question": "The _____ loss of the archive \u2014 the primary sources, the records, the irreplaceable documentation \u2014 was for the researcher a different kind of loss than the destruction of buildings, because buildings can be rebuilt and the record of what was in them cannot.",
+      "choices": [
+        "Catastrophic",
+        "Indiscriminate",
+        "Extricate",
+        "Quiescent"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or causing sudden great damage or suffering; disastrous",
+      "word": "catastrophic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Debunk most nearly means:",
+      "choices": [
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Reserved or uncommunicative in speech; saying little",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "To expose the falseness of an idea or belief; to show something is not true"
+      ],
+      "correctIndex": 3,
+      "definition": "to expose the falseness of an idea or belief; to show something is not true",
+      "word": "debunk"
+    },
+    {
+      "question": "The essay examines how institutions _____ accountability \u2014 the specific mechanisms by which questions about responsibility are redirected toward other targets, processes, or principles \u2014 as distinct from how they evade accountability, which involves concealment rather than redirection.",
+      "choices": [
+        "Catastrophic",
+        "Deflect",
+        "Precipitate",
+        "Taciturn"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause something to change direction; to turn aside an attack or criticism",
+      "word": "deflect",
+      "contextVariant": 2
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "Present, appearing, or found everywhere; omnipresent",
+        "To make a problem or situation worse; to aggravate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make a problem or situation worse; to aggravate",
+      "word": "exacerbate"
+    },
+    {
+      "question": "The _____ search of the archive \u2014 shelf by shelf, box by box, document by document \u2014 had not found the letter she was looking for and had found three other things she hadn't been looking for that were more significant than the letter.",
+      "choices": [
+        "Exhaustive",
+        "Taciturn",
+        "Startle",
+        "Catastrophic"
+      ],
+      "correctIndex": 0,
+      "definition": "covering all possibilities; thorough and comprehensive",
+      "word": "exhaustive",
+      "contextVariant": 3
+    },
+    {
+      "question": "Extricate most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "To free from constraint or difficulty; to disentangle",
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 1,
+      "definition": "to free from constraint or difficulty; to disentangle",
+      "word": "extricate"
+    },
+    {
+      "question": "The essay examines when to enter the _____ \u2014 whether to join an ongoing controversy, how to do so without making the situation worse, and when the cost of non-engagement exceeds the risk of engagement.",
+      "choices": [
+        "Immerse",
+        "Trifle",
+        "Fray",
+        "Wry"
+      ],
+      "correctIndex": 2,
+      "definition": "a battle or fight; to unravel or become worn at the edge; to strain",
+      "word": "fray",
+      "contextVariant": 2
+    },
+    {
+      "question": "Garish most nearly means:",
+      "choices": [
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "Coming after something in time or order; following",
+        "Done at random or without careful judgment; not making distinctions",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 3,
+      "definition": "obtrusively bright and showy; lurid and gaudy",
+      "word": "garish"
+    },
+    {
+      "question": "The language learning program was designed to _____ students rather than instruct them \u2014 the assumption being that acquisition happens through use rather than through study, and that the conditions for use needed to be created rather than approximated.",
+      "choices": [
+        "Deflect",
+        "Subsequent",
+        "Immerse",
+        "Inimical"
+      ],
+      "correctIndex": 2,
+      "definition": "to plunge deeply into an activity or interest; to dip in liquid",
+      "word": "immerse",
+      "contextVariant": 3
+    },
+    {
+      "question": "Indiscriminate most nearly means:",
+      "choices": [
+        "To make a problem or situation worse; to aggravate",
+        "Done at random or without careful judgment; not making distinctions",
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "Engaged in serious thought; thoughtful in a melancholic way"
+      ],
+      "correctIndex": 1,
+      "definition": "done at random or without careful judgment; not making distinctions",
+      "word": "indiscriminate"
+    },
+    {
+      "question": "The climate was _____ to the species' reproduction \u2014 not fatal to individuals but preventing the conditions under which the population could sustain itself \u2014 in a threat that was slower and more difficult to see than direct mortality.",
+      "choices": [
+        "Pensive",
+        "Inimical",
+        "Startle",
+        "Subsequent"
+      ],
+      "correctIndex": 1,
+      "definition": "tending to obstruct or harm; hostile and unfriendly",
+      "word": "inimical",
+      "contextVariant": 3
+    },
+    {
+      "question": "Intrude most nearly means:",
+      "choices": [
+        "To free from constraint or difficulty; to disentangle",
+        "Obtrusively bright and showy; lurid and gaudy",
+        "Coming after something in time or order; following",
+        "To come in or involve oneself without invitation; to encroach"
+      ],
+      "correctIndex": 3,
+      "definition": "to come in or involve oneself without invitation; to encroach",
+      "word": "intrude"
+    },
+    {
+      "question": "The essay examines _____ ness as a charge in historical context \u2014 the accusation applied to behavior that violated the period's norms, whether or not the behavior caused harm \u2014 and asks what the charge revealed about the norms rather than about the behavior.",
+      "choices": [
+        "Licentious",
+        "Fray",
+        "Deflect",
+        "Taciturn"
+      ],
+      "correctIndex": 0,
+      "definition": "promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+      "word": "licentious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lionize most nearly means:",
+      "choices": [
+        "To make a problem or situation worse; to aggravate",
+        "To treat someone as a celebrity; to give great attention to",
+        "To begin to grow or increase rapidly; to flourish",
+        "To free from constraint or difficulty; to disentangle"
+      ],
+      "correctIndex": 1,
+      "definition": "to treat someone as a celebrity; to give great attention to",
+      "word": "lionize"
+    },
+    {
+      "question": "She did not attribute _____ intent to the decision \u2014 she thought it was wrong, thought it would cause harm, thought the reasoning was poor \u2014 but the category of harm through wrongheadedness is different from the category of harm through malice.",
+      "choices": [
+        "Amplify",
+        "Rescind",
+        "Lionize",
+        "Malevolent"
+      ],
+      "correctIndex": 3,
+      "definition": "wishing ill to others; having evil intentions",
+      "word": "malevolent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Notorious most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Wishing ill to others; having evil intentions",
+        "A battle or fight; to unravel or become worn at the edge; to strain"
+      ],
+      "correctIndex": 0,
+      "definition": "famous for a bad quality or deed; well-known for negative reasons",
+      "word": "notorious"
+    },
+    {
+      "question": "The _____ quality of the letter \u2014 the searching quality, the sentences that stopped before they resolved \u2014 communicated that the writer was working through something rather than reporting on something already resolved.",
+      "choices": [
+        "Tenacious",
+        "Pensive",
+        "Inimical",
+        "Bellicose"
+      ],
+      "correctIndex": 1,
+      "definition": "engaged in serious thought; thoughtful in a melancholic way",
+      "word": "pensive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Precarious most nearly means:",
+      "choices": [
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "Dependent on circumstances beyond one's control; dangerously uncertain",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Demonstrating aggression; inclined or eager to fight"
+      ],
+      "correctIndex": 1,
+      "definition": "dependent on circumstances beyond one's control; dangerously uncertain",
+      "word": "precarious"
+    },
+    {
+      "question": "The addition of the catalyst _____ d the reaction \u2014 the mixing that had been slow and incomplete becoming sudden and complete \u2014 in a change that the subsequent observation could describe but that the model had not predicted at that rate.",
+      "choices": [
+        "Precipitate",
+        "Exhaustive",
+        "Trite",
+        "Bellicose"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause something to happen suddenly or prematurely; hasty; a substance deposited",
+      "word": "precipitate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Precipitous most nearly means:",
+      "choices": [
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Dangerously high or steep; done suddenly and without care",
+        "To free from constraint or difficulty; to disentangle",
+        "To cause something to change direction; to turn aside an attack or criticism"
+      ],
+      "correctIndex": 1,
+      "definition": "dangerously high or steep; done suddenly and without care",
+      "word": "precipitous"
+    },
+    {
+      "question": "The _____ of the genre \u2014 the work that established the conventions that subsequent works either followed or departed from \u2014 is often not the best example of the genre but the first legible one, the one that made the form recognizable.",
+      "choices": [
+        "Precipitous",
+        "Abridge",
+        "Progenitor",
+        "Notorious"
+      ],
+      "correctIndex": 2,
+      "definition": "a person or thing from which a person or group is descended; an originator",
+      "word": "progenitor",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prominent most nearly means:",
+      "choices": [
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "A person or thing from which a person or group is descended; an originator",
+        "Too long or slow; boring and monotonous"
+      ],
+      "correctIndex": 0,
+      "definition": "important or well-known; jutting out or projecting; easily noticed",
+      "word": "prominent"
+    },
+    {
+      "question": "She found the _____ months between the projects more difficult than the projects themselves \u2014 the absence of the problem that organized attention leaving her with an attention that didn't know where to settle.",
+      "choices": [
+        "Soliloquy",
+        "Trite",
+        "Notorious",
+        "Quiescent"
+      ],
+      "correctIndex": 3,
+      "definition": "in a state of inactivity or dormancy; quiet and at rest",
+      "word": "quiescent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Rescind most nearly means:",
+      "choices": [
+        "Overused and consequently lacking impact; lacking in freshness or originality",
+        "To increase the volume, size, or effect of; to add detail to",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Done at random or without careful judgment; not making distinctions"
+      ],
+      "correctIndex": 2,
+      "definition": "to revoke, cancel, or repeal a law, order, or agreement",
+      "word": "rescind"
+    },
+    {
+      "question": "The essay examines the _____ as a literary device \u2014 the convention that inner experience can be rendered as speech \u2014 and asks what it assumes about the relationship between thought and language, finding that the assumption is more controversial than the device's long history suggests.",
+      "choices": [
+        "Intrude",
+        "Precipitate",
+        "Lionize",
+        "Soliloquy"
+      ],
+      "correctIndex": 3,
+      "definition": "an act of speaking one's thoughts aloud when alone or regardless of hearers",
+      "word": "soliloquy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Startle most nearly means:",
+      "choices": [
+        "Coming after something in time or order; following",
+        "To treat someone as a celebrity; to give great attention to",
+        "To cause to feel sudden shock or alarm; to move or jump suddenly",
+        "A person or thing from which a person or group is descended; an originator"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause to feel sudden shock or alarm; to move or jump suddenly",
+      "word": "startle"
+    },
+    {
+      "question": "She reviewed her _____ emails with the uncomfortable clarity that comes from reading oneself in retrospect \u2014 the tone wrong, the framing wrong, the insistence on a position she now found embarrassing \u2014 and deleted the chain without forwarding it.",
+      "choices": [
+        "Subsequent",
+        "Licentious",
+        "Prominent",
+        "Abridge"
+      ],
+      "correctIndex": 0,
+      "definition": "coming after something in time or order; following",
+      "word": "subsequent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Taciturn most nearly means:",
+      "choices": [
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "A thing of little value or importance; to treat without seriousness",
+        "Reserved or uncommunicative in speech; saying little",
+        "Dangerously high or steep; done suddenly and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "reserved or uncommunicative in speech; saying little",
+      "word": "taciturn"
+    },
+    {
+      "question": "The _____ ing crowd was part of the test \u2014 the ability to perform under conditions of active hostility being a different capacity from the ability to perform under indifference, and the occasion required the former.",
+      "choices": [
+        "Taunt",
+        "Tedious",
+        "Taciturn",
+        "Startle"
+      ],
+      "correctIndex": 0,
+      "definition": "to provoke or challenge with cruel or mocking words; a jeering remark",
+      "word": "taunt",
+      "contextVariant": 4
+    },
+    {
+      "question": "Tedious most nearly means:",
+      "choices": [
+        "To become less intense or widespread; to reduce or subside",
+        "A thing of little value or importance; to treat without seriousness",
+        "To come in or involve oneself without invitation; to encroach",
+        "Too long or slow; boring and monotonous"
+      ],
+      "correctIndex": 3,
+      "definition": "too long or slow; boring and monotonous",
+      "word": "tedious"
+    },
+    {
+      "question": "The _____ organism \u2014 the one that survived conditions that had eliminated everything else in the sample \u2014 was the subject of the subsequent decade of research, which sought to understand the mechanism of the _____ ness before trying to apply it.",
+      "choices": [
+        "Subsequent",
+        "Ubiquitous",
+        "Debunk",
+        "Tenacious"
+      ],
+      "correctIndex": 3,
+      "definition": "not readily relinquishing a position or opinion; persistent and determined",
+      "word": "tenacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Trifle most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "To free from constraint or difficulty; to disentangle",
+        "A thing of little value or importance; to treat without seriousness",
+        "To provoke or challenge with cruel or mocking words; a jeering remark"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing of little value or importance; to treat without seriousness",
+      "word": "trifle"
+    },
+    {
+      "question": "She avoided the _____ moral \u2014 the lesson that the story's structure invited \u2014 because the lesson was true enough to be useful and boring enough to be useless in the form in which it would arrive if invited.",
+      "choices": [
+        "Subsequent",
+        "Deflect",
+        "Immerse",
+        "Trite"
+      ],
+      "correctIndex": 3,
+      "definition": "overused and consequently lacking impact; lacking in freshness or originality",
+      "word": "trite",
+      "contextVariant": 3
+    },
+    {
+      "question": "Ubiquitous most nearly means:",
+      "choices": [
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "To cause something to change direction; to turn aside an attack or criticism",
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "Present, appearing, or found everywhere; omnipresent"
+      ],
+      "correctIndex": 3,
+      "definition": "present, appearing, or found everywhere; omnipresent",
+      "word": "ubiquitous"
+    },
+    {
+      "question": "The _____ quality of the memoir \u2014 the narrator aware of the irony of their own choices, unwilling to present themselves as simply right \u2014 was what distinguished it from the genre's standard version, in which the narrator's journey toward wisdom is narrated by someone who has arrived there.",
+      "choices": [
+        "Intrude",
+        "Tenacious",
+        "Prominent",
+        "Wry"
+      ],
+      "correctIndex": 3,
+      "definition": "using or expressing dry, especially mocking humor; twisted or bent",
+      "word": "wry",
+      "contextVariant": 4
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "day": 170,
+  "questions": [
+    {
+      "question": "Agile most nearly means:",
+      "choices": [
+        "To find out for certain; to determine through investigation",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "To reduce in extent or quantity; to impose a restriction on"
+      ],
+      "correctIndex": 2,
+      "definition": "able to move quickly and easily; alert and adaptable in thought",
+      "word": "agile"
+    },
+    {
+      "question": "The doctor's examination was designed to _____ whether the symptom was what the patient feared \u2014 the test ruling out the diagnosis rather than confirming it \u2014 and the negative result was, paradoxically, more reassuring than a positive result would have been.",
+      "choices": [
+        "Licentious",
+        "Profligate",
+        "Calamity",
+        "Ascertain"
+      ],
+      "correctIndex": 3,
+      "definition": "to find out for certain; to determine through investigation",
+      "word": "ascertain",
+      "contextVariant": 4
+    },
+    {
+      "question": "Baffle most nearly means:",
+      "choices": [
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "To find out for certain; to determine through investigation",
+        "An event causing great harm or damage; a serious disaster",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful"
+      ],
+      "correctIndex": 0,
+      "definition": "to perplex or confuse; to restrain or regulate the flow of something",
+      "word": "baffle"
+    },
+    {
+      "question": "The city had _____ ed during the decade of economic growth \u2014 the population expanding, the buildings rising, the infrastructure straining \u2014 and was now managing the specific problems of rapid growth alongside the specific problems of the slowdown that had followed it.",
+      "choices": [
+        "Burgeon",
+        "Baffle",
+        "Extemporaneous",
+        "Carefree"
+      ],
+      "correctIndex": 0,
+      "definition": "to begin to grow or increase rapidly; to flourish",
+      "word": "burgeon",
+      "contextVariant": 5
+    },
+    {
+      "question": "Calamity most nearly means:",
+      "choices": [
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful",
+        "An event causing great harm or damage; a serious disaster",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "A strong inclination or liking; a tendency toward something"
+      ],
+      "correctIndex": 1,
+      "definition": "an event causing great harm or damage; a serious disaster",
+      "word": "calamity"
+    },
+    {
+      "question": "The _____ attitude toward the deadline \u2014 the assumption that more time would be available, that the difficulty would resolve, that the pressure was manageable \u2014 was the attitude that the subsequent crunch was evidence against.",
+      "choices": [
+        "Progenitor",
+        "Fray",
+        "Carefree",
+        "Ascertain"
+      ],
+      "correctIndex": 2,
+      "definition": "free from anxiety or responsibility; unconcerned",
+      "word": "carefree",
+      "contextVariant": 4
+    },
+    {
+      "question": "Curtail most nearly means:",
+      "choices": [
+        "To reduce in extent or quantity; to impose a restriction on",
+        "Just begun and not fully formed or developed; undeveloped",
+        "Very generous in giving; larger or more than enough",
+        "A strong inclination or liking; a tendency toward something"
+      ],
+      "correctIndex": 0,
+      "definition": "to reduce in extent or quantity; to impose a restriction on",
+      "word": "curtail"
+    },
+    {
+      "question": "He had learned to _____ compliments \u2014 the quick attribution to luck, to circumstance, to the contributions of others \u2014 in a way that had started as genuine modesty and had become, over time, an automatic response that had stopped being entirely genuine.",
+      "choices": [
+        "Burgeon",
+        "Progenitor",
+        "Deflect",
+        "Extricate"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause something to change direction; to turn aside an attack or criticism",
+      "word": "deflect",
+      "contextVariant": 5
+    },
+    {
+      "question": "Defunct most nearly means:",
+      "choices": [
+        "To treat someone as a celebrity; to give great attention to",
+        "No longer existing or functioning; dead or inoperative",
+        "To free from constraint or difficulty; to disentangle",
+        "A person or thing from which a person or group is descended; an originator"
+      ],
+      "correctIndex": 1,
+      "definition": "no longer existing or functioning; dead or inoperative",
+      "word": "defunct"
+    },
+    {
+      "question": "The essay argues that _____ ability is not simply the ability to speak without preparation but the ability to think publicly \u2014 to organize and evaluate ideas in real time, in front of an audience \u2014 and that this requires a relationship to uncertainty that prepared speech doesn't develop.",
+      "choices": [
+        "Extemporaneous",
+        "Vacuous",
+        "Calamity",
+        "Inchoate"
+      ],
+      "correctIndex": 0,
+      "definition": "spoken or done without preparation; improvised",
+      "word": "extemporaneous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Extricate most nearly means:",
+      "choices": [
+        "To free from constraint or difficulty; to disentangle",
+        "Having or showing a lack of thought or intelligence; empty of meaning",
+        "A battle or fight; to unravel or become worn at the edge; to strain",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful"
+      ],
+      "correctIndex": 0,
+      "definition": "to free from constraint or difficulty; to disentangle",
+      "word": "extricate"
+    },
+    {
+      "question": "She entered the _____ not from combativeness but from the specific conviction that the conversation would go worse without her participation than with it \u2014 a calculation about the cost of absence that was itself a form of engagement.",
+      "choices": [
+        "Burgeon",
+        "Fray",
+        "Penchant",
+        "Soliloquy"
+      ],
+      "correctIndex": 1,
+      "definition": "a battle or fight; to unravel or become worn at the edge; to strain",
+      "word": "fray",
+      "contextVariant": 5
+    },
+    {
+      "question": "Humble most nearly means:",
+      "choices": [
+        "Eager to argue or fight; defiant and aggressive",
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful"
+      ],
+      "correctIndex": 2,
+      "definition": "not proud or arrogant; modest; to lower in rank or self-estimation",
+      "word": "humble"
+    },
+    {
+      "question": "The _____ feeling that something was wrong \u2014 present before the specific wrong thing had been identified \u2014 was the form that intuition took in that situation, and the subsequent weeks were spent finding the specific that matched the general.",
+      "choices": [
+        "Baffle",
+        "Insolent",
+        "Inchoate",
+        "Extricate"
+      ],
+      "correctIndex": 2,
+      "definition": "just begun and not fully formed or developed; undeveloped",
+      "word": "inchoate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Indiscriminate most nearly means:",
+      "choices": [
+        "To treat someone as a celebrity; to give great attention to",
+        "Done at random or without careful judgment; not making distinctions",
+        "Very generous in giving; larger or more than enough",
+        "No longer existing or functioning; dead or inoperative"
+      ],
+      "correctIndex": 1,
+      "definition": "done at random or without careful judgment; not making distinctions",
+      "word": "indiscriminate"
+    },
+    {
+      "question": "The essay argues that what reads as _____ ence in institutional contexts is sometimes confidence \u2014 the refusal to perform deference to authority that isn't warranted \u2014 and that the two are distinguished by whether the authority being declined is legitimate.",
+      "choices": [
+        "Penchant",
+        "Carefree",
+        "Insolent",
+        "Munificent"
+      ],
+      "correctIndex": 2,
+      "definition": "showing a rude and arrogant lack of respect; presumptuously disrespectful",
+      "word": "insolent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Licentious most nearly means:",
+      "choices": [
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Lacking imagination or vitality; commonplace and unromantic"
+      ],
+      "correctIndex": 2,
+      "definition": "promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+      "word": "licentious"
+    },
+    {
+      "question": "He resisted being _____ d not from false modesty but from the specific understanding that the _____ ization would attach to a version of the work that was simpler than the work, and that the attachment would make the actual work harder to reach.",
+      "choices": [
+        "Lionize",
+        "Deflect",
+        "Extemporaneous",
+        "Extricate"
+      ],
+      "correctIndex": 0,
+      "definition": "to treat someone as a celebrity; to give great attention to",
+      "word": "lionize",
+      "contextVariant": 5
+    },
+    {
+      "question": "Munificent most nearly means:",
+      "choices": [
+        "Just begun and not fully formed or developed; undeveloped",
+        "Very generous in giving; larger or more than enough",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "The quality of being new and original; a new or unfamiliar thing"
+      ],
+      "correctIndex": 1,
+      "definition": "very generous in giving; larger or more than enough",
+      "word": "munificent"
+    },
+    {
+      "question": "The essay argues that _____ has diminishing returns as a creative strategy \u2014 that the thing which is interesting because it is new is only interesting until it is familiar \u2014 and that the work that outlasts its _____ must have something that the _____ was not.",
+      "choices": [
+        "Insolent",
+        "Novelty",
+        "Humble",
+        "Truculent"
+      ],
+      "correctIndex": 1,
+      "definition": "the quality of being new and original; a new or unfamiliar thing",
+      "word": "novelty",
+      "contextVariant": 6
+    },
+    {
+      "question": "Penchant most nearly means:",
+      "choices": [
+        "Just begun and not fully formed or developed; undeveloped",
+        "Done at random or without careful judgment; not making distinctions",
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "A strong inclination or liking; a tendency toward something"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong inclination or liking; a tendency toward something",
+      "word": "penchant"
+    },
+    {
+      "question": "The essay distinguishes _____ from generous \u2014 generosity is giving without expectation of return; _____ igacy is spending without regard for what is sustainable \u2014 noting that the two can look identical in the short term and produce very different outcomes over time.",
+      "choices": [
+        "Profligate",
+        "Progenitor",
+        "Lionize",
+        "Vacuous"
+      ],
+      "correctIndex": 0,
+      "definition": "recklessly extravagant; having no moral restraint; dissolute",
+      "word": "profligate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Progenitor most nearly means:",
+      "choices": [
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "Lacking imagination or vitality; commonplace and unromantic",
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "A person or thing from which a person or group is descended; an originator"
+      ],
+      "correctIndex": 3,
+      "definition": "a person or thing from which a person or group is descended; an originator",
+      "word": "progenitor"
+    },
+    {
+      "question": "The _____ quality of the administrative response \u2014 the form letter, the standard language, the failure to engage with what had actually been asked \u2014 communicated an institutional relationship to the people asking that no statement of values could override.",
+      "choices": [
+        "Novelty",
+        "Indiscriminate",
+        "Burgeon",
+        "Prosaic"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking imagination or vitality; commonplace and unromantic",
+      "word": "prosaic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reiterate most nearly means:",
+      "choices": [
+        "To say or do again or repeatedly; to repeat for clarity or emphasis",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers",
+        "A person or thing from which a person or group is descended; an originator",
+        "Spoken or done without preparation; improvised"
+      ],
+      "correctIndex": 0,
+      "definition": "to say or do again or repeatedly; to repeat for clarity or emphasis",
+      "word": "reiterate"
+    },
+    {
+      "question": "The _____ quality of the blog \u2014 the author thinking aloud, the thinking not yet finished, the audience assumed rather than addressed \u2014 was either what made it interesting (you could watch the thought developing) or what made it incomplete (the thought never quite arrived).",
+      "choices": [
+        "Inchoate",
+        "Penchant",
+        "Soliloquy",
+        "Licentious"
+      ],
+      "correctIndex": 2,
+      "definition": "an act of speaking one's thoughts aloud when alone or regardless of hearers",
+      "word": "soliloquy",
+      "contextVariant": 5
+    },
+    {
+      "question": "Taciturn most nearly means:",
+      "choices": [
+        "Reserved or uncommunicative in speech; saying little",
+        "No longer existing or functioning; dead or inoperative",
+        "To cause something to change direction; to turn aside an attack or criticism",
+        "Free from anxiety or responsibility; unconcerned"
+      ],
+      "correctIndex": 0,
+      "definition": "reserved or uncommunicative in speech; saying little",
+      "word": "taciturn"
+    },
+    {
+      "question": "The _____ faction within the coalition had been indispensable during the opposition period \u2014 the combativeness serving the cause when the cause needed to fight \u2014 and was proving to be a liability in the negotiation period, when fighting and governing required different orientations.",
+      "choices": [
+        "Deflect",
+        "Defunct",
+        "Munificent",
+        "Truculent"
+      ],
+      "correctIndex": 3,
+      "definition": "eager to argue or fight; defiant and aggressive",
+      "word": "truculent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Vacuous most nearly means:",
+      "choices": [
+        "Done at random or without careful judgment; not making distinctions",
+        "Having or showing a lack of thought or intelligence; empty of meaning",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "Eager to argue or fight; defiant and aggressive"
+      ],
+      "correctIndex": 1,
+      "definition": "having or showing a lack of thought or intelligence; empty of meaning",
+      "word": "vacuous"
+    },
+    {
+      "question": "The essay asks whether _____ ness is always excess or whether it is sometimes the appropriate response to genuine scarcity \u2014 whether the drive to consume more than seems necessary is always a failure of judgment or sometimes a rational response to an environment in which the supply cannot be assumed.",
+      "choices": [
+        "Deflect",
+        "Ascertain",
+        "Voracious",
+        "Vacuous"
+      ],
+      "correctIndex": 2,
+      "definition": "having a very eager appetite; consuming large amounts greedily",
+      "word": "voracious",
+      "contextVariant": 6
+    }
+  ]
+}

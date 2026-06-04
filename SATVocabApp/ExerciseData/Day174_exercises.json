@@ -1,0 +1,380 @@
+{
+  "day": 174,
+  "questions": [
+    {
+      "question": "Abet most nearly means:",
+      "choices": [
+        "Not connected with or relevant to something; not applicable",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "to encourage or assist someone to do something wrong; to aid in wrongdoing",
+      "word": "abet"
+    },
+    {
+      "question": "He was credited with the political _____ of the maneuver \u2014 the move that had achieved the objective while leaving the opposition with no obvious response \u2014 and the credit was deserved, though the essay noted that luck had played a larger role than the narrative of _____ acknowledged.",
+      "choices": [
+        "Acumen",
+        "Deplore",
+        "Provocative",
+        "Reproach"
+      ],
+      "correctIndex": 0,
+      "definition": "the ability to make good judgments; keen insight and mental sharpness",
+      "word": "acumen",
+      "contextVariant": 5
+    },
+    {
+      "question": "Cataclysm most nearly means:",
+      "choices": [
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain"
+      ],
+      "correctIndex": 2,
+      "definition": "a large-scale violent event that causes great destruction or brings about fundamental change",
+      "word": "cataclysm"
+    },
+    {
+      "question": "The essay argues that _____ is not simply emotional release \u2014 that the release that doesn't produce a different relationship to the emotion that was released is not _____ in the productive sense \u2014 and that the useful _____ involves the processing, not just the expression, of what has been held.",
+      "choices": [
+        "Pugnacious",
+        "Pinnacle",
+        "Eclectic",
+        "Catharsis"
+      ],
+      "correctIndex": 3,
+      "definition": "the process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+      "word": "catharsis",
+      "contextVariant": 6
+    },
+    {
+      "question": "Comprehensive most nearly means:",
+      "choices": [
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "Complete; including all or nearly all elements; thorough in scope",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act"
+      ],
+      "correctIndex": 2,
+      "definition": "complete; including all or nearly all elements; thorough in scope",
+      "word": "comprehensive"
+    },
+    {
+      "question": "The essay argues that _____ is not the same as speculation \u2014 that _____ is an inference from available evidence, however insufficient, while speculation is unconstrained by evidence \u2014 and that the distinction matters for evaluating what confidence the conclusion warrants.",
+      "choices": [
+        "Conjecture",
+        "Catharsis",
+        "Console",
+        "Vernacular"
+      ],
+      "correctIndex": 0,
+      "definition": "an opinion formed without sufficient evidence; to guess or surmise",
+      "word": "conjecture",
+      "contextVariant": 6
+    },
+    {
+      "question": "Consecrate most nearly means:",
+      "choices": [
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "To be a sign or warning of something about to happen; to foreshadow",
+        "To make something sacred; to formally dedicate to a religious or divine purpose",
+        "Extremely distasteful; unacceptable; in conflict with"
+      ],
+      "correctIndex": 2,
+      "definition": "to make something sacred; to formally dedicate to a religious or divine purpose",
+      "word": "consecrate"
+    },
+    {
+      "question": "The essay argues that being _____ d is different from being comforted \u2014 that comfort changes the emotional state, while _____ ing acknowledges the loss without requiring the emotional state to change \u2014 and that the distinction matters for understanding what grieving people actually need.",
+      "choices": [
+        "Vicarious",
+        "Obscure",
+        "Pugnacious",
+        "Console"
+      ],
+      "correctIndex": 3,
+      "definition": "to comfort someone in distress; an interface or panel for controlling equipment",
+      "word": "console",
+      "contextVariant": 6
+    },
+    {
+      "question": "Convoluted most nearly means:",
+      "choices": [
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "To erase or remove something; to make oneself inconspicuous",
+        "Extremely complex and difficult to follow; having many coils or twists",
+        "To comfort someone in distress; an interface or panel for controlling equipment"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely complex and difficult to follow; having many coils or twists",
+      "word": "convoluted"
+    },
+    {
+      "question": "The essay argues that _____ ing is a beginning rather than a conclusion \u2014 that the expression of disapproval identifies a value that is at stake but doesn't engage with what maintains the thing being _____ d or what would actually change it.",
+      "choices": [
+        "Undaunted",
+        "Longevity",
+        "Deplore",
+        "Provocative"
+      ],
+      "correctIndex": 2,
+      "definition": "to feel or express strong disapproval of; to feel or express grief about",
+      "word": "deplore",
+      "contextVariant": 6
+    },
+    {
+      "question": "Eclectic most nearly means:",
+      "choices": [
+        "Experienced indirectly through the feelings or actions of another person",
+        "The ability to make good judgments; keen insight and mental sharpness",
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "Extremely complex and difficult to follow; having many coils or twists"
+      ],
+      "correctIndex": 2,
+      "definition": "deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+      "word": "eclectic"
+    },
+    {
+      "question": "The essay argues that self-_____ ment is not always humility \u2014 that it can be a form of avoidance (of responsibility, of accountability, of the demands that visibility creates) \u2014 and that the appropriate response to it depends on whether the _____ ment serves the work or the person doing the work.",
+      "choices": [
+        "Efface",
+        "Catharsis",
+        "Deplore",
+        "Repugnant"
+      ],
+      "correctIndex": 0,
+      "definition": "to erase or remove something; to make oneself inconspicuous",
+      "word": "efface",
+      "contextVariant": 6
+    },
+    {
+      "question": "Folly most nearly means:",
+      "choices": [
+        "The highest point; a small pointed turret; the most successful point of something",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of good sense; a costly or absurd undertaking; a foolish act",
+      "word": "folly"
+    },
+    {
+      "question": "The essay argues that _____ progress is not failed progress \u2014 that some changes happen slowly by necessity, not by accident \u2014 and that the impatience with _____ ness sometimes produces pressures to accelerate that make the eventual destination less good than the slower path would have reached.",
+      "choices": [
+        "Consecrate",
+        "Halting",
+        "Deplore",
+        "Meander"
+      ],
+      "correctIndex": 1,
+      "definition": "hesitant; stopping and starting repeatedly; slow and uncertain",
+      "word": "halting",
+      "contextVariant": 6
+    },
+    {
+      "question": "Indeterminate most nearly means:",
+      "choices": [
+        "Childishly sulky or bad-tempered; irritably impatient",
+        "Not exactly known; vague; not settled or decided",
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "Extremely complex and difficult to follow; having many coils or twists"
+      ],
+      "correctIndex": 1,
+      "definition": "not exactly known; vague; not settled or decided",
+      "word": "indeterminate"
+    },
+    {
+      "question": "His personal history was _____ to the evaluation of the work \u2014 the biography neither adding to nor subtracting from the work's significance \u2014 and the essay was examining why the instinct to make it relevant was so persistent.",
+      "choices": [
+        "Convoluted",
+        "Cataclysm",
+        "Irrelevant",
+        "Abet"
+      ],
+      "correctIndex": 2,
+      "definition": "not connected with or relevant to something; not applicable",
+      "word": "irrelevant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Longevity most nearly means:",
+      "choices": [
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Long life; the long duration of a service, tenure, or period",
+        "To follow a winding path; to talk or write at length in a wandering fashion"
+      ],
+      "correctIndex": 2,
+      "definition": "long life; the long duration of a service, tenure, or period",
+      "word": "longevity"
+    },
+    {
+      "question": "He _____ ed in his speeches in a way that his advisors had tried to correct and his audiences found disarming \u2014 the _____ ing being experienced as the thinking of a person rather than the performance of a role.",
+      "choices": [
+        "Indeterminate",
+        "Meander",
+        "Specious",
+        "Eclectic"
+      ],
+      "correctIndex": 1,
+      "definition": "to follow a winding path; to talk or write at length in a wandering fashion",
+      "word": "meander",
+      "contextVariant": 5
+    },
+    {
+      "question": "Obscure most nearly means:",
+      "choices": [
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "Not connected with or relevant to something; not applicable",
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown"
+      ],
+      "correctIndex": 3,
+      "definition": "not discovered or known; unclear; to keep from being seen; minor and unknown",
+      "word": "obscure"
+    },
+    {
+      "question": "The essay argues that _____ ness is often a response to the experience of powerlessness \u2014 that the irritability at small constraints is often the expression of frustration at large ones \u2014 and that addressing the _____ ness without understanding this produces an intervention at the wrong level.",
+      "choices": [
+        "Repugnant",
+        "Provocative",
+        "Cataclysm",
+        "Petulant"
+      ],
+      "correctIndex": 3,
+      "definition": "childishly sulky or bad-tempered; irritably impatient",
+      "word": "petulant",
+      "contextVariant": 6
+    },
+    {
+      "question": "Pinnacle most nearly means:",
+      "choices": [
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "The highest point; a small pointed turret; the most successful point of something",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience"
+      ],
+      "correctIndex": 2,
+      "definition": "the highest point; a small pointed turret; the most successful point of something",
+      "word": "pinnacle"
+    },
+    {
+      "question": "The discovery _____ ed a change in the field \u2014 the new finding making the existing framework visibly insufficient before any replacement had been proposed \u2014 in the specific period between the identification of the problem and the arrival of the solution.",
+      "choices": [
+        "Convoluted",
+        "Portend",
+        "Provocative",
+        "Reproach"
+      ],
+      "correctIndex": 1,
+      "definition": "to be a sign or warning of something about to happen; to foreshadow",
+      "word": "portend",
+      "contextVariant": 5
+    },
+    {
+      "question": "Provocative most nearly means:",
+      "choices": [
+        "Not exactly known; vague; not settled or decided",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace",
+        "To erase or remove something; to make oneself inconspicuous"
+      ],
+      "correctIndex": 1,
+      "definition": "causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+      "word": "provocative"
+    },
+    {
+      "question": "The essay argues that _____ ness and intellectual confidence are related but distinct \u2014 that the former involves a readiness for conflict that the latter doesn't require \u2014 and that distinguishing them matters for evaluating whether an aggressive intellectual style is serving the argument or substituting for it.",
+      "choices": [
+        "Conjecture",
+        "Eclectic",
+        "Console",
+        "Pugnacious"
+      ],
+      "correctIndex": 3,
+      "definition": "eager or quick to argue or fight; aggressively quarrelsome",
+      "word": "pugnacious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Reproach most nearly means:",
+      "choices": [
+        "The ability to make good judgments; keen insight and mental sharpness",
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "Not intimidated or discouraged by difficulty or danger; resolutely courageous"
+      ],
+      "correctIndex": 1,
+      "definition": "to express disapproval of; criticism for a fault; a source of shame or disgrace",
+      "word": "reproach"
+    },
+    {
+      "question": "The essay argues that moral revulsion is information \u2014 that the _____ response tells us something about what values are at stake \u2014 but that the information requires interpretation, because the revulsion is calibrated to cultural expectations that don't always track moral significance.",
+      "choices": [
+        "Repugnant",
+        "Specious",
+        "Efface",
+        "Consecrate"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely distasteful; unacceptable; in conflict with",
+      "word": "repugnant",
+      "contextVariant": 6
+    },
+    {
+      "question": "Specious most nearly means:",
+      "choices": [
+        "Long life; the long duration of a service, tenure, or period",
+        "Superficially plausible but actually wrong; misleading in appearance",
+        "To erase or remove something; to make oneself inconspicuous",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain"
+      ],
+      "correctIndex": 1,
+      "definition": "superficially plausible but actually wrong; misleading in appearance",
+      "word": "specious"
+    },
+    {
+      "question": "The essay argues that _____ ness is not the same as stubbornness \u2014 that stubbornness is resistance to revision regardless of new information, while _____ ness is the continuation of effort in the face of obstacles that are not, in themselves, evidence that the effort should stop.",
+      "choices": [
+        "Pinnacle",
+        "Undaunted",
+        "Vernacular",
+        "Acumen"
+      ],
+      "correctIndex": 1,
+      "definition": "not intimidated or discouraged by difficulty or danger; resolutely courageous",
+      "word": "undaunted",
+      "contextVariant": 6
+    },
+    {
+      "question": "Vernacular most nearly means:",
+      "choices": [
+        "Not connected with or relevant to something; not applicable",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "Not intimidated or discouraged by difficulty or danger; resolutely courageous",
+        "The everyday language spoken by ordinary people; architecture native to a region"
+      ],
+      "correctIndex": 3,
+      "definition": "the everyday language spoken by ordinary people; architecture native to a region",
+      "word": "vernacular"
+    },
+    {
+      "question": "The essay argues that _____ experience is not simply a substitute for the real thing \u2014 that reading about grief, risk, and moral complexity changes the reader in ways that having the experience directly doesn't always produce \u2014 and asks what that difference tells us about what experience does.",
+      "choices": [
+        "Vicarious",
+        "Vernacular",
+        "Abet",
+        "Reproach"
+      ],
+      "correctIndex": 0,
+      "definition": "experienced indirectly through the feelings or actions of another person",
+      "word": "vicarious",
+      "contextVariant": 6
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 57,
+  "questions": [
+    {
+      "question": "Aloof most nearly means:",
+      "choices": [
+        "Cool and distant; not friendly or forthcoming",
+        "Massive and uniform; large and unchanging",
+        "A firm decision; a formal statement; clarity",
+        "Showy; designed to impress"
+      ],
+      "correctIndex": 0,
+      "definition": "cool and distant; not friendly or forthcoming",
+      "word": "aloof"
+    },
+    {
+      "question": "The soprano's _____ stopped the audience cold \u2014 not because it was technically spectacular, though it was, but because she found something in the phrasing that made even people who didn't follow opera understand exactly what the character felt.",
+      "choices": [
+        "Deprecate",
+        "Aria",
+        "Convivial",
+        "Anecdote"
+      ],
+      "correctIndex": 1,
+      "definition": "an elaborate solo vocal piece in an opera",
+      "word": "aria",
+      "contextVariant": 1
+    },
+    {
+      "question": "Convivial most nearly means:",
+      "choices": [
+        "To criticize; to express disapproval; to belittle",
+        "Brilliantly dazzling in appearance; splendid",
+        "Friendly and lively; fond of good company and festivity",
+        "Absolute; without exceptions; definite"
+      ],
+      "correctIndex": 2,
+      "definition": "friendly and lively; fond of good company and festivity",
+      "word": "convivial"
+    },
+    {
+      "question": "She chose to _____ the decision until she had more information, knowing that acting on incomplete data would create a problem that the delay itself would not.",
+      "choices": [
+        "Exuberant",
+        "Resplendent",
+        "Novel",
+        "Defer"
+      ],
+      "correctIndex": 3,
+      "definition": "to put off to a later time; to yield to another's judgment or authority",
+      "word": "defer",
+      "contextVariant": 1
+    },
+    {
+      "question": "Novel most nearly means:",
+      "choices": [
+        "Cool and distant; not friendly or forthcoming",
+        "Shortsighted; lacking long-term view",
+        "New and original; not previously known",
+        "Shy; lacking self-confidence"
+      ],
+      "correctIndex": 2,
+      "definition": "new and original; not previously known",
+      "word": "novel"
+    },
+    {
+      "question": "The costume was _____ in a way that only worked because of who was wearing it \u2014 someone with less confidence would have looked absurd; she looked like she had invented a new standard.",
+      "choices": [
+        "Scorn",
+        "Outlandish",
+        "Egalitarian",
+        "Anecdote"
+      ],
+      "correctIndex": 1,
+      "definition": "bizarre and strange; strikingly unusual",
+      "word": "outlandish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pious most nearly means:",
+      "choices": [
+        "To criticize; to express disapproval; to belittle",
+        "To put off to a later time; to yield to another's judgment or authority",
+        "Cool and distant; not friendly or forthcoming",
+        "Devoutly religious; making a show of virtue or religion"
+      ],
+      "correctIndex": 3,
+      "definition": "devoutly religious; making a show of virtue or religion",
+      "word": "pious"
+    },
+    {
+      "question": "The ballroom was _____ on the night of the gala \u2014 crystal chandeliers, polished floors, flowers arranged with botanical precision \u2014 a setting so carefully constructed that guests spent the first ten minutes simply looking.",
+      "choices": [
+        "Ostentatious",
+        "Outlandish",
+        "Diffident",
+        "Resplendent"
+      ],
+      "correctIndex": 3,
+      "definition": "brilliantly dazzling in appearance; splendid",
+      "word": "resplendent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Scorn most nearly means:",
+      "choices": [
+        "Cool and distant; not friendly or forthcoming",
+        "Open contempt; to treat with contempt or disdain",
+        "Full of energy and enthusiasm",
+        "Friendly and lively; fond of good company and festivity"
+      ],
+      "correctIndex": 1,
+      "definition": "open contempt; to treat with contempt or disdain",
+      "word": "scorn"
+    },
+    {
+      "question": "She described her approach to discipline as _____ \u2014 firm when necessary, lenient when appropriate, never swinging to the punitive extreme that made students afraid or the permissive one that made them careless.",
+      "choices": [
+        "Pious",
+        "Deprecate",
+        "Monolithic",
+        "Temperate"
+      ],
+      "correctIndex": 3,
+      "definition": "moderate in behavior or climate; not extreme",
+      "word": "temperate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Anecdote most nearly means:",
+      "choices": [
+        "Shy; lacking self-confidence",
+        "Bizarre and strange; strikingly unusual",
+        "New and original; not previously known",
+        "A short, interesting story about a real incident"
+      ],
+      "correctIndex": 3,
+      "definition": "a short, interesting story about a real incident",
+      "word": "anecdote"
+    },
+    {
+      "question": "The judge gave a _____ warning that further violations would lead to jail time.",
+      "choices": [
+        "Convivial",
+        "Deprecate",
+        "Categorical",
+        "Monolithic"
+      ],
+      "correctIndex": 2,
+      "definition": "absolute; without exceptions; definite",
+      "word": "categorical",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deprecate most nearly means:",
+      "choices": [
+        "To criticize; to express disapproval; to belittle",
+        "A short, interesting story about a real incident",
+        "Massive and uniform; large and unchanging",
+        "New and original; not previously known"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize; to express disapproval; to belittle",
+      "word": "deprecate"
+    },
+    {
+      "question": "He was too _____ to ask for help, so he struggled longer than necessary.",
+      "choices": [
+        "Diffident",
+        "Monolithic",
+        "Aloof",
+        "Deprecate"
+      ],
+      "correctIndex": 0,
+      "definition": "shy; lacking self-confidence",
+      "word": "diffident",
+      "contextVariant": 4
+    },
+    {
+      "question": "Egalitarian most nearly means:",
+      "choices": [
+        "Brilliantly dazzling in appearance; splendid",
+        "Shy; lacking self-confidence",
+        "Moderate in behavior or climate; not extreme",
+        "Believing in equal rights and opportunities"
+      ],
+      "correctIndex": 3,
+      "definition": "believing in equal rights and opportunities",
+      "word": "egalitarian"
+    },
+    {
+      "question": "The novel opens with an _____ celebration, then gradually reveals the costs behind it.",
+      "choices": [
+        "Diffident",
+        "Categorical",
+        "Exuberant",
+        "Myopic"
+      ],
+      "correctIndex": 2,
+      "definition": "full of energy and enthusiasm",
+      "word": "exuberant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Monolithic most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "Massive and uniform; large and unchanging",
+        "Full of energy and enthusiasm",
+        "Cool and distant; not friendly or forthcoming"
+      ],
+      "correctIndex": 1,
+      "definition": "massive and uniform; large and unchanging",
+      "word": "monolithic"
+    },
+    {
+      "question": "The report criticized the city\u2019s _____ planning, which ignored rising sea levels.",
+      "choices": [
+        "Categorical",
+        "Myopic",
+        "Scorn",
+        "Resplendent"
+      ],
+      "correctIndex": 1,
+      "definition": "shortsighted; lacking long-term view",
+      "word": "myopic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ostentatious most nearly means:",
+      "choices": [
+        "To put off to a later time; to yield to another's judgment or authority",
+        "An elaborate solo vocal piece in an opera",
+        "Cool and distant; not friendly or forthcoming",
+        "Showy; designed to impress"
+      ],
+      "correctIndex": 3,
+      "definition": "showy; designed to impress",
+      "word": "ostentatious"
+    },
+    {
+      "question": "He admired her _____ to quit smoking, even when stress made the temptation strong.",
+      "choices": [
+        "Resolution",
+        "Anecdote",
+        "Myopic",
+        "Exuberant"
+      ],
+      "correctIndex": 0,
+      "definition": "a firm decision; a formal statement; clarity",
+      "word": "resolution",
+      "contextVariant": 4
+    }
+  ]
+}

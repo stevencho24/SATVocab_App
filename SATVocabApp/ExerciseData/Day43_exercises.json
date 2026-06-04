@@ -1,0 +1,255 @@
+{
+  "day": 43,
+  "questions": [
+    {
+      "question": "Amicable most nearly means:",
+      "choices": [
+        "Returning to an earlier, worse state; reversing progress",
+        "Friendly; peaceable",
+        "To approve of or allow (something wrong) to continue",
+        "Skillful, especially with the hands"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly; peaceable",
+      "word": "amicable"
+    },
+    {
+      "question": "The investigation found _____ between bidders who agreed to take turns winning contracts at inflated prices.",
+      "choices": [
+        "Colloquial",
+        "Contrite",
+        "Collusion",
+        "Regressive"
+      ],
+      "correctIndex": 2,
+      "definition": "secret cooperation for a dishonest purpose",
+      "word": "collusion",
+      "contextVariant": 1
+    },
+    {
+      "question": "Contrite most nearly means:",
+      "choices": [
+        "To publicly criticize; to denounce",
+        "Agreement; harmony",
+        "Genuinely sorry; remorseful",
+        "Secret cooperation for a dishonest purpose"
+      ],
+      "correctIndex": 2,
+      "definition": "genuinely sorry; remorseful",
+      "word": "contrite"
+    },
+    {
+      "question": "Residents _____ the noise ordinance changes, saying the new rules favored tourists over locals.",
+      "choices": [
+        "Decry",
+        "Incongruous",
+        "Brusque",
+        "Futile"
+      ],
+      "correctIndex": 0,
+      "definition": "to publicly criticize; to denounce",
+      "word": "decry",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dexterous most nearly means:",
+      "choices": [
+        "Informal; conversational",
+        "Skillful, especially with the hands",
+        "Abrupt and blunt in manner",
+        "To draw attention away; to divert"
+      ],
+      "correctIndex": 1,
+      "definition": "skillful, especially with the hands",
+      "word": "dexterous"
+    },
+    {
+      "question": "The buzzing phone would _____ him from studying, so he left it in another room before starting the practice test.",
+      "choices": [
+        "Distract",
+        "Colloquial",
+        "Obliterate",
+        "Facetious"
+      ],
+      "correctIndex": 0,
+      "definition": "to draw attention away; to divert",
+      "word": "distract",
+      "contextVariant": 1
+    },
+    {
+      "question": "Facetious most nearly means:",
+      "choices": [
+        "To draw attention away; to divert",
+        "Skillful, especially with the hands",
+        "To approve of or allow (something wrong) to continue",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 3,
+      "definition": "joking inappropriately; not meant to be taken seriously",
+      "word": "facetious"
+    },
+    {
+      "question": "The startup\u2019s _____ product still crashed sometimes, but early users loved the core idea.",
+      "choices": [
+        "Nascent",
+        "Contrite",
+        "Condone",
+        "Superfluous"
+      ],
+      "correctIndex": 0,
+      "definition": "just beginning to exist or develop; emerging",
+      "word": "nascent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Obliterate most nearly means:",
+      "choices": [
+        "To draw attention away; to divert",
+        "Pointless; incapable of producing results",
+        "Agreement; harmony",
+        "To destroy completely; to wipe out"
+      ],
+      "correctIndex": 3,
+      "definition": "to destroy completely; to wipe out",
+      "word": "obliterate"
+    },
+    {
+      "question": "Cutting the tutoring program felt _____, as if the school were giving up on students who needed help most.",
+      "choices": [
+        "Regressive",
+        "Nascent",
+        "Brusque",
+        "Incongruous"
+      ],
+      "correctIndex": 0,
+      "definition": "returning to an earlier, worse state; reversing progress",
+      "word": "regressive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abbreviate most nearly means:",
+      "choices": [
+        "To shorten a word or text",
+        "Informal; conversational",
+        "To approve of or allow (something wrong) to continue",
+        "Abrupt and blunt in manner"
+      ],
+      "correctIndex": 0,
+      "definition": "to shorten a word or text",
+      "word": "abbreviate"
+    },
+    {
+      "question": "His actions were not in _____ with his values, and that contradiction bothered him.",
+      "choices": [
+        "Condone",
+        "Facetious",
+        "Decry",
+        "Accord"
+      ],
+      "correctIndex": 3,
+      "definition": "agreement; harmony",
+      "word": "accord",
+      "contextVariant": 4
+    },
+    {
+      "question": "Brusque most nearly means:",
+      "choices": [
+        "Abrupt and blunt in manner",
+        "Joking inappropriately; not meant to be taken seriously",
+        "Pointless; incapable of producing results",
+        "Returning to an earlier, worse state; reversing progress"
+      ],
+      "correctIndex": 0,
+      "definition": "abrupt and blunt in manner",
+      "word": "brusque"
+    },
+    {
+      "question": "The translator struggled to keep the dialogue _____ without turning it into slang.",
+      "choices": [
+        "Colloquial",
+        "Brusque",
+        "Regressive",
+        "Superfluous"
+      ],
+      "correctIndex": 0,
+      "definition": "informal; conversational",
+      "word": "colloquial",
+      "contextVariant": 4
+    },
+    {
+      "question": "Condone most nearly means:",
+      "choices": [
+        "To approve of or allow (something wrong) to continue",
+        "Agreement; harmony",
+        "Out of place; not matching",
+        "Pointless; incapable of producing results"
+      ],
+      "correctIndex": 0,
+      "definition": "to approve of or allow (something wrong) to continue",
+      "word": "condone"
+    },
+    {
+      "question": "The doctor explained that another test would be _____ and would only delay treatment.",
+      "choices": [
+        "Futile",
+        "Condone",
+        "Superfluous",
+        "Collusion"
+      ],
+      "correctIndex": 0,
+      "definition": "pointless; incapable of producing results",
+      "word": "futile",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incongruous most nearly means:",
+      "choices": [
+        "A contrast between expectation and reality; a meaning opposite to what is said",
+        "Skillful, especially with the hands",
+        "Returning to an earlier, worse state; reversing progress",
+        "Out of place; not matching"
+      ],
+      "correctIndex": 3,
+      "definition": "out of place; not matching",
+      "word": "incongruous"
+    },
+    {
+      "question": "She smiled at the _____ of missing the bus because she stayed late to avoid being late.",
+      "choices": [
+        "Futile",
+        "Incongruous",
+        "Irony",
+        "Brusque"
+      ],
+      "correctIndex": 2,
+      "definition": "a contrast between expectation and reality; a meaning opposite to what is said",
+      "word": "irony",
+      "contextVariant": 4
+    },
+    {
+      "question": "Predecessor most nearly means:",
+      "choices": [
+        "Unnecessary; more than needed",
+        "Out of place; not matching",
+        "Someone who held a position before another; earlier version",
+        "To publicly criticize; to denounce"
+      ],
+      "correctIndex": 2,
+      "definition": "someone who held a position before another; earlier version",
+      "word": "predecessor"
+    },
+    {
+      "question": "He added a _____ slide that repeated what the chart already proved.",
+      "choices": [
+        "Superfluous",
+        "Dexterous",
+        "Nascent",
+        "Brusque"
+      ],
+      "correctIndex": 0,
+      "definition": "unnecessary; more than needed",
+      "word": "superfluous",
+      "contextVariant": 4
+    }
+  ]
+}

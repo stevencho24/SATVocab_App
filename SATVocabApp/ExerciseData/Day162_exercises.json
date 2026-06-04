@@ -1,0 +1,255 @@
+{
+  "day": 162,
+  "questions": [
+    {
+      "question": "Cataclysm most nearly means:",
+      "choices": [
+        "To express disapproval of; to rebuke or scold gently",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Pleasingly smooth and musical in sound; sweet-sounding"
+      ],
+      "correctIndex": 2,
+      "definition": "a large-scale violent event that causes great destruction or brings about fundamental change",
+      "word": "cataclysm"
+    },
+    {
+      "question": "The _____ that the performance was supposed to produce \u2014 the release of the emotions that the narrative had built to \u2014 arrived for some members of the audience and not others, and the essay was about what distinguished the two experiences.",
+      "choices": [
+        "Catharsis",
+        "Voluble",
+        "Deft",
+        "Reproach"
+      ],
+      "correctIndex": 0,
+      "definition": "the process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+      "word": "catharsis",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conjecture most nearly means:",
+      "choices": [
+        "Inciting or causing rebellion against the authority of a state",
+        "The process of releasing strong or repressed emotions; a feeling of release after an emotional experience",
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "An opinion formed without sufficient evidence; to guess or surmise"
+      ],
+      "correctIndex": 3,
+      "definition": "an opinion formed without sufficient evidence; to guess or surmise",
+      "word": "conjecture"
+    },
+    {
+      "question": "The _____ collection \u2014 the nineteenth-century landscape hanging beside the contemporary abstraction, the handmade textile beside the mass-produced object \u2014 was either the product of a sensibility that organized everything by its quality and ignored its period, or no organizing sensibility at all.",
+      "choices": [
+        "Cataclysm",
+        "Reprove",
+        "Eclectic",
+        "Conjecture"
+      ],
+      "correctIndex": 2,
+      "definition": "deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+      "word": "eclectic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Efface most nearly means:",
+      "choices": [
+        "Skillful and quick in movements; neatly and dexterously performed",
+        "An opinion formed without sufficient evidence; to guess or surmise",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "To erase or remove something; to make oneself inconspicuous"
+      ],
+      "correctIndex": 3,
+      "definition": "to erase or remove something; to make oneself inconspicuous",
+      "word": "efface"
+    },
+    {
+      "question": "The _____ response to the reasonable constraint \u2014 the irritable objection to the expectation that applied equally to everyone \u2014 communicated something about the person's sense of their own position that the substance of the objection didn't.",
+      "choices": [
+        "Voluble",
+        "Evoke",
+        "Undaunted",
+        "Petulant"
+      ],
+      "correctIndex": 3,
+      "definition": "childishly sulky or bad-tempered; irritably impatient",
+      "word": "petulant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pugnacious most nearly means:",
+      "choices": [
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "To express disapproval of; to rebuke or scold gently",
+        "To weaken; to cause to feel drained of energy or vitality",
+        "Eager or quick to argue or fight; aggressively quarrelsome"
+      ],
+      "correctIndex": 3,
+      "definition": "eager or quick to argue or fight; aggressively quarrelsome",
+      "word": "pugnacious"
+    },
+    {
+      "question": "The _____ was specific \u2014 naming the exact action, the exact moment, the exact consequence \u2014 in a precision that made it more useful and more uncomfortable than a general expression of disappointment, which is easier to receive because it is harder to act on.",
+      "choices": [
+        "Undaunted",
+        "Reprove",
+        "Reproach",
+        "Ascetic"
+      ],
+      "correctIndex": 2,
+      "definition": "to express disapproval of; criticism for a fault; a source of shame or disgrace",
+      "word": "reproach",
+      "contextVariant": 1
+    },
+    {
+      "question": "Undaunted most nearly means:",
+      "choices": [
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Not intimidated or discouraged by difficulty or danger; resolutely courageous"
+      ],
+      "correctIndex": 3,
+      "definition": "not intimidated or discouraged by difficulty or danger; resolutely courageous",
+      "word": "undaunted"
+    },
+    {
+      "question": "The _____ of the profession \u2014 the terms of art, the shorthand, the ways of describing phenomena that practitioners recognize and outsiders don't \u2014 was both efficient (within the profession) and exclusionary (to those outside it), and the essay was about whether the efficiency justified the exclusion.",
+      "choices": [
+        "Vernacular",
+        "Ascetic",
+        "Efface",
+        "Eclectic"
+      ],
+      "correctIndex": 0,
+      "definition": "the everyday language spoken by ordinary people; architecture native to a region",
+      "word": "vernacular",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ascetic most nearly means:",
+      "choices": [
+        "Deriving ideas or styles from a wide and diverse range of sources; not following any one system",
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Speaking fluently and at length; using or containing too many words"
+      ],
+      "correctIndex": 2,
+      "definition": "practicing severe self-discipline; leading a life of austere self-denial",
+      "word": "ascetic"
+    },
+    {
+      "question": "The concession was designed to _____ the opposition without resolving the dispute \u2014 to reduce the intensity of the objection to a manageable level \u2014 and it succeeded at the reduction without addressing the source.",
+      "choices": [
+        "Cataclysm",
+        "Seditious",
+        "Assuage",
+        "Reproach"
+      ],
+      "correctIndex": 2,
+      "definition": "to make an unpleasant feeling less intense; to soothe or satisfy",
+      "word": "assuage",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deft most nearly means:",
+      "choices": [
+        "To make an unpleasant feeling less intense; to soothe or satisfy",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "To express disapproval of; criticism for a fault; a source of shame or disgrace",
+        "Skillful and quick in movements; neatly and dexterously performed"
+      ],
+      "correctIndex": 3,
+      "definition": "skillful and quick in movements; neatly and dexterously performed",
+      "word": "deft"
+    },
+    {
+      "question": "The _____ welcome \u2014 the warmth turned up beyond what the occasion warranted \u2014 was either genuine hospitality (this was simply how the host expressed welcome) or a specific technique for making the guest feel obligated.",
+      "choices": [
+        "Cataclysm",
+        "Ascetic",
+        "Pugnacious",
+        "Effusive"
+      ],
+      "correctIndex": 3,
+      "definition": "expressing gratitude or emotion in an unrestrained way; gushing",
+      "word": "effusive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Enervate most nearly means:",
+      "choices": [
+        "To weaken; to cause to feel drained of energy or vitality",
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "Speaking fluently and at length; using or containing too many words",
+        "Expressing gratitude or emotion in an unrestrained way; gushing"
+      ],
+      "correctIndex": 0,
+      "definition": "to weaken; to cause to feel drained of energy or vitality",
+      "word": "enervate"
+    },
+    {
+      "question": "She was trying to _____ a feeling that she didn't have a name for \u2014 the specific quality of the experience being the thing she was reaching for \u2014 and the attempt was the essay, which was not a description but an approach.",
+      "choices": [
+        "Cataclysm",
+        "Evoke",
+        "Mellifluous",
+        "Voluble"
+      ],
+      "correctIndex": 1,
+      "definition": "to bring or recall to the conscious mind; to summon a feeling or response",
+      "word": "evoke",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mellifluous most nearly means:",
+      "choices": [
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "The everyday language spoken by ordinary people; architecture native to a region",
+        "An opinion formed without sufficient evidence; to guess or surmise"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasingly smooth and musical in sound; sweet-sounding",
+      "word": "mellifluous"
+    },
+    {
+      "question": "The _____ al was gentle in form and unambiguous in content \u2014 the tone managing the relationship while the content addressed the problem \u2014 in a calibration that was harder to achieve than either bluntness or evasion.",
+      "choices": [
+        "Mellifluous",
+        "Pugnacious",
+        "Reprove",
+        "Eclectic"
+      ],
+      "correctIndex": 2,
+      "definition": "to express disapproval of; to rebuke or scold gently",
+      "word": "reprove",
+      "contextVariant": 4
+    },
+    {
+      "question": "Seditious most nearly means:",
+      "choices": [
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Speaking fluently and at length; using or containing too many words",
+        "A large-scale violent event that causes great destruction or brings about fundamental change",
+        "Inciting or causing rebellion against the authority of a state"
+      ],
+      "correctIndex": 3,
+      "definition": "inciting or causing rebellion against the authority of a state",
+      "word": "seditious"
+    },
+    {
+      "question": "The _____ letter \u2014 three pages of context before the question \u2014 was either the product of a person who needed to establish the context before asking or a person who needed the asking to be visible as small relative to the context.",
+      "choices": [
+        "Petulant",
+        "Seditious",
+        "Voluble",
+        "Enervate"
+      ],
+      "correctIndex": 2,
+      "definition": "speaking fluently and at length; using or containing too many words",
+      "word": "voluble",
+      "contextVariant": 4
+    }
+  ]
+}

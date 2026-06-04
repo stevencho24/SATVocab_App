@@ -1,0 +1,255 @@
+{
+  "day": 143,
+  "questions": [
+    {
+      "question": "Amplify most nearly means:",
+      "choices": [
+        "To increase the volume, size, or effect of; to add detail to",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "Engaged in serious thought; thoughtful in a melancholic way"
+      ],
+      "correctIndex": 0,
+      "definition": "to increase the volume, size, or effect of; to add detail to",
+      "word": "amplify"
+    },
+    {
+      "question": "The essay _____ s the origin story not by finding it false \u2014 it is accurate in its broad outlines \u2014 but by demonstrating that the specific version being told has been shaped to emphasize what supports a current argument and minimize what complicates it.",
+      "choices": [
+        "Exhaustive",
+        "Quiescent",
+        "Debunk",
+        "Trite"
+      ],
+      "correctIndex": 2,
+      "definition": "to expose the falseness of an idea or belief; to show something is not true",
+      "word": "debunk",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Covering all possibilities; thorough and comprehensive",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited",
+        "To make a problem or situation worse; to aggravate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make a problem or situation worse; to aggravate",
+      "word": "exacerbate"
+    },
+    {
+      "question": "The _____ review \u2014 every study, every methodological variant, every effect size, every confidence interval \u2014 had consumed two years and produced a meta-analysis that was reliable in proportion to the thoroughness of the search.",
+      "choices": [
+        "Immerse",
+        "Notorious",
+        "Startle",
+        "Exhaustive"
+      ],
+      "correctIndex": 3,
+      "definition": "covering all possibilities; thorough and comprehensive",
+      "word": "exhaustive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Immerse most nearly means:",
+      "choices": [
+        "To cause to feel sudden shock or alarm; to move or jump suddenly",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "Demonstrating aggression; inclined or eager to fight"
+      ],
+      "correctIndex": 1,
+      "definition": "to plunge deeply into an activity or interest; to dip in liquid",
+      "word": "immerse"
+    },
+    {
+      "question": "The conditions were _____ to the kind of work she needed to do \u2014 the interruptions, the time pressure, the absence of the sustained unbroken attention that the work required \u2014 in a way that was not malicious and was genuinely preventing.",
+      "choices": [
+        "Ubiquitous",
+        "Quiescent",
+        "Inimical",
+        "Amplify"
+      ],
+      "correctIndex": 2,
+      "definition": "tending to obstruct or harm; hostile and unfriendly",
+      "word": "inimical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Intrude most nearly means:",
+      "choices": [
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "To come in or involve oneself without invitation; to encroach",
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "Present, appearing, or found everywhere; omnipresent"
+      ],
+      "correctIndex": 1,
+      "definition": "to come in or involve oneself without invitation; to encroach",
+      "word": "intrude"
+    },
+    {
+      "question": "The _____ design of the system \u2014 not accidental, not indifferent, but actively organized to harm the people it processed \u2014 was the conclusion of the investigation, which had spent eighteen months determining whether the pattern was intentional.",
+      "choices": [
+        "Malevolent",
+        "Pensive",
+        "Immerse",
+        "Exhaustive"
+      ],
+      "correctIndex": 0,
+      "definition": "wishing ill to others; having evil intentions",
+      "word": "malevolent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Trite most nearly means:",
+      "choices": [
+        "Overused and consequently lacking impact; lacking in freshness or originality",
+        "Covering all possibilities; thorough and comprehensive",
+        "Wishing ill to others; having evil intentions",
+        "To increase the volume, size, or effect of; to add detail to"
+      ],
+      "correctIndex": 0,
+      "definition": "overused and consequently lacking impact; lacking in freshness or originality",
+      "word": "trite"
+    },
+    {
+      "question": "The technology had become _____ in the decade since its introduction \u2014 present in every pocket, integrated into every transaction, assumed by every interface \u2014 in a way that had changed the baseline of what the unequipped person could navigate.",
+      "choices": [
+        "Ubiquitous",
+        "Rescind",
+        "Trite",
+        "Malevolent"
+      ],
+      "correctIndex": 0,
+      "definition": "present, appearing, or found everywhere; omnipresent",
+      "word": "ubiquitous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abridge most nearly means:",
+      "choices": [
+        "Wishing ill to others; having evil intentions",
+        "Present, appearing, or found everywhere; omnipresent",
+        "To shorten a book or text without losing the sense; to curtail rights",
+        "Important or well-known; jutting out or projecting; easily noticed"
+      ],
+      "correctIndex": 2,
+      "definition": "to shorten a book or text without losing the sense; to curtail rights",
+      "word": "abridge"
+    },
+    {
+      "question": "The essay examines _____ institutions \u2014 those organized around conflict rather than around the achievement of specific outcomes \u2014 and asks whether the _____ orientation serves the institution's stated purpose or primarily serves the institution's survival.",
+      "choices": [
+        "Tenacious",
+        "Abridge",
+        "Inimical",
+        "Bellicose"
+      ],
+      "correctIndex": 3,
+      "definition": "demonstrating aggression; inclined or eager to fight",
+      "word": "bellicose",
+      "contextVariant": 2
+    },
+    {
+      "question": "Notorious most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "Demonstrating aggression; inclined or eager to fight",
+        "To come in or involve oneself without invitation; to encroach"
+      ],
+      "correctIndex": 0,
+      "definition": "famous for a bad quality or deed; well-known for negative reasons",
+      "word": "notorious"
+    },
+    {
+      "question": "The essay examines the _____ tradition in portraiture \u2014 the subject caught in thought, turned slightly away, the gaze interior rather than directed at the viewer \u2014 as a specific argument about the inner life and its relationship to the visible face.",
+      "choices": [
+        "Exacerbate",
+        "Trite",
+        "Pensive",
+        "Intrude"
+      ],
+      "correctIndex": 2,
+      "definition": "engaged in serious thought; thoughtful in a melancholic way",
+      "word": "pensive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Precipitate most nearly means:",
+      "choices": [
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "Covering all possibilities; thorough and comprehensive",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause something to happen suddenly or prematurely; hasty; a substance deposited",
+      "word": "precipitate"
+    },
+    {
+      "question": "The essay examines _____ scientists not as biographical subjects but as case studies in the interaction between individual work and institutional recognition \u2014 asking how prominence is achieved, what it rewards, and what it misses.",
+      "choices": [
+        "Rescind",
+        "Prominent",
+        "Intrude",
+        "Bellicose"
+      ],
+      "correctIndex": 1,
+      "definition": "important or well-known; jutting out or projecting; easily noticed",
+      "word": "prominent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Quiescent most nearly means:",
+      "choices": [
+        "Present, appearing, or found everywhere; omnipresent",
+        "To cause to feel sudden shock or alarm; to move or jump suddenly",
+        "In a state of inactivity or dormancy; quiet and at rest",
+        "To come in or involve oneself without invitation; to encroach"
+      ],
+      "correctIndex": 2,
+      "definition": "in a state of inactivity or dormancy; quiet and at rest",
+      "word": "quiescent"
+    },
+    {
+      "question": "The essay examines the _____ ion of rights \u2014 the formal removal of legal protections that had been established \u2014 as a distinct kind of change from the failure to establish rights in the first place, noting that the _____ ion is experienced as a loss in a way that the original absence is not.",
+      "choices": [
+        "Notorious",
+        "Ubiquitous",
+        "Rescind",
+        "Precipitate"
+      ],
+      "correctIndex": 2,
+      "definition": "to revoke, cancel, or repeal a law, order, or agreement",
+      "word": "rescind",
+      "contextVariant": 2
+    },
+    {
+      "question": "Startle most nearly means:",
+      "choices": [
+        "To cause to feel sudden shock or alarm; to move or jump suddenly",
+        "Overused and consequently lacking impact; lacking in freshness or originality",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause to feel sudden shock or alarm; to move or jump suddenly",
+      "word": "startle"
+    },
+    {
+      "question": "The essay examines _____ adherence to a discredited position and asks what distinguishes principled refusal to change (the position is correct, the criticism is wrong) from motivated persistence (the position protects an interest, and the cost of abandoning it exceeds the cost of defending it).",
+      "choices": [
+        "Tenacious",
+        "Notorious",
+        "Bellicose",
+        "Intrude"
+      ],
+      "correctIndex": 0,
+      "definition": "not readily relinquishing a position or opinion; persistent and determined",
+      "word": "tenacious",
+      "contextVariant": 2
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 85,
+  "questions": [
+    {
+      "question": "Absolve most nearly means:",
+      "choices": [
+        "An unhealthy paleness",
+        "To free from blame or responsibility; to forgive",
+        "Excessive and often flattering admiration",
+        "Conforming to accepted standards of good taste and proper behavior"
+      ],
+      "correctIndex": 1,
+      "definition": "to free from blame or responsibility; to forgive",
+      "word": "absolve"
+    },
+    {
+      "question": "The new employee struggled to _____ three years' worth of company policy in her first week, often printing pages to annotate rather than trying to memorize everything at once.",
+      "choices": [
+        "Disseminate",
+        "Peevish",
+        "Incense",
+        "Assimilate"
+      ],
+      "correctIndex": 3,
+      "definition": "to absorb and incorporate; to take in",
+      "word": "assimilate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Belittle most nearly means:",
+      "choices": [
+        "To absorb and incorporate; to take in",
+        "To make seem unimportant; to put down",
+        "To spread information or ideas widely",
+        "To infer beyond the known data"
+      ],
+      "correctIndex": 1,
+      "definition": "to make seem unimportant; to put down",
+      "word": "belittle"
+    },
+    {
+      "question": "The journalist refused to _____ her source's name, even under subpoena, because doing so would expose someone who had risked their career to share the truth.",
+      "choices": [
+        "Assimilate",
+        "Intrigue",
+        "Divulge",
+        "Belittle"
+      ],
+      "correctIndex": 2,
+      "definition": "to reveal (often a secret)",
+      "word": "divulge",
+      "contextVariant": 1
+    },
+    {
+      "question": "Extrapolate most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "To infer beyond the known data",
+        "Careful to consider all circumstances and possible consequences before acting",
+        "Dull and repetitive; unvarying"
+      ],
+      "correctIndex": 1,
+      "definition": "to infer beyond the known data",
+      "word": "extrapolate"
+    },
+    {
+      "question": "The fundraising campaign managed to _____ over three million dollars in small donations, most of them from people who had never given to a political cause before.",
+      "choices": [
+        "Novice",
+        "Exigency",
+        "Monotonous",
+        "Garner"
+      ],
+      "correctIndex": 3,
+      "definition": "to gather; to obtain",
+      "word": "garner",
+      "contextVariant": 1
+    },
+    {
+      "question": "Monotonous most nearly means:",
+      "choices": [
+        "Dull and repetitive; unvarying",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "To absorb and incorporate; to take in",
+        "Careful to consider all circumstances and possible consequences before acting"
+      ],
+      "correctIndex": 0,
+      "definition": "dull and repetitive; unvarying",
+      "word": "monotonous"
+    },
+    {
+      "question": "She was a _____ at chess and could not yet anticipate more than one move ahead, while her opponent was already thinking five moves into the future.",
+      "choices": [
+        "Adulation",
+        "Incense",
+        "Exigency",
+        "Novice"
+      ],
+      "correctIndex": 3,
+      "definition": "a beginner; someone new to a skill",
+      "word": "novice",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pallor most nearly means:",
+      "choices": [
+        "An unhealthy paleness",
+        "Only loosely related; off-topic",
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "A beginner; someone new to a skill"
+      ],
+      "correctIndex": 0,
+      "definition": "an unhealthy paleness",
+      "word": "pallor"
+    },
+    {
+      "question": "When asked about the budget cuts, his response was _____ \u2014 he spent fifteen minutes discussing his childhood memories when the real question was why three departments had overspent.",
+      "choices": [
+        "Peevish",
+        "Tangential",
+        "Absolve",
+        "Extrapolate"
+      ],
+      "correctIndex": 1,
+      "definition": "only loosely related; off-topic",
+      "word": "tangential",
+      "contextVariant": 1
+    },
+    {
+      "question": "Adulation most nearly means:",
+      "choices": [
+        "Excessive and often flattering admiration",
+        "A beginner; someone new to a skill",
+        "An urgent need or demand requiring immediate action",
+        "Only loosely related; off-topic"
+      ],
+      "correctIndex": 0,
+      "definition": "excessive and often flattering admiration",
+      "word": "adulation"
+    },
+    {
+      "question": "The _____ approach to the negotiation \u2014 mapping the other party's interests before revealing her own \u2014 produced an agreement better for both parties than the one she would have accepted if she had opened with her position rather than her questions.",
+      "choices": [
+        "Assimilate",
+        "Circumspect",
+        "Disseminate",
+        "Extrapolate"
+      ],
+      "correctIndex": 1,
+      "definition": "careful to consider all circumstances and possible consequences before acting",
+      "word": "circumspect",
+      "contextVariant": 4
+    },
+    {
+      "question": "Decorous most nearly means:",
+      "choices": [
+        "Not showing due respect; boldly rude or disrespectful",
+        "A beginner; someone new to a skill",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 2,
+      "definition": "conforming to accepted standards of good taste and proper behavior",
+      "word": "decorous"
+    },
+    {
+      "question": "The virus _____ d through the school before the first case was identified \u2014 the transmission happening in conditions that the protocols had not anticipated and the detection lag meaning that containment was no longer possible by the time containment was attempted.",
+      "choices": [
+        "Furtive",
+        "Disseminate",
+        "Divulge",
+        "Exigency"
+      ],
+      "correctIndex": 1,
+      "definition": "to spread information or ideas widely",
+      "word": "disseminate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Exigency most nearly means:",
+      "choices": [
+        "To make seem unimportant; to put down",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To free from blame or responsibility; to forgive",
+        "An urgent need or demand requiring immediate action"
+      ],
+      "correctIndex": 3,
+      "definition": "an urgent need or demand requiring immediate action",
+      "word": "exigency"
+    },
+    {
+      "question": "The _____ exchange at the edge of the event \u2014 the envelope passed, the brief conversation that both parties ended before completing \u2014 was visible to several people in the room and was documented by one of them with the specific intention of having a record.",
+      "choices": [
+        "Adulation",
+        "Furtive",
+        "Garner",
+        "Exigency"
+      ],
+      "correctIndex": 1,
+      "definition": "attempting to avoid notice; secretive and sly",
+      "word": "furtive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Impudent most nearly means:",
+      "choices": [
+        "Easily irritated; childishly sulky",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Not showing due respect; boldly rude or disrespectful",
+        "Dull and repetitive; unvarying"
+      ],
+      "correctIndex": 2,
+      "definition": "not showing due respect; boldly rude or disrespectful",
+      "word": "impudent"
+    },
+    {
+      "question": "The decision to omit her name from the acknowledgments _____ d her colleagues on her behalf more than it incensed her \u2014 she had expected it, and the expectation had removed the possibility of surprise that is necessary for genuine outrage.",
+      "choices": [
+        "Incense",
+        "Extrapolate",
+        "Exigency",
+        "Intrigue"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone extremely angry; also a fragrant substance burned for its scent",
+      "word": "incense",
+      "contextVariant": 4
+    },
+    {
+      "question": "Intrigue most nearly means:",
+      "choices": [
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To gather; to obtain",
+        "Dull and repetitive; unvarying",
+        "Conforming to accepted standards of good taste and proper behavior"
+      ],
+      "correctIndex": 0,
+      "definition": "to arouse curiosity or fascination; also a secret plot or scheme",
+      "word": "intrigue"
+    },
+    {
+      "question": "The _____ quality of the review suggested that the reviewer had expected something the book hadn't been trying to do and was annoyed that it hadn't done it \u2014 a fair basis for disappointment, perhaps, and not for the characterization of the book.",
+      "choices": [
+        "Incense",
+        "Belittle",
+        "Peevish",
+        "Tangential"
+      ],
+      "correctIndex": 2,
+      "definition": "easily irritated; childishly sulky",
+      "word": "peevish",
+      "contextVariant": 4
+    }
+  ]
+}

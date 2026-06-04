@@ -1,0 +1,255 @@
+{
+  "day": 45,
+  "questions": [
+    {
+      "question": "Abstain most nearly means:",
+      "choices": [
+        "Flawless; without fault",
+        "To choose not to do something; to refrain",
+        "A fraud; someone who pretends to have expertise",
+        "Approval; praise"
+      ],
+      "correctIndex": 1,
+      "definition": "to choose not to do something; to refrain",
+      "word": "abstain"
+    },
+    {
+      "question": "She didn\u2019t need constant _____, but a simple \u2018good job\u2019 kept her motivated during training.",
+      "choices": [
+        "Approbation",
+        "Copious",
+        "Conversant",
+        "Inexplicable"
+      ],
+      "correctIndex": 0,
+      "definition": "approval; praise",
+      "word": "approbation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Charlatan most nearly means:",
+      "choices": [
+        "A temporary agreement to stop fighting",
+        "Showing good judgment; wise",
+        "A fraud; someone who pretends to have expertise",
+        "Willing to please; agreeable"
+      ],
+      "correctIndex": 2,
+      "definition": "a fraud; someone who pretends to have expertise",
+      "word": "charlatan"
+    },
+    {
+      "question": "He was so _____ that he agreed to every plan, even the ones he clearly didn\u2019t understand.",
+      "choices": [
+        "Complaisant",
+        "Rectify",
+        "Truce",
+        "Judicious"
+      ],
+      "correctIndex": 0,
+      "definition": "willing to please; agreeable",
+      "word": "complaisant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Copious most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "To grow or develop successfully; to thrive",
+        "Unable to be explained; puzzling",
+        "Abundant; plentiful"
+      ],
+      "correctIndex": 3,
+      "definition": "abundant; plentiful",
+      "word": "copious"
+    },
+    {
+      "question": "Students chose to _____ the ban and held the protest anyway, accepting the risk of suspension.",
+      "choices": [
+        "Judicious",
+        "Copious",
+        "Impeccable",
+        "Defy"
+      ],
+      "correctIndex": 3,
+      "definition": "to resist openly; to refuse to obey",
+      "word": "defy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Derived most nearly means:",
+      "choices": [
+        "Obtained from; developed from a source",
+        "Unable to be explained; puzzling",
+        "Reasoning; the underlying justification",
+        "To correct; to make right"
+      ],
+      "correctIndex": 0,
+      "definition": "obtained from; developed from a source",
+      "word": "derived"
+    },
+    {
+      "question": "In a supportive classroom, shy students often _____ and begin asking bold questions.",
+      "choices": [
+        "Complaisant",
+        "Embellish",
+        "Flourish",
+        "Truce"
+      ],
+      "correctIndex": 2,
+      "definition": "to grow or develop successfully; to thrive",
+      "word": "flourish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Imperceptible most nearly means:",
+      "choices": [
+        "A temporary agreement to stop fighting",
+        "To decorate; to add details, sometimes exaggerating",
+        "Unable to be explained; puzzling",
+        "Too slight to be noticed"
+      ],
+      "correctIndex": 3,
+      "definition": "too slight to be noticed",
+      "word": "imperceptible"
+    },
+    {
+      "question": "The power outage was _____ at first, until engineers found a single overheated transformer.",
+      "choices": [
+        "Pacify",
+        "Inexplicable",
+        "Conversant",
+        "Abstain"
+      ],
+      "correctIndex": 1,
+      "definition": "unable to be explained; puzzling",
+      "word": "inexplicable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conversant most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "To take back; to withdraw a statement",
+        "Familiar and comfortable with a topic",
+        "To choose not to do something; to refrain"
+      ],
+      "correctIndex": 2,
+      "definition": "familiar and comfortable with a topic",
+      "word": "conversant"
+    },
+    {
+      "question": "The architect chose not to _____ the fa\u00e7ade, keeping the building simple and functional.",
+      "choices": [
+        "Abstain",
+        "Retract",
+        "Truce",
+        "Embellish"
+      ],
+      "correctIndex": 3,
+      "definition": "to decorate; to add details, sometimes exaggerating",
+      "word": "embellish",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Reasoning; the underlying justification",
+        "Flawless; without fault",
+        "A temporary agreement to stop fighting",
+        "To take back; to withdraw a statement"
+      ],
+      "correctIndex": 1,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "She made a _____ choice to wait a day before responding to the angry email.",
+      "choices": [
+        "Abstain",
+        "Defy",
+        "Judicious",
+        "Complaisant"
+      ],
+      "correctIndex": 2,
+      "definition": "showing good judgment; wise",
+      "word": "judicious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Minute most nearly means:",
+      "choices": [
+        "To grow or develop successfully; to thrive",
+        "Showing good judgment; wise",
+        "Flawless; without fault",
+        "Very small; tiny"
+      ],
+      "correctIndex": 3,
+      "definition": "very small; tiny",
+      "word": "minute"
+    },
+    {
+      "question": "She tried to _____ the toddler with snacks, but he wanted attention more than food.",
+      "choices": [
+        "Pacify",
+        "Rationale",
+        "Imperceptible",
+        "Defy"
+      ],
+      "correctIndex": 0,
+      "definition": "to calm down; to bring peace to",
+      "word": "pacify",
+      "contextVariant": 2
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "Reasoning; the underlying justification",
+        "Very small; tiny",
+        "Familiar and comfortable with a topic"
+      ],
+      "correctIndex": 1,
+      "definition": "reasoning; the underlying justification",
+      "word": "rationale"
+    },
+    {
+      "question": "She tried to _____ the misunderstanding by restating what she had meant in the meeting.",
+      "choices": [
+        "Rationale",
+        "Inexplicable",
+        "Minute",
+        "Rectify"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct; to make right",
+      "word": "rectify",
+      "contextVariant": 2
+    },
+    {
+      "question": "Retract most nearly means:",
+      "choices": [
+        "A fraud; someone who pretends to have expertise",
+        "To decorate; to add details, sometimes exaggerating",
+        "To calm down; to bring peace to",
+        "To take back; to withdraw a statement"
+      ],
+      "correctIndex": 3,
+      "definition": "to take back; to withdraw a statement",
+      "word": "retract"
+    },
+    {
+      "question": "The ceasefire was only a _____; both sides kept weapons nearby and mistrust remained.",
+      "choices": [
+        "Truce",
+        "Copious",
+        "Flourish",
+        "Minute"
+      ],
+      "correctIndex": 0,
+      "definition": "a temporary agreement to stop fighting",
+      "word": "truce",
+      "contextVariant": 2
+    }
+  ]
+}

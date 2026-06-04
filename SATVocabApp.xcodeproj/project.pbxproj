@@ -7,11 +7,108 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */; };
-		06461CF72F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */; };
-		06461D7F2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */; };
-		06461D802F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */; };
-		06461D812F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */; };
+		062FA3352FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D02FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.wav */; };
+		062FA3362FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30A2FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.wav */; };
+		062FA3372FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3132FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.wav */; };
+		062FA3382FA4CB37002B49EA /* vocabulary_lesson_Day8_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D42FA4CB37002B49EA /* vocabulary_lesson_Day8_2026-04-04.wav */; };
+		062FA3392FA4CB37002B49EA /* vocabulary_lesson_Day81_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3012FA4CB37002B49EA /* vocabulary_lesson_Day81_2026-04-28.wav */; };
+		062FA33A2FA4CB37002B49EA /* vocabulary_lesson_Day144_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3242FA4CB37002B49EA /* vocabulary_lesson_Day144_2026-04-28.wav */; };
+		062FA33B2FA4CB37002B49EA /* vocabulary_lesson_Day143_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3232FA4CB37002B49EA /* vocabulary_lesson_Day143_2026-04-28.wav */; };
+		062FA33C2FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D72FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-04.wav */; };
+		062FA33D2FA4CB37002B49EA /* vocabulary_lesson_Day89_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3072FA4CB37002B49EA /* vocabulary_lesson_Day89_2026-04-28.wav */; };
+		062FA33E2FA4CB37002B49EA /* vocabulary_lesson_Day54_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F32FA4CB37002B49EA /* vocabulary_lesson_Day54_2026-04-24.wav */; };
+		062FA33F2FA4CB37002B49EA /* vocabulary_lesson_Day78_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FE2FA4CB37002B49EA /* vocabulary_lesson_Day78_2026-04-28.wav */; };
+		062FA3402FA4CB37002B49EA /* vocabulary_lesson_Day122_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3192FA4CB37002B49EA /* vocabulary_lesson_Day122_2026-04-28.wav */; };
+		062FA3412FA4CB37002B49EA /* vocabulary_lesson_Day53_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F22FA4CB37002B49EA /* vocabulary_lesson_Day53_2026-04-24.wav */; };
+		062FA3422FA4CB37002B49EA /* vocabulary_lesson_Day93_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3092FA4CB37002B49EA /* vocabulary_lesson_Day93_2026-04-28.wav */; };
+		062FA3432FA4CB37002B49EA /* vocabulary_lesson_Day151_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3292FA4CB37002B49EA /* vocabulary_lesson_Day151_2026-04-28.wav */; };
+		062FA3442FA4CB37002B49EA /* vocabulary_lesson_Day45_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2EC2FA4CB37002B49EA /* vocabulary_lesson_Day45_2026-04-24.wav */; };
+		062FA3452FA4CB37002B49EA /* vocabulary_lesson_Day47_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2EE2FA4CB37002B49EA /* vocabulary_lesson_Day47_2026-04-24.wav */; };
+		062FA3462FA4CB37002B49EA /* vocabulary_lesson_Day110_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3112FA4CB37002B49EA /* vocabulary_lesson_Day110_2026-04-28.wav */; };
+		062FA3472FA4CB37002B49EA /* vocabulary_lesson_Day130_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31F2FA4CB37002B49EA /* vocabulary_lesson_Day130_2026-04-28.wav */; };
+		062FA3482FA4CB37002B49EA /* vocabulary_lesson_Day73_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FB2FA4CB37002B49EA /* vocabulary_lesson_Day73_2026-04-28.wav */; };
+		062FA3492FA4CB37002B49EA /* vocabulary_lesson_Day148_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3262FA4CB37002B49EA /* vocabulary_lesson_Day148_2026-04-28.wav */; };
+		062FA34A2FA4CB37002B49EA /* vocabulary_lesson_Day162_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3302FA4CB37002B49EA /* vocabulary_lesson_Day162_2026-04-28.wav */; };
+		062FA34B2FA4CB37002B49EA /* vocabulary_lesson_Day40_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E92FA4CB37002B49EA /* vocabulary_lesson_Day40_2026-04-24.wav */; };
+		062FA34C2FA4CB37002B49EA /* vocabulary_lesson_Day36_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E52FA4CB37002B49EA /* vocabulary_lesson_Day36_2026-04-24.wav */; };
+		062FA34D2FA4CB37002B49EA /* vocabulary_lesson_Day25_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E32FA4CB37002B49EA /* vocabulary_lesson_Day25_2026-04-04.wav */; };
+		062FA34E2FA4CB37002B49EA /* vocabulary_lesson_Day46_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2ED2FA4CB37002B49EA /* vocabulary_lesson_Day46_2026-04-24.wav */; };
+		062FA34F2FA4CB37002B49EA /* vocabulary_lesson_Day131_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3202FA4CB37002B49EA /* vocabulary_lesson_Day131_2026-04-28.wav */; };
+		062FA3502FA4CB37002B49EA /* vocabulary_lesson_Day23_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E12FA4CB37002B49EA /* vocabulary_lesson_Day23_2026-04-04.wav */; };
+		062FA3512FA4CB37002B49EA /* vocabulary_lesson_Day24_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E22FA4CB37002B49EA /* vocabulary_lesson_Day24_2026-04-04.wav */; };
+		062FA3522FA4CB37002B49EA /* vocabulary_lesson_Day156_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32C2FA4CB37002B49EA /* vocabulary_lesson_Day156_2026-04-28.wav */; };
+		062FA3532FA4CB37002B49EA /* vocabulary_lesson_Day12_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D92FA4CB37002B49EA /* vocabulary_lesson_Day12_2026-04-04.wav */; };
+		062FA3542FA4CB37002B49EA /* vocabulary_lesson_Day37_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E62FA4CB37002B49EA /* vocabulary_lesson_Day37_2026-04-24.wav */; };
+		062FA3552FA4CB37002B49EA /* vocabulary_lesson_Day165_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3332FA4CB37002B49EA /* vocabulary_lesson_Day165_2026-04-28.wav */; };
+		062FA3562FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-11.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DE2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-11.wav */; };
+		062FA3572FA4CB37002B49EA /* vocabulary_lesson_Day51_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F02FA4CB37002B49EA /* vocabulary_lesson_Day51_2026-04-24.wav */; };
+		062FA3582FA4CB37002B49EA /* vocabulary_lesson_Day123_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31A2FA4CB37002B49EA /* vocabulary_lesson_Day123_2026-04-28.wav */; };
+		062FA3592FA4CB37002B49EA /* vocabulary_lesson_Day59_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F62FA4CB37002B49EA /* vocabulary_lesson_Day59_2026-04-28.wav */; };
+		062FA35A2FA4CB37002B49EA /* vocabulary_lesson_Day75_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FD2FA4CB37002B49EA /* vocabulary_lesson_Day75_2026-04-28.wav */; };
+		062FA35B2FA4CB37002B49EA /* vocabulary_lesson_Day57_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F42FA4CB37002B49EA /* vocabulary_lesson_Day57_2026-04-28.wav */; };
+		062FA35C2FA4CB37002B49EA /* vocabulary_lesson_Day10_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D62FA4CB37002B49EA /* vocabulary_lesson_Day10_2026-04-04.wav */; };
+		062FA35D2FA4CB37002B49EA /* vocabulary_lesson_Day38_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E72FA4CB37002B49EA /* vocabulary_lesson_Day38_2026-04-24.wav */; };
+		062FA35E2FA4CB37002B49EA /* vocabulary_lesson_Day80_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3002FA4CB37002B49EA /* vocabulary_lesson_Day80_2026-04-28.wav */; };
+		062FA35F2FA4CB37002B49EA /* vocabulary_lesson_Day106_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30D2FA4CB37002B49EA /* vocabulary_lesson_Day106_2026-04-28.wav */; };
+		062FA3602FA4CB37002B49EA /* vocabulary_lesson_Day60_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F72FA4CB37002B49EA /* vocabulary_lesson_Day60_2026-04-28.wav */; };
+		062FA3612FA4CB37002B49EA /* vocabulary_lesson_Day95_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30B2FA4CB37002B49EA /* vocabulary_lesson_Day95_2026-04-28.wav */; };
+		062FA3622FA4CB37002B49EA /* vocabulary_lesson_Day88_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3062FA4CB37002B49EA /* vocabulary_lesson_Day88_2026-04-28.wav */; };
+		062FA3632FA4CB37002B49EA /* vocabulary_lesson_Day108_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30F2FA4CB37002B49EA /* vocabulary_lesson_Day108_2026-04-28.wav */; };
+		062FA3642FA4CB37002B49EA /* vocabulary_lesson_Day129_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31E2FA4CB37002B49EA /* vocabulary_lesson_Day129_2026-04-28.wav */; };
+		062FA3652FA4CB37002B49EA /* vocabulary_lesson_Day163_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3312FA4CB37002B49EA /* vocabulary_lesson_Day163_2026-04-28.wav */; };
+		062FA3662FA4CB37002B49EA /* vocabulary_lesson_Day26_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E42FA4CB37002B49EA /* vocabulary_lesson_Day26_2026-04-04.wav */; };
+		062FA3672FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DD2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-04.wav */; };
+		062FA3682FA4CB37002B49EA /* vocabulary_lesson_Day107_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30E2FA4CB37002B49EA /* vocabulary_lesson_Day107_2026-04-28.wav */; };
+		062FA3692FA4CB37002B49EA /* vocabulary_lesson_Day124_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31B2FA4CB37002B49EA /* vocabulary_lesson_Day124_2026-04-28.wav */; };
+		062FA36A2FA4CB37002B49EA /* vocabulary_lesson_Day141_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3212FA4CB37002B49EA /* vocabulary_lesson_Day141_2026-04-28.wav */; };
+		062FA36B2FA4CB37002B49EA /* vocabulary_lesson_Day142_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3222FA4CB37002B49EA /* vocabulary_lesson_Day142_2026-04-28.wav */; };
+		062FA36C2FA4CB37002B49EA /* vocabulary_lesson_Day145_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3252FA4CB37002B49EA /* vocabulary_lesson_Day145_2026-04-28.wav */; };
+		062FA36D2FA4CB37002B49EA /* vocabulary_lesson_Day128_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31D2FA4CB37002B49EA /* vocabulary_lesson_Day128_2026-04-28.wav */; };
+		062FA36E2FA4CB37002B49EA /* vocabulary_lesson_Day74_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FC2FA4CB37002B49EA /* vocabulary_lesson_Day74_2026-04-28.wav */; };
+		062FA36F2FA4CB37002B49EA /* vocabulary_lesson_Day9_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D52FA4CB37002B49EA /* vocabulary_lesson_Day9_2026-04-04.wav */; };
+		062FA3702FA4CB37002B49EA /* vocabulary_lesson_Day155_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32B2FA4CB37002B49EA /* vocabulary_lesson_Day155_2026-04-28.wav */; };
+		062FA3712FA4CB37002B49EA /* vocabulary_lesson_Day120_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3172FA4CB37002B49EA /* vocabulary_lesson_Day120_2026-04-28.wav */; };
+		062FA3722FA4CB37002B49EA /* vocabulary_lesson_Day52_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F12FA4CB37002B49EA /* vocabulary_lesson_Day52_2026-04-24.wav */; };
+		062FA3732FA4CB37002B49EA /* vocabulary_lesson_Day4_2026-04-03.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D22FA4CB37002B49EA /* vocabulary_lesson_Day4_2026-04-03.wav */; };
+		062FA3742FA4CB37002B49EA /* vocabulary_lesson_Day22_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E02FA4CB37002B49EA /* vocabulary_lesson_Day22_2026-04-04.wav */; };
+		062FA3752FA4CB37002B49EA /* vocabulary_lesson_Day85_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3032FA4CB37002B49EA /* vocabulary_lesson_Day85_2026-04-28.wav */; };
+		062FA3762FA4CB37002B49EA /* vocabulary_lesson_Day17_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DC2FA4CB37002B49EA /* vocabulary_lesson_Day17_2026-04-04.wav */; };
+		062FA3772FA4CB37002B49EA /* vocabulary_lesson_Day87_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3052FA4CB37002B49EA /* vocabulary_lesson_Day87_2026-04-28.wav */; };
+		062FA3782FA4CB37002B49EA /* vocabulary_lesson_Day92_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3082FA4CB37002B49EA /* vocabulary_lesson_Day92_2026-04-28.wav */; };
+		062FA3792FA4CB37002B49EA /* vocabulary_lesson_Day16_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DB2FA4CB37002B49EA /* vocabulary_lesson_Day16_2026-04-04.wav */; };
+		062FA37A2FA4CB37002B49EA /* vocabulary_lesson_Day43_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2EA2FA4CB37002B49EA /* vocabulary_lesson_Day43_2026-04-24.wav */; };
+		062FA37B2FA4CB37002B49EA /* vocabulary_lesson_Day44_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2EB2FA4CB37002B49EA /* vocabulary_lesson_Day44_2026-04-24.wav */; };
+		062FA37C2FA4CB37002B49EA /* vocabulary_lesson_Day164_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3322FA4CB37002B49EA /* vocabulary_lesson_Day164_2026-04-28.wav */; };
+		062FA37D2FA4CB37002B49EA /* vocabulary_lesson_Day3_2026-04-03.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D12FA4CB37002B49EA /* vocabulary_lesson_Day3_2026-04-03.wav */; };
+		062FA37E2FA4CB37002B49EA /* vocabulary_lesson_Day116_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3152FA4CB37002B49EA /* vocabulary_lesson_Day116_2026-04-28.wav */; };
+		062FA37F2FA4CB37002B49EA /* vocabulary_lesson_Day1_2026-04-03.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2CF2FA4CB37002B49EA /* vocabulary_lesson_Day1_2026-04-03.wav */; };
+		062FA3802FA4CB37002B49EA /* vocabulary_lesson_Day150_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3282FA4CB37002B49EA /* vocabulary_lesson_Day150_2026-04-28.wav */; };
+		062FA3812FA4CB37002B49EA /* vocabulary_lesson_Day79_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FF2FA4CB37002B49EA /* vocabulary_lesson_Day79_2026-04-28.wav */; };
+		062FA3822FA4CB37002B49EA /* vocabulary_lesson_Day5_2026-04-03.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D32FA4CB37002B49EA /* vocabulary_lesson_Day5_2026-04-03.wav */; };
+		062FA3832FA4CB37002B49EA /* vocabulary_lesson_Day159_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32F2FA4CB37002B49EA /* vocabulary_lesson_Day159_2026-04-28.wav */; };
+		062FA3842FA4CB37002B49EA /* vocabulary_lesson_Day50_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2EF2FA4CB37002B49EA /* vocabulary_lesson_Day50_2026-04-24.wav */; };
+		062FA3852FA4CB37002B49EA /* vocabulary_lesson_Day39_2026-04-24.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2E82FA4CB37002B49EA /* vocabulary_lesson_Day39_2026-04-24.wav */; };
+		062FA3862FA4CB37002B49EA /* vocabulary_lesson_Day58_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F52FA4CB37002B49EA /* vocabulary_lesson_Day58_2026-04-28.wav */; };
+		062FA3872FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-06.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D82FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-06.wav */; };
+		062FA3882FA4CB37002B49EA /* vocabulary_lesson_Day82_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3022FA4CB37002B49EA /* vocabulary_lesson_Day82_2026-04-28.wav */; };
+		062FA3892FA4CB37002B49EA /* vocabulary_lesson_Day149_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3272FA4CB37002B49EA /* vocabulary_lesson_Day149_2026-04-28.wav */; };
+		062FA38A2FA4CB37002B49EA /* vocabulary_lesson_Day72_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2FA2FA4CB37002B49EA /* vocabulary_lesson_Day72_2026-04-28.wav */; };
+		062FA38B2FA4CB37002B49EA /* vocabulary_lesson_Day166_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3342FA4CB37002B49EA /* vocabulary_lesson_Day166_2026-04-28.wav */; };
+		062FA38C2FA4CB37002B49EA /* vocabulary_lesson_Day121_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3182FA4CB37002B49EA /* vocabulary_lesson_Day121_2026-04-28.wav */; };
+		062FA38D2FA4CB37002B49EA /* vocabulary_lesson_Day61_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F82FA4CB37002B49EA /* vocabulary_lesson_Day61_2026-04-28.wav */; };
+		062FA38E2FA4CB37002B49EA /* vocabulary_lesson_Day15_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DA2FA4CB37002B49EA /* vocabulary_lesson_Day15_2026-04-04.wav */; };
+		062FA38F2FA4CB37002B49EA /* vocabulary_lesson_Day117_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3162FA4CB37002B49EA /* vocabulary_lesson_Day117_2026-04-28.wav */; };
+		062FA3902FA4CB37002B49EA /* vocabulary_lesson_Day96_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30C2FA4CB37002B49EA /* vocabulary_lesson_Day96_2026-04-28.wav */; };
+		062FA3912FA4CB37002B49EA /* vocabulary_lesson_Day113_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3122FA4CB37002B49EA /* vocabulary_lesson_Day113_2026-04-28.wav */; };
+		062FA3922FA4CB37002B49EA /* vocabulary_lesson_Day157_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32D2FA4CB37002B49EA /* vocabulary_lesson_Day157_2026-04-28.wav */; };
+		062FA3932FA4CB37002B49EA /* vocabulary_lesson_Day19_2026-04-04.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2DF2FA4CB37002B49EA /* vocabulary_lesson_Day19_2026-04-04.wav */; };
+		062FA3942FA4CB37002B49EA /* vocabulary_lesson_Day86_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3042FA4CB37002B49EA /* vocabulary_lesson_Day86_2026-04-28.wav */; };
+		062FA3952FA4CB37002B49EA /* vocabulary_lesson_Day127_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA31C2FA4CB37002B49EA /* vocabulary_lesson_Day127_2026-04-28.wav */; };
+		062FA3962FA4CB37002B49EA /* vocabulary_lesson_Day158_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32E2FA4CB37002B49EA /* vocabulary_lesson_Day158_2026-04-28.wav */; };
+		062FA3972FA4CB37002B49EA /* vocabulary_lesson_Day71_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2F92FA4CB37002B49EA /* vocabulary_lesson_Day71_2026-04-28.wav */; };
+		062FA3982FA4CB37002B49EA /* vocabulary_lesson_Day115_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3142FA4CB37002B49EA /* vocabulary_lesson_Day115_2026-04-28.wav */; };
+		062FA3992FA4CB37002B49EA /* vocabulary_lesson_Day109_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3102FA4CB37002B49EA /* vocabulary_lesson_Day109_2026-04-28.wav */; };
+		062FA39A2FA4CB37002B49EA /* vocabulary_lesson_Day152_2026-04-28.wav in Resources */ = {isa = PBXBuildFile; fileRef = 062FA32A2FA4CB37002B49EA /* vocabulary_lesson_Day152_2026-04-28.wav */; };
 		06461D992F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */; };
 /* End PBXBuildFile section */
 
@@ -33,14 +130,111 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		062FA2CF2FA4CB37002B49EA /* vocabulary_lesson_Day1_2026-04-03.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day1_2026-04-03.wav"; sourceTree = "<group>"; };
+		062FA2D02FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day2_2026-04-03.wav"; sourceTree = "<group>"; };
+		062FA2D12FA4CB37002B49EA /* vocabulary_lesson_Day3_2026-04-03.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day3_2026-04-03.wav"; sourceTree = "<group>"; };
+		062FA2D22FA4CB37002B49EA /* vocabulary_lesson_Day4_2026-04-03.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day4_2026-04-03.wav"; sourceTree = "<group>"; };
+		062FA2D32FA4CB37002B49EA /* vocabulary_lesson_Day5_2026-04-03.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day5_2026-04-03.wav"; sourceTree = "<group>"; };
+		062FA2D42FA4CB37002B49EA /* vocabulary_lesson_Day8_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day8_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2D52FA4CB37002B49EA /* vocabulary_lesson_Day9_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day9_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2D62FA4CB37002B49EA /* vocabulary_lesson_Day10_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day10_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2D72FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day11_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2D82FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-06.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day11_2026-04-06.wav"; sourceTree = "<group>"; };
+		062FA2D92FA4CB37002B49EA /* vocabulary_lesson_Day12_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day12_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2DA2FA4CB37002B49EA /* vocabulary_lesson_Day15_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day15_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2DB2FA4CB37002B49EA /* vocabulary_lesson_Day16_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day16_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2DC2FA4CB37002B49EA /* vocabulary_lesson_Day17_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day17_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2DD2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day18_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2DE2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-11.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day18_2026-04-11.wav"; sourceTree = "<group>"; };
+		062FA2DF2FA4CB37002B49EA /* vocabulary_lesson_Day19_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day19_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E02FA4CB37002B49EA /* vocabulary_lesson_Day22_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day22_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E12FA4CB37002B49EA /* vocabulary_lesson_Day23_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day23_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E22FA4CB37002B49EA /* vocabulary_lesson_Day24_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day24_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E32FA4CB37002B49EA /* vocabulary_lesson_Day25_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day25_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E42FA4CB37002B49EA /* vocabulary_lesson_Day26_2026-04-04.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day26_2026-04-04.wav"; sourceTree = "<group>"; };
+		062FA2E52FA4CB37002B49EA /* vocabulary_lesson_Day36_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day36_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2E62FA4CB37002B49EA /* vocabulary_lesson_Day37_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day37_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2E72FA4CB37002B49EA /* vocabulary_lesson_Day38_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day38_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2E82FA4CB37002B49EA /* vocabulary_lesson_Day39_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day39_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2E92FA4CB37002B49EA /* vocabulary_lesson_Day40_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day40_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2EA2FA4CB37002B49EA /* vocabulary_lesson_Day43_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day43_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2EB2FA4CB37002B49EA /* vocabulary_lesson_Day44_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day44_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2EC2FA4CB37002B49EA /* vocabulary_lesson_Day45_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day45_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2ED2FA4CB37002B49EA /* vocabulary_lesson_Day46_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day46_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2EE2FA4CB37002B49EA /* vocabulary_lesson_Day47_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day47_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2EF2FA4CB37002B49EA /* vocabulary_lesson_Day50_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day50_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2F02FA4CB37002B49EA /* vocabulary_lesson_Day51_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day51_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2F12FA4CB37002B49EA /* vocabulary_lesson_Day52_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day52_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2F22FA4CB37002B49EA /* vocabulary_lesson_Day53_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day53_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2F32FA4CB37002B49EA /* vocabulary_lesson_Day54_2026-04-24.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day54_2026-04-24.wav"; sourceTree = "<group>"; };
+		062FA2F42FA4CB37002B49EA /* vocabulary_lesson_Day57_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day57_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2F52FA4CB37002B49EA /* vocabulary_lesson_Day58_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day58_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2F62FA4CB37002B49EA /* vocabulary_lesson_Day59_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day59_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2F72FA4CB37002B49EA /* vocabulary_lesson_Day60_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day60_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2F82FA4CB37002B49EA /* vocabulary_lesson_Day61_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day61_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2F92FA4CB37002B49EA /* vocabulary_lesson_Day71_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day71_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FA2FA4CB37002B49EA /* vocabulary_lesson_Day72_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day72_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FB2FA4CB37002B49EA /* vocabulary_lesson_Day73_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day73_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FC2FA4CB37002B49EA /* vocabulary_lesson_Day74_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day74_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FD2FA4CB37002B49EA /* vocabulary_lesson_Day75_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day75_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FE2FA4CB37002B49EA /* vocabulary_lesson_Day78_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day78_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA2FF2FA4CB37002B49EA /* vocabulary_lesson_Day79_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day79_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3002FA4CB37002B49EA /* vocabulary_lesson_Day80_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day80_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3012FA4CB37002B49EA /* vocabulary_lesson_Day81_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day81_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3022FA4CB37002B49EA /* vocabulary_lesson_Day82_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day82_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3032FA4CB37002B49EA /* vocabulary_lesson_Day85_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day85_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3042FA4CB37002B49EA /* vocabulary_lesson_Day86_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day86_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3052FA4CB37002B49EA /* vocabulary_lesson_Day87_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day87_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3062FA4CB37002B49EA /* vocabulary_lesson_Day88_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day88_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3072FA4CB37002B49EA /* vocabulary_lesson_Day89_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day89_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3082FA4CB37002B49EA /* vocabulary_lesson_Day92_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day92_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3092FA4CB37002B49EA /* vocabulary_lesson_Day93_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day93_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30A2FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day94_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30B2FA4CB37002B49EA /* vocabulary_lesson_Day95_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day95_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30C2FA4CB37002B49EA /* vocabulary_lesson_Day96_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day96_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30D2FA4CB37002B49EA /* vocabulary_lesson_Day106_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day106_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30E2FA4CB37002B49EA /* vocabulary_lesson_Day107_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day107_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA30F2FA4CB37002B49EA /* vocabulary_lesson_Day108_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day108_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3102FA4CB37002B49EA /* vocabulary_lesson_Day109_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day109_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3112FA4CB37002B49EA /* vocabulary_lesson_Day110_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day110_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3122FA4CB37002B49EA /* vocabulary_lesson_Day113_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day113_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3132FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day114_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3142FA4CB37002B49EA /* vocabulary_lesson_Day115_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day115_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3152FA4CB37002B49EA /* vocabulary_lesson_Day116_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day116_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3162FA4CB37002B49EA /* vocabulary_lesson_Day117_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day117_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3172FA4CB37002B49EA /* vocabulary_lesson_Day120_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day120_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3182FA4CB37002B49EA /* vocabulary_lesson_Day121_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day121_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3192FA4CB37002B49EA /* vocabulary_lesson_Day122_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day122_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31A2FA4CB37002B49EA /* vocabulary_lesson_Day123_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day123_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31B2FA4CB37002B49EA /* vocabulary_lesson_Day124_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day124_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31C2FA4CB37002B49EA /* vocabulary_lesson_Day127_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day127_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31D2FA4CB37002B49EA /* vocabulary_lesson_Day128_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day128_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31E2FA4CB37002B49EA /* vocabulary_lesson_Day129_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day129_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA31F2FA4CB37002B49EA /* vocabulary_lesson_Day130_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day130_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3202FA4CB37002B49EA /* vocabulary_lesson_Day131_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day131_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3212FA4CB37002B49EA /* vocabulary_lesson_Day141_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day141_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3222FA4CB37002B49EA /* vocabulary_lesson_Day142_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day142_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3232FA4CB37002B49EA /* vocabulary_lesson_Day143_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day143_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3242FA4CB37002B49EA /* vocabulary_lesson_Day144_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day144_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3252FA4CB37002B49EA /* vocabulary_lesson_Day145_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day145_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3262FA4CB37002B49EA /* vocabulary_lesson_Day148_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day148_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3272FA4CB37002B49EA /* vocabulary_lesson_Day149_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day149_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3282FA4CB37002B49EA /* vocabulary_lesson_Day150_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day150_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3292FA4CB37002B49EA /* vocabulary_lesson_Day151_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day151_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32A2FA4CB37002B49EA /* vocabulary_lesson_Day152_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day152_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32B2FA4CB37002B49EA /* vocabulary_lesson_Day155_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day155_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32C2FA4CB37002B49EA /* vocabulary_lesson_Day156_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day156_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32D2FA4CB37002B49EA /* vocabulary_lesson_Day157_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day157_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32E2FA4CB37002B49EA /* vocabulary_lesson_Day158_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day158_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA32F2FA4CB37002B49EA /* vocabulary_lesson_Day159_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day159_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3302FA4CB37002B49EA /* vocabulary_lesson_Day162_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day162_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3312FA4CB37002B49EA /* vocabulary_lesson_Day163_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day163_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3322FA4CB37002B49EA /* vocabulary_lesson_Day164_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day164_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3332FA4CB37002B49EA /* vocabulary_lesson_Day165_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day165_2026-04-28.wav"; sourceTree = "<group>"; };
+		062FA3342FA4CB37002B49EA /* vocabulary_lesson_Day166_2026-04-28.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day166_2026-04-28.wav"; sourceTree = "<group>"; };
 		06461A082F4636510008278F /* SATVocabApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SATVocabApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		06461A182F4636530008278F /* SATVocabAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SATVocabAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		06461A222F4636530008278F /* SATVocabAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SATVocabAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day1_2026-02-18.wav"; sourceTree = "<group>"; };
-		06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day2_2026-02-19 2.wav"; sourceTree = "<group>"; };
-		06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day3_2026-02-21.wav"; sourceTree = "<group>"; };
-		06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day4_2026-02-21.wav"; sourceTree = "<group>"; };
-		06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "vocabulary_lesson_Day5_2026-02-21.wav"; sourceTree = "<group>"; };
 		06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "Fanfare Sound Effects (mp3cut.net).mp3"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -103,15 +297,112 @@
 		064619FF2F4636510008278F = {
 			isa = PBXGroup;
 			children = (
-				06461D7C2F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav */,
-				06461D7D2F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav */,
-				06461D7E2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav */,
+				062FA2CF2FA4CB37002B49EA /* vocabulary_lesson_Day1_2026-04-03.wav */,
+				062FA2D02FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.wav */,
+				062FA2D12FA4CB37002B49EA /* vocabulary_lesson_Day3_2026-04-03.wav */,
+				062FA2D22FA4CB37002B49EA /* vocabulary_lesson_Day4_2026-04-03.wav */,
+				062FA2D32FA4CB37002B49EA /* vocabulary_lesson_Day5_2026-04-03.wav */,
+				062FA2D42FA4CB37002B49EA /* vocabulary_lesson_Day8_2026-04-04.wav */,
+				062FA2D52FA4CB37002B49EA /* vocabulary_lesson_Day9_2026-04-04.wav */,
+				062FA2D62FA4CB37002B49EA /* vocabulary_lesson_Day10_2026-04-04.wav */,
+				062FA2D72FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-04.wav */,
+				062FA2D82FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-06.wav */,
+				062FA2D92FA4CB37002B49EA /* vocabulary_lesson_Day12_2026-04-04.wav */,
+				062FA2DA2FA4CB37002B49EA /* vocabulary_lesson_Day15_2026-04-04.wav */,
+				062FA2DB2FA4CB37002B49EA /* vocabulary_lesson_Day16_2026-04-04.wav */,
+				062FA2DC2FA4CB37002B49EA /* vocabulary_lesson_Day17_2026-04-04.wav */,
+				062FA2DD2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-04.wav */,
+				062FA2DE2FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-11.wav */,
+				062FA2DF2FA4CB37002B49EA /* vocabulary_lesson_Day19_2026-04-04.wav */,
+				062FA2E02FA4CB37002B49EA /* vocabulary_lesson_Day22_2026-04-04.wav */,
+				062FA2E12FA4CB37002B49EA /* vocabulary_lesson_Day23_2026-04-04.wav */,
+				062FA2E22FA4CB37002B49EA /* vocabulary_lesson_Day24_2026-04-04.wav */,
+				062FA2E32FA4CB37002B49EA /* vocabulary_lesson_Day25_2026-04-04.wav */,
+				062FA2E42FA4CB37002B49EA /* vocabulary_lesson_Day26_2026-04-04.wav */,
+				062FA2E52FA4CB37002B49EA /* vocabulary_lesson_Day36_2026-04-24.wav */,
+				062FA2E62FA4CB37002B49EA /* vocabulary_lesson_Day37_2026-04-24.wav */,
+				062FA2E72FA4CB37002B49EA /* vocabulary_lesson_Day38_2026-04-24.wav */,
+				062FA2E82FA4CB37002B49EA /* vocabulary_lesson_Day39_2026-04-24.wav */,
+				062FA2E92FA4CB37002B49EA /* vocabulary_lesson_Day40_2026-04-24.wav */,
+				062FA2EA2FA4CB37002B49EA /* vocabulary_lesson_Day43_2026-04-24.wav */,
+				062FA2EB2FA4CB37002B49EA /* vocabulary_lesson_Day44_2026-04-24.wav */,
+				062FA2EC2FA4CB37002B49EA /* vocabulary_lesson_Day45_2026-04-24.wav */,
+				062FA2ED2FA4CB37002B49EA /* vocabulary_lesson_Day46_2026-04-24.wav */,
+				062FA2EE2FA4CB37002B49EA /* vocabulary_lesson_Day47_2026-04-24.wav */,
+				062FA2EF2FA4CB37002B49EA /* vocabulary_lesson_Day50_2026-04-24.wav */,
+				062FA2F02FA4CB37002B49EA /* vocabulary_lesson_Day51_2026-04-24.wav */,
+				062FA2F12FA4CB37002B49EA /* vocabulary_lesson_Day52_2026-04-24.wav */,
+				062FA2F22FA4CB37002B49EA /* vocabulary_lesson_Day53_2026-04-24.wav */,
+				062FA2F32FA4CB37002B49EA /* vocabulary_lesson_Day54_2026-04-24.wav */,
+				062FA2F42FA4CB37002B49EA /* vocabulary_lesson_Day57_2026-04-28.wav */,
+				062FA2F52FA4CB37002B49EA /* vocabulary_lesson_Day58_2026-04-28.wav */,
+				062FA2F62FA4CB37002B49EA /* vocabulary_lesson_Day59_2026-04-28.wav */,
+				062FA2F72FA4CB37002B49EA /* vocabulary_lesson_Day60_2026-04-28.wav */,
+				062FA2F82FA4CB37002B49EA /* vocabulary_lesson_Day61_2026-04-28.wav */,
+				062FA2F92FA4CB37002B49EA /* vocabulary_lesson_Day71_2026-04-28.wav */,
+				062FA2FA2FA4CB37002B49EA /* vocabulary_lesson_Day72_2026-04-28.wav */,
+				062FA2FB2FA4CB37002B49EA /* vocabulary_lesson_Day73_2026-04-28.wav */,
+				062FA2FC2FA4CB37002B49EA /* vocabulary_lesson_Day74_2026-04-28.wav */,
+				062FA2FD2FA4CB37002B49EA /* vocabulary_lesson_Day75_2026-04-28.wav */,
+				062FA2FE2FA4CB37002B49EA /* vocabulary_lesson_Day78_2026-04-28.wav */,
+				062FA2FF2FA4CB37002B49EA /* vocabulary_lesson_Day79_2026-04-28.wav */,
+				062FA3002FA4CB37002B49EA /* vocabulary_lesson_Day80_2026-04-28.wav */,
+				062FA3012FA4CB37002B49EA /* vocabulary_lesson_Day81_2026-04-28.wav */,
+				062FA3022FA4CB37002B49EA /* vocabulary_lesson_Day82_2026-04-28.wav */,
+				062FA3032FA4CB37002B49EA /* vocabulary_lesson_Day85_2026-04-28.wav */,
+				062FA3042FA4CB37002B49EA /* vocabulary_lesson_Day86_2026-04-28.wav */,
+				062FA3052FA4CB37002B49EA /* vocabulary_lesson_Day87_2026-04-28.wav */,
+				062FA3062FA4CB37002B49EA /* vocabulary_lesson_Day88_2026-04-28.wav */,
+				062FA3072FA4CB37002B49EA /* vocabulary_lesson_Day89_2026-04-28.wav */,
+				062FA3082FA4CB37002B49EA /* vocabulary_lesson_Day92_2026-04-28.wav */,
+				062FA3092FA4CB37002B49EA /* vocabulary_lesson_Day93_2026-04-28.wav */,
+				062FA30A2FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.wav */,
+				062FA30B2FA4CB37002B49EA /* vocabulary_lesson_Day95_2026-04-28.wav */,
+				062FA30C2FA4CB37002B49EA /* vocabulary_lesson_Day96_2026-04-28.wav */,
+				062FA30D2FA4CB37002B49EA /* vocabulary_lesson_Day106_2026-04-28.wav */,
+				062FA30E2FA4CB37002B49EA /* vocabulary_lesson_Day107_2026-04-28.wav */,
+				062FA30F2FA4CB37002B49EA /* vocabulary_lesson_Day108_2026-04-28.wav */,
+				062FA3102FA4CB37002B49EA /* vocabulary_lesson_Day109_2026-04-28.wav */,
+				062FA3112FA4CB37002B49EA /* vocabulary_lesson_Day110_2026-04-28.wav */,
+				062FA3122FA4CB37002B49EA /* vocabulary_lesson_Day113_2026-04-28.wav */,
+				062FA3132FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.wav */,
+				062FA3142FA4CB37002B49EA /* vocabulary_lesson_Day115_2026-04-28.wav */,
+				062FA3152FA4CB37002B49EA /* vocabulary_lesson_Day116_2026-04-28.wav */,
+				062FA3162FA4CB37002B49EA /* vocabulary_lesson_Day117_2026-04-28.wav */,
+				062FA3172FA4CB37002B49EA /* vocabulary_lesson_Day120_2026-04-28.wav */,
+				062FA3182FA4CB37002B49EA /* vocabulary_lesson_Day121_2026-04-28.wav */,
+				062FA3192FA4CB37002B49EA /* vocabulary_lesson_Day122_2026-04-28.wav */,
+				062FA31A2FA4CB37002B49EA /* vocabulary_lesson_Day123_2026-04-28.wav */,
+				062FA31B2FA4CB37002B49EA /* vocabulary_lesson_Day124_2026-04-28.wav */,
+				062FA31C2FA4CB37002B49EA /* vocabulary_lesson_Day127_2026-04-28.wav */,
+				062FA31D2FA4CB37002B49EA /* vocabulary_lesson_Day128_2026-04-28.wav */,
+				062FA31E2FA4CB37002B49EA /* vocabulary_lesson_Day129_2026-04-28.wav */,
+				062FA31F2FA4CB37002B49EA /* vocabulary_lesson_Day130_2026-04-28.wav */,
+				062FA3202FA4CB37002B49EA /* vocabulary_lesson_Day131_2026-04-28.wav */,
+				062FA3212FA4CB37002B49EA /* vocabulary_lesson_Day141_2026-04-28.wav */,
+				062FA3222FA4CB37002B49EA /* vocabulary_lesson_Day142_2026-04-28.wav */,
+				062FA3232FA4CB37002B49EA /* vocabulary_lesson_Day143_2026-04-28.wav */,
+				062FA3242FA4CB37002B49EA /* vocabulary_lesson_Day144_2026-04-28.wav */,
+				062FA3252FA4CB37002B49EA /* vocabulary_lesson_Day145_2026-04-28.wav */,
+				062FA3262FA4CB37002B49EA /* vocabulary_lesson_Day148_2026-04-28.wav */,
+				062FA3272FA4CB37002B49EA /* vocabulary_lesson_Day149_2026-04-28.wav */,
+				062FA3282FA4CB37002B49EA /* vocabulary_lesson_Day150_2026-04-28.wav */,
+				062FA3292FA4CB37002B49EA /* vocabulary_lesson_Day151_2026-04-28.wav */,
+				062FA32A2FA4CB37002B49EA /* vocabulary_lesson_Day152_2026-04-28.wav */,
+				062FA32B2FA4CB37002B49EA /* vocabulary_lesson_Day155_2026-04-28.wav */,
+				062FA32C2FA4CB37002B49EA /* vocabulary_lesson_Day156_2026-04-28.wav */,
+				062FA32D2FA4CB37002B49EA /* vocabulary_lesson_Day157_2026-04-28.wav */,
+				062FA32E2FA4CB37002B49EA /* vocabulary_lesson_Day158_2026-04-28.wav */,
+				062FA32F2FA4CB37002B49EA /* vocabulary_lesson_Day159_2026-04-28.wav */,
+				062FA3302FA4CB37002B49EA /* vocabulary_lesson_Day162_2026-04-28.wav */,
+				062FA3312FA4CB37002B49EA /* vocabulary_lesson_Day163_2026-04-28.wav */,
+				062FA3322FA4CB37002B49EA /* vocabulary_lesson_Day164_2026-04-28.wav */,
+				062FA3332FA4CB37002B49EA /* vocabulary_lesson_Day165_2026-04-28.wav */,
+				062FA3342FA4CB37002B49EA /* vocabulary_lesson_Day166_2026-04-28.wav */,
 				06461A0A2F4636510008278F /* SATVocabApp */,
 				06461A1B2F4636530008278F /* SATVocabAppTests */,
 				06461A252F4636530008278F /* SATVocabAppUITests */,
 				06461A092F4636510008278F /* Products */,
-				06461B2F2F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav */,
-				06461CF62F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav */,
 				06461D982F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 */,
 			);
 			sourceTree = "<group>";
@@ -246,12 +537,109 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				06461D7F2F4BA6A20008278F /* vocabulary_lesson_Day5_2026-02-21.wav in Resources */,
-				06461D802F4BA6A20008278F /* vocabulary_lesson_Day3_2026-02-21.wav in Resources */,
-				06461D812F4BA6A20008278F /* vocabulary_lesson_Day4_2026-02-21.wav in Resources */,
 				06461D992F4E4D8C0008278F /* Fanfare Sound Effects (mp3cut.net).mp3 in Resources */,
-				06461CF72F47C3C00008278F /* vocabulary_lesson_Day2_2026-02-19 2.wav in Resources */,
-				06461B302F469E490008278F /* vocabulary_lesson_Day1_2026-02-18.wav in Resources */,
+				062FA3352FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.wav in Resources */,
+				062FA3362FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.wav in Resources */,
+				062FA3372FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.wav in Resources */,
+				062FA3382FA4CB37002B49EA /* vocabulary_lesson_Day8_2026-04-04.wav in Resources */,
+				062FA3392FA4CB37002B49EA /* vocabulary_lesson_Day81_2026-04-28.wav in Resources */,
+				062FA33A2FA4CB37002B49EA /* vocabulary_lesson_Day144_2026-04-28.wav in Resources */,
+				062FA33B2FA4CB37002B49EA /* vocabulary_lesson_Day143_2026-04-28.wav in Resources */,
+				062FA33C2FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-04.wav in Resources */,
+				062FA33D2FA4CB37002B49EA /* vocabulary_lesson_Day89_2026-04-28.wav in Resources */,
+				062FA33E2FA4CB37002B49EA /* vocabulary_lesson_Day54_2026-04-24.wav in Resources */,
+				062FA33F2FA4CB37002B49EA /* vocabulary_lesson_Day78_2026-04-28.wav in Resources */,
+				062FA3402FA4CB37002B49EA /* vocabulary_lesson_Day122_2026-04-28.wav in Resources */,
+				062FA3412FA4CB37002B49EA /* vocabulary_lesson_Day53_2026-04-24.wav in Resources */,
+				062FA3422FA4CB37002B49EA /* vocabulary_lesson_Day93_2026-04-28.wav in Resources */,
+				062FA3432FA4CB37002B49EA /* vocabulary_lesson_Day151_2026-04-28.wav in Resources */,
+				062FA3442FA4CB37002B49EA /* vocabulary_lesson_Day45_2026-04-24.wav in Resources */,
+				062FA3452FA4CB37002B49EA /* vocabulary_lesson_Day47_2026-04-24.wav in Resources */,
+				062FA3462FA4CB37002B49EA /* vocabulary_lesson_Day110_2026-04-28.wav in Resources */,
+				062FA3472FA4CB37002B49EA /* vocabulary_lesson_Day130_2026-04-28.wav in Resources */,
+				062FA3482FA4CB37002B49EA /* vocabulary_lesson_Day73_2026-04-28.wav in Resources */,
+				062FA3492FA4CB37002B49EA /* vocabulary_lesson_Day148_2026-04-28.wav in Resources */,
+				062FA34A2FA4CB37002B49EA /* vocabulary_lesson_Day162_2026-04-28.wav in Resources */,
+				062FA34B2FA4CB37002B49EA /* vocabulary_lesson_Day40_2026-04-24.wav in Resources */,
+				062FA34C2FA4CB37002B49EA /* vocabulary_lesson_Day36_2026-04-24.wav in Resources */,
+				062FA34D2FA4CB37002B49EA /* vocabulary_lesson_Day25_2026-04-04.wav in Resources */,
+				062FA34E2FA4CB37002B49EA /* vocabulary_lesson_Day46_2026-04-24.wav in Resources */,
+				062FA34F2FA4CB37002B49EA /* vocabulary_lesson_Day131_2026-04-28.wav in Resources */,
+				062FA3502FA4CB37002B49EA /* vocabulary_lesson_Day23_2026-04-04.wav in Resources */,
+				062FA3512FA4CB37002B49EA /* vocabulary_lesson_Day24_2026-04-04.wav in Resources */,
+				062FA3522FA4CB37002B49EA /* vocabulary_lesson_Day156_2026-04-28.wav in Resources */,
+				062FA3532FA4CB37002B49EA /* vocabulary_lesson_Day12_2026-04-04.wav in Resources */,
+				062FA3542FA4CB37002B49EA /* vocabulary_lesson_Day37_2026-04-24.wav in Resources */,
+				062FA3552FA4CB37002B49EA /* vocabulary_lesson_Day165_2026-04-28.wav in Resources */,
+				062FA3562FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-11.wav in Resources */,
+				062FA3572FA4CB37002B49EA /* vocabulary_lesson_Day51_2026-04-24.wav in Resources */,
+				062FA3582FA4CB37002B49EA /* vocabulary_lesson_Day123_2026-04-28.wav in Resources */,
+				062FA3592FA4CB37002B49EA /* vocabulary_lesson_Day59_2026-04-28.wav in Resources */,
+				062FA35A2FA4CB37002B49EA /* vocabulary_lesson_Day75_2026-04-28.wav in Resources */,
+				062FA35B2FA4CB37002B49EA /* vocabulary_lesson_Day57_2026-04-28.wav in Resources */,
+				062FA35C2FA4CB37002B49EA /* vocabulary_lesson_Day10_2026-04-04.wav in Resources */,
+				062FA35D2FA4CB37002B49EA /* vocabulary_lesson_Day38_2026-04-24.wav in Resources */,
+				062FA35E2FA4CB37002B49EA /* vocabulary_lesson_Day80_2026-04-28.wav in Resources */,
+				062FA35F2FA4CB37002B49EA /* vocabulary_lesson_Day106_2026-04-28.wav in Resources */,
+				062FA3602FA4CB37002B49EA /* vocabulary_lesson_Day60_2026-04-28.wav in Resources */,
+				062FA3612FA4CB37002B49EA /* vocabulary_lesson_Day95_2026-04-28.wav in Resources */,
+				062FA3622FA4CB37002B49EA /* vocabulary_lesson_Day88_2026-04-28.wav in Resources */,
+				062FA3632FA4CB37002B49EA /* vocabulary_lesson_Day108_2026-04-28.wav in Resources */,
+				062FA3642FA4CB37002B49EA /* vocabulary_lesson_Day129_2026-04-28.wav in Resources */,
+				062FA3652FA4CB37002B49EA /* vocabulary_lesson_Day163_2026-04-28.wav in Resources */,
+				062FA3662FA4CB37002B49EA /* vocabulary_lesson_Day26_2026-04-04.wav in Resources */,
+				062FA3672FA4CB37002B49EA /* vocabulary_lesson_Day18_2026-04-04.wav in Resources */,
+				062FA3682FA4CB37002B49EA /* vocabulary_lesson_Day107_2026-04-28.wav in Resources */,
+				062FA3692FA4CB37002B49EA /* vocabulary_lesson_Day124_2026-04-28.wav in Resources */,
+				062FA36A2FA4CB37002B49EA /* vocabulary_lesson_Day141_2026-04-28.wav in Resources */,
+				062FA36B2FA4CB37002B49EA /* vocabulary_lesson_Day142_2026-04-28.wav in Resources */,
+				062FA36C2FA4CB37002B49EA /* vocabulary_lesson_Day145_2026-04-28.wav in Resources */,
+				062FA36D2FA4CB37002B49EA /* vocabulary_lesson_Day128_2026-04-28.wav in Resources */,
+				062FA36E2FA4CB37002B49EA /* vocabulary_lesson_Day74_2026-04-28.wav in Resources */,
+				062FA36F2FA4CB37002B49EA /* vocabulary_lesson_Day9_2026-04-04.wav in Resources */,
+				062FA3702FA4CB37002B49EA /* vocabulary_lesson_Day155_2026-04-28.wav in Resources */,
+				062FA3712FA4CB37002B49EA /* vocabulary_lesson_Day120_2026-04-28.wav in Resources */,
+				062FA3722FA4CB37002B49EA /* vocabulary_lesson_Day52_2026-04-24.wav in Resources */,
+				062FA3732FA4CB37002B49EA /* vocabulary_lesson_Day4_2026-04-03.wav in Resources */,
+				062FA3742FA4CB37002B49EA /* vocabulary_lesson_Day22_2026-04-04.wav in Resources */,
+				062FA3752FA4CB37002B49EA /* vocabulary_lesson_Day85_2026-04-28.wav in Resources */,
+				062FA3762FA4CB37002B49EA /* vocabulary_lesson_Day17_2026-04-04.wav in Resources */,
+				062FA3772FA4CB37002B49EA /* vocabulary_lesson_Day87_2026-04-28.wav in Resources */,
+				062FA3782FA4CB37002B49EA /* vocabulary_lesson_Day92_2026-04-28.wav in Resources */,
+				062FA3792FA4CB37002B49EA /* vocabulary_lesson_Day16_2026-04-04.wav in Resources */,
+				062FA37A2FA4CB37002B49EA /* vocabulary_lesson_Day43_2026-04-24.wav in Resources */,
+				062FA37B2FA4CB37002B49EA /* vocabulary_lesson_Day44_2026-04-24.wav in Resources */,
+				062FA37C2FA4CB37002B49EA /* vocabulary_lesson_Day164_2026-04-28.wav in Resources */,
+				062FA37D2FA4CB37002B49EA /* vocabulary_lesson_Day3_2026-04-03.wav in Resources */,
+				062FA37E2FA4CB37002B49EA /* vocabulary_lesson_Day116_2026-04-28.wav in Resources */,
+				062FA37F2FA4CB37002B49EA /* vocabulary_lesson_Day1_2026-04-03.wav in Resources */,
+				062FA3802FA4CB37002B49EA /* vocabulary_lesson_Day150_2026-04-28.wav in Resources */,
+				062FA3812FA4CB37002B49EA /* vocabulary_lesson_Day79_2026-04-28.wav in Resources */,
+				062FA3822FA4CB37002B49EA /* vocabulary_lesson_Day5_2026-04-03.wav in Resources */,
+				062FA3832FA4CB37002B49EA /* vocabulary_lesson_Day159_2026-04-28.wav in Resources */,
+				062FA3842FA4CB37002B49EA /* vocabulary_lesson_Day50_2026-04-24.wav in Resources */,
+				062FA3852FA4CB37002B49EA /* vocabulary_lesson_Day39_2026-04-24.wav in Resources */,
+				062FA3862FA4CB37002B49EA /* vocabulary_lesson_Day58_2026-04-28.wav in Resources */,
+				062FA3872FA4CB37002B49EA /* vocabulary_lesson_Day11_2026-04-06.wav in Resources */,
+				062FA3882FA4CB37002B49EA /* vocabulary_lesson_Day82_2026-04-28.wav in Resources */,
+				062FA3892FA4CB37002B49EA /* vocabulary_lesson_Day149_2026-04-28.wav in Resources */,
+				062FA38A2FA4CB37002B49EA /* vocabulary_lesson_Day72_2026-04-28.wav in Resources */,
+				062FA38B2FA4CB37002B49EA /* vocabulary_lesson_Day166_2026-04-28.wav in Resources */,
+				062FA38C2FA4CB37002B49EA /* vocabulary_lesson_Day121_2026-04-28.wav in Resources */,
+				062FA38D2FA4CB37002B49EA /* vocabulary_lesson_Day61_2026-04-28.wav in Resources */,
+				062FA38E2FA4CB37002B49EA /* vocabulary_lesson_Day15_2026-04-04.wav in Resources */,
+				062FA38F2FA4CB37002B49EA /* vocabulary_lesson_Day117_2026-04-28.wav in Resources */,
+				062FA3902FA4CB37002B49EA /* vocabulary_lesson_Day96_2026-04-28.wav in Resources */,
+				062FA3912FA4CB37002B49EA /* vocabulary_lesson_Day113_2026-04-28.wav in Resources */,
+				062FA3922FA4CB37002B49EA /* vocabulary_lesson_Day157_2026-04-28.wav in Resources */,
+				062FA3932FA4CB37002B49EA /* vocabulary_lesson_Day19_2026-04-04.wav in Resources */,
+				062FA3942FA4CB37002B49EA /* vocabulary_lesson_Day86_2026-04-28.wav in Resources */,
+				062FA3952FA4CB37002B49EA /* vocabulary_lesson_Day127_2026-04-28.wav in Resources */,
+				062FA3962FA4CB37002B49EA /* vocabulary_lesson_Day158_2026-04-28.wav in Resources */,
+				062FA3972FA4CB37002B49EA /* vocabulary_lesson_Day71_2026-04-28.wav in Resources */,
+				062FA3982FA4CB37002B49EA /* vocabulary_lesson_Day115_2026-04-28.wav in Resources */,
+				062FA3992FA4CB37002B49EA /* vocabulary_lesson_Day109_2026-04-28.wav in Resources */,
+				062FA39A2FA4CB37002B49EA /* vocabulary_lesson_Day152_2026-04-28.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

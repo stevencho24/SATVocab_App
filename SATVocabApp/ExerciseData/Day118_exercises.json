@@ -1,0 +1,505 @@
+{
+  "day": 118,
+  "questions": [
+    {
+      "question": "Abash most nearly means:",
+      "choices": [
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "A scarcity or lack of something; an inadequate supply",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "The occurrence of events by chance in a happy or beneficial way"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause someone to feel embarrassed or ashamed; to disconcert",
+      "word": "abash"
+    },
+    {
+      "question": "The _____ commitment to fairness that the organization proclaimed was not visible in the concrete decisions about resource allocation \u2014 and the gap between the _____ value and the operational reality was legible to everyone the allocation affected.",
+      "choices": [
+        "Heterogeneous",
+        "Expedient",
+        "Abstract",
+        "Nurture"
+      ],
+      "correctIndex": 2,
+      "definition": "existing in thought but not having physical existence; to extract or summarize",
+      "word": "abstract",
+      "contextVariant": 4
+    },
+    {
+      "question": "Allegory most nearly means:",
+      "choices": [
+        "Formal and severe disapproval; to express severe criticism officially",
+        "A story in which characters and events represent abstract moral qualities",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Bitter and abusive language; violent verbal criticism"
+      ],
+      "correctIndex": 1,
+      "definition": "a story in which characters and events represent abstract moral qualities",
+      "word": "allegory"
+    },
+    {
+      "question": "The essay examines how repeated encounters with a hostile environment _____ the way people process information \u2014 the changed processing being an adaptation that is functional in the hostile environment and a cost in environments where it isn't necessary.",
+      "choices": [
+        "Obsolete",
+        "Astute",
+        "Dearth",
+        "Alter"
+      ],
+      "correctIndex": 3,
+      "definition": "to change in character or composition; to modify",
+      "word": "alter",
+      "contextVariant": 2
+    },
+    {
+      "question": "Amend most nearly means:",
+      "choices": [
+        "Diverse in character or content; made up of dissimilar elements",
+        "Noisy and difficult to control; unruly",
+        "To make minor changes to correct or improve; to alter formally",
+        "Having or showing great intensity of feeling; ardent"
+      ],
+      "correctIndex": 2,
+      "definition": "to make minor changes to correct or improve; to alter formally",
+      "word": "amend"
+    },
+    {
+      "question": "She studied _____ not as historical background but as a living system whose effects were present in every institution she examined \u2014 the past not over but operating through the specific ways the present had been organized.",
+      "choices": [
+        "Censure",
+        "Pilfer",
+        "Apartheid",
+        "Philanthropist"
+      ],
+      "correctIndex": 2,
+      "definition": "a system of institutionalized racial segregation and discrimination",
+      "word": "apartheid",
+      "contextVariant": 3
+    },
+    {
+      "question": "Astute most nearly means:",
+      "choices": [
+        "To care for and protect while encouraging growth; to cherish",
+        "Very complicated or detailed; having many interrelated parts",
+        "Having an ability to accurately assess situations; shrewd and clever",
+        "Not resulting from deliberate planning; accidental or unintentional"
+      ],
+      "correctIndex": 2,
+      "definition": "having an ability to accurately assess situations; shrewd and clever",
+      "word": "astute"
+    },
+    {
+      "question": "The _____ of the historical figure \u2014 the revision of the received view, the removal of the honor that the previous generation had extended \u2014 was either an appropriate recalibration of the historical record or an anachronistic application of current standards to past conditions.",
+      "choices": [
+        "Vituperation",
+        "Despondent",
+        "Allegory",
+        "Censure"
+      ],
+      "correctIndex": 3,
+      "definition": "formal and severe disapproval; to express severe criticism officially",
+      "word": "censure",
+      "contextVariant": 4
+    },
+    {
+      "question": "Chagrin most nearly means:",
+      "choices": [
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "Embarrassment and annoyance because of failure or humiliation",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "To issue a medical prescription; to recommend or authoritatively set down as a rule"
+      ],
+      "correctIndex": 1,
+      "definition": "embarrassment and annoyance because of failure or humiliation",
+      "word": "chagrin"
+    },
+    {
+      "question": "The _____ climate of the coast \u2014 mild, reliably so, the temperature range narrow enough that the wardrobe could be planned \u2014 had attracted the specific population of people who valued consistency over drama, and that population had shaped the culture.",
+      "choices": [
+        "Nurture",
+        "Vituperation",
+        "Parsimonious",
+        "Congenial"
+      ],
+      "correctIndex": 3,
+      "definition": "pleasant because suited to one's taste; friendly and agreeable",
+      "word": "congenial",
+      "contextVariant": 4
+    },
+    {
+      "question": "Correlation most nearly means:",
+      "choices": [
+        "To change in character or composition; to modify",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Bitter and abusive language; violent verbal criticism"
+      ],
+      "correctIndex": 1,
+      "definition": "a mutual relationship between two or more things; the degree to which they are related",
+      "word": "correlation"
+    },
+    {
+      "question": "The _____ of affordable housing in the city was the downstream effect of a set of policy choices that had been made over decades and that each, individually, could be defended on its own terms \u2014 the aggregate producing a shortage that none of the individual choices had been intended to produce.",
+      "choices": [
+        "Insubordinate",
+        "Chagrin",
+        "Dearth",
+        "Serendipity"
+      ],
+      "correctIndex": 2,
+      "definition": "a scarcity or lack of something; an inadequate supply",
+      "word": "dearth",
+      "contextVariant": 3
+    },
+    {
+      "question": "Despondent most nearly means:",
+      "choices": [
+        "In low spirits from loss of hope or courage; very disheartened",
+        "Embarrassment and annoyance because of failure or humiliation",
+        "Easily influenced; having a character that is readily molded",
+        "Defying authority; not submissive to the authority of a superior"
+      ],
+      "correctIndex": 0,
+      "definition": "in low spirits from loss of hope or courage; very disheartened",
+      "word": "despondent"
+    },
+    {
+      "question": "The _____ alliance \u2014 the parties cooperating despite deep mutual distrust because their immediate interests aligned \u2014 was stable only for the duration of the shared interest and dissolved in the specific way that alliances built on interest rather than principle do.",
+      "choices": [
+        "Abstract",
+        "Expedient",
+        "Obstreperous",
+        "Plebeian"
+      ],
+      "correctIndex": 1,
+      "definition": "useful for a particular purpose; convenient but possibly improper",
+      "word": "expedient",
+      "contextVariant": 4
+    },
+    {
+      "question": "Facile most nearly means:",
+      "choices": [
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Having or showing great intensity of feeling; ardent",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue"
+      ],
+      "correctIndex": 3,
+      "definition": "appearing to be achieved without effort; ignoring the true complexity of an issue",
+      "word": "facile"
+    },
+    {
+      "question": "The essay examines _____ belief not as a psychological category but as a social function \u2014 what _____ believers do for the communities that hold them, what they enable, and what they risk \u2014 finding the function more ambiguous than either celebration or criticism usually allows.",
+      "choices": [
+        "Virulent",
+        "Fervent",
+        "Veneration",
+        "Philanthropist"
+      ],
+      "correctIndex": 1,
+      "definition": "having or showing great intensity of feeling; ardent",
+      "word": "fervent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Grandiose most nearly means:",
+      "choices": [
+        "Embarrassment and annoyance because of failure or humiliation",
+        "Bitter and abusive language; violent verbal criticism",
+        "Impressively large or elaborate; pompously exaggerated",
+        "Deep respect and reverence; treating someone or something with great honor"
+      ],
+      "correctIndex": 2,
+      "definition": "impressively large or elaborate; pompously exaggerated",
+      "word": "grandiose"
+    },
+    {
+      "question": "Managing a _____ team effectively requires a different skill set than managing a homogeneous one \u2014 the communication overhead is higher, the coordination more explicit, and the returns, when the management is done well, are greater.",
+      "choices": [
+        "Immaculate",
+        "Virulent",
+        "Heterogeneous",
+        "Intricate"
+      ],
+      "correctIndex": 2,
+      "definition": "diverse in character or content; made up of dissimilar elements",
+      "word": "heterogeneous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Immaculate most nearly means:",
+      "choices": [
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "Diverse in character or content; made up of dissimilar elements",
+        "Noisy and difficult to control; unruly",
+        "Attempting to impress by affecting greater importance than is actually possessed"
+      ],
+      "correctIndex": 0,
+      "definition": "perfectly clean or tidy; free from moral wrong; flawless",
+      "word": "immaculate"
+    },
+    {
+      "question": "The _____ period in the formation of the institution \u2014 the early years when norms were established, when the founding culture was laid down \u2014 was the one that determined what the institution would be when it was no longer _____ .",
+      "choices": [
+        "Impressionable",
+        "Despondent",
+        "Pretentious",
+        "Abash"
+      ],
+      "correctIndex": 0,
+      "definition": "easily influenced; having a character that is readily molded",
+      "word": "impressionable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Inadvertent most nearly means:",
+      "choices": [
+        "Extremely severe or harmful; bitterly hostile",
+        "Easily influenced; having a character that is readily molded",
+        "To make minor changes to correct or improve; to alter formally",
+        "Not resulting from deliberate planning; accidental or unintentional"
+      ],
+      "correctIndex": 3,
+      "definition": "not resulting from deliberate planning; accidental or unintentional",
+      "word": "inadvertent"
+    },
+    {
+      "question": "She had been described as _____ at three previous institutions and had eventually understood that the label tracked the gap between what her supervisors expected and what she produced \u2014 a gap she had reduced at each institution without being able to close it entirely.",
+      "choices": [
+        "Insubordinate",
+        "Veneration",
+        "Chagrin",
+        "Allegory"
+      ],
+      "correctIndex": 0,
+      "definition": "defying authority; not submissive to the authority of a superior",
+      "word": "insubordinate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Intricate most nearly means:",
+      "choices": [
+        "Extremely severe or harmful; bitterly hostile",
+        "Formal and severe disapproval; to express severe criticism officially",
+        "Very complicated or detailed; having many interrelated parts",
+        "Of or belonging to the common people; lacking refinement; ordinary"
+      ],
+      "correctIndex": 2,
+      "definition": "very complicated or detailed; having many interrelated parts",
+      "word": "intricate"
+    },
+    {
+      "question": "The walk _____ d the conversation in a way that sitting in the office hadn't \u2014 the movement and the air changing the quality of attention that both parties brought to the same discussion they had been having, unresolved, for two weeks.",
+      "choices": [
+        "Correlation",
+        "Virulent",
+        "Spare",
+        "Invigorate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone feel more lively and energetic; to animate",
+      "word": "invigorate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nurture most nearly means:",
+      "choices": [
+        "To care for and protect while encouraging growth; to cherish",
+        "Additional to what is required; lean and plain; to use sparingly",
+        "To damage or spoil the purity or goodness of; to tarnish",
+        "Diverse in character or content; made up of dissimilar elements"
+      ],
+      "correctIndex": 0,
+      "definition": "to care for and protect while encouraging growth; to cherish",
+      "word": "nurture"
+    },
+    {
+      "question": "The vocabulary of the field had become partially _____ \u2014 terms that had been precise when introduced having acquired associations, been absorbed into general use, or been superseded by more specific alternatives \u2014 in a way that made translating between generations of the literature complicated.",
+      "choices": [
+        "Obsolete",
+        "Immaculate",
+        "Serendipity",
+        "Censure"
+      ],
+      "correctIndex": 0,
+      "definition": "no longer produced or used; out of date",
+      "word": "obsolete",
+      "contextVariant": 3
+    },
+    {
+      "question": "Obstreperous most nearly means:",
+      "choices": [
+        "Noisy and difficult to control; unruly",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "A person who donates money and resources to promote human welfare",
+        "Having or showing great intensity of feeling; ardent"
+      ],
+      "correctIndex": 0,
+      "definition": "noisy and difficult to control; unruly",
+      "word": "obstreperous"
+    },
+    {
+      "question": "The essay examines the _____ institutional funding model \u2014 the minimum support given to the maximum number of projects \u2014 and argues that it produces a different kind of output than generous funding of fewer projects, not necessarily worse, but different in ways that should be understood rather than assumed.",
+      "choices": [
+        "Parsimonious",
+        "Despondent",
+        "Obsolete",
+        "Abstract"
+      ],
+      "correctIndex": 0,
+      "definition": "excessively unwilling to spend money or use resources; extremely frugal",
+      "word": "parsimonious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Philanthropist most nearly means:",
+      "choices": [
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "A person who donates money and resources to promote human welfare",
+        "Having an ability to accurately assess situations; shrewd and clever",
+        "Easily influenced; having a character that is readily molded"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who donates money and resources to promote human welfare",
+      "word": "philanthropist"
+    },
+    {
+      "question": "The intellectual _____ ing \u2014 the uncredited use of another researcher's ideas, the slight reformulation that obscured the source \u2014 was more consequential than the material theft it resembled because the currency being stolen was the one that determined whose career advanced.",
+      "choices": [
+        "Heterogeneous",
+        "Insubordinate",
+        "Virulent",
+        "Pilfer"
+      ],
+      "correctIndex": 3,
+      "definition": "to steal things of small value; to filch",
+      "word": "pilfer",
+      "contextVariant": 3
+    },
+    {
+      "question": "Plebeian most nearly means:",
+      "choices": [
+        "Impressively large or elaborate; pompously exaggerated",
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "To steal things of small value; to filch",
+        "Attempting to impress by affecting greater importance than is actually possessed"
+      ],
+      "correctIndex": 1,
+      "definition": "of or belonging to the common people; lacking refinement; ordinary",
+      "word": "plebeian"
+    },
+    {
+      "question": "She was careful not to _____ solutions when she had only been asked to diagnose \u2014 the line between describing the problem and specifying the answer being a line that, when crossed, changed her role from analyst to decision-maker in ways she hadn't been authorized for.",
+      "choices": [
+        "Apartheid",
+        "Prescribe",
+        "Correlation",
+        "Insubordinate"
+      ],
+      "correctIndex": 1,
+      "definition": "to issue a medical prescription; to recommend or authoritatively set down as a rule",
+      "word": "prescribe",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pretentious most nearly means:",
+      "choices": [
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "Very complicated or detailed; having many interrelated parts",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Pleasant because suited to one's taste; friendly and agreeable"
+      ],
+      "correctIndex": 0,
+      "definition": "attempting to impress by affecting greater importance than is actually possessed",
+      "word": "pretentious"
+    },
+    {
+      "question": "He designed his working environment to maximize _____ \u2014 the open door, the regular coffee in shared spaces, the willingness to follow a tangent in a meeting \u2014 having concluded that some of his best work had come from conversations he hadn't planned to have.",
+      "choices": [
+        "Amend",
+        "Serendipity",
+        "Intricate",
+        "Impressionable"
+      ],
+      "correctIndex": 1,
+      "definition": "the occurrence of events by chance in a happy or beneficial way",
+      "word": "serendipity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Spare most nearly means:",
+      "choices": [
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "Useful for a particular purpose; convenient but possibly improper",
+        "Additional to what is required; lean and plain; to use sparingly",
+        "A mutual relationship between two or more things; the degree to which they are related"
+      ],
+      "correctIndex": 2,
+      "definition": "additional to what is required; lean and plain; to use sparingly",
+      "word": "spare"
+    },
+    {
+      "question": "The _____ defender of the position maintained it through three rounds of hostile questions \u2014 not by rigidity but by having anticipated the objections and having answers that held up under examination, which is different from refusing to engage.",
+      "choices": [
+        "Amend",
+        "Stalwart",
+        "Impressionable",
+        "Abstract"
+      ],
+      "correctIndex": 1,
+      "definition": "loyal, reliable, and hardworking; a staunch and committed person",
+      "word": "stalwart",
+      "contextVariant": 4
+    },
+    {
+      "question": "Sully most nearly means:",
+      "choices": [
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "To damage or spoil the purity or goodness of; to tarnish"
+      ],
+      "correctIndex": 3,
+      "definition": "to damage or spoil the purity or goodness of; to tarnish",
+      "word": "sully"
+    },
+    {
+      "question": "The _____ the community extended to the elder \u2014 the specific practices of deference, the formal roles assigned, the requests for counsel \u2014 was both genuine respect and a functional social mechanism for transmitting knowledge across generations.",
+      "choices": [
+        "Fervent",
+        "Grandiose",
+        "Veneration",
+        "Sully"
+      ],
+      "correctIndex": 2,
+      "definition": "deep respect and reverence; treating someone or something with great honor",
+      "word": "veneration",
+      "contextVariant": 4
+    },
+    {
+      "question": "Virulent most nearly means:",
+      "choices": [
+        "To make someone feel more lively and energetic; to animate",
+        "To steal things of small value; to filch",
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "Extremely severe or harmful; bitterly hostile"
+      ],
+      "correctIndex": 3,
+      "definition": "extremely severe or harmful; bitterly hostile",
+      "word": "virulent"
+    },
+    {
+      "question": "She absorbed the _____ without responding in kind \u2014 not because she was wrong about the situation but because she had calculated that engaging at that level would validate the level rather than the substance, and the substance was where she wanted the dispute to remain.",
+      "choices": [
+        "Immaculate",
+        "Apartheid",
+        "Pretentious",
+        "Vituperation"
+      ],
+      "correctIndex": 3,
+      "definition": "bitter and abusive language; violent verbal criticism",
+      "word": "vituperation",
+      "contextVariant": 3
+    }
+  ]
+}

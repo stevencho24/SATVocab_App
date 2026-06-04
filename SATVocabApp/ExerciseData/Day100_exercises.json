@@ -1,0 +1,380 @@
+{
+  "day": 100,
+  "questions": [
+    {
+      "question": "Amiable most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "To overwhelm with a large volume; to flood",
+        "Friendly and pleasant; good-natured",
+        "Unable to be upset or excited; calm at all times"
+      ],
+      "correctIndex": 2,
+      "definition": "friendly and pleasant; good-natured",
+      "word": "amiable"
+    },
+    {
+      "question": "The essay argues that _____ public intellectuals serve a function that agreeable ones cannot \u2014 they keep the discourse from settling too comfortably into consensus by maintaining a principled refusal to be satisfied.",
+      "choices": [
+        "Salutary",
+        "Decimate",
+        "Cantankerous",
+        "Pundit"
+      ],
+      "correctIndex": 2,
+      "definition": "bad-tempered and argumentative; difficult to deal with",
+      "word": "cantankerous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Coerce most nearly means:",
+      "choices": [
+        "Easily influenced or changed; able to be shaped",
+        "To compel by force or threat; to persuade with pressure",
+        "Excessive and unpleasant sentimentality",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 1,
+      "definition": "to compel by force or threat; to persuade with pressure",
+      "word": "coerce"
+    },
+    {
+      "question": "His _____ about his own taste in music had made him, by forty, someone who had stopped discovering anything new \u2014 the conviction that he already knew what was good had become a closed loop.",
+      "choices": [
+        "Inexorable",
+        "Premeditated",
+        "Conceit",
+        "Coerce"
+      ],
+      "correctIndex": 2,
+      "definition": "excessive pride; a fanciful or elaborate metaphor",
+      "word": "conceit",
+      "contextVariant": 4
+    },
+    {
+      "question": "Decimate most nearly means:",
+      "choices": [
+        "To destroy a large proportion of; to severely damage",
+        "Impossible to subdue or defeat; very stubborn",
+        "Planned before it is done; calculated in advance",
+        "To compel by force or threat; to persuade with pressure"
+      ],
+      "correctIndex": 0,
+      "definition": "to destroy a large proportion of; to severely damage",
+      "word": "decimate"
+    },
+    {
+      "question": "Her _____ was conditional \u2014 she gave it where it was warranted and withheld it where it was not, a distinction that the people who expected unconditional deference found offensive and that the people who had earned it found appropriate.",
+      "choices": [
+        "Inexorable",
+        "Eccentric",
+        "Deference",
+        "Spartan"
+      ],
+      "correctIndex": 2,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference",
+      "contextVariant": 6
+    },
+    {
+      "question": "Delectable most nearly means:",
+      "choices": [
+        "Highly enjoyable, especially to the taste; delicious",
+        "Requiring or using great effort and energy",
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Not certain or fixed; done without confidence; provisional"
+      ],
+      "correctIndex": 0,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable"
+    },
+    {
+      "question": "The rescue team was _____ in the face of deteriorating conditions \u2014 continuing the search past the point where most operations would have been suspended, because the specific circumstance gave reason to believe survival was still possible.",
+      "choices": [
+        "Dogged",
+        "Founder",
+        "Tentative",
+        "Decimate"
+      ],
+      "correctIndex": 0,
+      "definition": "persistently determined; not giving up easily",
+      "word": "dogged",
+      "contextVariant": 5
+    },
+    {
+      "question": "Eccentric most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Excessive and unpleasant sentimentality",
+        "Unconventional in behavior; deviating from accepted norms",
+        "Stubbornly persistent in a course of action"
+      ],
+      "correctIndex": 2,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric"
+    },
+    {
+      "question": "His hands were _____ in a way his voice sometimes was not \u2014 during the demonstration, every gesture was precise and intentional, carrying meaning that the verbal explanation hadn't quite reached.",
+      "choices": [
+        "Imperturbable",
+        "Salutary",
+        "Coerce",
+        "Eloquent"
+      ],
+      "correctIndex": 3,
+      "definition": "fluent and persuasive in speaking or writing",
+      "word": "eloquent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Enigma most nearly means:",
+      "choices": [
+        "To destroy a large proportion of; to severely damage",
+        "Unconventional in behavior; deviating from accepted norms",
+        "A person or thing that is mysterious and difficult to understand",
+        "Showing austerity; lacking luxury and comfort"
+      ],
+      "correctIndex": 2,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma"
+    },
+    {
+      "question": "He gave _____ directions that could be followed in two ways, knowing that the interpretation his assistant chose would reveal which of two things she was optimizing for \u2014 a diagnostic disguised as an instruction.",
+      "choices": [
+        "Enigma",
+        "Tentative",
+        "Equivocal",
+        "Deference"
+      ],
+      "correctIndex": 2,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal",
+      "contextVariant": 6
+    },
+    {
+      "question": "Founder most nearly means:",
+      "choices": [
+        "To fail completely; to fill with water and sink",
+        "To destroy a large proportion of; to severely damage",
+        "Fluent and persuasive in speaking or writing",
+        "Excessive pride; a fanciful or elaborate metaphor"
+      ],
+      "correctIndex": 0,
+      "definition": "to fail completely; to fill with water and sink",
+      "word": "founder"
+    },
+    {
+      "question": "She appeared _____ and was not, which is a different and more difficult achievement than actually being _____ \u2014 the latter is a disposition, the former is a practice that requires ongoing effort to maintain.",
+      "choices": [
+        "Imperturbable",
+        "Cantankerous",
+        "Founder",
+        "Incredulous"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to be upset or excited; calm at all times",
+      "word": "imperturbable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Incredulous most nearly means:",
+      "choices": [
+        "Friendly and pleasant; good-natured",
+        "Unwilling or unable to believe; showing disbelief",
+        "Unable to be upset or excited; calm at all times",
+        "Ambiguous; open to multiple interpretations; deliberately unclear"
+      ],
+      "correctIndex": 1,
+      "definition": "unwilling or unable to believe; showing disbelief",
+      "word": "incredulous"
+    },
+    {
+      "question": "He was _____ in the sense that made him difficult to work for \u2014 the same quality that meant he would not give up on good things also meant he would not give up on bad ones, and distinguishing between the two was not his strength.",
+      "choices": [
+        "Spurious",
+        "Equivocal",
+        "Cantankerous",
+        "Indomitable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to subdue or defeat; very stubborn",
+      "word": "indomitable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inexorable most nearly means:",
+      "choices": [
+        "Impossible to stop or prevent; relentlessly continuing",
+        "Showing austerity; lacking luxury and comfort",
+        "Not genuine; false or fake",
+        "Friendly and pleasant; good-natured"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible to stop or prevent; relentlessly continuing",
+      "word": "inexorable"
+    },
+    {
+      "question": "The levees failed and the lower districts were _____ d in a matter of hours \u2014 water moving through streets designed for cars and into buildings designed for people \u2014 in a progression that followed the map of elevation with the indifference of physics.",
+      "choices": [
+        "Decimate",
+        "Inexorable",
+        "Delectable",
+        "Inundate"
+      ],
+      "correctIndex": 3,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Malleable most nearly means:",
+      "choices": [
+        "Not certain or fixed; done without confidence; provisional",
+        "To overwhelm with a large volume; to flood",
+        "Fluent and persuasive in speaking or writing",
+        "Easily influenced or changed; able to be shaped"
+      ],
+      "correctIndex": 3,
+      "definition": "easily influenced or changed; able to be shaped",
+      "word": "malleable"
+    },
+    {
+      "question": "A _____ question is one asked when the person asked is most likely to answer honestly \u2014 the skill is in recognizing the moment of openness, which is never the moment when someone is defending a position.",
+      "choices": [
+        "Partisan",
+        "Eloquent",
+        "Dogged",
+        "Opportune"
+      ],
+      "correctIndex": 3,
+      "definition": "well-chosen or well-timed; occurring at a favorable moment",
+      "word": "opportune",
+      "contextVariant": 5
+    },
+    {
+      "question": "Partisan most nearly means:",
+      "choices": [
+        "Respectful submission to another's judgment or authority",
+        "Bad-tempered and argumentative; difficult to deal with",
+        "Requiring or using great effort and energy",
+        "A strong, often prejudiced supporter of a party, cause, or person"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan"
+    },
+    {
+      "question": "The essay distinguishes _____ persistence from mere stubbornness: the former is directed toward a specific outcome and responsive to evidence about the best path to reach it; the latter is directional commitment that ignores evidence entirely.",
+      "choices": [
+        "Inundate",
+        "Pertinacious",
+        "Eccentric",
+        "Coerce"
+      ],
+      "correctIndex": 1,
+      "definition": "stubbornly persistent in a course of action",
+      "word": "pertinacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Premeditated most nearly means:",
+      "choices": [
+        "Not certain or fixed; done without confidence; provisional",
+        "Producing a good effect; beneficial",
+        "Planned before it is done; calculated in advance",
+        "Bad-tempered and argumentative; difficult to deal with"
+      ],
+      "correctIndex": 2,
+      "definition": "planned before it is done; calculated in advance",
+      "word": "premeditated"
+    },
+    {
+      "question": "Every political crisis produces a new class of _____s \u2014 people whose specific knowledge of the immediate situation grants them a platform that outlasts the crisis they were brought in to explain.",
+      "choices": [
+        "Pundit",
+        "Spurious",
+        "Enigma",
+        "Delectable"
+      ],
+      "correctIndex": 0,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit",
+      "contextVariant": 6
+    },
+    {
+      "question": "Salutary most nearly means:",
+      "choices": [
+        "Fluent and persuasive in speaking or writing",
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Producing a good effect; beneficial",
+        "Planned before it is done; calculated in advance"
+      ],
+      "correctIndex": 2,
+      "definition": "producing a good effect; beneficial",
+      "word": "salutary"
+    },
+    {
+      "question": "His _____ lifestyle was not asceticism performed for spiritual reasons but a practical decision \u2014 he had found that possessions accumulated obligations, and reducing the possessions reduced the obligations.",
+      "choices": [
+        "Spurious",
+        "Treacle",
+        "Eccentric",
+        "Spartan"
+      ],
+      "correctIndex": 3,
+      "definition": "showing austerity; lacking luxury and comfort",
+      "word": "spartan",
+      "contextVariant": 4
+    },
+    {
+      "question": "Spurious most nearly means:",
+      "choices": [
+        "Excessive pride; a fanciful or elaborate metaphor",
+        "Persistently determined; not giving up easily",
+        "Not genuine; false or fake",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 2,
+      "definition": "not genuine; false or fake",
+      "word": "spurious"
+    },
+    {
+      "question": "A _____ defense of an unpopular position requires something beyond the intellectual resources to make the argument \u2014 it requires the social resilience to make it repeatedly, in hostile audiences, without modification for comfort.",
+      "choices": [
+        "Strenuous",
+        "Tentative",
+        "Pundit",
+        "Spurious"
+      ],
+      "correctIndex": 0,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Tentative most nearly means:",
+      "choices": [
+        "Stubbornly persistent in a course of action",
+        "Not certain or fixed; done without confidence; provisional",
+        "Persistently determined; not giving up easily",
+        "Highly enjoyable, especially to the taste; delicious"
+      ],
+      "correctIndex": 1,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative"
+    },
+    {
+      "question": "The marketing copy was _____ from the first line, deploying warmth as a substitute for information in a way that would have embarrassed anyone who had to sign their name to it and somehow didn't.",
+      "choices": [
+        "Inexorable",
+        "Cantankerous",
+        "Treacle",
+        "Tentative"
+      ],
+      "correctIndex": 2,
+      "definition": "excessive and unpleasant sentimentality",
+      "word": "treacle",
+      "contextVariant": 5
+    }
+  ]
+}

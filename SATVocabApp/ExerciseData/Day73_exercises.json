@@ -1,0 +1,255 @@
+{
+  "day": 73,
+  "questions": [
+    {
+      "question": "Espouse most nearly means:",
+      "choices": [
+        "To make someone feel annoyed or frustrated",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Optimistic, especially in difficult situations",
+        "To adopt or support a belief or cause"
+      ],
+      "correctIndex": 3,
+      "definition": "to adopt or support a belief or cause",
+      "word": "espouse"
+    },
+    {
+      "question": "The organization had been committed to transparency since its _____ \u2014 a founding value that had been tested several times and had held, at significant cost, each time it was tested.",
+      "choices": [
+        "Augment",
+        "Prevalent",
+        "Inception",
+        "Precede"
+      ],
+      "correctIndex": 2,
+      "definition": "the beginning or establishment of something",
+      "word": "inception",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ingenious most nearly means:",
+      "choices": [
+        "To criticize unfairly; to belittle or disparage",
+        "Clever and inventive; showing originality and skill",
+        "To stop resisting; to give in to demands",
+        "Not continuous; occurring at irregular intervals"
+      ],
+      "correctIndex": 1,
+      "definition": "clever and inventive; showing originality and skill",
+      "word": "ingenious"
+    },
+    {
+      "question": "The question seemed _____ \u2014 'How did you first hear about this opportunity?' \u2014 and turned out to reveal exactly the thing the interviewer needed to know about how the candidate understood professional networks.",
+      "choices": [
+        "Sanguine",
+        "Innocuous",
+        "Ingenious",
+        "Redolent"
+      ],
+      "correctIndex": 1,
+      "definition": "not harmful; unlikely to offend or provoke",
+      "word": "innocuous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Intermittent most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "Not continuous; occurring at irregular intervals",
+        "The beginning or establishment of something",
+        "To adopt or support a belief or cause"
+      ],
+      "correctIndex": 1,
+      "definition": "not continuous; occurring at irregular intervals",
+      "word": "intermittent"
+    },
+    {
+      "question": "The essay traces the _____ metaphors embedded in modern management language \u2014 'captain of industry,' 'flagship product,' 'steady the ship' \u2014 and argues that the metaphors reveal an underlying model of organizations as vulnerable structures navigating hostile conditions.",
+      "choices": [
+        "Nautical",
+        "Capricious",
+        "Augment",
+        "Lackadaisical"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to ships, sailors, or navigation",
+      "word": "nautical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Precede most nearly means:",
+      "choices": [
+        "To come before in time or order",
+        "Relating to ships, sailors, or navigation",
+        "Clever and inventive; showing originality and skill",
+        "To stop resisting; to give in to demands"
+      ],
+      "correctIndex": 0,
+      "definition": "to come before in time or order",
+      "word": "precede"
+    },
+    {
+      "question": "She had been generous for three years without any expectation that it would be _____ d, and when it finally was \u2014 unprompted, unsolicited \u2014 it changed how she understood the relationship.",
+      "choices": [
+        "Ingenious",
+        "Lackadaisical",
+        "Espouse",
+        "Reciprocate"
+      ],
+      "correctIndex": 3,
+      "definition": "to respond in kind; to return a gesture or feeling",
+      "word": "reciprocate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Redolent most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Clever and inventive; showing originality and skill",
+        "To respond in kind; to return a gesture or feeling"
+      ],
+      "correctIndex": 1,
+      "definition": "strongly reminiscent or suggestive of; having a strong smell",
+      "word": "redolent"
+    },
+    {
+      "question": "The question _____ ed philosophers for centuries not because it was unanswerable but because every answer generated a new question that the previous answer couldn't accommodate.",
+      "choices": [
+        "Precede",
+        "Intermittent",
+        "Vex",
+        "Ingenious"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone feel annoyed or frustrated",
+      "word": "vex",
+      "contextVariant": 1
+    },
+    {
+      "question": "Augment most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "To make larger or more; to increase",
+        "Excessively talkative; rambling in speech",
+        "Given to sudden changes of mood or behavior; unpredictable"
+      ],
+      "correctIndex": 1,
+      "definition": "to make larger or more; to increase",
+      "word": "augment"
+    },
+    {
+      "question": "The essay examines when _____ ing is wise \u2014 when flexibility in the face of new information is the appropriate response \u2014 and when it is simply fear of conflict dressed in the language of pragmatism.",
+      "choices": [
+        "Intermittent",
+        "Prevalent",
+        "Capitulate",
+        "Redolent"
+      ],
+      "correctIndex": 2,
+      "definition": "to stop resisting; to give in to demands",
+      "word": "capitulate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Capricious most nearly means:",
+      "choices": [
+        "To come before in time or order",
+        "Overused to the point of losing impact; trite",
+        "Optimistic, especially in difficult situations",
+        "Given to sudden changes of mood or behavior; unpredictable"
+      ],
+      "correctIndex": 3,
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "word": "capricious"
+    },
+    {
+      "question": "The essay traces the _____ of the idea to a margin note the philosopher wrote during a lecture he found boring, which is where some of the most durable intellectual contributions begin.",
+      "choices": [
+        "Conception",
+        "Prevalent",
+        "Capricious",
+        "Hackneyed"
+      ],
+      "correctIndex": 0,
+      "definition": "the forming of an idea or plan; the beginning of something",
+      "word": "conception",
+      "contextVariant": 2
+    },
+    {
+      "question": "Denigrate most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "Not continuous; occurring at irregular intervals",
+        "To criticize unfairly; to belittle or disparage",
+        "To stop resisting; to give in to demands"
+      ],
+      "correctIndex": 2,
+      "definition": "to criticize unfairly; to belittle or disparage",
+      "word": "denigrate"
+    },
+    {
+      "question": "She was not naturally _____ but became so when nervous, filling silence with words as a way of managing the anxiety that open space produced.",
+      "choices": [
+        "Garrulous",
+        "Espouse",
+        "Precede",
+        "Prevalent"
+      ],
+      "correctIndex": 0,
+      "definition": "excessively talkative; rambling in speech",
+      "word": "garrulous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Hackneyed most nearly means:",
+      "choices": [
+        "The beginning or establishment of something",
+        "Overused to the point of losing impact; trite",
+        "To make someone feel annoyed or frustrated",
+        "Relating to ships, sailors, or navigation"
+      ],
+      "correctIndex": 1,
+      "definition": "overused to the point of losing impact; trite",
+      "word": "hackneyed"
+    },
+    {
+      "question": "She had been _____ about the application until the deadline was two days out, at which point the urgency it deserved arrived too late to produce the quality the opportunity required.",
+      "choices": [
+        "Garrulous",
+        "Lackadaisical",
+        "Augment",
+        "Hackneyed"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking effort or determination; carelessly lazy",
+      "word": "lackadaisical",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prevalent most nearly means:",
+      "choices": [
+        "Relating to ships, sailors, or navigation",
+        "Widespread; commonly occurring or existing",
+        "To criticize unfairly; to belittle or disparage",
+        "To respond in kind; to return a gesture or feeling"
+      ],
+      "correctIndex": 1,
+      "definition": "widespread; commonly occurring or existing",
+      "word": "prevalent"
+    },
+    {
+      "question": "The essay argues against _____ interpretations of historical progress \u2014 the view that things inevitably improve \u2014 on the grounds that progress, where it occurs, is the result of specific efforts, not a general drift.",
+      "choices": [
+        "Sanguine",
+        "Garrulous",
+        "Capricious",
+        "Redolent"
+      ],
+      "correctIndex": 0,
+      "definition": "optimistic, especially in difficult situations",
+      "word": "sanguine",
+      "contextVariant": 2
+    }
+  ]
+}

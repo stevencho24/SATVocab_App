@@ -1,0 +1,255 @@
+{
+  "day": 127,
+  "questions": [
+    {
+      "question": "Cerebral most nearly means:",
+      "choices": [
+        "Decomposed and smelling very bad; morally reprehensible",
+        "Very weak or slight; of little substance; barely holding together",
+        "Relating to the intellect; intellectual rather than emotional",
+        "Lacking skill or ability; not suitable or appropriate"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to the intellect; intellectual rather than emotional",
+      "word": "cerebral"
+    },
+    {
+      "question": "She _____ d the point not because she had been wrong about the evidence but because the distinction between her interpretation and the challenger's interpretation was thinner than the argument it was sustaining \u2014 and the concession allowed the conversation to move to the part that mattered.",
+      "choices": [
+        "Convince",
+        "Cerebral",
+        "Inhibit",
+        "Concede"
+      ],
+      "correctIndex": 3,
+      "definition": "to admit that something is true or valid after resisting it; to yield or surrender",
+      "word": "concede",
+      "contextVariant": 1
+    },
+    {
+      "question": "Foster most nearly means:",
+      "choices": [
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "Very weak or slight; of little substance; barely holding together",
+        "To encourage the development of something; to bring up a child not one's own",
+        "Lacking skill or ability; not suitable or appropriate"
+      ],
+      "correctIndex": 2,
+      "definition": "to encourage the development of something; to bring up a child not one's own",
+      "word": "foster"
+    },
+    {
+      "question": "The fear of being wrong in public _____ ed the contributions of the people who were most likely to be right but least comfortable with the exposure \u2014 producing a meeting dynamic in which the confident were more represented than the accurate.",
+      "choices": [
+        "Pernicious",
+        "Inept",
+        "Inhibit",
+        "Tenuous"
+      ],
+      "correctIndex": 2,
+      "definition": "to hinder or restrain an action or process; to make someone feel constrained",
+      "word": "inhibit",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mercenary most nearly means:",
+      "choices": [
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "Very weak or slight; of little substance; barely holding together",
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Gentle and kind; not harmful; favorable"
+      ],
+      "correctIndex": 0,
+      "definition": "primarily concerned with money; motivated by greed rather than principle",
+      "word": "mercenary"
+    },
+    {
+      "question": "The _____ effect of the policy was not visible in its first year \u2014 the harm was cumulative, structural, and distributed across a population that had no formal mechanism for making the harm legible in the political process that was perpetuating it.",
+      "choices": [
+        "Paragon",
+        "Pompous",
+        "Sanctity",
+        "Pernicious"
+      ],
+      "correctIndex": 3,
+      "definition": "having a harmful effect, especially in a gradual or subtle way; deadly",
+      "word": "pernicious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Putrid most nearly means:",
+      "choices": [
+        "Decomposed and smelling very bad; morally reprehensible",
+        "A loud and impassioned noise or disturbance; public commotion",
+        "To encourage the development of something; to bring up a child not one's own",
+        "Very weak or slight; of little substance; barely holding together"
+      ],
+      "correctIndex": 0,
+      "definition": "decomposed and smelling very bad; morally reprehensible",
+      "word": "putrid"
+    },
+    {
+      "question": "The _____ of the original document \u2014 the specific reverence with which it was treated, the resistance to any interpretive modification \u2014 made it more a sacred object than a governing text, and the essay argues that the two functions are in fundamental tension.",
+      "choices": [
+        "Sanctity",
+        "Convince",
+        "Rouse",
+        "Foster"
+      ],
+      "correctIndex": 0,
+      "definition": "the state of being holy or sacred; ultimate importance and inviolability",
+      "word": "sanctity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sedate most nearly means:",
+      "choices": [
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Calm and dignified; to administer a sedative drug to",
+        "A person who believes pleasure is the chief good in life",
+        "Relating to the intellect; intellectual rather than emotional"
+      ],
+      "correctIndex": 1,
+      "definition": "calm and dignified; to administer a sedative drug to",
+      "word": "sedate"
+    },
+    {
+      "question": "The _____ connection between the two datasets \u2014 a shared variable, a similar time period, a plausible mechanism \u2014 was enough to generate the headline and not enough to support the policy recommendation the headline produced.",
+      "choices": [
+        "Hedonist",
+        "Gauche",
+        "Tenuous",
+        "Paragon"
+      ],
+      "correctIndex": 2,
+      "definition": "very weak or slight; of little substance; barely holding together",
+      "word": "tenuous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Benign most nearly means:",
+      "choices": [
+        "A loud and impassioned noise or disturbance; public commotion",
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "A person who believes pleasure is the chief good in life",
+        "Gentle and kind; not harmful; favorable"
+      ],
+      "correctIndex": 3,
+      "definition": "gentle and kind; not harmful; favorable",
+      "word": "benign"
+    },
+    {
+      "question": "She wasn't _____ d by her own argument \u2014 she presented it because it was the strongest available and because the alternative was worse, not because she found it genuinely compelling \u2014 a separation between what she said and what she believed that she found uncomfortable.",
+      "choices": [
+        "Hedonist",
+        "Convince",
+        "Sanctity",
+        "Mercenary"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause someone to believe firmly; to persuade by argument or evidence",
+      "word": "convince",
+      "contextVariant": 4
+    },
+    {
+      "question": "Gauche most nearly means:",
+      "choices": [
+        "Very weak or slight; of little substance; barely holding together",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "Primarily concerned with money; motivated by greed rather than principle"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking social grace; awkward and unsophisticated in manner",
+      "word": "gauche"
+    },
+    {
+      "question": "The critique of consumer culture as _____ misses the mark, the essay argues, because _____ ism requires the pursuit of pleasure as an organizing principle, and consumer culture is better described as the pursuit of status through the medium of goods, which is not the same thing.",
+      "choices": [
+        "Hedonist",
+        "Inhibit",
+        "Inept",
+        "Sedate"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who believes pleasure is the chief good in life",
+      "word": "hedonist",
+      "contextVariant": 4
+    },
+    {
+      "question": "Inept most nearly means:",
+      "choices": [
+        "To cause someone to believe firmly; to persuade by argument or evidence",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "Lacking skill or ability; not suitable or appropriate",
+        "The state of being holy or sacred; ultimate importance and inviolability"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking skill or ability; not suitable or appropriate",
+      "word": "inept"
+    },
+    {
+      "question": "He was a _____ of the virtues his community valued and not of the virtues his critics found important \u2014 a gap that the essay uses to examine whose virtue is being recognized when someone is held up as an example.",
+      "choices": [
+        "Sedate",
+        "Benign",
+        "Paragon",
+        "Concede"
+      ],
+      "correctIndex": 2,
+      "definition": "a model of excellence; a person or thing regarded as a perfect example",
+      "word": "paragon",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pompous most nearly means:",
+      "choices": [
+        "Showing excessive self-importance; pretentiously grand in manner",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "To encourage the development of something; to bring up a child not one's own"
+      ],
+      "correctIndex": 0,
+      "definition": "showing excessive self-importance; pretentiously grand in manner",
+      "word": "pompous"
+    },
+    {
+      "question": "The _____ system for the national park had turned a wilderness experience into a logistics problem \u2014 the permits, the windows, the cap on visitors \u2014 in a trade-off between conservation and access that the park's original designers hadn't anticipated.",
+      "choices": [
+        "Gauche",
+        "Putrid",
+        "Pompous",
+        "Reservation"
+      ],
+      "correctIndex": 3,
+      "definition": "a doubt or misgiving; an area set aside for a particular purpose",
+      "word": "reservation",
+      "contextVariant": 4
+    },
+    {
+      "question": "Rouse most nearly means:",
+      "choices": [
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "To cause to stir from sleep or inactivity; to awaken or excite"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause to stir from sleep or inactivity; to awaken or excite",
+      "word": "rouse"
+    },
+    {
+      "question": "She anticipated the _____ and released the information in a way designed to manage rather than eliminate it \u2014 acknowledging what had happened, framing what it meant, providing a path forward \u2014 a strategy that succeeded to the extent that _____ s can be managed.",
+      "choices": [
+        "Paragon",
+        "Sanctity",
+        "Uproar",
+        "Foster"
+      ],
+      "correctIndex": 2,
+      "definition": "a loud and impassioned noise or disturbance; public commotion",
+      "word": "uproar",
+      "contextVariant": 4
+    }
+  ]
+}

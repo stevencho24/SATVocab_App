@@ -1,0 +1,255 @@
+{
+  "day": 86,
+  "questions": [
+    {
+      "question": "Affable most nearly means:",
+      "choices": [
+        "To infer beyond the known data",
+        "To accuse; to charge with wrongdoing",
+        "Friendly and easy to talk to",
+        "Challenging established beliefs; attacking traditions"
+      ],
+      "correctIndex": 2,
+      "definition": "friendly and easy to talk to",
+      "word": "affable"
+    },
+    {
+      "question": "Teenagers often want more _____ than their parents are comfortable granting \u2014 the freedom to set their own schedules, manage their own social lives, and make decisions without constant oversight.",
+      "choices": [
+        "Novice",
+        "Impeach",
+        "Autonomy",
+        "Elude"
+      ],
+      "correctIndex": 2,
+      "definition": "self-rule; independence",
+      "word": "autonomy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Compunction most nearly means:",
+      "choices": [
+        "A feeling of guilt or unease about wrongdoing",
+        "To absorb and incorporate; to take in",
+        "To infer beyond the known data",
+        "An unhealthy paleness"
+      ],
+      "correctIndex": 0,
+      "definition": "a feeling of guilt or unease about wrongdoing",
+      "word": "compunction"
+    },
+    {
+      "question": "The tight budget threatened to _____ the entire curriculum \u2014 if funding wasn't restored, the school would lose its music program, its art electives, and two teaching positions.",
+      "choices": [
+        "Divulge",
+        "Autonomy",
+        "Constrain",
+        "Assimilate"
+      ],
+      "correctIndex": 2,
+      "definition": "to restrict; to limit; to force",
+      "word": "constrain",
+      "contextVariant": 1
+    },
+    {
+      "question": "Disclose most nearly means:",
+      "choices": [
+        "To reveal; to make known",
+        "To escape; to avoid capture or understanding",
+        "Dull and repetitive; unvarying",
+        "Only loosely related; off-topic"
+      ],
+      "correctIndex": 0,
+      "definition": "to reveal; to make known",
+      "word": "disclose"
+    },
+    {
+      "question": "The key detail continued to _____ the detective \u2014 she had read the file six times and still couldn't identify the inconsistency that the informant had hinted at.",
+      "choices": [
+        "Autonomy",
+        "Divulge",
+        "Elude",
+        "Constrain"
+      ],
+      "correctIndex": 2,
+      "definition": "to escape; to avoid capture or understanding",
+      "word": "elude",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exacting most nearly means:",
+      "choices": [
+        "To free from blame or responsibility; to forgive",
+        "Self-rule; independence",
+        "Demanding; requiring great effort or precision",
+        "To infer beyond the known data"
+      ],
+      "correctIndex": 2,
+      "definition": "demanding; requiring great effort or precision",
+      "word": "exacting"
+    },
+    {
+      "question": "Her _____ thesis challenged a framework that scholars had accepted for decades, arguing that the original data had been misread and that everyone had built on a flawed foundation.",
+      "choices": [
+        "Pallor",
+        "Iconoclastic",
+        "Impeach",
+        "Monotonous"
+      ],
+      "correctIndex": 1,
+      "definition": "challenging established beliefs; attacking traditions",
+      "word": "iconoclastic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impeach most nearly means:",
+      "choices": [
+        "Demanding; requiring great effort or precision",
+        "To infer beyond the known data",
+        "Self-rule; independence",
+        "To accuse; to charge with wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "to accuse; to charge with wrongdoing",
+      "word": "impeach"
+    },
+    {
+      "question": "She _____ed the challenge of translating the ancient text \u2014 the ambiguity, the guesswork, the thrill of choosing one word over another and changing meaning entirely.",
+      "choices": [
+        "Relish",
+        "Compunction",
+        "Affable",
+        "Exacting"
+      ],
+      "correctIndex": 0,
+      "definition": "to enjoy greatly; enjoyment",
+      "word": "relish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Absolve most nearly means:",
+      "choices": [
+        "Only loosely related; off-topic",
+        "Self-rule; independence",
+        "Challenging established beliefs; attacking traditions",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 3,
+      "definition": "to free from blame or responsibility; to forgive",
+      "word": "absolve"
+    },
+    {
+      "question": "The immigrant family worked hard to _____ local customs \u2014 learning the language, attending community events, and adjusting their schedules \u2014 while preserving their own traditions at home.",
+      "choices": [
+        "Assimilate",
+        "Extrapolate",
+        "Affable",
+        "Autonomy"
+      ],
+      "correctIndex": 0,
+      "definition": "to absorb and incorporate; to take in",
+      "word": "assimilate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Belittle most nearly means:",
+      "choices": [
+        "Only loosely related; off-topic",
+        "To make seem unimportant; to put down",
+        "To enjoy greatly; enjoyment",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 1,
+      "definition": "to make seem unimportant; to put down",
+      "word": "belittle"
+    },
+    {
+      "question": "He promised not to _____ the surprise party details, but when his little sister started crying because she felt left out, he almost broke.",
+      "choices": [
+        "Divulge",
+        "Monotonous",
+        "Compunction",
+        "Tangential"
+      ],
+      "correctIndex": 0,
+      "definition": "to reveal (often a secret)",
+      "word": "divulge",
+      "contextVariant": 2
+    },
+    {
+      "question": "Extrapolate most nearly means:",
+      "choices": [
+        "Dull and repetitive; unvarying",
+        "To infer beyond the known data",
+        "To restrict; to limit; to force",
+        "To make seem unimportant; to put down"
+      ],
+      "correctIndex": 1,
+      "definition": "to infer beyond the known data",
+      "word": "extrapolate"
+    },
+    {
+      "question": "Her essay _____ed widespread praise, not just for its argument, but for the clarity with which it explained concepts that had always seemed complicated before.",
+      "choices": [
+        "Relish",
+        "Garner",
+        "Exacting",
+        "Assimilate"
+      ],
+      "correctIndex": 1,
+      "definition": "to gather; to obtain",
+      "word": "garner",
+      "contextVariant": 2
+    },
+    {
+      "question": "Monotonous most nearly means:",
+      "choices": [
+        "To make seem unimportant; to put down",
+        "Self-rule; independence",
+        "Demanding; requiring great effort or precision",
+        "Dull and repetitive; unvarying"
+      ],
+      "correctIndex": 3,
+      "definition": "dull and repetitive; unvarying",
+      "word": "monotonous"
+    },
+    {
+      "question": "The instructor slowed the lesson when she noticed the _____ students in the back row frowning at the terminology everyone else already knew.",
+      "choices": [
+        "Novice",
+        "Autonomy",
+        "Iconoclastic",
+        "Constrain"
+      ],
+      "correctIndex": 0,
+      "definition": "a beginner; someone new to a skill",
+      "word": "novice",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pallor most nearly means:",
+      "choices": [
+        "A beginner; someone new to a skill",
+        "To free from blame or responsibility; to forgive",
+        "An unhealthy paleness",
+        "Friendly and easy to talk to"
+      ],
+      "correctIndex": 2,
+      "definition": "an unhealthy paleness",
+      "word": "pallor"
+    },
+    {
+      "question": "The professor circled 'DELETE' next to the _____ paragraph about Greek mythology, noting that the essay was supposed to be about climate policy, not ancient history.",
+      "choices": [
+        "Novice",
+        "Monotonous",
+        "Garner",
+        "Tangential"
+      ],
+      "correctIndex": 3,
+      "definition": "only loosely related; off-topic",
+      "word": "tangential",
+      "contextVariant": 2
+    }
+  ]
+}

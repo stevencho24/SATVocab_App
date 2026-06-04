@@ -1,0 +1,255 @@
+{
+  "day": 120,
+  "questions": [
+    {
+      "question": "Aspire most nearly means:",
+      "choices": [
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To care for and protect while encouraging growth; to cherish",
+        "To obstruct or hinder progress; to delay or prevent",
+        "To direct one's hopes and ambitions toward achieving something"
+      ],
+      "correctIndex": 3,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire"
+    },
+    {
+      "question": "The _____ effort had not produced the desired outcome \u2014 the work had been thorough, the approach had been sound, the result had been insufficient \u2014 and the committee found itself in the position of praising the process and declining to fund a second attempt.",
+      "choices": [
+        "Frugal",
+        "Commendable",
+        "Pretentious",
+        "Aspire"
+      ],
+      "correctIndex": 1,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Culpable most nearly means:",
+      "choices": [
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 0,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable"
+    },
+    {
+      "question": "She could _____ with the frustration of the new employees \u2014 she had been in the same position herself and remembered specifically how it felt to understand the goal without being able to see any path toward it.",
+      "choices": [
+        "Torpor",
+        "Empathize",
+        "Frugal",
+        "Culpable"
+      ],
+      "correctIndex": 1,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize",
+      "contextVariant": 1
+    },
+    {
+      "question": "Fawn most nearly means:",
+      "choices": [
+        "To seek approval through flattery or excessive eagerness to please",
+        "Deserving praise; worthy of approval or admiration",
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Noisy and difficult to control; unruly"
+      ],
+      "correctIndex": 0,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn"
+    },
+    {
+      "question": "The _____ household ran on the discipline of tracking every expenditure \u2014 not because the resources were genuinely scarce but because the habits built during scarcity had outlasted the scarcity and continued to produce the stability that had made them valuable.",
+      "choices": [
+        "Fervent",
+        "Amend",
+        "Obstreperous",
+        "Frugal"
+      ],
+      "correctIndex": 3,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impede most nearly means:",
+      "choices": [
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "To obstruct or hinder progress; to delay or prevent",
+        "To direct one's hopes and ambitions toward achieving something",
+        "Having or showing great intensity of feeling; ardent"
+      ],
+      "correctIndex": 1,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede"
+    },
+    {
+      "question": "The _____ interior of the lobby \u2014 the marble floors, the high ceilings, the specific weight of the air conditioning \u2014 communicated something about what the institution thought of itself that no statement in its annual report did.",
+      "choices": [
+        "Facile",
+        "Opulent",
+        "Pretentious",
+        "Fervent"
+      ],
+      "correctIndex": 1,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Persistent most nearly means:",
+      "choices": [
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "Ostentatiously rich and luxurious; wealthy and lavish"
+      ],
+      "correctIndex": 2,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent"
+    },
+    {
+      "question": "The afternoon _____ \u2014 the specific flatness that descended after lunch in the unventilated office \u2014 was managed with varying success by a population of people who had all, at various points, tried different remedies and had found none of them reliable.",
+      "choices": [
+        "Commendable",
+        "Opulent",
+        "Torpor",
+        "Empathize"
+      ],
+      "correctIndex": 2,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor",
+      "contextVariant": 1
+    },
+    {
+      "question": "Alter most nearly means:",
+      "choices": [
+        "To make minor changes to correct or improve; to alter formally",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To change in character or composition; to modify",
+        "A state of physical or mental inactivity; lethargy or sluggishness"
+      ],
+      "correctIndex": 2,
+      "definition": "to change in character or composition; to modify",
+      "word": "alter"
+    },
+    {
+      "question": "The constitution had been _____ ed twenty-seven times \u2014 each _____ ment the product of a specific political crisis, a specific social movement, or a specific interpretation that had failed \u2014 in a record that was also a history of what the original document had not anticipated.",
+      "choices": [
+        "Amend",
+        "Frugal",
+        "Fervent",
+        "Immaculate"
+      ],
+      "correctIndex": 0,
+      "definition": "to make minor changes to correct or improve; to alter formally",
+      "word": "amend",
+      "contextVariant": 4
+    },
+    {
+      "question": "Astute most nearly means:",
+      "choices": [
+        "Having an ability to accurately assess situations; shrewd and clever",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 0,
+      "definition": "having an ability to accurately assess situations; shrewd and clever",
+      "word": "astute"
+    },
+    {
+      "question": "She had been _____ in her early reviews in a way that she now found embarrassing \u2014 the confident verdicts, the tidy explanations \u2014 and the correction had come through the accumulation of cases that didn't fit the tidy explanations rather than through any single moment of revision.",
+      "choices": [
+        "Facile",
+        "Amend",
+        "Opulent",
+        "Impede"
+      ],
+      "correctIndex": 0,
+      "definition": "appearing to be achieved without effort; ignoring the true complexity of an issue",
+      "word": "facile",
+      "contextVariant": 4
+    },
+    {
+      "question": "Fervent most nearly means:",
+      "choices": [
+        "Having or showing great intensity of feeling; ardent",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 0,
+      "definition": "having or showing great intensity of feeling; ardent",
+      "word": "fervent"
+    },
+    {
+      "question": "The _____ logic of the argument \u2014 no premise unsupported, no step missing, each inference explicitly justified \u2014 was the product of someone who had learned, through reviewing arguments that failed their internal logic, exactly what failure looked like from the inside.",
+      "choices": [
+        "Parsimonious",
+        "Impede",
+        "Aspire",
+        "Immaculate"
+      ],
+      "correctIndex": 3,
+      "definition": "perfectly clean or tidy; free from moral wrong; flawless",
+      "word": "immaculate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nurture most nearly means:",
+      "choices": [
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "To care for and protect while encouraging growth; to cherish"
+      ],
+      "correctIndex": 3,
+      "definition": "to care for and protect while encouraging growth; to cherish",
+      "word": "nurture"
+    },
+    {
+      "question": "She found the public meeting _____ in a way that made the formal business of the meeting difficult to complete and also in a way that communicated something the formal process would not have \u2014 that the people present had real objections that the formal process was not designed to address.",
+      "choices": [
+        "Nurture",
+        "Obstreperous",
+        "Torpor",
+        "Fervent"
+      ],
+      "correctIndex": 1,
+      "definition": "noisy and difficult to control; unruly",
+      "word": "obstreperous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Parsimonious most nearly means:",
+      "choices": [
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "To change in character or composition; to modify",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively unwilling to spend money or use resources; extremely frugal",
+      "word": "parsimonious"
+    },
+    {
+      "question": "She called the work _____ \u2014 not because it was inaccessible but because the difficulty seemed designed to exclude rather than to communicate, the opacity serving as a credential rather than as a necessary feature of what was being said.",
+      "choices": [
+        "Culpable",
+        "Nurture",
+        "Alter",
+        "Pretentious"
+      ],
+      "correctIndex": 3,
+      "definition": "attempting to impress by affecting greater importance than is actually possessed",
+      "word": "pretentious",
+      "contextVariant": 4
+    }
+  ]
+}

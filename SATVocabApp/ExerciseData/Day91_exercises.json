@@ -1,0 +1,630 @@
+{
+  "day": 91,
+  "questions": [
+    {
+      "question": "Absolve most nearly means:",
+      "choices": [
+        "To gather; to obtain",
+        "Sadly longing; reflective",
+        "Self-rule; independence",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 3,
+      "definition": "to free from blame or responsibility; to forgive",
+      "word": "absolve"
+    },
+    {
+      "question": "The team spent an entire day watching film of their _____ before the playoff game, cataloging tendencies and signals that would be invisible to a less prepared opponent.",
+      "choices": [
+        "Dread",
+        "Iconoclastic",
+        "Elude",
+        "Adversary"
+      ],
+      "correctIndex": 3,
+      "definition": "an opponent; an enemy",
+      "word": "adversary",
+      "contextVariant": 3
+    },
+    {
+      "question": "Affable most nearly means:",
+      "choices": [
+        "Friendly and easy to talk to",
+        "To burden; to weigh down",
+        "To reveal (often a secret)",
+        "Dull and repetitive; unvarying"
+      ],
+      "correctIndex": 0,
+      "definition": "friendly and easy to talk to",
+      "word": "affable"
+    },
+    {
+      "question": "The essay aims to _____ that careful reasoning and honest evidence still matter \u2014 that in an era of noise and assertion, precision and humility remain meaningful tools.",
+      "choices": [
+        "Affirm",
+        "Novice",
+        "Turbulent",
+        "Disclose"
+      ],
+      "correctIndex": 0,
+      "definition": "to state firmly; to confirm",
+      "word": "affirm",
+      "contextVariant": 3
+    },
+    {
+      "question": "Assimilate most nearly means:",
+      "choices": [
+        "To enjoy greatly; enjoyment",
+        "Vague; unclear",
+        "Relating to dogs",
+        "To absorb and incorporate; to take in"
+      ],
+      "correctIndex": 3,
+      "definition": "to absorb and incorporate; to take in",
+      "word": "assimilate"
+    },
+    {
+      "question": "The essay praises _____ questions \u2014 the ones that assume nothing and challenge frameworks everyone else treats as settled, even when asking them marks you as difficult or disrespectful.",
+      "choices": [
+        "Resilient",
+        "Wistful",
+        "Audacious",
+        "Surmise"
+      ],
+      "correctIndex": 2,
+      "definition": "bold; daring",
+      "word": "audacious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Autonomy most nearly means:",
+      "choices": [
+        "Mercy; lenience",
+        "To calm or bring under control; to conquer",
+        "Stormy; chaotic; unstable",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 3,
+      "definition": "self-rule; independence",
+      "word": "autonomy"
+    },
+    {
+      "question": "He didn't intend to _____ her, but laughing at her idea in front of the whole team had that effect, whether he meant it or not.",
+      "choices": [
+        "Fickle",
+        "Compunction",
+        "Elude",
+        "Belittle"
+      ],
+      "correctIndex": 3,
+      "definition": "to make seem unimportant; to put down",
+      "word": "belittle",
+      "contextVariant": 5
+    },
+    {
+      "question": "Blight most nearly means:",
+      "choices": [
+        "Sadly longing; reflective",
+        "To damage or ruin; a harmful condition",
+        "Dull; without energy",
+        "Only loosely related; off-topic"
+      ],
+      "correctIndex": 1,
+      "definition": "to damage or ruin; a harmful condition",
+      "word": "blight"
+    },
+    {
+      "question": "He spoke with striking _____ about his own failures during the panel, naming decisions he regretted and explaining what he had actually been thinking at the time \u2014 not what sounded good in retrospect.",
+      "choices": [
+        "Candor",
+        "Pallor",
+        "Iconoclastic",
+        "Finesse"
+      ],
+      "correctIndex": 0,
+      "definition": "honesty; openness",
+      "word": "candor",
+      "contextVariant": 3
+    },
+    {
+      "question": "Canine most nearly means:",
+      "choices": [
+        "Self-rule; independence",
+        "A threat; a danger",
+        "Relating to dogs",
+        "To act before; to prevent by acting first"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to dogs",
+      "word": "canine"
+    },
+    {
+      "question": "She sounded almost _____ when she predicted three months in advance that the project would run over budget \u2014 but her prediction was based on a detailed analysis of the timeline, not intuition.",
+      "choices": [
+        "Elude",
+        "Clairvoyant",
+        "Encumber",
+        "Affirm"
+      ],
+      "correctIndex": 1,
+      "definition": "able to foresee; seemingly psychic",
+      "word": "clairvoyant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Clemency most nearly means:",
+      "choices": [
+        "A beginner; someone new to a skill",
+        "To free from blame or responsibility; to forgive",
+        "To damage or ruin; a harmful condition",
+        "Mercy; lenience"
+      ],
+      "correctIndex": 3,
+      "definition": "mercy; lenience",
+      "word": "clemency"
+    },
+    {
+      "question": "Her _____ grew sharper when she saw the faces of the families affected \u2014 they had always been numbers on a spreadsheet before, and numbers don't produce guilt the way faces do.",
+      "choices": [
+        "Compunction",
+        "Resilient",
+        "Elude",
+        "Fickle"
+      ],
+      "correctIndex": 0,
+      "definition": "a feeling of guilt or unease about wrongdoing",
+      "word": "compunction",
+      "contextVariant": 5
+    },
+    {
+      "question": "Constrain most nearly means:",
+      "choices": [
+        "Loud and harsh; grating",
+        "Stormy; chaotic; unstable",
+        "To calm or bring under control; to conquer",
+        "To restrict; to limit; to force"
+      ],
+      "correctIndex": 3,
+      "definition": "to restrict; to limit; to force",
+      "word": "constrain"
+    },
+    {
+      "question": "The witness finally _____d what she had seen that night \u2014 details she had kept quiet for two years because she feared retaliation from the people involved.",
+      "choices": [
+        "Subdue",
+        "Disclose",
+        "Preempt",
+        "Clemency"
+      ],
+      "correctIndex": 1,
+      "definition": "to reveal; to make known",
+      "word": "disclose",
+      "contextVariant": 5
+    },
+    {
+      "question": "Discord most nearly means:",
+      "choices": [
+        "Mercy; lenience",
+        "Honesty; openness",
+        "An unhealthy paleness",
+        "Conflict; lack of harmony"
+      ],
+      "correctIndex": 3,
+      "definition": "conflict; lack of harmony",
+      "word": "discord"
+    },
+    {
+      "question": "The spy's entire mission depended on never _____ing her cover identity \u2014 one slip, one wrong name in conversation, and the operation would collapse.",
+      "choices": [
+        "Affirm",
+        "Nebulous",
+        "Divulge",
+        "Audacious"
+      ],
+      "correctIndex": 2,
+      "definition": "to reveal (often a secret)",
+      "word": "divulge",
+      "contextVariant": 5
+    },
+    {
+      "question": "Dread most nearly means:",
+      "choices": [
+        "Bold; daring",
+        "A feeling of guilt or unease about wrongdoing",
+        "Great fear; to fear intensely",
+        "Dull; without energy"
+      ],
+      "correctIndex": 2,
+      "definition": "great fear; to fear intensely",
+      "word": "dread"
+    },
+    {
+      "question": "The solution _____d her for days until she approached the problem from the opposite direction, working backward from the answer rather than forward from the equation.",
+      "choices": [
+        "Affable",
+        "Monotonous",
+        "Elude",
+        "Fickle"
+      ],
+      "correctIndex": 2,
+      "definition": "to escape; to avoid capture or understanding",
+      "word": "elude",
+      "contextVariant": 5
+    },
+    {
+      "question": "Encumber most nearly means:",
+      "choices": [
+        "To burden; to weigh down",
+        "Dull; without energy",
+        "An unhealthy paleness",
+        "So small it can be ignored"
+      ],
+      "correctIndex": 0,
+      "definition": "to burden; to weigh down",
+      "word": "encumber"
+    },
+    {
+      "question": "He found the training _____ in the first month, when it felt like nothing he did was good enough \u2014 but by the end, he realized the high bar had made him genuinely excellent.",
+      "choices": [
+        "Rejuvenate",
+        "Garner",
+        "Tyranny",
+        "Exacting"
+      ],
+      "correctIndex": 3,
+      "definition": "demanding; requiring great effort or precision",
+      "word": "exacting",
+      "contextVariant": 5
+    },
+    {
+      "question": "Extrapolate most nearly means:",
+      "choices": [
+        "To infer beyond the known data",
+        "To act before; to prevent by acting first",
+        "Dull; without energy",
+        "To damage or ruin; a harmful condition"
+      ],
+      "correctIndex": 0,
+      "definition": "to infer beyond the known data",
+      "word": "extrapolate"
+    },
+    {
+      "question": "The essay describes the _____ ally who supported the cause passionately for two months and then, when the political winds shifted, quietly disappeared and denied ever having been involved.",
+      "choices": [
+        "Surmise",
+        "Extrapolate",
+        "Wistful",
+        "Fickle"
+      ],
+      "correctIndex": 3,
+      "definition": "changing quickly; inconsistent",
+      "word": "fickle",
+      "contextVariant": 4
+    },
+    {
+      "question": "Finesse most nearly means:",
+      "choices": [
+        "Skillful handling; subtle strategy",
+        "Able to recover quickly; tough",
+        "Treacherous; disloyal",
+        "Friendly and easy to talk to"
+      ],
+      "correctIndex": 0,
+      "definition": "skillful handling; subtle strategy",
+      "word": "finesse"
+    },
+    {
+      "question": "The essay warns against _____ distractions during moments of genuine urgency, because the ability to distinguish between what is important and what merely feels urgent is a rare and valuable skill.",
+      "choices": [
+        "Frivolous",
+        "Ossify",
+        "Relish",
+        "Encumber"
+      ],
+      "correctIndex": 0,
+      "definition": "not serious; trivial",
+      "word": "frivolous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Garner most nearly means:",
+      "choices": [
+        "To calm or bring under control; to conquer",
+        "Changing quickly; inconsistent",
+        "Able to recover quickly; tough",
+        "To gather; to obtain"
+      ],
+      "correctIndex": 3,
+      "definition": "to gather; to obtain",
+      "word": "garner"
+    },
+    {
+      "question": "His _____ humor made audiences laugh nervously because he was exposing contradictions in beliefs they held deeply, and the joke worked because the truth underneath it stung.",
+      "choices": [
+        "Clairvoyant",
+        "Iconoclastic",
+        "Extrapolate",
+        "Frivolous"
+      ],
+      "correctIndex": 1,
+      "definition": "challenging established beliefs; attacking traditions",
+      "word": "iconoclastic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Impeach most nearly means:",
+      "choices": [
+        "Changing quickly; inconsistent",
+        "To accuse; to charge with wrongdoing",
+        "Stormy; chaotic; unstable",
+        "An unhealthy paleness"
+      ],
+      "correctIndex": 1,
+      "definition": "to accuse; to charge with wrongdoing",
+      "word": "impeach"
+    },
+    {
+      "question": "The essay delivers a damning critique of the _____ official response to the early outbreak, noting that weeks of delay and indecision cost far more than decisive action would have.",
+      "choices": [
+        "Absolve",
+        "Lackluster",
+        "Turbulent",
+        "Tangential"
+      ],
+      "correctIndex": 1,
+      "definition": "dull; without energy",
+      "word": "lackluster",
+      "contextVariant": 3
+    },
+    {
+      "question": "Menace most nearly means:",
+      "choices": [
+        "To burden; to weigh down",
+        "Changing quickly; inconsistent",
+        "A threat; a danger",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 2,
+      "definition": "a threat; a danger",
+      "word": "menace"
+    },
+    {
+      "question": "The essay argued that _____ tasks do not build resilience \u2014 they just produce boredom and make workers more likely to make careless mistakes from inattention.",
+      "choices": [
+        "Menace",
+        "Assimilate",
+        "Strident",
+        "Monotonous"
+      ],
+      "correctIndex": 3,
+      "definition": "dull and repetitive; unvarying",
+      "word": "monotonous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Nebulous most nearly means:",
+      "choices": [
+        "Skillful handling; subtle strategy",
+        "Changing quickly; inconsistent",
+        "An unhealthy paleness",
+        "Vague; unclear"
+      ],
+      "correctIndex": 3,
+      "definition": "vague; unclear",
+      "word": "nebulous"
+    },
+    {
+      "question": "The essay calls the cost increase _____ relative to the benefits \u2014 a three-dollar-per-month rise in fees that would fund a service saving hours of work every week.",
+      "choices": [
+        "Affirm",
+        "Negligible",
+        "Frivolous",
+        "Resilient"
+      ],
+      "correctIndex": 1,
+      "definition": "so small it can be ignored",
+      "word": "negligible",
+      "contextVariant": 3
+    },
+    {
+      "question": "Novice most nearly means:",
+      "choices": [
+        "To damage or ruin; a harmful condition",
+        "A beginner; someone new to a skill",
+        "A threat; a danger",
+        "To become rigid or fixed; to harden"
+      ],
+      "correctIndex": 1,
+      "definition": "a beginner; someone new to a skill",
+      "word": "novice"
+    },
+    {
+      "question": "The essay warns that institutions _____ when they stop recruiting from outside their own networks, because homogeneity of perspective produces resistance to any idea that challenges existing assumptions.",
+      "choices": [
+        "Ossify",
+        "Menace",
+        "Divulge",
+        "Disclose"
+      ],
+      "correctIndex": 0,
+      "definition": "to become rigid or fixed; to harden",
+      "word": "ossify",
+      "contextVariant": 3
+    },
+    {
+      "question": "Pallor most nearly means:",
+      "choices": [
+        "To enjoy greatly; enjoyment",
+        "An unhealthy paleness",
+        "Challenging established beliefs; attacking traditions",
+        "An opponent; an enemy"
+      ],
+      "correctIndex": 1,
+      "definition": "an unhealthy paleness",
+      "word": "pallor"
+    },
+    {
+      "question": "The essay warns that _____ friends \u2014 those who smile to your face while working against you \u2014 are more dangerous than open enemies, because you never see the damage until it is done.",
+      "choices": [
+        "Disclose",
+        "Tangential",
+        "Blight",
+        "Perfidious"
+      ],
+      "correctIndex": 3,
+      "definition": "treacherous; disloyal",
+      "word": "perfidious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Preempt most nearly means:",
+      "choices": [
+        "Able to recover quickly; tough",
+        "Loud and harsh; grating",
+        "To act before; to prevent by acting first",
+        "Honesty; openness"
+      ],
+      "correctIndex": 2,
+      "definition": "to act before; to prevent by acting first",
+      "word": "preempt"
+    },
+    {
+      "question": "The essay argues that public art projects can _____ civic identity in cities where residents have lost any shared sense of pride or connection to the place where they live.",
+      "choices": [
+        "Rejuvenate",
+        "Surmise",
+        "Turbulent",
+        "Affable"
+      ],
+      "correctIndex": 0,
+      "definition": "to make young or fresh again; to renew",
+      "word": "rejuvenate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Relish most nearly means:",
+      "choices": [
+        "To enjoy greatly; enjoyment",
+        "To damage or ruin; a harmful condition",
+        "Able to foresee; seemingly psychic",
+        "To burden; to weigh down"
+      ],
+      "correctIndex": 0,
+      "definition": "to enjoy greatly; enjoyment",
+      "word": "relish"
+    },
+    {
+      "question": "The essay argues that _____ people are not those who never fail, but those who fail, study what went wrong, adjust, and try again without letting one setback define them.",
+      "choices": [
+        "Resilient",
+        "Monotonous",
+        "Audacious",
+        "Compunction"
+      ],
+      "correctIndex": 0,
+      "definition": "able to recover quickly; tough",
+      "word": "resilient",
+      "contextVariant": 4
+    },
+    {
+      "question": "Scarce most nearly means:",
+      "choices": [
+        "Dull and repetitive; unvarying",
+        "To burden; to weigh down",
+        "An unhealthy paleness",
+        "Rare; in short supply"
+      ],
+      "correctIndex": 3,
+      "definition": "rare; in short supply",
+      "word": "scarce"
+    },
+    {
+      "question": "Her voice grew _____ as the meeting progressed and her concerns kept being dismissed \u2014 the sharper her tone became, the less seriously anyone seemed to take what she was actually saying.",
+      "choices": [
+        "Assimilate",
+        "Relish",
+        "Iconoclastic",
+        "Strident"
+      ],
+      "correctIndex": 3,
+      "definition": "loud and harsh; grating",
+      "word": "strident",
+      "contextVariant": 4
+    },
+    {
+      "question": "Subdue most nearly means:",
+      "choices": [
+        "To calm or bring under control; to conquer",
+        "Great fear; to fear intensely",
+        "Loud and harsh; grating",
+        "Challenging established beliefs; attacking traditions"
+      ],
+      "correctIndex": 0,
+      "definition": "to calm or bring under control; to conquer",
+      "word": "subdue"
+    },
+    {
+      "question": "The essay asks readers to _____ motives carefully rather than assume the simplest or most self-serving explanation, because complex situations rarely have simple causes.",
+      "choices": [
+        "Canine",
+        "Absolve",
+        "Surmise",
+        "Blight"
+      ],
+      "correctIndex": 2,
+      "definition": "to guess from limited evidence",
+      "word": "surmise",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tangential most nearly means:",
+      "choices": [
+        "A threat; a danger",
+        "Only loosely related; off-topic",
+        "An unhealthy paleness",
+        "Not serious; trivial"
+      ],
+      "correctIndex": 1,
+      "definition": "only loosely related; off-topic",
+      "word": "tangential"
+    },
+    {
+      "question": "The essay chronicles a _____ era in which nearly every institution \u2014 the press, the courts, the universities \u2014 was simultaneously under attack from different directions at once.",
+      "choices": [
+        "Turbulent",
+        "Fickle",
+        "Disclose",
+        "Dread"
+      ],
+      "correctIndex": 0,
+      "definition": "stormy; chaotic; unstable",
+      "word": "turbulent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tyranny most nearly means:",
+      "choices": [
+        "An unhealthy paleness",
+        "Cruel, oppressive rule",
+        "Bold; daring",
+        "Loud and harsh; grating"
+      ],
+      "correctIndex": 1,
+      "definition": "cruel, oppressive rule",
+      "word": "tyranny"
+    },
+    {
+      "question": "She smiled in a _____ way when the old song came on \u2014 not sad exactly, but not quite happy either, lost in a memory that was more real in that moment than the room around her.",
+      "choices": [
+        "Pallor",
+        "Adversary",
+        "Wistful",
+        "Elude"
+      ],
+      "correctIndex": 2,
+      "definition": "sadly longing; reflective",
+      "word": "wistful",
+      "contextVariant": 4
+    }
+  ]
+}

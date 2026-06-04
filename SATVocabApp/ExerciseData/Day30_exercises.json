@@ -1,0 +1,380 @@
+{
+  "day": 30,
+  "questions": [
+    {
+      "question": "Acclaim most nearly means:",
+      "choices": [
+        "Enthusiastic public praise",
+        "Sluggish; lacking energy",
+        "To weaken gradually or secretly",
+        "Boring because it\u2019s overused; unoriginal"
+      ],
+      "correctIndex": 0,
+      "definition": "enthusiastic public praise",
+      "word": "acclaim"
+    },
+    {
+      "question": "The essay explores the _____ of power and why it can corrupt even good intentions.",
+      "choices": [
+        "Raze",
+        "Allure",
+        "Laborious",
+        "Quixotic"
+      ],
+      "correctIndex": 1,
+      "definition": "to attract strongly; temptation",
+      "word": "allure",
+      "contextVariant": 4
+    },
+    {
+      "question": "Altercation most nearly means:",
+      "choices": [
+        "Requiring much effort; painstaking",
+        "A heated argument; a quarrel",
+        "Honest and direct; frank",
+        "Using very few words"
+      ],
+      "correctIndex": 1,
+      "definition": "a heated argument; a quarrel",
+      "word": "altercation"
+    },
+    {
+      "question": "The joke became _____ after being repeated in every comment section.",
+      "choices": [
+        "Laconic",
+        "Altercation",
+        "Terse",
+        "Banal"
+      ],
+      "correctIndex": 3,
+      "definition": "boring because it\u2019s overused; unoriginal",
+      "word": "banal",
+      "contextVariant": 5
+    },
+    {
+      "question": "Candid most nearly means:",
+      "choices": [
+        "To weaken gradually or secretly",
+        "Honest and direct; frank",
+        "To challenge as false; to attack someone\u2019s character",
+        "To destroy completely; to level"
+      ],
+      "correctIndex": 1,
+      "definition": "honest and direct; frank",
+      "word": "candid"
+    },
+    {
+      "question": "Insurance investigators specialize in spotting billing _____ that pads routine visits.",
+      "choices": [
+        "Chicanery",
+        "Allure",
+        "Quixotic",
+        "Coalesce"
+      ],
+      "correctIndex": 0,
+      "definition": "deceitful trickery; dishonesty",
+      "word": "chicanery",
+      "contextVariant": 5
+    },
+    {
+      "question": "Coalesce most nearly means:",
+      "choices": [
+        "To destroy completely; to level",
+        "To come together; to unite into one",
+        "Great depth of meaning or insight",
+        "Honest and direct; frank"
+      ],
+      "correctIndex": 1,
+      "definition": "to come together; to unite into one",
+      "word": "coalesce"
+    },
+    {
+      "question": "Spanning Lagos, Mumbai, and S\u00e3o Paulo, the anthology succeeded because its editor imposed a _____ theme\u2014migration and debt\u2014that linked otherwise disparate stories into a single urgent conversation.",
+      "choices": [
+        "Quixotic",
+        "Cohesive",
+        "Lethargic",
+        "Allure"
+      ],
+      "correctIndex": 1,
+      "definition": "forming a united whole; sticking together",
+      "word": "cohesive",
+      "contextVariant": 6
+    },
+    {
+      "question": "Connoisseur most nearly means:",
+      "choices": [
+        "To destroy completely; to level",
+        "Idealistic but impractical; unrealistic",
+        "To come together; to unite into one",
+        "An expert judge in matters of taste"
+      ],
+      "correctIndex": 3,
+      "definition": "an expert judge in matters of taste",
+      "word": "connoisseur"
+    },
+    {
+      "question": "She refused to _____ her coworker online, even when followers demanded a name-and-shame thread.",
+      "choices": [
+        "Coalesce",
+        "Florid",
+        "Misnomer",
+        "Defame"
+      ],
+      "correctIndex": 3,
+      "definition": "to damage someone\u2019s reputation; to slander",
+      "word": "defame",
+      "contextVariant": 5
+    },
+    {
+      "question": "Enlighten most nearly means:",
+      "choices": [
+        "To appease; to win favor; to placate",
+        "To come together; to unite into one",
+        "To inform; to give greater understanding",
+        "Sluggish; lacking energy"
+      ],
+      "correctIndex": 2,
+      "definition": "to inform; to give greater understanding",
+      "word": "enlighten"
+    },
+    {
+      "question": "Writing her dissertation on wartime ration boards, the historian was _____ about primary sources, refusing to quote colorful anecdotes unless they could be traced to dated memoranda in county archives.",
+      "choices": [
+        "Impugn",
+        "Fastidious",
+        "Enlighten",
+        "Laconic"
+      ],
+      "correctIndex": 1,
+      "definition": "very attentive to detail; hard to please",
+      "word": "fastidious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Florid most nearly means:",
+      "choices": [
+        "To destroy completely; to level",
+        "Requiring much effort; painstaking",
+        "Excessively fancy; ornate; (also) flushed in color",
+        "An incorrect or misleading name"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively fancy; ornate; (also) flushed in color",
+      "word": "florid"
+    },
+    {
+      "question": "Buffeted by gusty crosswinds on final approach, the pilot kept the aircraft's path _____ with small, steady corrections until the runway lights steadied dead ahead of the nose.",
+      "choices": [
+        "Terse",
+        "Fluid",
+        "Defame",
+        "Enlighten"
+      ],
+      "correctIndex": 1,
+      "definition": "smooth and flowing; able to change readily",
+      "word": "fluid",
+      "contextVariant": 6
+    },
+    {
+      "question": "Hinder most nearly means:",
+      "choices": [
+        "To obstruct; to slow down",
+        "Enthusiastic public praise",
+        "To challenge as false; to attack someone\u2019s character",
+        "Requiring much effort; painstaking"
+      ],
+      "correctIndex": 0,
+      "definition": "to obstruct; to slow down",
+      "word": "hinder"
+    },
+    {
+      "question": "She felt he was trying to _____ her motives rather than answer her argument.",
+      "choices": [
+        "Acclaim",
+        "Lethargic",
+        "Enlighten",
+        "Impugn"
+      ],
+      "correctIndex": 3,
+      "definition": "to challenge as false; to attack someone\u2019s character",
+      "word": "impugn",
+      "contextVariant": 4
+    },
+    {
+      "question": "Laborious most nearly means:",
+      "choices": [
+        "Something that comes before and signals what follows",
+        "Requiring much effort; painstaking",
+        "To attract strongly; temptation",
+        "Honest and direct; frank"
+      ],
+      "correctIndex": 1,
+      "definition": "requiring much effort; painstaking",
+      "word": "laborious"
+    },
+    {
+      "question": "When the activist group pressed for another earmark, the CFO offered a _____ 'No,' slid the revised spreadsheet across the conference table, and waited for someone else to read the red cells.",
+      "choices": [
+        "Raze",
+        "Fluid",
+        "Laconic",
+        "Misnomer"
+      ],
+      "correctIndex": 2,
+      "definition": "using very few words",
+      "word": "laconic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Lethargic most nearly means:",
+      "choices": [
+        "Sluggish; lacking energy",
+        "Very attentive to detail; hard to please",
+        "To appease; to win favor; to placate",
+        "Brief and to the point, sometimes rude"
+      ],
+      "correctIndex": 0,
+      "definition": "sluggish; lacking energy",
+      "word": "lethargic"
+    },
+    {
+      "question": "It\u2019s a _____ to call the role \u2018entry-level\u2019 when it requires five years of experience.",
+      "choices": [
+        "Laconic",
+        "Acclaim",
+        "Misnomer",
+        "Impugn"
+      ],
+      "correctIndex": 2,
+      "definition": "an incorrect or misleading name",
+      "word": "misnomer",
+      "contextVariant": 4
+    },
+    {
+      "question": "Obsequious most nearly means:",
+      "choices": [
+        "To attract strongly; temptation",
+        "Excessively eager to please or obey",
+        "Very attentive to detail; hard to please",
+        "An expert judge in matters of taste"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively eager to please or obey",
+      "word": "obsequious"
+    },
+    {
+      "question": "The chef added a _____ twist\u2014lime and chili\u2014that made the dish memorable.",
+      "choices": [
+        "Hinder",
+        "Piquant",
+        "Fastidious",
+        "Connoisseur"
+      ],
+      "correctIndex": 1,
+      "definition": "pleasantly sharp or stimulating",
+      "word": "piquant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Precursor most nearly means:",
+      "choices": [
+        "A heated argument; a quarrel",
+        "Great depth of meaning or insight",
+        "Something that comes before and signals what follows",
+        "Enthusiastic public praise"
+      ],
+      "correctIndex": 2,
+      "definition": "something that comes before and signals what follows",
+      "word": "precursor"
+    },
+    {
+      "question": "Experienced meditation teachers warned retreatants not to chase theatrical mystical _____\u2014visions, cosmic buzzwords\u2014before they could sit twenty minutes without fidgeting at basic bodily attention.",
+      "choices": [
+        "Profundity",
+        "Acclaim",
+        "Precursor",
+        "Cohesive"
+      ],
+      "correctIndex": 0,
+      "definition": "great depth of meaning or insight",
+      "word": "profundity",
+      "contextVariant": 6
+    },
+    {
+      "question": "Propitiate most nearly means:",
+      "choices": [
+        "Deceitful trickery; dishonesty",
+        "Smooth and flowing; able to change readily",
+        "A heated argument; a quarrel",
+        "To appease; to win favor; to placate"
+      ],
+      "correctIndex": 3,
+      "definition": "to appease; to win favor; to placate",
+      "word": "propitiate"
+    },
+    {
+      "question": "The student\u2019s _____ dream of building a rocket in a semester amused the physics club.",
+      "choices": [
+        "Impugn",
+        "Piquant",
+        "Candid",
+        "Quixotic"
+      ],
+      "correctIndex": 3,
+      "definition": "idealistic but impractical; unrealistic",
+      "word": "quixotic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Raze most nearly means:",
+      "choices": [
+        "Excessively eager to please or obey",
+        "Enthusiastic public praise",
+        "Requiring much effort; painstaking",
+        "To destroy completely; to level"
+      ],
+      "correctIndex": 3,
+      "definition": "to destroy completely; to level",
+      "word": "raze"
+    },
+    {
+      "question": "She wanted an explicit promise, not _____ hints that he might help later.",
+      "choices": [
+        "Defame",
+        "Fastidious",
+        "Tacit",
+        "Quixotic"
+      ],
+      "correctIndex": 2,
+      "definition": "understood without being said; implied",
+      "word": "tacit",
+      "contextVariant": 4
+    },
+    {
+      "question": "Terse most nearly means:",
+      "choices": [
+        "An expert judge in matters of taste",
+        "Brief and to the point, sometimes rude",
+        "Excessively fancy; ornate; (also) flushed in color",
+        "A heated argument; a quarrel"
+      ],
+      "correctIndex": 1,
+      "definition": "brief and to the point, sometimes rude",
+      "word": "terse"
+    },
+    {
+      "question": "In her first month, snide asides in staff meetings seemed designed to _____ the new manager's credibility before she could finish a single budget review, as if the team had decided she would fail in advance.",
+      "choices": [
+        "Misnomer",
+        "Undermine",
+        "Acclaim",
+        "Allure"
+      ],
+      "correctIndex": 1,
+      "definition": "to weaken gradually or secretly",
+      "word": "undermine",
+      "contextVariant": 6
+    }
+  ]
+}

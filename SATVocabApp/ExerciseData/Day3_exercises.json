@@ -2,131 +2,111 @@
   "day": 3,
   "questions": [
     {
-      "question": "The town's population began to ______ after the new highway was built, growing and expanding so rapidly that new schools were needed.",
+      "question": "Effervescent most nearly means:",
       "choices": [
-        "Concession",
-        "Chagrin",
-        "Cajole",
-        "Burgeon"
-      ],
-      "correctIndex": 3,
-      "definition": "to grow or expand rapidly",
-      "word": "burgeon"
-    },
-    {
-      "question": "Preservation most nearly means:",
-      "choices": [
-        "To think deeply; to chew cud",
-        "Distress caused by humiliation or failure",
-        "The act of keeping something intact",
-        "To make worse"
+        "Common; not specific; lacking distinctive features",
+        "Quickly changing moods; unpredictable",
+        "Bubbly and lively; sparkling",
+        "To discover by intuition; to predict"
       ],
       "correctIndex": 2,
-      "definition": "the act of keeping something intact",
-      "word": "preservation"
+      "definition": "bubbly and lively; sparkling",
+      "word": "effervescent"
     },
     {
-      "question": "Exacerbate most nearly means:",
+      "question": "The definition must _____ both examples, not just the easiest one.",
       "choices": [
-        "To make worse",
-        "To show to be false",
-        "Something granted; a compromise",
-        "To persuade by flattery or coaxing"
+        "Encompass",
+        "Cloying",
+        "Histrionic",
+        "Pontificate"
       ],
       "correctIndex": 0,
-      "definition": "to make worse",
-      "word": "exacerbate"
+      "definition": "to include; to surround",
+      "word": "encompass",
+      "contextVariant": 1
     },
     {
-      "question": "Rectify most nearly means:",
+      "question": "Generic most nearly means:",
       "choices": [
-        "To express grief or regret",
-        "To grow or expand rapidly",
-        "Something granted; a compromise",
-        "To correct or make right"
+        "To speak in a pompous, preachy way",
+        "Small in quantity; lacking; insufficient",
+        "Quickly changing moods; unpredictable",
+        "Common; not specific; lacking distinctive features"
       ],
       "correctIndex": 3,
-      "definition": "to correct or make right",
-      "word": "rectify"
+      "definition": "common; not specific; lacking distinctive features",
+      "word": "generic"
     },
     {
-      "question": "New data ______ the earlier hypothesis and showed it to be false, so the researchers had to propose a new theory.",
+      "question": "Her _____ reaction to a small delay\u2014tears and shouting\u2014made the staff stop taking her seriously.",
       "choices": [
-        "Lament",
-        "Disprove",
-        "Concession",
-        "Cajole"
+        "Insular",
+        "Histrionic",
+        "Alacrity",
+        "Effervescent"
       ],
       "correctIndex": 1,
-      "definition": "to show to be false",
-      "word": "disprove"
+      "definition": "overly dramatic; theatrical",
+      "word": "histrionic",
+      "contextVariant": 1
     },
     {
-      "question": "To his ______, he forgot his lines on stage in front of a full audience, and the distress of that humiliation stayed with him.",
+      "question": "Illuminate most nearly means:",
       "choices": [
-        "Preservation",
-        "Cajole",
-        "Chagrin",
-        "Lament"
+        "Overly sweet or sentimental to the point of disgust",
+        "To light up; to make clear",
+        "Overly dramatic; theatrical",
+        "Common; not specific; lacking distinctive features"
       ],
-      "correctIndex": 2,
-      "definition": "distress caused by humiliation or failure",
-      "word": "chagrin"
+      "correctIndex": 1,
+      "definition": "to light up; to make clear",
+      "word": "illuminate"
     },
     {
-      "question": "Cajole most nearly means:",
+      "question": "The committee grew _____, citing only its own reports and ignoring outside research.",
       "choices": [
-        "To persuade by flattery or coaxing",
-        "To correct or make right",
-        "Distress caused by humiliation or failure",
-        "To grow or expand rapidly"
-      ],
-      "correctIndex": 0,
-      "definition": "to persuade by flattery or coaxing",
-      "word": "cajole"
-    },
-    {
-      "question": "Lament most nearly means:",
-      "choices": [
-        "Something granted; a compromise",
-        "To think deeply; to chew cud",
-        "To show to be false",
-        "To express grief or regret"
+        "Pontificate",
+        "Mercurial",
+        "Maverick",
+        "Insular"
       ],
       "correctIndex": 3,
-      "definition": "to express grief or regret",
-      "word": "lament"
+      "definition": "isolated; narrow-minded; uninterested in outsiders",
+      "word": "insular",
+      "contextVariant": 1
     },
     {
-      "question": "He would ______ for days on a single problem, thinking deeply about every angle before making a decision.",
+      "question": "Maverick most nearly means:",
       "choices": [
-        "Cajole",
-        "Chagrin",
-        "Ruminate",
-        "Lament"
+        "Extremely intense or fanatical",
+        "An independent thinker who resists norms",
+        "A spoken spell; a set of words used like magic",
+        "Quickly changing moods; unpredictable"
       ],
-      "correctIndex": 2,
-      "definition": "to think deeply; to chew cud",
-      "word": "ruminate"
+      "correctIndex": 1,
+      "definition": "an independent thinker who resists norms",
+      "word": "maverick"
     },
     {
-      "question": "The ______ ended the stalemate: one side granted a compromise that the other had asked for, and the deal was finally signed.",
+      "question": "His _____ mood made group work exhausting; praise could turn into insults within minutes.",
       "choices": [
-        "Concession",
-        "Disprove",
-        "Chagrin",
-        "Cajole"
+        "Mercurial",
+        "Histrionic",
+        "Insular",
+        "Maverick"
       ],
       "correctIndex": 0,
-      "definition": "something granted; a compromise",
-      "word": "concession"
+      "definition": "quickly changing moods; unpredictable",
+      "word": "mercurial",
+      "contextVariant": 1
     },
     {
       "question": "Propagate most nearly means:",
       "choices": [
-        "The act of keeping something intact",
-        "To show to be false",
-        "To grow or expand rapidly",
+        "To light up; to make clear",
+        "An independent thinker who resists norms",
+        "A spoken spell; a set of words used like magic",
         "To spread or multiply"
       ],
       "correctIndex": 3,
@@ -134,112 +114,142 @@
       "word": "propagate"
     },
     {
-      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
+      "question": "The team\u2019s _____ fans camped overnight for tickets, chanting long before the doors opened.",
       "choices": [
-        "Churlish",
-        "Outlandish",
-        "Opportune",
-        "Denounce"
-      ],
-      "correctIndex": 3,
-      "definition": "to publicly condemn",
-      "word": "denounce"
-    },
-    {
-      "question": "Opportune most nearly means:",
-      "choices": [
-        "Well-timed; suitable for the occasion",
-        "Flawless; without fault",
-        "A threat or danger",
-        "To grow or expand rapidly"
-      ],
-      "correctIndex": 0,
-      "definition": "well-timed; suitable for the occasion",
-      "word": "opportune"
-    },
-    {
-      "question": "Impeccable most nearly means:",
-      "choices": [
-        "Flawless; without fault",
-        "Something granted; a compromise",
-        "A scarcity or lack of something",
-        "To grow or expand rapidly"
-      ],
-      "correctIndex": 0,
-      "definition": "flawless; without fault",
-      "word": "impeccable"
-    },
-    {
-      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
-      "choices": [
-        "Dearth",
-        "Charlatan",
-        "Impeccable",
-        "Disprove"
+        "Divine",
+        "Rabid",
+        "Painstaking",
+        "Feign"
       ],
       "correctIndex": 1,
-      "definition": "a fraud; someone who pretends to have skills",
-      "word": "charlatan"
+      "definition": "extremely intense or fanatical",
+      "word": "rabid",
+      "contextVariant": 1
     },
     {
-      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
+      "question": "Alacrity most nearly means:",
       "choices": [
-        "Dearth",
-        "Lament",
-        "Tangible",
-        "Chagrin"
+        "To speak in a pompous, preachy way",
+        "To include; to surround",
+        "Eager willingness; cheerful readiness",
+        "Overly sweet or sentimental to the point of disgust"
       ],
       "correctIndex": 2,
-      "definition": "capable of being touched; real",
-      "word": "tangible"
+      "definition": "eager willingness; cheerful readiness",
+      "word": "alacrity"
     },
     {
-      "question": "Outlandish most nearly means:",
+      "question": "The frosting was so _____ that everyone stopped after one bite, even though the cake looked perfect.",
       "choices": [
-        "Capable of being touched; real",
-        "The act of keeping something intact",
-        "To publicly condemn",
-        "Bizarre; strikingly odd"
-      ],
-      "correctIndex": 3,
-      "definition": "bizarre; strikingly odd",
-      "word": "outlandish"
-    },
-    {
-      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
-      "choices": [
-        "Rectify",
-        "Disprove",
-        "Denounce",
-        "Dearth"
-      ],
-      "correctIndex": 3,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
-    },
-    {
-      "question": "Churlish most nearly means:",
-      "choices": [
-        "Rude; mean-spirited",
-        "A scarcity or lack of something",
-        "To persuade by flattery or coaxing",
-        "To grow or expand rapidly"
+        "Cloying",
+        "Divine",
+        "Painstaking",
+        "Prodigious"
       ],
       "correctIndex": 0,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
+      "definition": "overly sweet or sentimental to the point of disgust",
+      "word": "cloying",
+      "contextVariant": 2
     },
     {
-      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
+      "question": "Divine most nearly means:",
       "choices": [
-        "Cajole",
-        "Opportune",
-        "Exacerbate",
-        "Menace"
+        "To pretend; to fake",
+        "Overly dramatic; theatrical",
+        "Bubbly and lively; sparkling",
+        "To discover by intuition; to predict"
       ],
       "correctIndex": 3,
-      "definition": "a threat or danger",
-      "word": "menace"
+      "definition": "to discover by intuition; to predict",
+      "word": "divine"
+    },
+    {
+      "question": "The student would _____ illness to avoid giving speeches, until the teacher offered a smaller audience.",
+      "choices": [
+        "Effervescent",
+        "Histrionic",
+        "Generic",
+        "Feign"
+      ],
+      "correctIndex": 3,
+      "definition": "to pretend; to fake",
+      "word": "feign",
+      "contextVariant": 2
+    },
+    {
+      "question": "Incantation most nearly means:",
+      "choices": [
+        "Done with great care and effort",
+        "Quickly changing moods; unpredictable",
+        "To discover by intuition; to predict",
+        "A spoken spell; a set of words used like magic"
+      ],
+      "correctIndex": 3,
+      "definition": "a spoken spell; a set of words used like magic",
+      "word": "incantation"
+    },
+    {
+      "question": "The raise was _____ compared with the extra hours she worked, so she started applying elsewhere.",
+      "choices": [
+        "Insular",
+        "Illuminate",
+        "Meager",
+        "Histrionic"
+      ],
+      "correctIndex": 2,
+      "definition": "small in quantity; lacking; insufficient",
+      "word": "meager",
+      "contextVariant": 2
+    },
+    {
+      "question": "Painstaking most nearly means:",
+      "choices": [
+        "Bubbly and lively; sparkling",
+        "To light up; to make clear",
+        "Done with great care and effort",
+        "Extremely intense or fanatical"
+      ],
+      "correctIndex": 2,
+      "definition": "done with great care and effort",
+      "word": "painstaking"
+    },
+    {
+      "question": "The professor didn\u2019t lecture; he asked questions, refusing to _____ from the podium.",
+      "choices": [
+        "Propagate",
+        "Prodigious",
+        "Pontificate",
+        "Incantation"
+      ],
+      "correctIndex": 2,
+      "definition": "to speak in a pompous, preachy way",
+      "word": "pontificate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prodigious most nearly means:",
+      "choices": [
+        "Eager willingness; cheerful readiness",
+        "Extremely intense or fanatical",
+        "Very great in size or amount; remarkable",
+        "To speak in a pompous, preachy way"
+      ],
+      "correctIndex": 2,
+      "definition": "very great in size or amount; remarkable",
+      "word": "prodigious"
+    },
+    {
+      "question": "Physical therapy focused on muscle _____, helping him rebuild strength after the injury.",
+      "choices": [
+        "Alacrity",
+        "Mercurial",
+        "Prodigious",
+        "Regeneration"
+      ],
+      "correctIndex": 3,
+      "definition": "renewal; restoration to a better state; regrowth",
+      "word": "regeneration",
+      "contextVariant": 2
     }
   ]
 }

@@ -1,0 +1,255 @@
+{
+  "day": 24,
+  "questions": [
+    {
+      "question": "The spa marketed mineral baths as ______ though science offered mixed verdicts.",
+      "choices": [
+        "Obtuse",
+        "Curative",
+        "Moratorium",
+        "Voluminous"
+      ],
+      "correctIndex": 1,
+      "definition": "able to cure; relating to healing",
+      "word": "curative",
+      "contextVariant": 1
+    },
+    {
+      "question": "His alibi was ______; traffic cameras showed his car blocks from the scene.",
+      "choices": [
+        "Prompt",
+        "Voluminous",
+        "Moratorium",
+        "Implausible"
+      ],
+      "correctIndex": 3,
+      "definition": "unlikely to be true; unconvincing",
+      "word": "implausible",
+      "contextVariant": 1
+    },
+    {
+      "question": "Obtuse most nearly means:",
+      "choices": [
+        "Able to cure; relating to healing",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "Unlikely to be true; unconvincing",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 1,
+      "definition": "annoyingly insensitive or slow to understand; blunt angle",
+      "word": "obtuse"
+    },
+    {
+      "question": "The leak ______ a crisis meeting that lasted until dawn.",
+      "choices": [
+        "Voluminous",
+        "Blatant",
+        "Suppress",
+        "Prompt"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause or bring about; done without delay",
+      "word": "prompt",
+      "contextVariant": 1
+    },
+    {
+      "question": "Suppress most nearly means:",
+      "choices": [
+        "To put down by force; to prevent expression",
+        "Living by moving from place to place; roaming",
+        "Annoyingly insensitive or slow to understand; blunt angle",
+        "Occupying much space; large in quantity"
+      ],
+      "correctIndex": 0,
+      "definition": "to put down by force; to prevent expression",
+      "word": "suppress"
+    },
+    {
+      "question": "Genuflect most nearly means:",
+      "choices": [
+        "Occupying much space; large in quantity",
+        "Unlikely to be true; unconvincing",
+        "To lower one's body by bending one knee to the ground, especially in worship",
+        "To put down by force; to prevent expression"
+      ],
+      "correctIndex": 2,
+      "definition": "to lower one's body by bending one knee to the ground, especially in worship",
+      "word": "genuflect"
+    },
+    {
+      "question": "Moratorium most nearly means:",
+      "choices": [
+        "To put down by force; to prevent expression",
+        "Living by moving from place to place; roaming",
+        "Unlikely to be true; unconvincing",
+        "A temporary prohibition or suspension"
+      ],
+      "correctIndex": 3,
+      "definition": "a temporary prohibition or suspension",
+      "word": "moratorium"
+    },
+    {
+      "question": "Nomadic most nearly means:",
+      "choices": [
+        "Occupying much space; large in quantity",
+        "Living by moving from place to place; roaming",
+        "To put down by force; to prevent expression",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 1,
+      "definition": "living by moving from place to place; roaming",
+      "word": "nomadic"
+    },
+    {
+      "question": "She arrived with ______ notes that filled two rolling suitcases.",
+      "choices": [
+        "Moratorium",
+        "Voluminous",
+        "Genuflect",
+        "Curative"
+      ],
+      "correctIndex": 1,
+      "definition": "occupying much space; large in quantity",
+      "word": "voluminous",
+      "contextVariant": 1
+    },
+    {
+      "question": "______ plagiarism cost the columnist her job within forty-eight hours.",
+      "choices": [
+        "Prompt",
+        "Obtuse",
+        "Blatant",
+        "Suppress"
+      ],
+      "correctIndex": 2,
+      "definition": "obvious and offensive; brazen",
+      "word": "blatant",
+      "contextVariant": 1
+    },
+    {
+      "question": "His habit of humming during exams ______ the entire lecture hall.",
+      "choices": [
+        "Curative",
+        "Eminent",
+        "Exasperate",
+        "Suppress"
+      ],
+      "correctIndex": 2,
+      "definition": "to irritate intensely; frustrate",
+      "word": "exasperate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Manifest most nearly means:",
+      "choices": [
+        "To display or show plainly; clear; a shipping list",
+        "Unlikely to be true; unconvincing",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To lower one's body by bending one knee to the ground, especially in worship"
+      ],
+      "correctIndex": 0,
+      "definition": "to display or show plainly; clear; a shipping list",
+      "word": "manifest"
+    },
+    {
+      "question": "Exploit most nearly means:",
+      "choices": [
+        "Able to cure; relating to healing",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To touch gently and lovingly",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 1,
+      "definition": "to use selfishly or unethically; a bold or heroic act",
+      "word": "exploit"
+    },
+    {
+      "question": "Unpredictable most nearly means:",
+      "choices": [
+        "Traveling from place to place; wandering",
+        "A temporary prohibition or suspension",
+        "Not able to be predicted; uncertain",
+        "Unlikely to be true; unconvincing"
+      ],
+      "correctIndex": 2,
+      "definition": "not able to be predicted; uncertain",
+      "word": "unpredictable"
+    },
+    {
+      "question": "National security was cited as ______ over privacy in the heated hearing.",
+      "choices": [
+        "Paramount",
+        "Curative",
+        "Genuflect",
+        "Caress"
+      ],
+      "correctIndex": 0,
+      "definition": "more important than anything else; supreme",
+      "word": "paramount",
+      "contextVariant": 2
+    },
+    {
+      "question": "The novel opens with an old soldier's ______ of a battle he barely survived.",
+      "choices": [
+        "Reminiscence",
+        "Implausible",
+        "Obtuse",
+        "Paramount"
+      ],
+      "correctIndex": 0,
+      "definition": "a story told about past experiences; the act of remembering",
+      "word": "reminiscence",
+      "contextVariant": 2
+    },
+    {
+      "question": "Eminent most nearly means:",
+      "choices": [
+        "Famous and respected within a profession",
+        "Obvious and offensive; brazen",
+        "More important than anything else; supreme",
+        "Living by moving from place to place; roaming"
+      ],
+      "correctIndex": 0,
+      "definition": "famous and respected within a profession",
+      "word": "eminent"
+    },
+    {
+      "question": "Voters tired of campaign ______ when promises evaporated after Election Day.",
+      "choices": [
+        "Artifice",
+        "Eminent",
+        "Reminiscence",
+        "Obtuse"
+      ],
+      "correctIndex": 0,
+      "definition": "clever trickery; skillful contrivance",
+      "word": "artifice",
+      "contextVariant": 2
+    },
+    {
+      "question": "Wind seemed to ______ the wheat into silver waves at sunset.",
+      "choices": [
+        "Caress",
+        "Paramount",
+        "Genuflect",
+        "Obtuse"
+      ],
+      "correctIndex": 0,
+      "definition": "to touch gently and lovingly",
+      "word": "caress",
+      "contextVariant": 2
+    },
+    {
+      "question": "Itinerant most nearly means:",
+      "choices": [
+        "Unlikely to be true; unconvincing",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To cause or bring about; done without delay",
+        "Traveling from place to place; wandering"
+      ],
+      "correctIndex": 3,
+      "definition": "traveling from place to place; wandering",
+      "word": "itinerant"
+    }
+  ]
+}

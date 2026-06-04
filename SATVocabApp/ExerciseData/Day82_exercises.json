@@ -1,0 +1,380 @@
+{
+  "day": 82,
+  "questions": [
+    {
+      "question": "Adulation most nearly means:",
+      "choices": [
+        "To make something continue indefinitely",
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Excessive and often flattering admiration"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive and often flattering admiration",
+      "word": "adulation"
+    },
+    {
+      "question": "She was _____ about sharing her analysis before she had run it past the people most likely to find its errors \u2014 a deliberate delay that slowed the contribution and improved it, in a ratio she had calculated was worth it.",
+      "choices": [
+        "Inimitable",
+        "Abstemious",
+        "Circumspect",
+        "Peevish"
+      ],
+      "correctIndex": 2,
+      "definition": "careful to consider all circumstances and possible consequences before acting",
+      "word": "circumspect",
+      "contextVariant": 1
+    },
+    {
+      "question": "Decorous most nearly means:",
+      "choices": [
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To hinder or obstruct the movement or progress of",
+        "Conforming to accepted standards of good taste and proper behavior"
+      ],
+      "correctIndex": 3,
+      "definition": "conforming to accepted standards of good taste and proper behavior",
+      "word": "decorous"
+    },
+    {
+      "question": "The research was published specifically to _____ the findings to practitioners who would not read the academic journal \u2014 the translation into accessible language being its own form of work, requiring different skills than producing the findings had.",
+      "choices": [
+        "Intrigue",
+        "Impudent",
+        "Decorous",
+        "Disseminate"
+      ],
+      "correctIndex": 3,
+      "definition": "to spread information or ideas widely",
+      "word": "disseminate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exigency most nearly means:",
+      "choices": [
+        "Easily irritated; childishly sulky",
+        "Excessive and often flattering admiration",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "An urgent need or demand requiring immediate action"
+      ],
+      "correctIndex": 3,
+      "definition": "an urgent need or demand requiring immediate action",
+      "word": "exigency"
+    },
+    {
+      "question": "The _____ check of the phone during the meeting \u2014 the specific angle of the screen, the thumb moving before the eyes had fully confirmed nobody was looking \u2014 was visible to everyone who wasn't supposed to see it, as _____ behavior usually is.",
+      "choices": [
+        "Inimitable",
+        "Adulation",
+        "Impudent",
+        "Furtive"
+      ],
+      "correctIndex": 3,
+      "definition": "attempting to avoid notice; secretive and sly",
+      "word": "furtive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impudent most nearly means:",
+      "choices": [
+        "Careful to consider all circumstances and possible consequences before acting",
+        "An urgent need or demand requiring immediate action",
+        "The lowest point; the worst moment of a particular situation",
+        "Not showing due respect; boldly rude or disrespectful"
+      ],
+      "correctIndex": 3,
+      "definition": "not showing due respect; boldly rude or disrespectful",
+      "word": "impudent"
+    },
+    {
+      "question": "The patronizing tone of the response _____ d her in a way that the content did not \u2014 she could engage with the substance, would have preferred to, but the form in which it had been delivered made the kind of engagement she had in mind impossible.",
+      "choices": [
+        "Decrepit",
+        "Inimitable",
+        "Tantamount",
+        "Incense"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone extremely angry; also a fragrant substance burned for its scent",
+      "word": "incense",
+      "contextVariant": 1
+    },
+    {
+      "question": "Intrigue most nearly means:",
+      "choices": [
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "To spread information or ideas widely",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 2,
+      "definition": "to arouse curiosity or fascination; also a secret plot or scheme",
+      "word": "intrigue"
+    },
+    {
+      "question": "The _____ response to a minor scheduling change \u2014 the email, the follow-up email, the comment in the meeting \u2014 revealed something about the ratio of stress to capacity that the person had been managing and had run out of room to hide.",
+      "choices": [
+        "Desultory",
+        "Nadir",
+        "Fortify",
+        "Peevish"
+      ],
+      "correctIndex": 3,
+      "definition": "easily irritated; childishly sulky",
+      "word": "peevish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abstemious most nearly means:",
+      "choices": [
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "Attempting to avoid notice; secretive and sly",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 0,
+      "definition": "not self-indulgent; restrained, especially in eating and drinking",
+      "word": "abstemious"
+    },
+    {
+      "question": "He had _____ ed himself to the routine until it required no decision \u2014 the sequence was so established that the choice of whether to do it had been made once and didn't need to be made again each morning.",
+      "choices": [
+        "Desultory",
+        "Fortify",
+        "Accustom",
+        "Circumspect"
+      ],
+      "correctIndex": 2,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom",
+      "contextVariant": 3
+    },
+    {
+      "question": "Articulate most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Able to express ideas clearly and effectively; to express or explain clearly"
+      ],
+      "correctIndex": 3,
+      "definition": "able to express ideas clearly and effectively; to express or explain clearly",
+      "word": "articulate"
+    },
+    {
+      "question": "He was _____ about the small things not because they mattered individually but because he had learned that the discipline of attending carefully to unimportant details was what produced the capacity to attend carefully to important ones.",
+      "choices": [
+        "Tantamount",
+        "Peevish",
+        "Perpetuate",
+        "Assiduous"
+      ],
+      "correctIndex": 3,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "Extravagantly bright or showy in a tasteless way",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To strengthen against attack or weakness; to reinforce"
+      ],
+      "correctIndex": 2,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The machine was _____ enough that spare parts had to be fabricated rather than ordered \u2014 the manufacturer having stopped supporting it a decade before the operator had stopped needing it \u2014 in a dependency that required its own specialized expertise to maintain.",
+      "choices": [
+        "Inimitable",
+        "Decrepit",
+        "Furtive",
+        "Fortify"
+      ],
+      "correctIndex": 1,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit",
+      "contextVariant": 3
+    },
+    {
+      "question": "Desultory most nearly means:",
+      "choices": [
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Easily irritated; childishly sulky",
+        "To make familiar with something through repeated exposure",
+        "Able to express ideas clearly and effectively; to express or explain clearly"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory"
+    },
+    {
+      "question": "The essay argues that incarceration _____s crime primarily for the specific individual being incarcerated during the incarceration \u2014 and that the general deterrent effect on others is much weaker than the policy assumes.",
+      "choices": [
+        "Assiduous",
+        "Peevish",
+        "Articulate",
+        "Deter"
+      ],
+      "correctIndex": 3,
+      "definition": "to discourage from doing something through fear or doubt",
+      "word": "deter",
+      "contextVariant": 2
+    },
+    {
+      "question": "Disavow most nearly means:",
+      "choices": [
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "To make something continue indefinitely",
+        "To hinder or obstruct the movement or progress of",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 0,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow"
+    },
+    {
+      "question": "The essay argues that reading widely _____ s judgment by exposing it to more cases \u2014 the range of examples expanding the pattern-recognition that specific expertise provides but that specific expertise, applied only within its domain, cannot develop.",
+      "choices": [
+        "Tantamount",
+        "Adulation",
+        "Fortify",
+        "Articulate"
+      ],
+      "correctIndex": 2,
+      "definition": "to strengthen against attack or weakness; to reinforce",
+      "word": "fortify",
+      "contextVariant": 2
+    },
+    {
+      "question": "Gaudy most nearly means:",
+      "choices": [
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Extravagantly bright or showy in a tasteless way",
+        "Worn out or ruined because of age or neglect",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection"
+      ],
+      "correctIndex": 1,
+      "definition": "extravagantly bright or showy in a tasteless way",
+      "word": "gaudy"
+    },
+    {
+      "question": "The injury _____ ed her performance for the remainder of the season \u2014 not enough to keep her out of competition but enough to alter her movement in ways that her opponents could identify and her coaches couldn't fully correct.",
+      "choices": [
+        "Hamper",
+        "Articulate",
+        "Perpetuate",
+        "Sedulous"
+      ],
+      "correctIndex": 0,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper",
+      "contextVariant": 3
+    },
+    {
+      "question": "Impartial most nearly means:",
+      "choices": [
+        "Treating all competitors equally; not favoring any side; fair",
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "The lowest point; the worst moment of a particular situation",
+        "Not showing due respect; boldly rude or disrespectful"
+      ],
+      "correctIndex": 0,
+      "definition": "treating all competitors equally; not favoring any side; fair",
+      "word": "impartial"
+    },
+    {
+      "question": "She had acquired an _____ reputation in the industry not through any single act but through a pattern \u2014 the pattern of promises not kept, of credit not given, of relationships treated as instrumental \u2014 that had accumulated into a durable characterization.",
+      "choices": [
+        "Gaudy",
+        "Furtive",
+        "Infamous",
+        "Tantamount"
+      ],
+      "correctIndex": 2,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Inimitable most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "To make familiar with something through repeated exposure",
+        "So distinctive as to be impossible to copy",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 2,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable"
+    },
+    {
+      "question": "The essay identifies the _____ of the philosophical tradition as the moment it turned away from questions it couldn't answer and began producing answers to questions that weren't worth asking \u2014 a reorientation that took decades to identify and longer to correct.",
+      "choices": [
+        "Nadir",
+        "Hamper",
+        "Inimitable",
+        "Deter"
+      ],
+      "correctIndex": 0,
+      "definition": "the lowest point; the worst moment of a particular situation",
+      "word": "nadir",
+      "contextVariant": 2
+    },
+    {
+      "question": "Perpetuate most nearly means:",
+      "choices": [
+        "Easily irritated; childishly sulky",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 3,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate"
+    },
+    {
+      "question": "The essay praises _____ attention to primary sources as the discipline that separates scholarship from commentary \u2014 the sustained engagement with original material rather than the inherited summary of what the material is supposed to say.",
+      "choices": [
+        "Perpetuate",
+        "Peevish",
+        "Assiduous",
+        "Sedulous"
+      ],
+      "correctIndex": 3,
+      "definition": "showing dedication and careful, persistent work",
+      "word": "sedulous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Tantamount most nearly means:",
+      "choices": [
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "So distinctive as to be impossible to copy",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Equivalent in seriousness or effect to; virtually the same as"
+      ],
+      "correctIndex": 3,
+      "definition": "equivalent in seriousness or effect to; virtually the same as",
+      "word": "tantamount"
+    },
+    {
+      "question": "The essay argues that _____ cruelty \u2014 gratuitous, unprovoked, beyond any instrumental purpose \u2014 represents a category of harm distinct from calculated harm, because it signals something about disposition rather than circumstance.",
+      "choices": [
+        "Perpetuate",
+        "Adulation",
+        "Wanton",
+        "Sedulous"
+      ],
+      "correctIndex": 2,
+      "definition": "deliberate and unprovoked; merciless; sexually unrestrained",
+      "word": "wanton",
+      "contextVariant": 2
+    }
+  ]
+}

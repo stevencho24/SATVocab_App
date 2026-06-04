@@ -1,0 +1,505 @@
+{
+  "day": 55,
+  "questions": [
+    {
+      "question": "Adhere most nearly means:",
+      "choices": [
+        "To list one by one; to count",
+        "Absolute; without exceptions; definite",
+        "Not sincere; pretending to be honest",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 3,
+      "definition": "to stick to; to follow closely",
+      "word": "adhere"
+    },
+    {
+      "question": "He has an _____ with his grandmother, calling her whenever he feels overwhelmed.",
+      "choices": [
+        "Gargantuan",
+        "Apathy",
+        "Adhere",
+        "Affinity"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural liking; a close connection",
+      "word": "affinity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Anecdote most nearly means:",
+      "choices": [
+        "To criticize; to express disapproval; to belittle",
+        "Shy; lacking self-confidence",
+        "To stick to; to follow closely",
+        "A short, interesting story about a real incident"
+      ],
+      "correctIndex": 3,
+      "definition": "a short, interesting story about a real incident",
+      "word": "anecdote"
+    },
+    {
+      "question": "The campaign tried to break through public _____ by sharing personal stories, not slogans.",
+      "choices": [
+        "Meticulous",
+        "Habituate",
+        "Diffident",
+        "Apathy"
+      ],
+      "correctIndex": 3,
+      "definition": "lack of interest or concern; indifference",
+      "word": "apathy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Bucolic most nearly means:",
+      "choices": [
+        "Pleasantly rural; pastoral",
+        "To cover or hide; a cloth covering",
+        "Not sincere; pretending to be honest",
+        "A natural liking; a close connection"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasantly rural; pastoral",
+      "word": "bucolic"
+    },
+    {
+      "question": "After the rejection, he tried to regain his emotional _____ by going for a run and calling a friend.",
+      "choices": [
+        "Buoyancy",
+        "Resolution",
+        "Delude",
+        "Shroud"
+      ],
+      "correctIndex": 0,
+      "definition": "ability to float; cheerfulness",
+      "word": "buoyancy",
+      "contextVariant": 3
+    },
+    {
+      "question": "Categorical most nearly means:",
+      "choices": [
+        "Absolute; without exceptions; definite",
+        "To be full of; to swarm with",
+        "Showing deep understanding",
+        "To list one by one; to count"
+      ],
+      "correctIndex": 0,
+      "definition": "absolute; without exceptions; definite",
+      "word": "categorical"
+    },
+    {
+      "question": "The con artist tried to _____ investors with impressive charts that hid missing data.",
+      "choices": [
+        "Bucolic",
+        "Perspicacious",
+        "Delude",
+        "Modicum"
+      ],
+      "correctIndex": 2,
+      "definition": "to mislead; to trick into believing something false",
+      "word": "delude",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deprecate most nearly means:",
+      "choices": [
+        "To criticize; to express disapproval; to belittle",
+        "Enormous; gigantic",
+        "Very careful and precise",
+        "An innocent or naive young woman; a na\u00efve person"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize; to express disapproval; to belittle",
+      "word": "deprecate"
+    },
+    {
+      "question": "His _____ smile suggested he didn\u2019t expect anyone to take his idea seriously.",
+      "choices": [
+        "Diffident",
+        "Eulogy",
+        "Meticulous",
+        "Habituate"
+      ],
+      "correctIndex": 0,
+      "definition": "shy; lacking self-confidence",
+      "word": "diffident",
+      "contextVariant": 2
+    },
+    {
+      "question": "Disingenuous most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "To list one by one; to count",
+        "A natural tendency; inclination",
+        "Not sincere; pretending to be honest"
+      ],
+      "correctIndex": 3,
+      "definition": "not sincere; pretending to be honest",
+      "word": "disingenuous"
+    },
+    {
+      "question": "He tried to _____ the rumor by showing receipts, timestamps, and messages.",
+      "choices": [
+        "Ingenue",
+        "Exuberant",
+        "Disprove",
+        "Modicum"
+      ],
+      "correctIndex": 2,
+      "definition": "to show to be false",
+      "word": "disprove",
+      "contextVariant": 3
+    },
+    {
+      "question": "Egalitarian most nearly means:",
+      "choices": [
+        "Massive and uniform; large and unchanging",
+        "Believing in equal rights and opportunities",
+        "To put at risk; to endanger",
+        "To list one by one; to count"
+      ],
+      "correctIndex": 1,
+      "definition": "believing in equal rights and opportunities",
+      "word": "egalitarian"
+    },
+    {
+      "question": "The instructions _____ the parts needed, so nobody had to guess what to bring.",
+      "choices": [
+        "Anecdote",
+        "Resolution",
+        "Enumerate",
+        "Eulogy"
+      ],
+      "correctIndex": 2,
+      "definition": "to list one by one; to count",
+      "word": "enumerate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Eulogy most nearly means:",
+      "choices": [
+        "To cover or hide; a cloth covering",
+        "Shortsighted; lacking long-term view",
+        "A speech or writing praising someone, often after death",
+        "A natural liking; a close connection"
+      ],
+      "correctIndex": 2,
+      "definition": "a speech or writing praising someone, often after death",
+      "word": "eulogy"
+    },
+    {
+      "question": "Clear instructions can _____ learning, because students spend less time guessing what to do.",
+      "choices": [
+        "Grim",
+        "Expedite",
+        "Buoyancy",
+        "Deprecate"
+      ],
+      "correctIndex": 1,
+      "definition": "to speed up; to make faster",
+      "word": "expedite",
+      "contextVariant": 4
+    },
+    {
+      "question": "Exquisite most nearly means:",
+      "choices": [
+        "Shortsighted; lacking long-term view",
+        "Extremely beautiful or delicate; excellent",
+        "A natural tendency; inclination",
+        "Believing in equal rights and opportunities"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely beautiful or delicate; excellent",
+      "word": "exquisite"
+    },
+    {
+      "question": "The crowd\u2019s _____ cheers shook the bleachers as the final goal went in.",
+      "choices": [
+        "Anecdote",
+        "Ingenue",
+        "Eulogy",
+        "Exuberant"
+      ],
+      "correctIndex": 3,
+      "definition": "full of energy and enthusiasm",
+      "word": "exuberant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Gargantuan most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "To criticize; to express disapproval; to belittle",
+        "Enormous; gigantic",
+        "Absolute; without exceptions; definite"
+      ],
+      "correctIndex": 2,
+      "definition": "enormous; gigantic",
+      "word": "gargantuan"
+    },
+    {
+      "question": "The novel doesn\u2019t flinch from _____ realities, showing how poverty shapes every decision.",
+      "choices": [
+        "Shroud",
+        "Grim",
+        "Monolithic",
+        "Teem"
+      ],
+      "correctIndex": 1,
+      "definition": "serious and gloomy; harsh",
+      "word": "grim",
+      "contextVariant": 3
+    },
+    {
+      "question": "Habituate most nearly means:",
+      "choices": [
+        "Enormous; gigantic",
+        "To make accustomed; to condition",
+        "Absolute; without exceptions; definite",
+        "Using humor or irony to criticize"
+      ],
+      "correctIndex": 1,
+      "definition": "to make accustomed; to condition",
+      "word": "habituate"
+    },
+    {
+      "question": "The novel uses an _____ character to show how institutions exploit innocence.",
+      "choices": [
+        "Perspicacious",
+        "Anecdote",
+        "Ingenue",
+        "Disprove"
+      ],
+      "correctIndex": 2,
+      "definition": "an innocent or naive young woman; a na\u00efve person",
+      "word": "ingenue",
+      "contextVariant": 4
+    },
+    {
+      "question": "Insightful most nearly means:",
+      "choices": [
+        "Showy; designed to impress",
+        "Showing deep understanding",
+        "To become less strict or intense; to give in",
+        "Believing in equal rights and opportunities"
+      ],
+      "correctIndex": 1,
+      "definition": "showing deep understanding",
+      "word": "insightful"
+    },
+    {
+      "question": "His _____ response\u2014\u2018maybe\u2019 and \u2018we\u2019ll see\u2019\u2014frustrated friends who needed a real answer.",
+      "choices": [
+        "Categorical",
+        "Buoyancy",
+        "Irresolute",
+        "Placid"
+      ],
+      "correctIndex": 2,
+      "definition": "uncertain; indecisive",
+      "word": "irresolute",
+      "contextVariant": 4
+    },
+    {
+      "question": "Jeopardize most nearly means:",
+      "choices": [
+        "Lack of interest or concern; indifference",
+        "Keenly perceptive; sharp in understanding",
+        "To put at risk; to endanger",
+        "To show to be false"
+      ],
+      "correctIndex": 2,
+      "definition": "to put at risk; to endanger",
+      "word": "jeopardize"
+    },
+    {
+      "question": "A _____ chef tastes constantly, adjusting salt and heat until the flavor is balanced.",
+      "choices": [
+        "Deprecate",
+        "Meticulous",
+        "Placid",
+        "Delude"
+      ],
+      "correctIndex": 1,
+      "definition": "very careful and precise",
+      "word": "meticulous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Modicum most nearly means:",
+      "choices": [
+        "A natural tendency; inclination",
+        "To speed up; to make faster",
+        "A small amount",
+        "Calm and peaceful; not easily upset"
+      ],
+      "correctIndex": 2,
+      "definition": "a small amount",
+      "word": "modicum"
+    },
+    {
+      "question": "The fortress was _____, a single block of stone that made the valley feel small.",
+      "choices": [
+        "Monolithic",
+        "Satirical",
+        "Adhere",
+        "Disprove"
+      ],
+      "correctIndex": 0,
+      "definition": "massive and uniform; large and unchanging",
+      "word": "monolithic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Myopic most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "To speed up; to make faster",
+        "To stick to; to follow closely",
+        "Shortsighted; lacking long-term view"
+      ],
+      "correctIndex": 3,
+      "definition": "shortsighted; lacking long-term view",
+      "word": "myopic"
+    },
+    {
+      "question": "The party felt _____, with rented sports cars lined up for photos outside the venue.",
+      "choices": [
+        "Monolithic",
+        "Placid",
+        "Ostentatious",
+        "Modicum"
+      ],
+      "correctIndex": 2,
+      "definition": "showy; designed to impress",
+      "word": "ostentatious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Persevere most nearly means:",
+      "choices": [
+        "Using humor or irony to criticize",
+        "To continue despite difficulty",
+        "A natural tendency; inclination",
+        "Calm and peaceful; not easily upset"
+      ],
+      "correctIndex": 1,
+      "definition": "to continue despite difficulty",
+      "word": "persevere"
+    },
+    {
+      "question": "He seemed _____ in debate, anticipating the counterargument before it was spoken.",
+      "choices": [
+        "Habituate",
+        "Resolution",
+        "Perspicacious",
+        "Buoyancy"
+      ],
+      "correctIndex": 2,
+      "definition": "keenly perceptive; sharp in understanding",
+      "word": "perspicacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Placid most nearly means:",
+      "choices": [
+        "Using humor or irony to criticize",
+        "Causing sleep; drowsy",
+        "To mislead; to trick into believing something false",
+        "Calm and peaceful; not easily upset"
+      ],
+      "correctIndex": 3,
+      "definition": "calm and peaceful; not easily upset",
+      "word": "placid"
+    },
+    {
+      "question": "A _____ toward anger doesn\u2019t excuse behavior, but it can explain why conflict repeats.",
+      "choices": [
+        "Teem",
+        "Propensity",
+        "Placid",
+        "Bucolic"
+      ],
+      "correctIndex": 1,
+      "definition": "a natural tendency; inclination",
+      "word": "propensity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Relent most nearly means:",
+      "choices": [
+        "To become less strict or intense; to give in",
+        "A firm decision; a formal statement; clarity",
+        "Very careful and precise",
+        "To criticize; to express disapproval; to belittle"
+      ],
+      "correctIndex": 0,
+      "definition": "to become less strict or intense; to give in",
+      "word": "relent"
+    },
+    {
+      "question": "The photo\u2019s _____ was so high you could see individual raindrops on the window.",
+      "choices": [
+        "Grim",
+        "Eulogy",
+        "Affinity",
+        "Resolution"
+      ],
+      "correctIndex": 3,
+      "definition": "a firm decision; a formal statement; clarity",
+      "word": "resolution",
+      "contextVariant": 2
+    },
+    {
+      "question": "Satirical most nearly means:",
+      "choices": [
+        "Using humor or irony to criticize",
+        "Showy; designed to impress",
+        "Serious and gloomy; harsh",
+        "Massive and uniform; large and unchanging"
+      ],
+      "correctIndex": 0,
+      "definition": "using humor or irony to criticize",
+      "word": "satirical"
+    },
+    {
+      "question": "A heavy curtain seemed to _____ the stage, making the audience wait in suspense.",
+      "choices": [
+        "Affinity",
+        "Resolution",
+        "Shroud",
+        "Relent"
+      ],
+      "correctIndex": 2,
+      "definition": "to cover or hide; a cloth covering",
+      "word": "shroud",
+      "contextVariant": 3
+    },
+    {
+      "question": "Soporific most nearly means:",
+      "choices": [
+        "Extremely beautiful or delicate; excellent",
+        "Causing sleep; drowsy",
+        "To show to be false",
+        "An innocent or naive young woman; a na\u00efve person"
+      ],
+      "correctIndex": 1,
+      "definition": "causing sleep; drowsy",
+      "word": "soporific"
+    },
+    {
+      "question": "Her notebook seemed to _____ with ideas once she finally chose a topic.",
+      "choices": [
+        "Persevere",
+        "Resolution",
+        "Teem",
+        "Jeopardize"
+      ],
+      "correctIndex": 2,
+      "definition": "to be full of; to swarm with",
+      "word": "teem",
+      "contextVariant": 3
+    }
+  ]
+}

@@ -2,244 +2,254 @@
   "day": 2,
   "questions": [
     {
-      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
+      "question": "Alacrity most nearly means:",
       "choices": [
-        "Propagate",
-        "Tangible",
-        "Charlatan",
-        "Dearth"
+        "A spoken spell; a set of words used like magic",
+        "Lazy; avoiding effort",
+        "To discover by intuition; to predict",
+        "Eager willingness; cheerful readiness"
       ],
       "correctIndex": 3,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
+      "definition": "eager willingness; cheerful readiness",
+      "word": "alacrity"
     },
     {
-      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
+      "question": "The movie\u2019s ending felt _____, piling on hugs and slow music until the emotion seemed forced.",
       "choices": [
-        "Opportune",
-        "Tangible",
-        "Menace",
-        "Impeccable"
-      ],
-      "correctIndex": 1,
-      "definition": "capable of being touched; real",
-      "word": "tangible"
-    },
-    {
-      "question": "Propagate most nearly means:",
-      "choices": [
-        "Well-timed; suitable for the occasion",
-        "Rude; mean-spirited",
-        "A scarcity or lack of something",
-        "To spread or multiply"
-      ],
-      "correctIndex": 3,
-      "definition": "to spread or multiply",
-      "word": "propagate"
-    },
-    {
-      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
-      "choices": [
-        "Impeccable",
-        "Denounce",
-        "Charlatan",
-        "Menace"
-      ],
-      "correctIndex": 3,
-      "definition": "a threat or danger",
-      "word": "menace"
-    },
-    {
-      "question": "Impeccable most nearly means:",
-      "choices": [
-        "A fraud; someone who pretends to have skills",
-        "Flawless; without fault",
-        "A threat or danger",
-        "Rude; mean-spirited"
-      ],
-      "correctIndex": 1,
-      "definition": "flawless; without fault",
-      "word": "impeccable"
-    },
-    {
-      "question": "Churlish most nearly means:",
-      "choices": [
-        "A scarcity or lack of something",
-        "Rude; mean-spirited",
-        "Flawless; without fault",
-        "A threat or danger"
-      ],
-      "correctIndex": 1,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
-    },
-    {
-      "question": "Outlandish most nearly means:",
-      "choices": [
-        "A fraud; someone who pretends to have skills",
-        "Bizarre; strikingly odd",
-        "To spread or multiply",
-        "Capable of being touched; real"
-      ],
-      "correctIndex": 1,
-      "definition": "bizarre; strikingly odd",
-      "word": "outlandish"
-    },
-    {
-      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
-      "choices": [
-        "Charlatan",
-        "Propagate",
-        "Dearth",
-        "Denounce"
-      ],
-      "correctIndex": 3,
-      "definition": "to publicly condemn",
-      "word": "denounce"
-    },
-    {
-      "question": "Opportune most nearly means:",
-      "choices": [
-        "Well-timed; suitable for the occasion",
-        "To spread or multiply",
-        "Bizarre; strikingly odd",
-        "Rude; mean-spirited"
-      ],
-      "correctIndex": 0,
-      "definition": "well-timed; suitable for the occasion",
-      "word": "opportune"
-    },
-    {
-      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
-      "choices": [
-        "Impeccable",
-        "Outlandish",
-        "Propagate",
-        "Charlatan"
-      ],
-      "correctIndex": 3,
-      "definition": "a fraud; someone who pretends to have skills",
-      "word": "charlatan"
-    },
-    {
-      "question": "Expound most nearly means:",
-      "choices": [
-        "Foreign; strikingly unusual",
-        "Capable of being touched; real",
-        "A fraud; someone who pretends to have skills",
-        "To explain in detail"
-      ],
-      "correctIndex": 3,
-      "definition": "to explain in detail",
-      "word": "expound"
-    },
-    {
-      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
-      "choices": [
-        "Outlandish",
-        "Exotic",
-        "Adjudicate",
-        "Ingenuous"
-      ],
-      "correctIndex": 1,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
-    },
-    {
-      "question": "Absurd most nearly means:",
-      "choices": [
-        "To explain in detail",
-        "Ridiculous; contrary to reason",
-        "Bizarre; strikingly odd",
-        "A fraud; someone who pretends to have skills"
-      ],
-      "correctIndex": 1,
-      "definition": "ridiculous; contrary to reason",
-      "word": "absurd"
-    },
-    {
-      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
-      "choices": [
-        "Mellifluous",
-        "Denounce",
-        "Propagate",
-        "Shrewd"
-      ],
-      "correctIndex": 3,
-      "definition": "clever and sharp in judgment",
-      "word": "shrewd"
-    },
-    {
-      "question": "Concur most nearly means:",
-      "choices": [
-        "To judge or settle a dispute",
-        "To damage or spoil the surface of",
-        "To agree",
-        "Ridiculous; contrary to reason"
+        "Sycophant",
+        "Incoherent",
+        "Cloying",
+        "Squander"
       ],
       "correctIndex": 2,
-      "definition": "to agree",
-      "word": "concur"
+      "definition": "overly sweet or sentimental to the point of disgust",
+      "word": "cloying",
+      "contextVariant": 1
     },
     {
-      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
+      "question": "Divine most nearly means:",
       "choices": [
-        "Outlandish",
-        "Exotic",
-        "Deface",
-        "Mellifluous"
-      ],
-      "correctIndex": 2,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
-    },
-    {
-      "question": "Mellifluous most nearly means:",
-      "choices": [
-        "A threat or danger",
-        "Sweet-sounding; pleasing to the ear",
-        "A fraud; someone who pretends to have skills",
-        "A scarcity or lack of something"
+        "To warn or scold firmly",
+        "To discover by intuition; to predict",
+        "Having little or no money; poor",
+        "A spoken spell; a set of words used like magic"
       ],
       "correctIndex": 1,
-      "definition": "sweet-sounding; pleasing to the ear",
-      "word": "mellifluous"
+      "definition": "to discover by intuition; to predict",
+      "word": "divine"
     },
     {
-      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
+      "question": "He tried to _____ confidence during the interview, even though his hands were shaking.",
       "choices": [
-        "Adjudicate",
-        "Propagate",
-        "Mellifluous",
-        "Outlandish"
+        "Feign",
+        "Meager",
+        "Painstaking",
+        "Impecunious"
       ],
       "correctIndex": 0,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
+      "definition": "to pretend; to fake",
+      "word": "feign",
+      "contextVariant": 1
     },
     {
-      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
+      "question": "Incantation most nearly means:",
       "choices": [
-        "Dearth",
-        "Concur",
-        "Mellifluous",
-        "Ingenuous"
+        "Eager willingness; cheerful readiness",
+        "A spoken spell; a set of words used like magic",
+        "A person who flatters to gain favor; a yes-man",
+        "Excessively self-centered; conceited"
       ],
-      "correctIndex": 3,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
+      "correctIndex": 1,
+      "definition": "a spoken spell; a set of words used like magic",
+      "word": "incantation"
     },
     {
-      "question": "Deter most nearly means:",
+      "question": "With only a _____ supply of food, the hikers rationed carefully and turned back before nightfall.",
       "choices": [
-        "To explain in detail",
-        "Capable of being touched; real",
-        "Well-timed; suitable for the occasion",
-        "To discourage or prevent from acting"
+        "Impecunious",
+        "Meager",
+        "Incoherent",
+        "Pontificate"
+      ],
+      "correctIndex": 1,
+      "definition": "small in quantity; lacking; insufficient",
+      "word": "meager",
+      "contextVariant": 1
+    },
+    {
+      "question": "Painstaking most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "Lazy; avoiding effort",
+        "Done with great care and effort",
+        "A person who flatters to gain favor; a yes-man"
+      ],
+      "correctIndex": 2,
+      "definition": "done with great care and effort",
+      "word": "painstaking"
+    },
+    {
+      "question": "He would _____ about discipline, even though he ignored his own advice the next day.",
+      "choices": [
+        "Cloying",
+        "Regeneration",
+        "Pontificate",
+        "Indolent"
+      ],
+      "correctIndex": 2,
+      "definition": "to speak in a pompous, preachy way",
+      "word": "pontificate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prodigious most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "Lazy; avoiding effort",
+        "Very great in size or amount; remarkable",
+        "To discover by intuition; to predict"
+      ],
+      "correctIndex": 2,
+      "definition": "very great in size or amount; remarkable",
+      "word": "prodigious"
+    },
+    {
+      "question": "After the wildfire, the forest\u2019s _____ surprised hikers when tiny green shoots emerged through ash.",
+      "choices": [
+        "Admonish",
+        "Provincial",
+        "Feign",
+        "Regeneration"
       ],
       "correctIndex": 3,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
+      "definition": "renewal; restoration to a better state; regrowth",
+      "word": "regeneration",
+      "contextVariant": 1
+    },
+    {
+      "question": "Admonish most nearly means:",
+      "choices": [
+        "To warn or scold firmly",
+        "Small in quantity; lacking; insufficient",
+        "A person who flatters to gain favor; a yes-man",
+        "Unclear or confusing; not logically connected"
+      ],
+      "correctIndex": 0,
+      "definition": "to warn or scold firmly",
+      "word": "admonish"
+    },
+    {
+      "question": "His _____ for math became obvious when he solved the hardest proof and explained it clearly to classmates.",
+      "choices": [
+        "Prescience",
+        "Divine",
+        "Admonish",
+        "Aptitude"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural ability or talent",
+      "word": "aptitude",
+      "contextVariant": 2
+    },
+    {
+      "question": "Egotistical most nearly means:",
+      "choices": [
+        "Narrow in outlook; unsophisticated; relating to a province",
+        "A spoken spell; a set of words used like magic",
+        "Excessively self-centered; conceited",
+        "To waste recklessly"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively self-centered; conceited",
+      "word": "egotistical"
+    },
+    {
+      "question": "The memoir describes an _____ artist who traded sketches for groceries until his first gallery show.",
+      "choices": [
+        "Provincial",
+        "Impecunious",
+        "Meager",
+        "Regeneration"
+      ],
+      "correctIndex": 1,
+      "definition": "having little or no money; poor",
+      "word": "impecunious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Incoherent most nearly means:",
+      "choices": [
+        "Unclear or confusing; not logically connected",
+        "Lazy; avoiding effort",
+        "A natural ability or talent",
+        "Having little or no money; poor"
+      ],
+      "correctIndex": 0,
+      "definition": "unclear or confusing; not logically connected",
+      "word": "incoherent"
+    },
+    {
+      "question": "The novel\u2019s _____ heir avoided responsibility until the estate was nearly bankrupt.",
+      "choices": [
+        "Feign",
+        "Indolent",
+        "Impecunious",
+        "Incantation"
+      ],
+      "correctIndex": 1,
+      "definition": "lazy; avoiding effort",
+      "word": "indolent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prescience most nearly means:",
+      "choices": [
+        "Knowledge of events before they happen; foresight",
+        "Excessively self-centered; conceited",
+        "Renewal; restoration to a better state; regrowth",
+        "To warn or scold firmly"
+      ],
+      "correctIndex": 0,
+      "definition": "knowledge of events before they happen; foresight",
+      "word": "prescience"
+    },
+    {
+      "question": "Critics dismissed her art as _____ because it came from a small town, even though the technique was sophisticated.",
+      "choices": [
+        "Sycophant",
+        "Painstaking",
+        "Aptitude",
+        "Provincial"
+      ],
+      "correctIndex": 3,
+      "definition": "narrow in outlook; unsophisticated; relating to a province",
+      "word": "provincial",
+      "contextVariant": 2
+    },
+    {
+      "question": "Squander most nearly means:",
+      "choices": [
+        "Very great in size or amount; remarkable",
+        "To speak in a pompous, preachy way",
+        "To waste recklessly",
+        "Eager willingness; cheerful readiness"
+      ],
+      "correctIndex": 2,
+      "definition": "to waste recklessly",
+      "word": "squander"
+    },
+    {
+      "question": "In the meeting, a circle of _____s echoed the CEO\u2019s opinions, hoping for promotions.",
+      "choices": [
+        "Provincial",
+        "Sycophant",
+        "Meager",
+        "Impecunious"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who flatters to gain favor; a yes-man",
+      "word": "sycophant",
+      "contextVariant": 2
     }
   ]
 }

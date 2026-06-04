@@ -1,0 +1,380 @@
+{
+  "day": 66,
+  "questions": [
+    {
+      "question": "Abstain most nearly means:",
+      "choices": [
+        "Willing to please; agreeable",
+        "To scatter or disappear; to waste",
+        "To choose not to do something; to refrain",
+        "Pleasant to taste; acceptable"
+      ],
+      "correctIndex": 2,
+      "definition": "to choose not to do something; to refrain",
+      "word": "abstain"
+    },
+    {
+      "question": "The committee gave its _____ only after reviewing costs, safety, and community impact.",
+      "choices": [
+        "Pacify",
+        "Approbation",
+        "Gregarious",
+        "Rationale"
+      ],
+      "correctIndex": 1,
+      "definition": "approval; praise",
+      "word": "approbation",
+      "contextVariant": 5
+    },
+    {
+      "question": "Charlatan most nearly means:",
+      "choices": [
+        "A fraud; someone who pretends to have expertise",
+        "Unable to be explained; puzzling",
+        "To choose not to do something; to refrain",
+        "Openly expressive; showing feelings clearly"
+      ],
+      "correctIndex": 0,
+      "definition": "a fraud; someone who pretends to have expertise",
+      "word": "charlatan"
+    },
+    {
+      "question": "The diplomat remained _____ in tone while refusing the demand outright.",
+      "choices": [
+        "Defy",
+        "Abstain",
+        "Palatable",
+        "Complaisant"
+      ],
+      "correctIndex": 3,
+      "definition": "willing to please; agreeable",
+      "word": "complaisant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Conversant most nearly means:",
+      "choices": [
+        "Familiar and comfortable with a topic",
+        "Showing good judgment; wise",
+        "Very small; tiny",
+        "Sociable; enjoying the company of others"
+      ],
+      "correctIndex": 0,
+      "definition": "familiar and comfortable with a topic",
+      "word": "conversant"
+    },
+    {
+      "question": "The manual includes _____ diagrams so readers don\u2019t have to guess how parts fit together.",
+      "choices": [
+        "Pacify",
+        "Copious",
+        "Approbation",
+        "Stern"
+      ],
+      "correctIndex": 1,
+      "definition": "abundant; plentiful",
+      "word": "copious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Culprit most nearly means:",
+      "choices": [
+        "To scatter or disappear; to waste",
+        "The person responsible for a wrongdoing",
+        "Showing good judgment; wise",
+        "Very small; tiny"
+      ],
+      "correctIndex": 1,
+      "definition": "the person responsible for a wrongdoing",
+      "word": "culprit"
+    },
+    {
+      "question": "She didn\u2019t _____ authority for fun; she did it because the rule endangered people.",
+      "choices": [
+        "Defy",
+        "Rationale",
+        "Pacify",
+        "Embellish"
+      ],
+      "correctIndex": 0,
+      "definition": "to resist openly; to refuse to obey",
+      "word": "defy",
+      "contextVariant": 5
+    },
+    {
+      "question": "Demonstrative most nearly means:",
+      "choices": [
+        "Openly expressive; showing feelings clearly",
+        "Sociable; enjoying the company of others",
+        "To scatter or disappear; to waste",
+        "Willing to please; agreeable"
+      ],
+      "correctIndex": 0,
+      "definition": "openly expressive; showing feelings clearly",
+      "word": "demonstrative"
+    },
+    {
+      "question": "He used a formula _____ from physics to estimate the cost of materials.",
+      "choices": [
+        "Derived",
+        "Demonstrative",
+        "Ruminate",
+        "Defy"
+      ],
+      "correctIndex": 0,
+      "definition": "obtained from; developed from a source",
+      "word": "derived",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disdain most nearly means:",
+      "choices": [
+        "To resist openly; to refuse to obey",
+        "Very small; tiny",
+        "Contempt; a feeling of scorn",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 2,
+      "definition": "contempt; a feeling of scorn",
+      "word": "disdain"
+    },
+    {
+      "question": "If you keep leaving lights on, the battery will _____ quickly and die before morning.",
+      "choices": [
+        "Gratify",
+        "Rationale",
+        "Dissipate",
+        "Stern"
+      ],
+      "correctIndex": 2,
+      "definition": "to scatter or disappear; to waste",
+      "word": "dissipate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Embellish most nearly means:",
+      "choices": [
+        "To decorate; to add details, sometimes exaggerating",
+        "To choose not to do something; to refrain",
+        "Too slight to be noticed",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 0,
+      "definition": "to decorate; to add details, sometimes exaggerating",
+      "word": "embellish"
+    },
+    {
+      "question": "Her confidence seemed to _____ after she found a mentor who believed in her work.",
+      "choices": [
+        "Palatable",
+        "Charlatan",
+        "Flourish",
+        "Gregarious"
+      ],
+      "correctIndex": 2,
+      "definition": "to grow or develop successfully; to thrive",
+      "word": "flourish",
+      "contextVariant": 5
+    },
+    {
+      "question": "Gratify most nearly means:",
+      "choices": [
+        "Approval; praise",
+        "To resist openly; to refuse to obey",
+        "To take back; to withdraw a statement",
+        "To please; to satisfy"
+      ],
+      "correctIndex": 3,
+      "definition": "to please; to satisfy",
+      "word": "gratify"
+    },
+    {
+      "question": "The puppy was surprisingly _____, wagging at strangers as if they were lifelong friends.",
+      "choices": [
+        "Complaisant",
+        "Culprit",
+        "Gregarious",
+        "Disdain"
+      ],
+      "correctIndex": 2,
+      "definition": "sociable; enjoying the company of others",
+      "word": "gregarious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Obtained from; developed from a source",
+        "Unable to be explained; puzzling",
+        "To decorate; to add details, sometimes exaggerating",
+        "Flawless; without fault"
+      ],
+      "correctIndex": 3,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "The scientist recorded an _____ difference in mass using a sensitive scale.",
+      "choices": [
+        "Imperceptible",
+        "Inexplicable",
+        "Gratify",
+        "Copious"
+      ],
+      "correctIndex": 0,
+      "definition": "too slight to be noticed",
+      "word": "imperceptible",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inexplicable most nearly means:",
+      "choices": [
+        "Unable to be explained; puzzling",
+        "To correct; to make right",
+        "Too slight to be noticed",
+        "Willing to please; agreeable"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to be explained; puzzling",
+      "word": "inexplicable"
+    },
+    {
+      "question": "The counselor offered _____ advice: focus on what you can control and document the rest.",
+      "choices": [
+        "Dissipate",
+        "Judicious",
+        "Disdain",
+        "Charlatan"
+      ],
+      "correctIndex": 1,
+      "definition": "showing good judgment; wise",
+      "word": "judicious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Minute most nearly means:",
+      "choices": [
+        "The person responsible for a wrongdoing",
+        "To decorate; to add details, sometimes exaggerating",
+        "Reasoning; the underlying justification",
+        "Very small; tiny"
+      ],
+      "correctIndex": 3,
+      "definition": "very small; tiny",
+      "word": "minute"
+    },
+    {
+      "question": "The manager sent a calm, detailed update to _____ rumors before they spread further.",
+      "choices": [
+        "Copious",
+        "Inexplicable",
+        "Pacify",
+        "Truce"
+      ],
+      "correctIndex": 2,
+      "definition": "to calm down; to bring peace to",
+      "word": "pacify",
+      "contextVariant": 6
+    },
+    {
+      "question": "Palatable most nearly means:",
+      "choices": [
+        "Pleasant to taste; acceptable",
+        "To decorate; to add details, sometimes exaggerating",
+        "Abundant; plentiful",
+        "To grow or develop successfully; to thrive"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasant to taste; acceptable",
+      "word": "palatable"
+    },
+    {
+      "question": "His rant grew _____, and the meeting ended before any plan could be discussed.",
+      "choices": [
+        "Profane",
+        "Flourish",
+        "Inexplicable",
+        "Minute"
+      ],
+      "correctIndex": 0,
+      "definition": "disrespectful toward sacred things; vulgar",
+      "word": "profane",
+      "contextVariant": 4
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "Contempt; a feeling of scorn",
+        "Reasoning; the underlying justification",
+        "Willing to please; agreeable"
+      ],
+      "correctIndex": 2,
+      "definition": "reasoning; the underlying justification",
+      "word": "rationale"
+    },
+    {
+      "question": "A settlement was reached to _____ the harm done to workers who had been underpaid.",
+      "choices": [
+        "Pacify",
+        "Retract",
+        "Stern",
+        "Rectify"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct; to make right",
+      "word": "rectify",
+      "contextVariant": 6
+    },
+    {
+      "question": "Retract most nearly means:",
+      "choices": [
+        "Obtained from; developed from a source",
+        "To take back; to withdraw a statement",
+        "To please; to satisfy",
+        "Sociable; enjoying the company of others"
+      ],
+      "correctIndex": 1,
+      "definition": "to take back; to withdraw a statement",
+      "word": "retract"
+    },
+    {
+      "question": "After the breakup, she couldn\u2019t stop _____ing on what she might have said differently.",
+      "choices": [
+        "Copious",
+        "Impeccable",
+        "Ruminate",
+        "Gratify"
+      ],
+      "correctIndex": 2,
+      "definition": "to think deeply; to ponder",
+      "word": "ruminate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Stern most nearly means:",
+      "choices": [
+        "Contempt; a feeling of scorn",
+        "Strict and serious; harsh",
+        "To scatter or disappear; to waste",
+        "Reasoning; the underlying justification"
+      ],
+      "correctIndex": 1,
+      "definition": "strict and serious; harsh",
+      "word": "stern"
+    },
+    {
+      "question": "Even a fragile _____ can save lives if it allows food and medicine to get through.",
+      "choices": [
+        "Derived",
+        "Judicious",
+        "Truce",
+        "Rectify"
+      ],
+      "correctIndex": 2,
+      "definition": "a temporary agreement to stop fighting",
+      "word": "truce",
+      "contextVariant": 6
+    }
+  ]
+}

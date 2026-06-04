@@ -1,0 +1,255 @@
+{
+  "day": 80,
+  "questions": [
+    {
+      "question": "Catalyst most nearly means:",
+      "choices": [
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Something that causes or accelerates change without being permanently affected",
+        "A factual written account of events in order of occurrence",
+        "So distinctive as to be impossible to copy"
+      ],
+      "correctIndex": 1,
+      "definition": "something that causes or accelerates change without being permanently affected",
+      "word": "catalyst"
+    },
+    {
+      "question": "The _____ of the expedition documented not just its route and findings but the internal disagreements, the failures, the moments when the enterprise nearly ended \u2014 producing a record more useful to subsequent expeditions than a triumphalist account would have been.",
+      "choices": [
+        "Inimitable",
+        "Plethora",
+        "Chronicle",
+        "Disavow"
+      ],
+      "correctIndex": 2,
+      "definition": "a factual written account of events in order of occurrence",
+      "word": "chronicle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Explosive most nearly means:",
+      "choices": [
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Existing as a natural and permanent part of something",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Liable to sudden, violent increase or release; tending to cause strong reactions"
+      ],
+      "correctIndex": 3,
+      "definition": "liable to sudden, violent increase or release; tending to cause strong reactions",
+      "word": "explosive"
+    },
+    {
+      "question": "The essay argues that the tension between individual freedom and social order is _____ to political life \u2014 not a problem that has been introduced by particular bad actors and could be eliminated by their removal, but a structural feature of living together.",
+      "choices": [
+        "Inimitable",
+        "Provoke",
+        "Explosive",
+        "Inherent"
+      ],
+      "correctIndex": 3,
+      "definition": "existing as a natural and permanent part of something",
+      "word": "inherent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Plethora most nearly means:",
+      "choices": [
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Showing great care, persistence, and effort; diligent",
+        "An excess or overabundance of something"
+      ],
+      "correctIndex": 3,
+      "definition": "an excess or overabundance of something",
+      "word": "plethora"
+    },
+    {
+      "question": "The child's _____ memory for faces and names \u2014 recalling the names of people she had met once, years before, in completely different contexts \u2014 produced in adults a discomfort that was adjacent to uncanniness.",
+      "choices": [
+        "Hamper",
+        "Inimitable",
+        "Preternatural",
+        "Disavow"
+      ],
+      "correctIndex": 2,
+      "definition": "beyond what is normal or natural; extraordinary",
+      "word": "preternatural",
+      "contextVariant": 1
+    },
+    {
+      "question": "Provoke most nearly means:",
+      "choices": [
+        "Beyond what is normal or natural; extraordinary",
+        "Existing as a natural and permanent part of something",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 2,
+      "definition": "to stimulate a reaction; to deliberately anger or irritate",
+      "word": "provoke"
+    },
+    {
+      "question": "The acquisition strategy was _____ in ways that were legal and that the company's shareholders valued and that the communities in which the acquired organizations operated experienced as extraction without reinvestment.",
+      "choices": [
+        "Inherent",
+        "Rapacious",
+        "Remunerative",
+        "Perpetuate"
+      ],
+      "correctIndex": 1,
+      "definition": "aggressively greedy; excessively grasping",
+      "word": "rapacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Remunerative most nearly means:",
+      "choices": [
+        "Financially rewarding; producing profit or payment",
+        "Liable to sudden, violent increase or release; tending to cause strong reactions",
+        "Beyond what is normal or natural; extraordinary",
+        "To deny any knowledge of or responsibility for; to repudiate"
+      ],
+      "correctIndex": 0,
+      "definition": "financially rewarding; producing profit or payment",
+      "word": "remunerative"
+    },
+    {
+      "question": "The official was _____ in a way that was thoroughly documented and never prosecuted \u2014 the gifts, the favorable decisions, the carefully maintained relationship between payments and outcomes \u2014 because the documentation existed in a form that required a political will that didn't exist.",
+      "choices": [
+        "Accustom",
+        "Catalyst",
+        "Assiduous",
+        "Venal"
+      ],
+      "correctIndex": 3,
+      "definition": "open to bribery; motivated by personal gain at the expense of integrity",
+      "word": "venal",
+      "contextVariant": 1
+    },
+    {
+      "question": "Accustom most nearly means:",
+      "choices": [
+        "To hinder or obstruct the movement or progress of",
+        "To make familiar with something through repeated exposure",
+        "A factual written account of events in order of occurrence",
+        "Beyond what is normal or natural; extraordinary"
+      ],
+      "correctIndex": 1,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom"
+    },
+    {
+      "question": "The essay praises _____ scholarship as the foundation of reliable knowledge \u2014 the tedious checking, the careful sourcing, the refusal to publish until the claim can withstand the scrutiny it will receive \u2014 a practice less celebrated than the conclusions it produces.",
+      "choices": [
+        "Assiduous",
+        "Compelling",
+        "Perpetuate",
+        "Catalyst"
+      ],
+      "correctIndex": 0,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To make something continue indefinitely",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 1,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The essay examines the _____ state of the regulatory framework \u2014 not recently weakened but never updated, written for conditions that no longer existed and generating requirements that either didn't apply or applied to the wrong things.",
+      "choices": [
+        "Rapacious",
+        "Decrepit",
+        "Plethora",
+        "Desultory"
+      ],
+      "correctIndex": 1,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Desultory most nearly means:",
+      "choices": [
+        "Liable to sudden, violent increase or release; tending to cause strong reactions",
+        "Worn out or ruined because of age or neglect",
+        "A factual written account of events in order of occurrence",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory"
+    },
+    {
+      "question": "The essay argues that the ability to _____ one's earlier positions is not intellectual weakness but intellectual health \u2014 the person who cannot change their mind when evidence requires it is not principled, they are rigid.",
+      "choices": [
+        "Compelling",
+        "Rapacious",
+        "Preternatural",
+        "Disavow"
+      ],
+      "correctIndex": 3,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow",
+      "contextVariant": 2
+    },
+    {
+      "question": "Hamper most nearly means:",
+      "choices": [
+        "An excess or overabundance of something",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "To hinder or obstruct the movement or progress of",
+        "Worn out or ruined because of age or neglect"
+      ],
+      "correctIndex": 2,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper"
+    },
+    {
+      "question": "The essay examines _____ villains of history not to rehabilitate them but to understand how they maintained support \u2014 the answer, invariably, involving a consistency between their stated values and their observable actions that their critics could not always match.",
+      "choices": [
+        "Remunerative",
+        "Accustom",
+        "Infamous",
+        "Decrepit"
+      ],
+      "correctIndex": 2,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inimitable most nearly means:",
+      "choices": [
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "A factual written account of events in order of occurrence",
+        "So distinctive as to be impossible to copy",
+        "Financially rewarding; producing profit or payment"
+      ],
+      "correctIndex": 2,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable"
+    },
+    {
+      "question": "The hiring practice _____ d a homogeneous culture not through any explicit policy but through the accumulation of individual preferences \u2014 each person hiring who they were comfortable with, each comfort preference aligned enough to produce a systemic pattern.",
+      "choices": [
+        "Infamous",
+        "Provoke",
+        "Rapacious",
+        "Perpetuate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate",
+      "contextVariant": 2
+    }
+  ]
+}

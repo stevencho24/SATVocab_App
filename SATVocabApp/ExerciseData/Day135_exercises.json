@@ -1,0 +1,380 @@
+{
+  "day": 135,
+  "questions": [
+    {
+      "question": "Abash most nearly means:",
+      "choices": [
+        "Having an unemotional and stolidly calm disposition",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "Intended to teach or instruct; excessively moralistic",
+        "In low spirits from loss of hope or courage; very disheartened"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause someone to feel embarrassed or ashamed; to disconcert",
+      "word": "abash"
+    },
+    {
+      "question": "The proposed solution was an _____ of the two competing approaches \u2014 incorporating the strongest elements of each while avoiding the weaknesses \u2014 in a synthesis that satisfied neither camp fully and was more practically workable than either pure version.",
+      "choices": [
+        "Rectitude",
+        "Incriminate",
+        "Virulent",
+        "Amalgam"
+      ],
+      "correctIndex": 3,
+      "definition": "a mixture or blend; an alloy of mercury with another metal",
+      "word": "amalgam",
+      "contextVariant": 5
+    },
+    {
+      "question": "Appease most nearly means:",
+      "choices": [
+        "Acting or done quickly without thought or care; impulsive",
+        "To make someone feel more lively and energetic; to animate",
+        "Subtly and unpleasantly critical; making sly, derogatory remarks",
+        "To pacify or placate by acceding to demands; to relieve or satisfy"
+      ],
+      "correctIndex": 3,
+      "definition": "to pacify or placate by acceding to demands; to relieve or satisfy",
+      "word": "appease"
+    },
+    {
+      "question": "He was _____ d by his mentor for the shortcut \u2014 not because the shortcut had produced a wrong answer but because it had produced the right answer for the wrong reasons, and the right answer for the wrong reasons would fail the next time the wrong reasons failed.",
+      "choices": [
+        "Amalgam",
+        "Latent",
+        "Castigate",
+        "Expedient"
+      ],
+      "correctIndex": 2,
+      "definition": "to reprimand or criticize severely",
+      "word": "castigate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Censure most nearly means:",
+      "choices": [
+        "Additional to what is required; lean and plain; to use sparingly",
+        "To reprimand or criticize severely",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "Formal and severe disapproval; to express severe criticism officially"
+      ],
+      "correctIndex": 3,
+      "definition": "formal and severe disapproval; to express severe criticism officially",
+      "word": "censure"
+    },
+    {
+      "question": "The _____ ation between the two organizations had been described as a partnership and functioned as a vendor relationship \u2014 the power differential and the financial arrangement producing the actual structure beneath the language of mutual benefit.",
+      "choices": [
+        "Castigate",
+        "Impetuous",
+        "Collaborate",
+        "Rectitude"
+      ],
+      "correctIndex": 2,
+      "definition": "to work jointly on an activity or project",
+      "word": "collaborate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conscientious most nearly means:",
+      "choices": [
+        "To regard or represent as being of little worth; to belittle",
+        "Extremely severe or harmful; bitterly hostile",
+        "A quality that evokes pity, sadness, or sympathy",
+        "Wishing to do what is right; careful and thorough"
+      ],
+      "correctIndex": 3,
+      "definition": "wishing to do what is right; careful and thorough",
+      "word": "conscientious"
+    },
+    {
+      "question": "The essay argues that chronic _____ ence in a community is a social condition as much as a psychological one \u2014 produced by the accumulated evidence that effort doesn't produce proportional outcomes \u2014 and that treating it as purely individual overlooks the structural input.",
+      "choices": [
+        "Conscientious",
+        "Stalwart",
+        "Despondent",
+        "Latent"
+      ],
+      "correctIndex": 2,
+      "definition": "in low spirits from loss of hope or courage; very disheartened",
+      "word": "despondent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Didactic most nearly means:",
+      "choices": [
+        "Intended to teach or instruct; excessively moralistic",
+        "Diverse in character or content; made up of dissimilar elements",
+        "Existing but not yet developed or manifest; hidden",
+        "A quality that evokes pity, sadness, or sympathy"
+      ],
+      "correctIndex": 0,
+      "definition": "intended to teach or instruct; excessively moralistic",
+      "word": "didactic"
+    },
+    {
+      "question": "The culture of _____ ing anything popular was intellectually satisfying and epistemically unreliable \u2014 popularity and quality are not inversely related, and the assumption that they are produces a filter that eliminates good things along with bad ones.",
+      "choices": [
+        "Didactic",
+        "Incriminate",
+        "Reticent",
+        "Disparage"
+      ],
+      "correctIndex": 3,
+      "definition": "to regard or represent as being of little worth; to belittle",
+      "word": "disparage",
+      "contextVariant": 5
+    },
+    {
+      "question": "Expedient most nearly means:",
+      "choices": [
+        "Useful for a particular purpose; convenient but possibly improper",
+        "To make someone feel more lively and energetic; to animate",
+        "Unable to be touched or grasped; difficult to define or describe",
+        "Subtly and unpleasantly critical; making sly, derogatory remarks"
+      ],
+      "correctIndex": 0,
+      "definition": "useful for a particular purpose; convenient but possibly improper",
+      "word": "expedient"
+    },
+    {
+      "question": "A _____ economy is more resilient than a specialized one, the essay argues, because the shocks that damage one sector don't necessarily damage others \u2014 and the resilience is the product of the diversity rather than a compensating adjustment to it.",
+      "choices": [
+        "Intangible",
+        "Inadvertent",
+        "Stalwart",
+        "Heterogeneous"
+      ],
+      "correctIndex": 3,
+      "definition": "diverse in character or content; made up of dissimilar elements",
+      "word": "heterogeneous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Impetuous most nearly means:",
+      "choices": [
+        "Feeling or showing anger at perceived unfair treatment",
+        "To reprimand or criticize severely",
+        "Acting or done quickly without thought or care; impulsive",
+        "To work jointly on an activity or project"
+      ],
+      "correctIndex": 2,
+      "definition": "acting or done quickly without thought or care; impulsive",
+      "word": "impetuous"
+    },
+    {
+      "question": "An _____ admission is one that reveals what the speaker did not intend to reveal \u2014 the slip, the imprecise word choice, the moment of candor in a context that called for managed disclosure \u2014 and is often the most useful thing that comes out of an extended conversation.",
+      "choices": [
+        "Disparage",
+        "Inadvertent",
+        "Snide",
+        "Heterogeneous"
+      ],
+      "correctIndex": 1,
+      "definition": "not resulting from deliberate planning; accidental or unintentional",
+      "word": "inadvertent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Incriminate most nearly means:",
+      "choices": [
+        "To make someone appear guilty of a crime or wrongdoing",
+        "Existing but not yet developed or manifest; hidden",
+        "Formal and severe disapproval; to express severe criticism officially",
+        "Subtly and unpleasantly critical; making sly, derogatory remarks"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone appear guilty of a crime or wrongdoing",
+      "word": "incriminate"
+    },
+    {
+      "question": "He became _____ when challenged in public \u2014 not when challenged in private, where he was capable of engaging with the substance \u2014 a difference that told his colleagues something about what the _____ ation was actually a response to.",
+      "choices": [
+        "Censure",
+        "Spare",
+        "Indignant",
+        "Impetuous"
+      ],
+      "correctIndex": 2,
+      "definition": "feeling or showing anger at perceived unfair treatment",
+      "word": "indignant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Intangible most nearly means:",
+      "choices": [
+        "To reprimand or criticize severely",
+        "Having an unemotional and stolidly calm disposition",
+        "A mixture or blend; an alloy of mercury with another metal",
+        "Unable to be touched or grasped; difficult to define or describe"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be touched or grasped; difficult to define or describe",
+      "word": "intangible"
+    },
+    {
+      "question": "A genuinely _____ ing argument is one that arrives when the reader's own thinking on the subject had run dry \u2014 it doesn't resolve the question but reopens it, making the reader feel that the subject still has something in it they haven't found.",
+      "choices": [
+        "Stalwart",
+        "Didactic",
+        "Invigorate",
+        "Heterogeneous"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone feel more lively and energetic; to animate",
+      "word": "invigorate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Latent most nearly means:",
+      "choices": [
+        "Existing but not yet developed or manifest; hidden",
+        "Intended to teach or instruct; excessively moralistic",
+        "Useful for a particular purpose; convenient but possibly improper",
+        "To reprimand or criticize severely"
+      ],
+      "correctIndex": 0,
+      "definition": "existing but not yet developed or manifest; hidden",
+      "word": "latent"
+    },
+    {
+      "question": "His writing had been _____ in the early work not because the ideas were obscure but because he hadn't yet found the language for them \u2014 the clarity came later, when the thinking had been done enough times that the expression had caught up with the thought.",
+      "choices": [
+        "Collaborate",
+        "Intangible",
+        "Opaque",
+        "Expedient"
+      ],
+      "correctIndex": 2,
+      "definition": "not transparent; not clear or easy to understand; hard to interpret",
+      "word": "opaque",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pathos most nearly means:",
+      "choices": [
+        "Diverse in character or content; made up of dissimilar elements",
+        "To regard or represent as being of little worth; to belittle",
+        "A quality that evokes pity, sadness, or sympathy",
+        "Having an unemotional and stolidly calm disposition"
+      ],
+      "correctIndex": 2,
+      "definition": "a quality that evokes pity, sadness, or sympathy",
+      "word": "pathos"
+    },
+    {
+      "question": "Her _____ exterior in difficult conversations protected her from being destabilized by the emotional temperature of the exchange and prevented her from communicating the empathy that the other person needed her to show \u2014 a combination that made her effective and, on occasion, inadequate.",
+      "choices": [
+        "Phlegmatic",
+        "Incriminate",
+        "Ruse",
+        "Castigate"
+      ],
+      "correctIndex": 0,
+      "definition": "having an unemotional and stolidly calm disposition",
+      "word": "phlegmatic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Pungent most nearly means:",
+      "choices": [
+        "Not revealing one's thoughts or feelings readily; reserved",
+        "Wishing to do what is right; careful and thorough",
+        "To regard or represent as being of little worth; to belittle",
+        "Having a sharply strong taste or smell; sharply critical or incisive"
+      ],
+      "correctIndex": 3,
+      "definition": "having a sharply strong taste or smell; sharply critical or incisive",
+      "word": "pungent"
+    },
+    {
+      "question": "The _____ of the independent auditor \u2014 the refusal to modify the findings under pressure from the client \u2014 was what the audit was for, and its rarity in practice was what made the finding notable when it occurred.",
+      "choices": [
+        "Pungent",
+        "Disparage",
+        "Rectitude",
+        "Reticent"
+      ],
+      "correctIndex": 2,
+      "definition": "morally correct behavior or thinking; righteousness",
+      "word": "rectitude",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reticent most nearly means:",
+      "choices": [
+        "A mixture or blend; an alloy of mercury with another metal",
+        "Feeling or showing anger at perceived unfair treatment",
+        "Having a sharply strong taste or smell; sharply critical or incisive",
+        "Not revealing one's thoughts or feelings readily; reserved"
+      ],
+      "correctIndex": 3,
+      "definition": "not revealing one's thoughts or feelings readily; reserved",
+      "word": "reticent"
+    },
+    {
+      "question": "She used the _____ not from dishonesty but from calculation \u2014 the direct approach having been tried and having failed, and the indirect approach offering a path to what she needed that she was not able to reach by any other available means.",
+      "choices": [
+        "Impetuous",
+        "Spare",
+        "Ruse",
+        "Indignant"
+      ],
+      "correctIndex": 2,
+      "definition": "an action intended to deceive someone; a trick or stratagem",
+      "word": "ruse",
+      "contextVariant": 4
+    },
+    {
+      "question": "Snide most nearly means:",
+      "choices": [
+        "Subtly and unpleasantly critical; making sly, derogatory remarks",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "Not transparent; not clear or easy to understand; hard to interpret",
+        "A quality that evokes pity, sadness, or sympathy"
+      ],
+      "correctIndex": 0,
+      "definition": "subtly and unpleasantly critical; making sly, derogatory remarks",
+      "word": "snide"
+    },
+    {
+      "question": "A _____ argument is not a thin one \u2014 it is one in which every element is carrying its full weight, in which nothing is decorative and nothing is redundant, which is a more demanding achievement than the argument that proves its case through accumulation.",
+      "choices": [
+        "Virulent",
+        "Rectitude",
+        "Spare",
+        "Snide"
+      ],
+      "correctIndex": 2,
+      "definition": "additional to what is required; lean and plain; to use sparingly",
+      "word": "spare",
+      "contextVariant": 6
+    },
+    {
+      "question": "Stalwart most nearly means:",
+      "choices": [
+        "Having a sharply strong taste or smell; sharply critical or incisive",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "In low spirits from loss of hope or courage; very disheartened"
+      ],
+      "correctIndex": 1,
+      "definition": "loyal, reliable, and hardworking; a staunch and committed person",
+      "word": "stalwart"
+    },
+    {
+      "question": "A _____ rumor spreads not because it is believed but because it is repeated \u2014 each repetition increasing its perceived currency without anyone evaluating whether it warrants the credence the repetition implies.",
+      "choices": [
+        "Impetuous",
+        "Pathos",
+        "Virulent",
+        "Stalwart"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely severe or harmful; bitterly hostile",
+      "word": "virulent",
+      "contextVariant": 6
+    }
+  ]
+}

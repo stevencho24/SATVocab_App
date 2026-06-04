@@ -11,6 +11,11 @@ struct MeView: View {
     @ObservedObject var progress: UserProgress
     @State private var showResetConfirmation = false
 
+    // Debug mode entry
+    @State private var showDebugEntry = false
+    @State private var debugPassword = ""
+    @State private var showWrongPassword = false
+
     var body: some View {
         NavigationStack {
             List {
@@ -50,9 +55,40 @@ struct MeView: View {
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                 }
+
+                // Debug mode toggle (subtle, bottom of list)
+                Section {
+                    if progress.debugModeEnabled {
+                        Label("Debug Mode Active", systemImage: "ladybug.fill")
+                            .font(.footnote)
+                            .foregroundStyle(.orange)
+                    } else {
+                        Button("Enable Debug Mode") {
+                            debugPassword = ""
+                            showDebugEntry = true
+                        }
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                    }
+                }
             }
             .navigationTitle("Me")
             .navigationBarTitleDisplayMode(.inline)
+            // DEBUG banner pinned below the nav bar
+            .safeAreaInset(edge: .top, spacing: 0) {
+                if progress.debugModeEnabled {
+                    HStack(spacing: 6) {
+                        Image(systemName: "ladybug.fill")
+                        Text("DEBUG MODE — tap any day to jump there")
+                            .fontWeight(.semibold)
+                    }
+                    .font(.caption)
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 6)
+                    .background(Color.orange)
+                }
+            }
             .alert("Are you sure?", isPresented: $showResetConfirmation) {
                 Button("Cancel", role: .cancel) { }
                 Button("Reset", role: .destructive) {
@@ -61,7 +97,61 @@ struct MeView: View {
             } message: {
                 Text("This will clear all your progress. You cannot undo this.")
             }
+            .alert("Wrong password", isPresented: $showWrongPassword) {
+                Button("OK", role: .cancel) { }
+            } message: {
+                Text("Incorrect developer password.")
+            }
+            .sheet(isPresented: $showDebugEntry) {
+                DebugPasswordSheet(password: $debugPassword) {
+                    showDebugEntry = false
+                    if debugPassword == "Stuttgart" {
+                        progress.debugModeEnabled = true
+                    } else {
+                        showWrongPassword = true
+                    }
+                } onCancel: {
+                    showDebugEntry = false
+                }
+            }
         }
+    }
+}
+
+// MARK: - Password entry sheet
+
+private struct DebugPasswordSheet: View {
+    @Binding var password: String
+    var onConfirm: () -> Void
+    var onCancel: () -> Void
+
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 24) {
+                Image(systemName: "ladybug.fill")
+                    .font(.system(size: 48))
+                    .foregroundStyle(.orange)
+                Text("Developer Access")
+                    .font(.title2.bold())
+                SecureField("Password", text: $password)
+                    .textFieldStyle(.roundedBorder)
+                    .padding(.horizontal)
+                    .onSubmit(onConfirm)
+            }
+            .padding(.top, 40)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Cancel", action: onCancel)
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Unlock", action: onConfirm)
+                        .fontWeight(.bold)
+                }
+            }
+        }
+        .presentationDetents([.height(280)])
     }
 }
 

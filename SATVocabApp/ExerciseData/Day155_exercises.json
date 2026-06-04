@@ -1,0 +1,255 @@
+{
+  "day": 155,
+  "questions": [
+    {
+      "question": "Celestial most nearly means:",
+      "choices": [
+        "A typical example or pattern; a conceptual framework within which theories are tested",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "Making a certain situation or outcome likely; contributing to a favorable result"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to the sky or outer space; heavenly; sublimely beautiful",
+      "word": "celestial"
+    },
+    {
+      "question": "The environment was _____ to the specific kind of concentrated attention the work required \u2014 quiet, uninterrupted, the daily routine predictable enough that the work didn't have to compete with the management of conditions.",
+      "choices": [
+        "Erratic",
+        "Conducive",
+        "Trepidation",
+        "Unwitting"
+      ],
+      "correctIndex": 1,
+      "definition": "making a certain situation or outcome likely; contributing to a favorable result",
+      "word": "conducive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Empirical most nearly means:",
+      "choices": [
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Not aware of the full facts; unintentional",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful"
+      ],
+      "correctIndex": 1,
+      "definition": "based on observation or experience rather than theory; verifiable by experiment",
+      "word": "empirical"
+    },
+    {
+      "question": "The _____ medium \u2014 the installation that would be dismantled after the exhibition, the performance that left no artifact \u2014 raised the question the essay was examining: whether art that can't be preserved is still art in the sense that museums and scholars mean by the word.",
+      "choices": [
+        "Nefarious",
+        "Ephemeral",
+        "Conducive",
+        "Antagonistic"
+      ],
+      "correctIndex": 1,
+      "definition": "lasting for only a short time; transitory",
+      "word": "ephemeral",
+      "contextVariant": 1
+    },
+    {
+      "question": "Erratic most nearly means:",
+      "choices": [
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "A typical example or pattern; a conceptual framework within which theories are tested",
+        "Ready to conform to the authority of another; meekly obedient",
+        "To hold the attention of completely; to hypnotize"
+      ],
+      "correctIndex": 0,
+      "definition": "not consistent; irregular; unpredictable in behavior or movement",
+      "word": "erratic"
+    },
+    {
+      "question": "The _____ nature of the act \u2014 its combination of deliberateness, scale, and cruelty \u2014 placed it in the category that the legal system reserves for the most extreme cases, with consequences for what prosecution, conviction, and sentencing look like.",
+      "choices": [
+        "Heinous",
+        "Inscrutable",
+        "Erratic",
+        "Unwitting"
+      ],
+      "correctIndex": 0,
+      "definition": "utterly odious or wicked; shockingly evil",
+      "word": "heinous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Nefarious most nearly means:",
+      "choices": [
+        "Wicked or criminal; flagrantly villainous",
+        "To hold the attention of completely; to hypnotize",
+        "Bad-tempered and irritable; easily angered",
+        "Neither parallel nor perpendicular; not expressed directly; indirect"
+      ],
+      "correctIndex": 0,
+      "definition": "wicked or criminal; flagrantly villainous",
+      "word": "nefarious"
+    },
+    {
+      "question": "The shift was not a new finding within the existing framework \u2014 it was a replacement of the framework itself, and distinguishing between discoveries that extend a _____ and discoveries that overturn it is the central challenge of the essay.",
+      "choices": [
+        "Paradigm",
+        "Choleric",
+        "Heinous",
+        "Antagonistic"
+      ],
+      "correctIndex": 0,
+      "definition": "a typical example or pattern; a conceptual framework within which theories are tested",
+      "word": "paradigm",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sanctimonious most nearly means:",
+      "choices": [
+        "To hold the attention of completely; to hypnotize",
+        "Not aware of the full facts; unintentional",
+        "Ready to conform to the authority of another; meekly obedient",
+        "Making a show of being morally superior; self-righteously pious"
+      ],
+      "correctIndex": 3,
+      "definition": "making a show of being morally superior; self-righteously pious",
+      "word": "sanctimonious"
+    },
+    {
+      "question": "She approached the conversation with _____ \u2014 the awareness that it could go badly, in specific and predictable ways, informing every word she chose \u2014 and the _____ was warranted, because several of those ways came to pass.",
+      "choices": [
+        "Mesmerize",
+        "Penury",
+        "Trepidation",
+        "Nefarious"
+      ],
+      "correctIndex": 2,
+      "definition": "a feeling of fear or anxiety about something that may happen; apprehension",
+      "word": "trepidation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Antagonistic most nearly means:",
+      "choices": [
+        "Wicked or criminal; flagrantly villainous",
+        "To hold the attention of completely; to hypnotize",
+        "Making a certain situation or outcome likely; contributing to a favorable result",
+        "Showing or feeling opposition or hostility; actively opposing"
+      ],
+      "correctIndex": 3,
+      "definition": "showing or feeling opposition or hostility; actively opposing",
+      "word": "antagonistic"
+    },
+    {
+      "question": "The _____ critic had produced a body of work that was energized by the anger \u2014 the impatience with what wasn't good enough generating the standards against which the work was measured \u2014 in a relationship between temperament and output that was visible in every sentence.",
+      "choices": [
+        "Preface",
+        "Trepidation",
+        "Oblique",
+        "Choleric"
+      ],
+      "correctIndex": 3,
+      "definition": "bad-tempered and irritable; easily angered",
+      "word": "choleric",
+      "contextVariant": 4
+    },
+    {
+      "question": "Degenerate most nearly means:",
+      "choices": [
+        "A feeling of fear or anxiety about something that may happen; apprehension",
+        "Bad-tempered and irritable; easily angered",
+        "Having lost the qualities normal to its kind; to deteriorate morally",
+        "Utterly odious or wicked; shockingly evil"
+      ],
+      "correctIndex": 2,
+      "definition": "having lost the qualities normal to its kind; to deteriorate morally",
+      "word": "degenerate"
+    },
+    {
+      "question": "The market's behavior had been _____ for three quarters \u2014 the models that usually predicted the direction failing with a consistency that suggested the models were missing a variable rather than being slightly wrong.",
+      "choices": [
+        "Inscrutable",
+        "Sanctimonious",
+        "Nefarious",
+        "Heinous"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible to understand or interpret; mysterious",
+      "word": "inscrutable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mesmerize most nearly means:",
+      "choices": [
+        "Not aware of the full facts; unintentional",
+        "Lasting for only a short time; transitory",
+        "To hold the attention of completely; to hypnotize",
+        "Making a certain situation or outcome likely; contributing to a favorable result"
+      ],
+      "correctIndex": 2,
+      "definition": "to hold the attention of completely; to hypnotize",
+      "word": "mesmerize"
+    },
+    {
+      "question": "The _____ reference in the speech \u2014 the naming that everyone in the room understood and that no external audience would \u2014 was a specific use of shared context that created the in-group effect the speaker was after without the accountability that naming would have created.",
+      "choices": [
+        "Inscrutable",
+        "Oblique",
+        "Nefarious",
+        "Penury"
+      ],
+      "correctIndex": 1,
+      "definition": "neither parallel nor perpendicular; not expressed directly; indirect",
+      "word": "oblique",
+      "contextVariant": 4
+    },
+    {
+      "question": "Penury most nearly means:",
+      "choices": [
+        "Ready to conform to the authority of another; meekly obedient",
+        "Extreme poverty; a very small or inadequate supply",
+        "To hold the attention of completely; to hypnotize",
+        "Not aware of the full facts; unintentional"
+      ],
+      "correctIndex": 1,
+      "definition": "extreme poverty; a very small or inadequate supply",
+      "word": "penury"
+    },
+    {
+      "question": "The _____ to the argument \u2014 the two paragraphs of scene-setting before the thesis \u2014 was the section that most readers skipped and that contained the key assumption on which the entire argument rested.",
+      "choices": [
+        "Antagonistic",
+        "Unwitting",
+        "Preface",
+        "Mesmerize"
+      ],
+      "correctIndex": 2,
+      "definition": "an introduction to a book or speech; to introduce with preliminary remarks",
+      "word": "preface",
+      "contextVariant": 4
+    },
+    {
+      "question": "Submissive most nearly means:",
+      "choices": [
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "Ready to conform to the authority of another; meekly obedient",
+        "Bad-tempered and irritable; easily angered",
+        "An introduction to a book or speech; to introduce with preliminary remarks"
+      ],
+      "correctIndex": 1,
+      "definition": "ready to conform to the authority of another; meekly obedient",
+      "word": "submissive"
+    },
+    {
+      "question": "The _____ disclosure \u2014 the information revealed without realizing it was information \u2014 was what the interviewer had been working toward, the conversation designed to produce the revelation that direct questioning would not have.",
+      "choices": [
+        "Unwitting",
+        "Choleric",
+        "Antagonistic",
+        "Heinous"
+      ],
+      "correctIndex": 0,
+      "definition": "not aware of the full facts; unintentional",
+      "word": "unwitting",
+      "contextVariant": 4
+    }
+  ]
+}

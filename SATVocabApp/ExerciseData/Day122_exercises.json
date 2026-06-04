@@ -1,0 +1,255 @@
+{
+  "day": 122,
+  "questions": [
+    {
+      "question": "Abhor most nearly means:",
+      "choices": [
+        "To extend the duration of something; to lengthen in time",
+        "To confirm or give support to a statement or finding",
+        "To regard with disgust and hatred; to detest",
+        "Having mixed or contradictory feelings about something"
+      ],
+      "correctIndex": 2,
+      "definition": "to regard with disgust and hatred; to detest",
+      "word": "abhor"
+    },
+    {
+      "question": "She was genuinely _____ about the opportunity \u2014 not uncertain, which implies incomplete information, but _____, which implies competing values each of which was real \u2014 and the resolution required deciding not between good and bad but between two different goods.",
+      "choices": [
+        "Abhor",
+        "Depravity",
+        "Plausible",
+        "Ambivalent"
+      ],
+      "correctIndex": 3,
+      "definition": "having mixed or contradictory feelings about something",
+      "word": "ambivalent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Animated most nearly means:",
+      "choices": [
+        "To treat without proper respect; small in degree or amount; an insult",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "To regard with disgust and hatred; to detest",
+        "A mass or mixture of various things collected or grouped together"
+      ],
+      "correctIndex": 1,
+      "definition": "lively and vigorous; full of energy and enthusiasm",
+      "word": "animated"
+    },
+    {
+      "question": "The _____ donation \u2014 significant, unacknowledged, with no conditions \u2014 changed what the organization could do and said something about the donor's relationship to the work that a named donation would not have said.",
+      "choices": [
+        "Anonymous",
+        "Naive",
+        "Kinetic",
+        "Slight"
+      ],
+      "correctIndex": 0,
+      "definition": "not identified by name; lacking distinctive character",
+      "word": "anonymous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Docile most nearly means:",
+      "choices": [
+        "To regard with disgust and hatred; to detest",
+        "A solution or remedy for all difficulties; a cure-all",
+        "Having mixed or contradictory feelings about something",
+        "Ready to accept control or instruction; submissive and obedient"
+      ],
+      "correctIndex": 3,
+      "definition": "ready to accept control or instruction; submissive and obedient",
+      "word": "docile"
+    },
+    {
+      "question": "The _____ assumption that everyone in the room shared the same goals \u2014 that the formal agreement about the organization's purpose translated into operational alignment \u2014 was what made the first year so expensive and the second year so productive, once the assumption had been abandoned.",
+      "choices": [
+        "Prestigious",
+        "Naive",
+        "Kinetic",
+        "Docile"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking experience, wisdom, or judgment; unsophisticated",
+      "word": "naive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Plausible most nearly means:",
+      "choices": [
+        "Having mixed or contradictory feelings about something",
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "To treat without proper respect; small in degree or amount; an insult"
+      ],
+      "correctIndex": 2,
+      "definition": "seemingly reasonable or probable; appearing valid or acceptable",
+      "word": "plausible"
+    },
+    {
+      "question": "The _____ detail was the one the essay couldn't sustain without stopping \u2014 the specific photograph, the specific date, the specific small ordinary thing that was no longer possible \u2014 and the author returned to it at the end, knowing it would do different work there than it had done at the beginning.",
+      "choices": [
+        "Panacea",
+        "Boorish",
+        "Poignant",
+        "Lambast"
+      ],
+      "correctIndex": 2,
+      "definition": "evoking a keen sense of sadness or regret; deeply moving",
+      "word": "poignant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Shrewd most nearly means:",
+      "choices": [
+        "To criticize harshly; to reprimand severely",
+        "A mass or mixture of various things collected or grouped together",
+        "Having sharp powers of judgment; astute and clever",
+        "Having mixed or contradictory feelings about something"
+      ],
+      "correctIndex": 2,
+      "definition": "having sharp powers of judgment; astute and clever",
+      "word": "shrewd"
+    },
+    {
+      "question": "The _____ was remembered for years by a person who had initially appeared unbothered \u2014 the small dismissal, the overlooked detail, the casual exclusion \u2014 in ways that the person who delivered it would not have recognized as significant if reminded.",
+      "choices": [
+        "Lambast",
+        "Slight",
+        "Ambivalent",
+        "Induce"
+      ],
+      "correctIndex": 1,
+      "definition": "to treat without proper respect; small in degree or amount; an insult",
+      "word": "slight",
+      "contextVariant": 1
+    },
+    {
+      "question": "Boorish most nearly means:",
+      "choices": [
+        "Rough and bad-mannered; lacking refinement or sensitivity",
+        "To criticize harshly; to reprimand severely",
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 0,
+      "definition": "rough and bad-mannered; lacking refinement or sensitivity",
+      "word": "boorish"
+    },
+    {
+      "question": "The essay examines the _____ of influences in the artist's late work \u2014 the styles, the periods, the media \u2014 and argues that the combination is not eclecticism but synthesis: a new form produced by the pressure of multiple traditions on a single sensibility.",
+      "choices": [
+        "Prestigious",
+        "Ambivalent",
+        "Animated",
+        "Conglomeration"
+      ],
+      "correctIndex": 3,
+      "definition": "a mass or mixture of various things collected or grouped together",
+      "word": "conglomeration",
+      "contextVariant": 2
+    },
+    {
+      "question": "Corroborate most nearly means:",
+      "choices": [
+        "To confirm or give support to a statement or finding",
+        "Having high status; respected and admired for quality or achievement",
+        "To regard with disgust and hatred; to detest",
+        "Lively and vigorous; full of energy and enthusiasm"
+      ],
+      "correctIndex": 0,
+      "definition": "to confirm or give support to a statement or finding",
+      "word": "corroborate"
+    },
+    {
+      "question": "The essay examines _____ not as an aberration but as an outcome of conditions \u2014 the specific social, institutional, and economic arrangements that produce the behavior that is then attributed entirely to individual character.",
+      "choices": [
+        "Depravity",
+        "Lambast",
+        "Prestigious",
+        "Abhor"
+      ],
+      "correctIndex": 0,
+      "definition": "moral corruption; wickedness or extreme immorality",
+      "word": "depravity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Induce most nearly means:",
+      "choices": [
+        "To confirm or give support to a statement or finding",
+        "To treat without proper respect; small in degree or amount; an insult",
+        "To criticize harshly; to reprimand severely",
+        "To succeed in persuading someone; to bring about or give rise to"
+      ],
+      "correctIndex": 3,
+      "definition": "to succeed in persuading someone; to bring about or give rise to",
+      "word": "induce"
+    },
+    {
+      "question": "The essay examines _____ learning \u2014 the kind that happens through physical activity and movement rather than through listening or reading \u2014 and asks whether the educational system's bias toward verbal and written modes is a product of what works or of what is convenient to assess.",
+      "choices": [
+        "Kinetic",
+        "Abhor",
+        "Panacea",
+        "Prestigious"
+      ],
+      "correctIndex": 0,
+      "definition": "of or relating to motion; characterized by movement and activity",
+      "word": "kinetic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lambast most nearly means:",
+      "choices": [
+        "To criticize harshly; to reprimand severely",
+        "Having mixed or contradictory feelings about something",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "A mass or mixture of various things collected or grouped together"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize harshly; to reprimand severely",
+      "word": "lambast"
+    },
+    {
+      "question": "The essay argues that the appeal of _____ s is not stupidity but exhaustion \u2014 the desire for a single answer that resolves a complex problem is strongest in people who have been engaging with the complexity for a long time without resolution.",
+      "choices": [
+        "Panacea",
+        "Ambivalent",
+        "Animated",
+        "Poignant"
+      ],
+      "correctIndex": 0,
+      "definition": "a solution or remedy for all difficulties; a cure-all",
+      "word": "panacea",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prestigious most nearly means:",
+      "choices": [
+        "To treat without proper respect; small in degree or amount; an insult",
+        "A mass or mixture of various things collected or grouped together",
+        "Having high status; respected and admired for quality or achievement",
+        "Seemingly reasonable or probable; appearing valid or acceptable"
+      ],
+      "correctIndex": 2,
+      "definition": "having high status; respected and admired for quality or achievement",
+      "word": "prestigious"
+    },
+    {
+      "question": "The essay examines what _____ s conflict \u2014 not what starts it but what sustains it past the point where each party's interests could be served by resolution \u2014 and identifies the sunk-cost reasoning and the identity investments that make stopping harder than continuing.",
+      "choices": [
+        "Prestigious",
+        "Prolong",
+        "Animated",
+        "Lambast"
+      ],
+      "correctIndex": 1,
+      "definition": "to extend the duration of something; to lengthen in time",
+      "word": "prolong",
+      "contextVariant": 2
+    }
+  ]
+}

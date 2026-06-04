@@ -1,0 +1,130 @@
+{
+  "day": 106,
+  "questions": [
+    {
+      "question": "Abominable most nearly means:",
+      "choices": [
+        "To fill something completely; to cause to absorb as much as possible",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "Of the same kind; uniform throughout; lacking variety",
+        "Causing moral revulsion; extremely unpleasant or bad"
+      ],
+      "correctIndex": 3,
+      "definition": "causing moral revulsion; extremely unpleasant or bad",
+      "word": "abominable"
+    },
+    {
+      "question": "She had _____ d the objection and addressed it before it was raised \u2014 a move that made the presentation more efficient and communicated to the committee that she had engaged with the full complexity of the question.",
+      "choices": [
+        "Cosmopolitan",
+        "Anticipate",
+        "Boon",
+        "Abominable"
+      ],
+      "correctIndex": 1,
+      "definition": "to regard as probable; to act in advance of; to look forward to",
+      "word": "anticipate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Boon most nearly means:",
+      "choices": [
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "To fill something completely; to cause to absorb as much as possible"
+      ],
+      "correctIndex": 1,
+      "definition": "a thing that is helpful or beneficial; a blessing or benefit",
+      "word": "boon"
+    },
+    {
+      "question": "The _____ quality of the neighborhood \u2014 the languages, the food, the specific cultural traffic \u2014 was its defining feature and the feature most at risk as rising rents changed who could afford to stay.",
+      "choices": [
+        "Saturate",
+        "Anticipate",
+        "Homogeneous",
+        "Cosmopolitan"
+      ],
+      "correctIndex": 3,
+      "definition": "familiar with many countries and cultures; free from local or national limitations",
+      "word": "cosmopolitan",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dilatory most nearly means:",
+      "choices": [
+        "To fill something completely; to cause to absorb as much as possible",
+        "To regard as probable; to act in advance of; to look forward to",
+        "Slow to act; intended to cause delay",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 2,
+      "definition": "slow to act; intended to cause delay",
+      "word": "dilatory"
+    },
+    {
+      "question": "The _____ team performed well on familiar problems and produced consistently mediocre results on novel ones \u2014 the shared perspective that made coordination effortless also making it impossible to generate the genuinely different approach that the novel problem required.",
+      "choices": [
+        "Homogeneous",
+        "Dilatory",
+        "Anticipate",
+        "Boon"
+      ],
+      "correctIndex": 0,
+      "definition": "of the same kind; uniform throughout; lacking variety",
+      "word": "homogeneous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sardonic most nearly means:",
+      "choices": [
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "Familiar with many countries and cultures; free from local or national limitations",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "Having a pleasingly rich and full sound; using imposing language"
+      ],
+      "correctIndex": 2,
+      "definition": "grimly mocking or cynical; dryly humorous in a cutting way",
+      "word": "sardonic"
+    },
+    {
+      "question": "The market was _____ d \u2014 every potential customer already served by existing products, every distribution channel already occupied \u2014 and the strategy of growth through market expansion was no longer available.",
+      "choices": [
+        "Saturate",
+        "Abominable",
+        "Dilatory",
+        "Sardonic"
+      ],
+      "correctIndex": 0,
+      "definition": "to fill something completely; to cause to absorb as much as possible",
+      "word": "saturate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sonorous most nearly means:",
+      "choices": [
+        "Lasting only for a short time; passing through without settling",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "To fill something completely; to cause to absorb as much as possible"
+      ],
+      "correctIndex": 1,
+      "definition": "having a pleasingly rich and full sound; using imposing language",
+      "word": "sonorous"
+    },
+    {
+      "question": "The _____ quality of the feeling \u2014 the specific happiness of the afternoon \u2014 was something she had learned to recognize without trying to preserve it, since the attempt to preserve it was what made it go faster.",
+      "choices": [
+        "Homogeneous",
+        "Sardonic",
+        "Transient",
+        "Abominable"
+      ],
+      "correctIndex": 2,
+      "definition": "lasting only for a short time; passing through without settling",
+      "word": "transient",
+      "contextVariant": 1
+    }
+  ]
+}

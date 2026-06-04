@@ -1,0 +1,380 @@
+{
+  "day": 137,
+  "questions": [
+    {
+      "question": "Alter most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To confirm or give support to a statement or finding",
+        "To change in character or composition; to modify"
+      ],
+      "correctIndex": 3,
+      "definition": "to change in character or composition; to modify",
+      "word": "alter"
+    },
+    {
+      "question": "The _____ ed contract was presented as a minor revision and contained a change to the liability provisions that altered the fundamental allocation of risk \u2014 a change that the minor framing had been designed to allow to pass without the scrutiny it required.",
+      "choices": [
+        "Opulent",
+        "Amend",
+        "Frugal",
+        "Astute"
+      ],
+      "correctIndex": 1,
+      "definition": "to make minor changes to correct or improve; to alter formally",
+      "word": "amend",
+      "contextVariant": 5
+    },
+    {
+      "question": "Aspire most nearly means:",
+      "choices": [
+        "To direct one's hopes and ambitions toward achieving something",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "A solution or remedy for all difficulties; a cure-all",
+        "Having an ability to accurately assess situations; shrewd and clever"
+      ],
+      "correctIndex": 0,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire"
+    },
+    {
+      "question": "She was _____ about what the question was really asking \u2014 the stated question and the intended question were different, and she answered the intended one, which was either perceptive or presumptuous depending on whether her reading was correct.",
+      "choices": [
+        "Persistent",
+        "Conglomeration",
+        "Astute",
+        "Aspire"
+      ],
+      "correctIndex": 2,
+      "definition": "having an ability to accurately assess situations; shrewd and clever",
+      "word": "astute",
+      "contextVariant": 5
+    },
+    {
+      "question": "Boorish most nearly means:",
+      "choices": [
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "Rough and bad-mannered; lacking refinement or sensitivity"
+      ],
+      "correctIndex": 3,
+      "definition": "rough and bad-mannered; lacking refinement or sensitivity",
+      "word": "boorish"
+    },
+    {
+      "question": "A _____ act done for recognition is still _____ \u2014 the motivation doesn't change what was done \u2014 but the person who does it for recognition will stop doing it when the recognition stops, while the person who does it on principle will not.",
+      "choices": [
+        "Commendable",
+        "Lambast",
+        "Astute",
+        "Depravity"
+      ],
+      "correctIndex": 0,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable",
+      "contextVariant": 6
+    },
+    {
+      "question": "Conglomeration most nearly means:",
+      "choices": [
+        "To direct one's hopes and ambitions toward achieving something",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "A mass or mixture of various things collected or grouped together",
+        "Sparing and economical in the use of money or resources; thrifty"
+      ],
+      "correctIndex": 2,
+      "definition": "a mass or mixture of various things collected or grouped together",
+      "word": "conglomeration"
+    },
+    {
+      "question": "The essay argues that the desire to _____ is not the same as the commitment to truth \u2014 that looking for confirming evidence rather than disconfirming evidence can produce corroboration without producing knowledge, and that the difference matters.",
+      "choices": [
+        "Fervent",
+        "Alter",
+        "Frugal",
+        "Corroborate"
+      ],
+      "correctIndex": 3,
+      "definition": "to confirm or give support to a statement or finding",
+      "word": "corroborate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Culpable most nearly means:",
+      "choices": [
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "To confirm or give support to a statement or finding",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Of or relating to motion; characterized by movement and activity"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable"
+    },
+    {
+      "question": "The exposure of the _____ was necessary and insufficient \u2014 naming the condition does not address it, and the essay is more interested in the structural analysis that follows the exposure than in the exposure itself, which tends to end the conversation at the point where the useful work begins.",
+      "choices": [
+        "Obstreperous",
+        "Depravity",
+        "Lambast",
+        "Parsimonious"
+      ],
+      "correctIndex": 1,
+      "definition": "moral corruption; wickedness or extreme immorality",
+      "word": "depravity",
+      "contextVariant": 6
+    },
+    {
+      "question": "Empathize most nearly means:",
+      "choices": [
+        "Moral corruption; wickedness or extreme immorality",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "To direct one's hopes and ambitions toward achieving something",
+        "Deserving blame or censure; responsible for a fault or wrong"
+      ],
+      "correctIndex": 1,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize"
+    },
+    {
+      "question": "A _____ writer is not always a careless one \u2014 the ease can be a product of extensive preparation and the apparent simplicity concealing genuine difficulty \u2014 but _____ ness as a response to genuine complexity is a different thing from _____ ness as a quality of presentation.",
+      "choices": [
+        "Obstreperous",
+        "Opulent",
+        "Facile",
+        "Lambast"
+      ],
+      "correctIndex": 2,
+      "definition": "appearing to be achieved without effort; ignoring the true complexity of an issue",
+      "word": "facile",
+      "contextVariant": 5
+    },
+    {
+      "question": "Fawn most nearly means:",
+      "choices": [
+        "Deserving praise; worthy of approval or admiration",
+        "To confirm or give support to a statement or finding",
+        "To seek approval through flattery or excessive eagerness to please",
+        "Deserving blame or censure; responsible for a fault or wrong"
+      ],
+      "correctIndex": 2,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn"
+    },
+    {
+      "question": "She had been _____ about the cause for twenty years and had found that the _____ ness was less depleting than she had feared at the beginning \u2014 the intensity maintained not through constant peak engagement but through a rhythm of involvement that she had learned to pace.",
+      "choices": [
+        "Corroborate",
+        "Fervent",
+        "Empathize",
+        "Fawn"
+      ],
+      "correctIndex": 1,
+      "definition": "having or showing great intensity of feeling; ardent",
+      "word": "fervent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Frugal most nearly means:",
+      "choices": [
+        "Perfectly clean or tidy; free from moral wrong; flawless",
+        "Attempting to impress by affecting greater importance than is actually possessed",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 2,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal"
+    },
+    {
+      "question": "The kitchen was _____ in a way that communicated something about the relationship between the person who maintained it and the people who ate there \u2014 the care taken being visible in the cleanliness and intended to be read by the people who saw it.",
+      "choices": [
+        "Corroborate",
+        "Immaculate",
+        "Culpable",
+        "Persistent"
+      ],
+      "correctIndex": 1,
+      "definition": "perfectly clean or tidy; free from moral wrong; flawless",
+      "word": "immaculate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Impede most nearly means:",
+      "choices": [
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Having an ability to accurately assess situations; shrewd and clever",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 3,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede"
+    },
+    {
+      "question": "The essay distinguishes _____ ment from coercion \u2014 the former changes behavior by changing the perceived benefits and costs of the options; the latter changes behavior by threatening consequences for noncompliance \u2014 noting that the line between them is thinner in practice than the conceptual distinction implies.",
+      "choices": [
+        "Panacea",
+        "Impede",
+        "Aspire",
+        "Induce"
+      ],
+      "correctIndex": 3,
+      "definition": "to succeed in persuading someone; to bring about or give rise to",
+      "word": "induce",
+      "contextVariant": 6
+    },
+    {
+      "question": "Kinetic most nearly means:",
+      "choices": [
+        "To obstruct or hinder progress; to delay or prevent",
+        "To change in character or composition; to modify",
+        "Of or relating to motion; characterized by movement and activity",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 2,
+      "definition": "of or relating to motion; characterized by movement and activity",
+      "word": "kinetic"
+    },
+    {
+      "question": "To _____ without explaining what better looks like is to produce shame rather than guidance \u2014 and the essay distinguishes these as producing different responses: shame tends to produce withdrawal, guidance tends to produce effort.",
+      "choices": [
+        "Astute",
+        "Amend",
+        "Torpor",
+        "Lambast"
+      ],
+      "correctIndex": 3,
+      "definition": "to criticize harshly; to reprimand severely",
+      "word": "lambast",
+      "contextVariant": 6
+    },
+    {
+      "question": "Nurture most nearly means:",
+      "choices": [
+        "Moral corruption; wickedness or extreme immorality",
+        "To care for and protect while encouraging growth; to cherish",
+        "Having high status; respected and admired for quality or achievement",
+        "Attempting to impress by affecting greater importance than is actually possessed"
+      ],
+      "correctIndex": 1,
+      "definition": "to care for and protect while encouraging growth; to cherish",
+      "word": "nurture"
+    },
+    {
+      "question": "The _____ crowd was not violent \u2014 not yet, and the distinction mattered \u2014 but the noise, the disruption, the refusal to observe the norms that made the event possible communicated a rejection of the terms under which the event was being held.",
+      "choices": [
+        "Obstreperous",
+        "Induce",
+        "Impede",
+        "Torpor"
+      ],
+      "correctIndex": 0,
+      "definition": "noisy and difficult to control; unruly",
+      "word": "obstreperous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Opulent most nearly means:",
+      "choices": [
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "Having or showing great intensity of feeling; ardent",
+        "To change in character or composition; to modify"
+      ],
+      "correctIndex": 1,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent"
+    },
+    {
+      "question": "The essay notes that the search for _____ s is not limited to medicine \u2014 every policy domain has its recurring universal solutions, each cycling through periods of enthusiasm and disappointment \u2014 and asks what it would take for the discourse to consistently maintain the distinction between 'useful for some things' and 'useful for everything.'",
+      "choices": [
+        "Parsimonious",
+        "Kinetic",
+        "Fervent",
+        "Panacea"
+      ],
+      "correctIndex": 3,
+      "definition": "a solution or remedy for all difficulties; a cure-all",
+      "word": "panacea",
+      "contextVariant": 6
+    },
+    {
+      "question": "Parsimonious most nearly means:",
+      "choices": [
+        "To confirm or give support to a statement or finding",
+        "Of or relating to motion; characterized by movement and activity",
+        "Excessively unwilling to spend money or use resources; extremely frugal",
+        "Having an ability to accurately assess situations; shrewd and clever"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively unwilling to spend money or use resources; extremely frugal",
+      "word": "parsimonious"
+    },
+    {
+      "question": "A _____ structural problem \u2014 one that recurs across different administrations, different personnel, different stated priorities \u2014 is evidence that the problem is in the structure rather than in the individuals operating within it, and that individual replacement will not resolve it.",
+      "choices": [
+        "Empathize",
+        "Corroborate",
+        "Parsimonious",
+        "Persistent"
+      ],
+      "correctIndex": 3,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Prestigious most nearly means:",
+      "choices": [
+        "Deserving praise; worthy of approval or admiration",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "Having high status; respected and admired for quality or achievement",
+        "Appearing to be achieved without effort; ignoring the true complexity of an issue"
+      ],
+      "correctIndex": 2,
+      "definition": "having high status; respected and admired for quality or achievement",
+      "word": "prestigious"
+    },
+    {
+      "question": "He was not _____ about his wealth \u2014 he had grown up without it and had not yet developed the habits of display \u2014 but he was _____ about his taste, which had been constructed more carefully than the money and was more important to his identity than the money was.",
+      "choices": [
+        "Astute",
+        "Obstreperous",
+        "Parsimonious",
+        "Pretentious"
+      ],
+      "correctIndex": 3,
+      "definition": "attempting to impress by affecting greater importance than is actually possessed",
+      "word": "pretentious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Prolong most nearly means:",
+      "choices": [
+        "To extend the duration of something; to lengthen in time",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "To obstruct or hinder progress; to delay or prevent",
+        "To change in character or composition; to modify"
+      ],
+      "correctIndex": 0,
+      "definition": "to extend the duration of something; to lengthen in time",
+      "word": "prolong"
+    },
+    {
+      "question": "The bear's winter _____ \u2014 the slowing of metabolic processes, the reduced body temperature, the weeks without food \u2014 was not simply sleep but a distinct physiological state that looked like sleep and was something else.",
+      "choices": [
+        "Torpor",
+        "Boorish",
+        "Empathize",
+        "Aspire"
+      ],
+      "correctIndex": 0,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor",
+      "contextVariant": 6
+    }
+  ]
+}

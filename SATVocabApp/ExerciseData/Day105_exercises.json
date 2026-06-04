@@ -1,0 +1,255 @@
+{
+  "day": 105,
+  "questions": [
+    {
+      "question": "Abolish most nearly means:",
+      "choices": [
+        "To make someone legally or morally bound to do something; to do a service for",
+        "To formally put an end to a system, practice, or institution",
+        "Not telling the truth; lying",
+        "Relevant or applicable to a particular matter"
+      ],
+      "correctIndex": 1,
+      "definition": "to formally put an end to a system, practice, or institution",
+      "word": "abolish"
+    },
+    {
+      "question": "The _____ was mutual and professional \u2014 they disagreed on fundamentals, competed for the same resources, and published responses to each other's work that were careful to remain within the norms of academic discourse while communicating genuine hostility.",
+      "choices": [
+        "Antipathy",
+        "Desiccate",
+        "Replenish",
+        "Eradicate"
+      ],
+      "correctIndex": 0,
+      "definition": "a deep-seated feeling of aversion or dislike",
+      "word": "antipathy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Attenuate most nearly means:",
+      "choices": [
+        "Showing a lack of respect for people or things normally treated with deference",
+        "To reduce in strength, force, or value; to weaken",
+        "A person who dislikes and distrusts other people generally",
+        "To destroy completely; to put an end to"
+      ],
+      "correctIndex": 1,
+      "definition": "to reduce in strength, force, or value; to weaken",
+      "word": "attenuate"
+    },
+    {
+      "question": "The _____ d herbs in the jar retained the color and shape of the fresh version and approximately none of the flavor \u2014 the form preserved, the substance gone \u2014 in a relationship between appearance and content that the jar made visible.",
+      "choices": [
+        "Spate",
+        "Predilection",
+        "Desiccate",
+        "Abolish"
+      ],
+      "correctIndex": 2,
+      "definition": "to remove moisture from; to make completely dry",
+      "word": "desiccate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Diminutive most nearly means:",
+      "choices": [
+        "To combine parts into a whole; to bring groups into equal membership in society",
+        "A person who dislikes and distrusts other people generally",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely or unusually small; denoting a word implying smallness",
+      "word": "diminutive"
+    },
+    {
+      "question": "The footnote _____s a point the main text had treated as obvious \u2014 which it was, to the expert readers the text assumed, and which the footnote correctly identified as not obvious to the broader audience the book would actually reach.",
+      "choices": [
+        "Diminutive",
+        "Elucidate",
+        "Misanthrope",
+        "Pertinent"
+      ],
+      "correctIndex": 1,
+      "definition": "to make something clear; to explain or clarify",
+      "word": "elucidate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Eradicate most nearly means:",
+      "choices": [
+        "Of great importance or significance, especially regarding a decision or event",
+        "To make something clear; to explain or clarify",
+        "Suave, courteous, and refined in manner",
+        "To destroy completely; to put an end to"
+      ],
+      "correctIndex": 3,
+      "definition": "to destroy completely; to put an end to",
+      "word": "eradicate"
+    },
+    {
+      "question": "The market is _____ to the uses to which the thing it prices is put \u2014 it prices scarcity and demand, not purpose or consequence \u2014 which is why the decisions that markets are _____ to are sometimes the most important ones.",
+      "choices": [
+        "Indifferent",
+        "Pertinent",
+        "Insipid",
+        "Attenuate"
+      ],
+      "correctIndex": 0,
+      "definition": "having no particular interest or sympathy; not concerned",
+      "word": "indifferent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Insipid most nearly means:",
+      "choices": [
+        "To remove moisture from; to make completely dry",
+        "Having no particular interest or sympathy; not concerned",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "Showing a lack of respect for people or things normally treated with deference"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking flavor or vigor; dull and uninteresting",
+      "word": "insipid"
+    },
+    {
+      "question": "She had spent thirty years working to _____ technology into the classroom in ways that changed what learning looked like rather than digitizing what had been done on paper \u2014 a distinction that most implementations had not managed.",
+      "choices": [
+        "Desiccate",
+        "Antipathy",
+        "Integrate",
+        "Oblige"
+      ],
+      "correctIndex": 2,
+      "definition": "to combine parts into a whole; to bring groups into equal membership in society",
+      "word": "integrate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Irreverent most nearly means:",
+      "choices": [
+        "To reduce in strength, force, or value; to weaken",
+        "To make something clear; to explain or clarify",
+        "Showing a lack of respect for people or things normally treated with deference",
+        "To make someone legally or morally bound to do something; to do a service for"
+      ],
+      "correctIndex": 2,
+      "definition": "showing a lack of respect for people or things normally treated with deference",
+      "word": "irreverent"
+    },
+    {
+      "question": "The _____ press release described the layoffs as a strategic realignment \u2014 a construction so remote from what was happening that it insulted the people being laid off and produced the specific hostility that honest communication, even about bad news, does not.",
+      "choices": [
+        "Elucidate",
+        "Antipathy",
+        "Insipid",
+        "Mendacious"
+      ],
+      "correctIndex": 3,
+      "definition": "not telling the truth; lying",
+      "word": "mendacious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Misanthrope most nearly means:",
+      "choices": [
+        "A person who dislikes and distrusts other people generally",
+        "Showing a lack of respect for people or things normally treated with deference",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "Suave, courteous, and refined in manner"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who dislikes and distrusts other people generally",
+      "word": "misanthrope"
+    },
+    {
+      "question": "She had been present for several _____ decisions without recognizing them as such until years later, which was either a failure of perception or evidence that the _____ ness of a decision is not available at the moment it is made.",
+      "choices": [
+        "Momentous",
+        "Elucidate",
+        "Integrate",
+        "Abolish"
+      ],
+      "correctIndex": 0,
+      "definition": "of great importance or significance, especially regarding a decision or event",
+      "word": "momentous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Oblige most nearly means:",
+      "choices": [
+        "A person who dislikes and distrusts other people generally",
+        "To make something clear; to explain or clarify",
+        "To make someone legally or morally bound to do something; to do a service for",
+        "To combine parts into a whole; to bring groups into equal membership in society"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone legally or morally bound to do something; to do a service for",
+      "word": "oblige"
+    },
+    {
+      "question": "The question was not _____ to the case being argued \u2014 it addressed a real issue, just not the one before the court \u2014 and the judge declined to allow it in terms that were instructive about the relationship between legal relevance and general importance.",
+      "choices": [
+        "Momentous",
+        "Desiccate",
+        "Pertinent",
+        "Spate"
+      ],
+      "correctIndex": 2,
+      "definition": "relevant or applicable to a particular matter",
+      "word": "pertinent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Predilection most nearly means:",
+      "choices": [
+        "Suave, courteous, and refined in manner",
+        "A deep-seated feeling of aversion or dislike",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "A preference or special liking for something"
+      ],
+      "correctIndex": 3,
+      "definition": "a preference or special liking for something",
+      "word": "predilection"
+    },
+    {
+      "question": "The _____ ing of the food bank's supplies required not just donations but donations of the right things \u2014 the surplus that organizations sent didn't always match the needs of the people the food bank was serving.",
+      "choices": [
+        "Irreverent",
+        "Urbane",
+        "Replenish",
+        "Abolish"
+      ],
+      "correctIndex": 2,
+      "definition": "to fill something up again; to restore a supply",
+      "word": "replenish",
+      "contextVariant": 4
+    },
+    {
+      "question": "Spate most nearly means:",
+      "choices": [
+        "Relevant or applicable to a particular matter",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "A person who dislikes and distrusts other people generally"
+      ],
+      "correctIndex": 1,
+      "definition": "a large number of similar things coming in quick succession; a sudden flood",
+      "word": "spate"
+    },
+    {
+      "question": "She was _____ in unfamiliar settings in a way that made people assume she had been before \u2014 the ease of someone who has learned to be comfortable first and oriented second, which produces the appearance of familiarity.",
+      "choices": [
+        "Elucidate",
+        "Integrate",
+        "Urbane",
+        "Mendacious"
+      ],
+      "correctIndex": 2,
+      "definition": "suave, courteous, and refined in manner",
+      "word": "urbane",
+      "contextVariant": 4
+    }
+  ]
+}

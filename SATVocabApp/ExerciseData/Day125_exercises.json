@@ -1,0 +1,505 @@
+{
+  "day": 125,
+  "questions": [
+    {
+      "question": "Abhor most nearly means:",
+      "choices": [
+        "Not identified by name; lacking distinctive character",
+        "To extend the duration of something; to lengthen in time",
+        "A mass or mixture of various things collected or grouped together",
+        "To regard with disgust and hatred; to detest"
+      ],
+      "correctIndex": 3,
+      "definition": "to regard with disgust and hatred; to detest",
+      "word": "abhor"
+    },
+    {
+      "question": "He had been _____ about the relationship from the beginning \u2014 the attraction genuine, the fit imperfect, the prospect of leaving both appealing and appalling \u2014 in a state that he had eventually resolved by waiting until the decision was made for him.",
+      "choices": [
+        "Ambivalent",
+        "Abhor",
+        "Conglomeration",
+        "Paragon"
+      ],
+      "correctIndex": 0,
+      "definition": "having mixed or contradictory feelings about something",
+      "word": "ambivalent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Animated most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To obstruct or hinder progress; to delay or prevent",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "Moral corruption; wickedness or extreme immorality"
+      ],
+      "correctIndex": 2,
+      "definition": "lively and vigorous; full of energy and enthusiasm",
+      "word": "animated"
+    },
+    {
+      "question": "She had published the early work _____ ly not from false modesty but from the calculation that the work needed to be evaluated on its terms before her name attached to it, which would have changed how it was received.",
+      "choices": [
+        "Shrewd",
+        "Anonymous",
+        "Aspire",
+        "Induce"
+      ],
+      "correctIndex": 1,
+      "definition": "not identified by name; lacking distinctive character",
+      "word": "anonymous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Aspire most nearly means:",
+      "choices": [
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "Ready to accept control or instruction; submissive and obedient",
+        "To direct one's hopes and ambitions toward achieving something",
+        "Having mixed or contradictory feelings about something"
+      ],
+      "correctIndex": 2,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire"
+    },
+    {
+      "question": "The essay examines _____ neglect as a policy \u2014 the deliberate decision to not intervene \u2014 and asks when the _____ ness of the neglect is accurate (the situation will resolve without intervention) and when it is a rationalization for inaction.",
+      "choices": [
+        "Inept",
+        "Opulent",
+        "Lambast",
+        "Benign"
+      ],
+      "correctIndex": 3,
+      "definition": "gentle and kind; not harmful; favorable",
+      "word": "benign",
+      "contextVariant": 2
+    },
+    {
+      "question": "Boorish most nearly means:",
+      "choices": [
+        "Rough and bad-mannered; lacking refinement or sensitivity",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Not identified by name; lacking distinctive character"
+      ],
+      "correctIndex": 0,
+      "definition": "rough and bad-mannered; lacking refinement or sensitivity",
+      "word": "boorish"
+    },
+    {
+      "question": "Her _____ diligence in the early phases of the project had established a reserve of trust with the team that was now available to draw on in the phase where progress was slower and visible signs of effort were fewer.",
+      "choices": [
+        "Culpable",
+        "Induce",
+        "Commendable",
+        "Poignant"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conglomeration most nearly means:",
+      "choices": [
+        "A mass or mixture of various things collected or grouped together",
+        "Lacking skill or ability; not suitable or appropriate",
+        "To regard with disgust and hatred; to detest",
+        "Gentle and kind; not harmful; favorable"
+      ],
+      "correctIndex": 0,
+      "definition": "a mass or mixture of various things collected or grouped together",
+      "word": "conglomeration"
+    },
+    {
+      "question": "The essay examines what it takes to _____ a skeptical audience \u2014 noting that the obstacles are often not epistemic (the evidence is insufficient) but identity-related (the conclusion threatens something that the evidence doesn't threaten) \u2014 and that these require different strategies.",
+      "choices": [
+        "Convince",
+        "Pompous",
+        "Rouse",
+        "Frugal"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause someone to believe firmly; to persuade by argument or evidence",
+      "word": "convince",
+      "contextVariant": 2
+    },
+    {
+      "question": "Corroborate most nearly means:",
+      "choices": [
+        "To confirm or give support to a statement or finding",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "A solution or remedy for all difficulties; a cure-all",
+        "Lacking social grace; awkward and unsophisticated in manner"
+      ],
+      "correctIndex": 0,
+      "definition": "to confirm or give support to a statement or finding",
+      "word": "corroborate"
+    },
+    {
+      "question": "The essay examines moral _____ ity and asks whether organizations can be _____ in the way individuals are \u2014 whether collective action can produce collective responsibility \u2014 finding the question more difficult than standard accounts of institutional accountability acknowledge.",
+      "choices": [
+        "Convince",
+        "Paragon",
+        "Empathize",
+        "Culpable"
+      ],
+      "correctIndex": 3,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Depravity most nearly means:",
+      "choices": [
+        "To cause to stir from sleep or inactivity; to awaken or excite",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "Lacking skill or ability; not suitable or appropriate",
+        "Moral corruption; wickedness or extreme immorality"
+      ],
+      "correctIndex": 3,
+      "definition": "moral corruption; wickedness or extreme immorality",
+      "word": "depravity"
+    },
+    {
+      "question": "The animal was _____ in captivity in a way that was not its natural state \u2014 the _____ ness a product of the conditions rather than of the animal's character, which was visible whenever the conditions briefly approximated freedom.",
+      "choices": [
+        "Docile",
+        "Abhor",
+        "Gauche",
+        "Prestigious"
+      ],
+      "correctIndex": 0,
+      "definition": "ready to accept control or instruction; submissive and obedient",
+      "word": "docile",
+      "contextVariant": 3
+    },
+    {
+      "question": "Empathize most nearly means:",
+      "choices": [
+        "Moral corruption; wickedness or extreme immorality",
+        "Having high status; respected and admired for quality or achievement",
+        "Deserving praise; worthy of approval or admiration",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 3,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize"
+    },
+    {
+      "question": "The _____ ing quality of the review \u2014 the excessive praise that exceeded what the work could support \u2014 was legible to everyone who had read the work and was presumably intended to be legible to the author, who would remember the review favorably.",
+      "choices": [
+        "Benign",
+        "Rouse",
+        "Gauche",
+        "Fawn"
+      ],
+      "correctIndex": 3,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn",
+      "contextVariant": 4
+    },
+    {
+      "question": "Frugal most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To criticize harshly; to reprimand severely",
+        "Gentle and kind; not harmful; favorable",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 0,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal"
+    },
+    {
+      "question": "The essay examines _____ ness not as a character flaw but as a mismatch between the social codes of the speaker and the social codes of the environment \u2014 a gap that is often about class, origin, or formation rather than about failure of basic consideration.",
+      "choices": [
+        "Lambast",
+        "Impede",
+        "Frugal",
+        "Gauche"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking social grace; awkward and unsophisticated in manner",
+      "word": "gauche",
+      "contextVariant": 2
+    },
+    {
+      "question": "Hedonist most nearly means:",
+      "choices": [
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "A person who believes pleasure is the chief good in life",
+        "A solution or remedy for all difficulties; a cure-all"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who believes pleasure is the chief good in life",
+      "word": "hedonist"
+    },
+    {
+      "question": "The debris _____ d the rescue effort not by making it impossible but by making it slower \u2014 the additional time being the cost, and the cost being measured in outcomes that the delay produced.",
+      "choices": [
+        "Lambast",
+        "Empathize",
+        "Impede",
+        "Torpor"
+      ],
+      "correctIndex": 2,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede",
+      "contextVariant": 4
+    },
+    {
+      "question": "Induce most nearly means:",
+      "choices": [
+        "A doubt or misgiving; an area set aside for a particular purpose",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 1,
+      "definition": "to succeed in persuading someone; to bring about or give rise to",
+      "word": "induce"
+    },
+    {
+      "question": "The essay examines _____ institutions not as failures of intent but as failures of design \u2014 arguing that the most _____ responses to social problems are usually the ones built on the most confident diagnoses, without the feedback mechanisms that would catch the confident errors.",
+      "choices": [
+        "Gauche",
+        "Induce",
+        "Inept",
+        "Prolong"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking skill or ability; not suitable or appropriate",
+      "word": "inept",
+      "contextVariant": 2
+    },
+    {
+      "question": "Kinetic most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To criticize harshly; to reprimand severely",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "Of or relating to motion; characterized by movement and activity"
+      ],
+      "correctIndex": 3,
+      "definition": "of or relating to motion; characterized by movement and activity",
+      "word": "kinetic"
+    },
+    {
+      "question": "The coach _____ ed the team publicly after the loss in a way that, the essay notes, may have relieved the coach's frustration while producing the opposite of the team response the coach intended.",
+      "choices": [
+        "Lambast",
+        "Docile",
+        "Convince",
+        "Poignant"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize harshly; to reprimand severely",
+      "word": "lambast",
+      "contextVariant": 4
+    },
+    {
+      "question": "Naive most nearly means:",
+      "choices": [
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "Of or relating to motion; characterized by movement and activity",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking experience, wisdom, or judgment; unsophisticated",
+      "word": "naive"
+    },
+    {
+      "question": "She found the _____ setting disorienting not because she was unfamiliar with wealth but because the specific register of this wealth was one she hadn't encountered \u2014 the difference between expensive and _____ being a difference in what the expense was for.",
+      "choices": [
+        "Lambast",
+        "Panacea",
+        "Opulent",
+        "Animated"
+      ],
+      "correctIndex": 2,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Panacea most nearly means:",
+      "choices": [
+        "Ready to accept control or instruction; submissive and obedient",
+        "A solution or remedy for all difficulties; a cure-all",
+        "To regard with disgust and hatred; to detest",
+        "A loud and impassioned noise or disturbance; public commotion"
+      ],
+      "correctIndex": 1,
+      "definition": "a solution or remedy for all difficulties; a cure-all",
+      "word": "panacea"
+    },
+    {
+      "question": "The essay examines the _____ as a cultural artifact \u2014 the specific ideal of human excellence that a society holds up \u2014 and asks whose values it encodes, which achievements it selects, and whose forms of excellence it renders invisible.",
+      "choices": [
+        "Plausible",
+        "Depravity",
+        "Paragon",
+        "Shrewd"
+      ],
+      "correctIndex": 2,
+      "definition": "a model of excellence; a person or thing regarded as a perfect example",
+      "word": "paragon",
+      "contextVariant": 2
+    },
+    {
+      "question": "Persistent most nearly means:",
+      "choices": [
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "Of or relating to motion; characterized by movement and activity",
+        "A person who believes pleasure is the chief good in life",
+        "A state of physical or mental inactivity; lethargy or sluggishness"
+      ],
+      "correctIndex": 0,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent"
+    },
+    {
+      "question": "She offered a _____ account of the decision that was not the actual account \u2014 the actual account was too complicated to communicate in the available time, and the _____ version was not false, just incomplete in ways she had decided were acceptable.",
+      "choices": [
+        "Naive",
+        "Plausible",
+        "Commendable",
+        "Docile"
+      ],
+      "correctIndex": 1,
+      "definition": "seemingly reasonable or probable; appearing valid or acceptable",
+      "word": "plausible",
+      "contextVariant": 3
+    },
+    {
+      "question": "Poignant most nearly means:",
+      "choices": [
+        "To obstruct or hinder progress; to delay or prevent",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Deserving praise; worthy of approval or admiration",
+        "Evoking a keen sense of sadness or regret; deeply moving"
+      ],
+      "correctIndex": 3,
+      "definition": "evoking a keen sense of sadness or regret; deeply moving",
+      "word": "poignant"
+    },
+    {
+      "question": "The essay examines _____ institutional language \u2014 the formal register that performs seriousness without producing it \u2014 and argues that its prevalence is a diagnostic of institutional cultures that have confused the performance of gravity with gravity itself.",
+      "choices": [
+        "Pompous",
+        "Inept",
+        "Prolong",
+        "Panacea"
+      ],
+      "correctIndex": 0,
+      "definition": "showing excessive self-importance; pretentiously grand in manner",
+      "word": "pompous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prestigious most nearly means:",
+      "choices": [
+        "Having high status; respected and admired for quality or achievement",
+        "Lacking skill or ability; not suitable or appropriate",
+        "Deserving praise; worthy of approval or admiration",
+        "To succeed in persuading someone; to bring about or give rise to"
+      ],
+      "correctIndex": 0,
+      "definition": "having high status; respected and admired for quality or achievement",
+      "word": "prestigious"
+    },
+    {
+      "question": "She _____ ed the negotiation by introducing secondary issues \u2014 not from dishonesty but from the calculation that the delay would change the conditions in her favor \u2014 and the other party recognized the strategy and chose to proceed anyway.",
+      "choices": [
+        "Prolong",
+        "Convince",
+        "Boorish",
+        "Ambivalent"
+      ],
+      "correctIndex": 0,
+      "definition": "to extend the duration of something; to lengthen in time",
+      "word": "prolong",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reservation most nearly means:",
+      "choices": [
+        "Ready to accept control or instruction; submissive and obedient",
+        "To direct one's hopes and ambitions toward achieving something",
+        "A doubt or misgiving; an area set aside for a particular purpose",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 2,
+      "definition": "a doubt or misgiving; an area set aside for a particular purpose",
+      "word": "reservation"
+    },
+    {
+      "question": "The essay examines what _____ s people to action \u2014 not what persuades them, which is a different question, but what activates the movement from belief to behavior \u2014 and finds that it requires a combination of conviction, urgency, and available action.",
+      "choices": [
+        "Persistent",
+        "Corroborate",
+        "Naive",
+        "Rouse"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause to stir from sleep or inactivity; to awaken or excite",
+      "word": "rouse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Shrewd most nearly means:",
+      "choices": [
+        "Having high status; respected and admired for quality or achievement",
+        "A solution or remedy for all difficulties; a cure-all",
+        "Having sharp powers of judgment; astute and clever",
+        "Of or relating to motion; characterized by movement and activity"
+      ],
+      "correctIndex": 2,
+      "definition": "having sharp powers of judgment; astute and clever",
+      "word": "shrewd"
+    },
+    {
+      "question": "The _____ difference in the formulation \u2014 the small change in wording that shifted the emphasis \u2014 was the kind of change that looked minor in a document and was significant in practice, when the document was applied to actual cases.",
+      "choices": [
+        "Slight",
+        "Docile",
+        "Paragon",
+        "Shrewd"
+      ],
+      "correctIndex": 0,
+      "definition": "to treat without proper respect; small in degree or amount; an insult",
+      "word": "slight",
+      "contextVariant": 3
+    },
+    {
+      "question": "Torpor most nearly means:",
+      "choices": [
+        "Moral corruption; wickedness or extreme immorality",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "Seemingly reasonable or probable; appearing valid or acceptable"
+      ],
+      "correctIndex": 1,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor"
+    },
+    {
+      "question": "The essay examines the _____ that followed the announcement and notes that the intensity of the response was disproportionate to the actual change \u2014 which suggested the _____ was about something other than the announced change, using it as a vehicle for a pre-existing grievance.",
+      "choices": [
+        "Depravity",
+        "Pompous",
+        "Benign",
+        "Uproar"
+      ],
+      "correctIndex": 3,
+      "definition": "a loud and impassioned noise or disturbance; public commotion",
+      "word": "uproar",
+      "contextVariant": 2
+    }
+  ]
+}

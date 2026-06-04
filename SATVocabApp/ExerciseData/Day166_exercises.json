@@ -1,0 +1,380 @@
+{
+  "day": 166,
+  "questions": [
+    {
+      "question": "Acrid most nearly means:",
+      "choices": [
+        "Having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "Happening by accident or chance rather than design; having a lucky quality"
+      ],
+      "correctIndex": 0,
+      "definition": "having an unpleasantly sharp or bitter taste or smell; sharp and bitter in manner",
+      "word": "acrid"
+    },
+    {
+      "question": "The _____ response \u2014 the outcome that the model didn't predict, that the usual pattern didn't generate \u2014 was either an anomaly (the usual pattern holds and this case is an exception) or evidence that the usual pattern needed revision.",
+      "choices": [
+        "Deplore",
+        "Abet",
+        "Atypical",
+        "Denounce"
+      ],
+      "correctIndex": 2,
+      "definition": "not representative of a type or group; deviating from what is expected",
+      "word": "atypical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Beguile most nearly means:",
+      "choices": [
+        "A quality or feature regarded as characteristic; to regard something as caused by",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality",
+        "To publicly declare something wrong or evil; to inform against someone"
+      ],
+      "correctIndex": 1,
+      "definition": "to charm or enchant; to trick or mislead; to help time pass pleasantly",
+      "word": "beguile"
+    },
+    {
+      "question": "The additional evidence was brought in to _____ the argument \u2014 to shore up the claim that the existing evidence hadn't fully established \u2014 in a move that made the argument stronger in the sense of harder to immediately dismiss and not stronger in the sense of better supported.",
+      "choices": [
+        "Consummate",
+        "Buttress",
+        "Deplore",
+        "Longevity"
+      ],
+      "correctIndex": 1,
+      "definition": "to support or strengthen; a projecting support of stone or brick against a wall",
+      "word": "buttress",
+      "contextVariant": 1
+    },
+    {
+      "question": "Consummate most nearly means:",
+      "choices": [
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "Not representative of a type or group; deviating from what is expected",
+        "Very skilled or proficient at something; a person who is skilled at something"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+      "word": "consummate"
+    },
+    {
+      "question": "The relationship had been _____ d deliberately \u2014 the time invested, the specific interests attended to, the presence maintained across intervals when the relationship would otherwise have lapsed \u2014 and the _____ ation was visible in the fact of the relationship more than in any specific act within it.",
+      "choices": [
+        "Halting",
+        "Pristine",
+        "Presumptuous",
+        "Cultivate"
+      ],
+      "correctIndex": 3,
+      "definition": "to grow or develop something; to prepare for growing; to try to acquire a quality",
+      "word": "cultivate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Denounce most nearly means:",
+      "choices": [
+        "To publicly declare something wrong or evil; to inform against someone",
+        "Happening by accident or chance rather than design; having a lucky quality",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "Superficially plausible but actually wrong; misleading in appearance"
+      ],
+      "correctIndex": 0,
+      "definition": "to publicly declare something wrong or evil; to inform against someone",
+      "word": "denounce"
+    },
+    {
+      "question": "The _____ response to the compliment \u2014 the shrug, the redirection, the refusal to receive the recognition \u2014 was either genuine indifference to the opinion (the response not mattering to her) or performed indifference (the genuine response having been judged inappropriate to display).",
+      "choices": [
+        "Consummate",
+        "Adept",
+        "Pristine",
+        "Nonchalant"
+      ],
+      "correctIndex": 3,
+      "definition": "feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+      "word": "nonchalant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Presumptuous most nearly means:",
+      "choices": [
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "Very skilled or proficient at something; a person who is skilled at something",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act",
+        "Endless or seemingly endless; tediously long"
+      ],
+      "correctIndex": 0,
+      "definition": "failing to observe the limits of what is permitted; excessively bold",
+      "word": "presumptuous"
+    },
+    {
+      "question": "The _____ condition of the document \u2014 the paper unyellowed, the ink unfaded, the binding intact \u2014 was either evidence that it had been preserved with unusual care or evidence that it had been produced more recently than the date on it claimed.",
+      "choices": [
+        "Console",
+        "Presumptuous",
+        "Specious",
+        "Pristine"
+      ],
+      "correctIndex": 3,
+      "definition": "in its original condition; unspoiled; clean and fresh",
+      "word": "pristine",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abet most nearly means:",
+      "choices": [
+        "To publicly declare something wrong or evil; to inform against someone",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality",
+        "Involving or requiring great effort; very difficult and tiring",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "to encourage or assist someone to do something wrong; to aid in wrongdoing",
+      "word": "abet"
+    },
+    {
+      "question": "The essay examines what it means to be _____ \u2014 to have developed a skill to the level where its exercise is fluent rather than effortful \u2014 and asks what the transition from competent to _____ involves, finding that the most consistent element is a change in the relationship to error.",
+      "choices": [
+        "Adept",
+        "Adjudicate",
+        "Beguile",
+        "Console"
+      ],
+      "correctIndex": 0,
+      "definition": "very skilled or proficient at something; a person who is skilled at something",
+      "word": "adept",
+      "contextVariant": 2
+    },
+    {
+      "question": "Adjudicate most nearly means:",
+      "choices": [
+        "To make a formal judgment on a disputed matter; to act as a judge",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "Involving or requiring great effort; very difficult and tiring",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly"
+      ],
+      "correctIndex": 0,
+      "definition": "to make a formal judgment on a disputed matter; to act as a judge",
+      "word": "adjudicate"
+    },
+    {
+      "question": "The essay examines _____ labor not as a romantic ideal \u2014 the dignity of difficulty, the value of hard work \u2014 but as a material condition that shapes what is possible for the people performing it.",
+      "choices": [
+        "Deplore",
+        "Arduous",
+        "Acrid",
+        "Nonchalant"
+      ],
+      "correctIndex": 1,
+      "definition": "involving or requiring great effort; very difficult and tiring",
+      "word": "arduous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Attribute most nearly means:",
+      "choices": [
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "A quality or feature regarded as characteristic; to regard something as caused by",
+        "Extremely distasteful; unacceptable; in conflict with",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality"
+      ],
+      "correctIndex": 1,
+      "definition": "a quality or feature regarded as characteristic; to regard something as caused by",
+      "word": "attribute"
+    },
+    {
+      "question": "He _____ d himself with the knowledge that he had done what was possible \u2014 the outcome bad, the effort genuine \u2014 in a self-consolation that required distinguishing between what he was responsible for and what the situation had determined.",
+      "choices": [
+        "Repugnant",
+        "Nonchalant",
+        "Atypical",
+        "Console"
+      ],
+      "correctIndex": 3,
+      "definition": "to comfort someone in distress; an interface or panel for controlling equipment",
+      "word": "console",
+      "contextVariant": 3
+    },
+    {
+      "question": "Deplore most nearly means:",
+      "choices": [
+        "Behaving as though one is superior to others; disdainfully proud",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "To comfort someone in distress; an interface or panel for controlling equipment"
+      ],
+      "correctIndex": 2,
+      "definition": "to feel or express strong disapproval of; to feel or express grief about",
+      "word": "deplore"
+    },
+    {
+      "question": "She recognized the _____ of the investment after it had been made \u2014 the analysis that should have preceded the decision arriving as the losses made the relevant information available \u2014 and used the experience to develop the discipline that the investment would have required beforehand.",
+      "choices": [
+        "Console",
+        "Acrid",
+        "Folly",
+        "Pristine"
+      ],
+      "correctIndex": 2,
+      "definition": "lack of good sense; a costly or absurd undertaking; a foolish act",
+      "word": "folly",
+      "contextVariant": 3
+    },
+    {
+      "question": "Fortuitous most nearly means:",
+      "choices": [
+        "Very skilled or proficient at something; a person who is skilled at something",
+        "Superficially plausible but actually wrong; misleading in appearance",
+        "Failing to observe the limits of what is permitted; excessively bold",
+        "Happening by accident or chance rather than design; having a lucky quality"
+      ],
+      "correctIndex": 3,
+      "definition": "happening by accident or chance rather than design; having a lucky quality",
+      "word": "fortuitous"
+    },
+    {
+      "question": "She found the _____ delivery more credible than the fluent one \u2014 the struggle to find the right words being evidence that the speaker was actually looking for the right words rather than producing the rehearsed version.",
+      "choices": [
+        "Beguile",
+        "Halting",
+        "Buttress",
+        "Abet"
+      ],
+      "correctIndex": 1,
+      "definition": "hesitant; stopping and starting repeatedly; slow and uncertain",
+      "word": "halting",
+      "contextVariant": 3
+    },
+    {
+      "question": "Interminable most nearly means:",
+      "choices": [
+        "Showing a high degree of skill; complete and perfect; to make a marriage or relationship complete",
+        "Endless or seemingly endless; tediously long",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+        "To grow or develop something; to prepare for growing; to try to acquire a quality"
+      ],
+      "correctIndex": 1,
+      "definition": "endless or seemingly endless; tediously long",
+      "word": "interminable"
+    },
+    {
+      "question": "She had prioritized _____ of the project over growth \u2014 the sustainable pace over the faster pace that would have produced burnout \u2014 in a choice that made the project less impressive in the short term and more significant in the long one.",
+      "choices": [
+        "Cultivate",
+        "Pristine",
+        "Adept",
+        "Longevity"
+      ],
+      "correctIndex": 3,
+      "definition": "long life; the long duration of a service, tenure, or period",
+      "word": "longevity",
+      "contextVariant": 3
+    },
+    {
+      "question": "Loquacious most nearly means:",
+      "choices": [
+        "Tending to talk a great deal; very talkative",
+        "Very skilled or proficient at something; a person who is skilled at something",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act"
+      ],
+      "correctIndex": 0,
+      "definition": "tending to talk a great deal; very talkative",
+      "word": "loquacious"
+    },
+    {
+      "question": "The essay examines the _____ of female subjects in canonical collections \u2014 the systematic underrepresentation that wasn't random \u2014 and asks what the _____ reveals about the assumptions organizing the collection.",
+      "choices": [
+        "Deplore",
+        "Beguile",
+        "Supercilious",
+        "Paucity"
+      ],
+      "correctIndex": 3,
+      "definition": "the presence of something in only small or insufficient quantities; scarcity",
+      "word": "paucity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prevaricate most nearly means:",
+      "choices": [
+        "To speak or act in an evasive way; to avoid making a direct statement",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "Involving or requiring great effort; very difficult and tiring",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern"
+      ],
+      "correctIndex": 0,
+      "definition": "to speak or act in an evasive way; to avoid making a direct statement",
+      "word": "prevaricate"
+    },
+    {
+      "question": "She chose the _____ title deliberately \u2014 the wording that would draw in people who disagreed with the thesis and might not otherwise have read it \u2014 a calculation about what the _____ ness cost in terms of credibility and what it gained in terms of reach.",
+      "choices": [
+        "Longevity",
+        "Arduous",
+        "Halting",
+        "Provocative"
+      ],
+      "correctIndex": 3,
+      "definition": "causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+      "word": "provocative",
+      "contextVariant": 3
+    },
+    {
+      "question": "Repugnant most nearly means:",
+      "choices": [
+        "Extremely distasteful; unacceptable; in conflict with",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "To charm or enchant; to trick or mislead; to help time pass pleasantly",
+        "Endless or seemingly endless; tediously long"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely distasteful; unacceptable; in conflict with",
+      "word": "repugnant"
+    },
+    {
+      "question": "She identified the _____ analogy \u2014 the comparison that shared surface features with the relevant case and lacked the underlying structure that made the comparison meaningful \u2014 and named it precisely enough that the people who had found it persuasive could see why they had.",
+      "choices": [
+        "Acrid",
+        "Supercilious",
+        "Interminable",
+        "Specious"
+      ],
+      "correctIndex": 3,
+      "definition": "superficially plausible but actually wrong; misleading in appearance",
+      "word": "specious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Supercilious most nearly means:",
+      "choices": [
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "To support or strengthen; a projecting support of stone or brick against a wall",
+        "Feeling or appearing casually calm and relaxed; having an air of easy unconcern",
+        "Behaving as though one is superior to others; disdainfully proud"
+      ],
+      "correctIndex": 3,
+      "definition": "behaving as though one is superior to others; disdainfully proud",
+      "word": "supercilious"
+    },
+    {
+      "question": "She had been the object of her mother's _____ ambition and had spent years distinguishing what she actually wanted from what she had been raised to want on her mother's behalf \u2014 the two not always in conflict and not always separable.",
+      "choices": [
+        "Vicarious",
+        "Attribute",
+        "Cultivate",
+        "Longevity"
+      ],
+      "correctIndex": 0,
+      "definition": "experienced indirectly through the feelings or actions of another person",
+      "word": "vicarious",
+      "contextVariant": 3
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 115,
+  "questions": [
+    {
+      "question": "Allegory most nearly means:",
+      "choices": [
+        "Bitter and abusive language; violent verbal criticism",
+        "To damage or spoil the purity or goodness of; to tarnish",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "A story in which characters and events represent abstract moral qualities"
+      ],
+      "correctIndex": 3,
+      "definition": "a story in which characters and events represent abstract moral qualities",
+      "word": "allegory"
+    },
+    {
+      "question": "The essay examines _____ as a historical system and as a conceptual tool \u2014 the term applied to other contexts of institutionalized separation \u2014 noting that the application is sometimes illuminating and sometimes obscures more than it reveals about the situations it is applied to.",
+      "choices": [
+        "Veneration",
+        "Chagrin",
+        "Apartheid",
+        "Congenial"
+      ],
+      "correctIndex": 2,
+      "definition": "a system of institutionalized racial segregation and discrimination",
+      "word": "apartheid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dearth most nearly means:",
+      "choices": [
+        "Deep respect and reverence; treating someone or something with great honor",
+        "A system of institutionalized racial segregation and discrimination",
+        "Very complicated or detailed; having many interrelated parts",
+        "A scarcity or lack of something; an inadequate supply"
+      ],
+      "correctIndex": 3,
+      "definition": "a scarcity or lack of something; an inadequate supply",
+      "word": "dearth"
+    },
+    {
+      "question": "The _____ vision \u2014 the transformation of the city, the creation of a landmark for the next century \u2014 was presented to the funders with conviction and to the team with enough specificity that they could begin work before the gap between vision and feasibility became visible.",
+      "choices": [
+        "Sully",
+        "Apartheid",
+        "Obsolete",
+        "Grandiose"
+      ],
+      "correctIndex": 3,
+      "definition": "impressively large or elaborate; pompously exaggerated",
+      "word": "grandiose",
+      "contextVariant": 1
+    },
+    {
+      "question": "Insubordinate most nearly means:",
+      "choices": [
+        "A scarcity or lack of something; an inadequate supply",
+        "A story in which characters and events represent abstract moral qualities",
+        "A person who donates money and resources to promote human welfare",
+        "Defying authority; not submissive to the authority of a superior"
+      ],
+      "correctIndex": 3,
+      "definition": "defying authority; not submissive to the authority of a superior",
+      "word": "insubordinate"
+    },
+    {
+      "question": "The _____ arrangement of the piece \u2014 the way each element connected to every other, the dependencies visible only when something was removed \u2014 was the quality that distinguished it from merely complex work, which has many parts but not necessarily many relationships.",
+      "choices": [
+        "Insubordinate",
+        "Intricate",
+        "Dearth",
+        "Correlation"
+      ],
+      "correctIndex": 1,
+      "definition": "very complicated or detailed; having many interrelated parts",
+      "word": "intricate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Obsolete most nearly means:",
+      "choices": [
+        "To steal things of small value; to filch",
+        "No longer produced or used; out of date",
+        "Bitter and abusive language; violent verbal criticism",
+        "Very complicated or detailed; having many interrelated parts"
+      ],
+      "correctIndex": 1,
+      "definition": "no longer produced or used; out of date",
+      "word": "obsolete"
+    },
+    {
+      "question": "The _____ ing had been small enough, individually, that no single incident triggered the threshold for formal response \u2014 each one a rounding error in the budget \u2014 but the accumulated total over three years was enough to fund a small department.",
+      "choices": [
+        "Pilfer",
+        "Philanthropist",
+        "Allegory",
+        "Serendipity"
+      ],
+      "correctIndex": 0,
+      "definition": "to steal things of small value; to filch",
+      "word": "pilfer",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sully most nearly means:",
+      "choices": [
+        "A system of institutionalized racial segregation and discrimination",
+        "Embarrassment and annoyance because of failure or humiliation",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "To damage or spoil the purity or goodness of; to tarnish"
+      ],
+      "correctIndex": 3,
+      "definition": "to damage or spoil the purity or goodness of; to tarnish",
+      "word": "sully"
+    },
+    {
+      "question": "The review consisted largely of _____ \u2014 the contemptuous dismissal of the author's intelligence, motives, and previous work \u2014 in a manner that made it difficult to extract any substantive engagement with the book being reviewed.",
+      "choices": [
+        "Impressionable",
+        "Congenial",
+        "Veneration",
+        "Vituperation"
+      ],
+      "correctIndex": 3,
+      "definition": "bitter and abusive language; violent verbal criticism",
+      "word": "vituperation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abstract most nearly means:",
+      "choices": [
+        "Impressively large or elaborate; pompously exaggerated",
+        "A story in which characters and events represent abstract moral qualities",
+        "A scarcity or lack of something; an inadequate supply",
+        "Existing in thought but not having physical existence; to extract or summarize"
+      ],
+      "correctIndex": 3,
+      "definition": "existing in thought but not having physical existence; to extract or summarize",
+      "word": "abstract"
+    },
+    {
+      "question": "The essay examines _____ as a specifically social emotion \u2014 the discomfort arising not from failure alone but from failure witnessed or imagined to be witnessed \u2014 and notes that its intensity is proportional to how much the failed performance mattered to the audience one imagined.",
+      "choices": [
+        "Veneration",
+        "Abstract",
+        "Congenial",
+        "Chagrin"
+      ],
+      "correctIndex": 3,
+      "definition": "embarrassment and annoyance because of failure or humiliation",
+      "word": "chagrin",
+      "contextVariant": 2
+    },
+    {
+      "question": "Congenial most nearly means:",
+      "choices": [
+        "To issue a medical prescription; to recommend or authoritatively set down as a rule",
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "Easily influenced; having a character that is readily molded"
+      ],
+      "correctIndex": 1,
+      "definition": "pleasant because suited to one's taste; friendly and agreeable",
+      "word": "congenial"
+    },
+    {
+      "question": "The essay examines the _____ between socioeconomic status and educational outcomes and argues that the _____ has been used to naturalize what is actually the product of specific policy choices \u2014 treating the relationship as a feature of the students rather than of the institutions.",
+      "choices": [
+        "Philanthropist",
+        "Abstract",
+        "Correlation",
+        "Sully"
+      ],
+      "correctIndex": 2,
+      "definition": "a mutual relationship between two or more things; the degree to which they are related",
+      "word": "correlation",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impressionable most nearly means:",
+      "choices": [
+        "A scarcity or lack of something; an inadequate supply",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Easily influenced; having a character that is readily molded",
+        "Very complicated or detailed; having many interrelated parts"
+      ],
+      "correctIndex": 2,
+      "definition": "easily influenced; having a character that is readily molded",
+      "word": "impressionable"
+    },
+    {
+      "question": "The essay examines the _____ as a democratic problem \u2014 the concentration of the ability to determine public goods in private hands, without public accountability \u2014 and asks whether the good done by private largesse compensates for the governance problem it represents.",
+      "choices": [
+        "Intricate",
+        "Plebeian",
+        "Grandiose",
+        "Philanthropist"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who donates money and resources to promote human welfare",
+      "word": "philanthropist",
+      "contextVariant": 2
+    },
+    {
+      "question": "Plebeian most nearly means:",
+      "choices": [
+        "To damage or spoil the purity or goodness of; to tarnish",
+        "Defying authority; not submissive to the authority of a superior",
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "A person who donates money and resources to promote human welfare"
+      ],
+      "correctIndex": 2,
+      "definition": "of or belonging to the common people; lacking refinement; ordinary",
+      "word": "plebeian"
+    },
+    {
+      "question": "The essay examines what the curriculum _____ s \u2014 the specific content, sequence, and standards that formal education mandates \u2014 and asks whether the _____ d elements reflect what is most worth learning or what is most amenable to standardized assessment.",
+      "choices": [
+        "Allegory",
+        "Grandiose",
+        "Impressionable",
+        "Prescribe"
+      ],
+      "correctIndex": 3,
+      "definition": "to issue a medical prescription; to recommend or authoritatively set down as a rule",
+      "word": "prescribe",
+      "contextVariant": 2
+    },
+    {
+      "question": "Serendipity most nearly means:",
+      "choices": [
+        "Defying authority; not submissive to the authority of a superior",
+        "Embarrassment and annoyance because of failure or humiliation",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "A system of institutionalized racial segregation and discrimination"
+      ],
+      "correctIndex": 2,
+      "definition": "the occurrence of events by chance in a happy or beneficial way",
+      "word": "serendipity"
+    },
+    {
+      "question": "The essay examines _____ of the past not as sentiment but as a political act \u2014 the choice of what to revere encoding an argument about what the present should value, which is never a neutral argument.",
+      "choices": [
+        "Intricate",
+        "Sully",
+        "Grandiose",
+        "Veneration"
+      ],
+      "correctIndex": 3,
+      "definition": "deep respect and reverence; treating someone or something with great honor",
+      "word": "veneration",
+      "contextVariant": 2
+    }
+  ]
+}

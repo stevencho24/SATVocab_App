@@ -1,0 +1,255 @@
+{
+  "day": 50,
+  "questions": [
+    {
+      "question": "Adhere most nearly means:",
+      "choices": [
+        "To stick to; to follow closely",
+        "A crack or split, often deep",
+        "A natural tendency; inclination",
+        "To speed up; to make faster"
+      ],
+      "correctIndex": 0,
+      "definition": "to stick to; to follow closely",
+      "word": "adhere"
+    },
+    {
+      "question": "The teacher worried that _____, not laziness, explained why students stopped turning in work.",
+      "choices": [
+        "Integrity",
+        "Apathy",
+        "Gargantuan",
+        "Inflammatory"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of interest or concern; indifference",
+      "word": "apathy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Delude most nearly means:",
+      "choices": [
+        "Competition between opponents",
+        "Provoking anger or strong reactions; irritating",
+        "To mislead; to trick into believing something false",
+        "Not showing serious thought; casually disrespectful"
+      ],
+      "correctIndex": 2,
+      "definition": "to mislead; to trick into believing something false",
+      "word": "delude"
+    },
+    {
+      "question": "Before closing the meeting, the manager asked the team to _____ the next steps in order.",
+      "choices": [
+        "Competent",
+        "Expedite",
+        "Enumerate",
+        "Delude"
+      ],
+      "correctIndex": 2,
+      "definition": "to list one by one; to count",
+      "word": "enumerate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Expedite most nearly means:",
+      "choices": [
+        "To speed up; to make faster",
+        "Lack of interest or concern; indifference",
+        "To get around by strategy or trickery",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 0,
+      "definition": "to speed up; to make faster",
+      "word": "expedite"
+    },
+    {
+      "question": "The museum displayed an _____ necklace so finely made that it looked like it belonged in a fairy tale.",
+      "choices": [
+        "Jeopardize",
+        "Enumerate",
+        "Exquisite",
+        "Fissure"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely beautiful or delicate; excellent",
+      "word": "exquisite",
+      "contextVariant": 1
+    },
+    {
+      "question": "Gargantuan most nearly means:",
+      "choices": [
+        "Joy; amusement; laughter",
+        "To stick to; to follow closely",
+        "Honesty; strong moral principles; wholeness",
+        "Enormous; gigantic"
+      ],
+      "correctIndex": 3,
+      "definition": "enormous; gigantic",
+      "word": "gargantuan"
+    },
+    {
+      "question": "Copying homework might feel easy now, but it could _____ your trust with teachers and your own learning.",
+      "choices": [
+        "Apathy",
+        "Abrasive",
+        "Mirth",
+        "Jeopardize"
+      ],
+      "correctIndex": 3,
+      "definition": "to put at risk; to endanger",
+      "word": "jeopardize",
+      "contextVariant": 1
+    },
+    {
+      "question": "Placid most nearly means:",
+      "choices": [
+        "Not showing serious thought; casually disrespectful",
+        "A natural tendency; inclination",
+        "Harsh or irritating; rough",
+        "Calm and peaceful; not easily upset"
+      ],
+      "correctIndex": 3,
+      "definition": "calm and peaceful; not easily upset",
+      "word": "placid"
+    },
+    {
+      "question": "He has a _____ for procrastination, so he sets timers to force himself to start early.",
+      "choices": [
+        "Mirth",
+        "Competent",
+        "Exquisite",
+        "Propensity"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural tendency; inclination",
+      "word": "propensity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abrasive most nearly means:",
+      "choices": [
+        "A crack or split, often deep",
+        "Harsh or irritating; rough",
+        "A natural tendency; inclination",
+        "To list one by one; to count"
+      ],
+      "correctIndex": 1,
+      "definition": "harsh or irritating; rough",
+      "word": "abrasive"
+    },
+    {
+      "question": "She didn\u2019t want to _____ the rules; she wanted to change them through the proper process.",
+      "choices": [
+        "Competent",
+        "Circumvent",
+        "Gargantuan",
+        "Abrasive"
+      ],
+      "correctIndex": 1,
+      "definition": "to get around by strategy or trickery",
+      "word": "circumvent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Competent most nearly means:",
+      "choices": [
+        "Not showing serious thought; casually disrespectful",
+        "Calm and peaceful; not easily upset",
+        "To speed up; to make faster",
+        "Capable; having the necessary skill"
+      ],
+      "correctIndex": 3,
+      "definition": "capable; having the necessary skill",
+      "word": "competent"
+    },
+    {
+      "question": "A small _____ in trust can widen if people avoid talking honestly about what happened.",
+      "choices": [
+        "Fissure",
+        "Insidious",
+        "Apathy",
+        "Flippant"
+      ],
+      "correctIndex": 0,
+      "definition": "a crack or split, often deep",
+      "word": "fissure",
+      "contextVariant": 4
+    },
+    {
+      "question": "Flippant most nearly means:",
+      "choices": [
+        "To put at risk; to endanger",
+        "Capable; having the necessary skill",
+        "Not showing serious thought; casually disrespectful",
+        "To get around by strategy or trickery"
+      ],
+      "correctIndex": 2,
+      "definition": "not showing serious thought; casually disrespectful",
+      "word": "flippant"
+    },
+    {
+      "question": "An _____ rumor can spread quickly in a fearful community and lead to violence.",
+      "choices": [
+        "Flippant",
+        "Adhere",
+        "Apathy",
+        "Inflammatory"
+      ],
+      "correctIndex": 3,
+      "definition": "provoking anger or strong reactions; irritating",
+      "word": "inflammatory",
+      "contextVariant": 4
+    },
+    {
+      "question": "Insidious most nearly means:",
+      "choices": [
+        "A natural tendency; inclination",
+        "Stealthily harmful; gradually dangerous",
+        "Capable; having the necessary skill",
+        "To mislead; to trick into believing something false"
+      ],
+      "correctIndex": 1,
+      "definition": "stealthily harmful; gradually dangerous",
+      "word": "insidious"
+    },
+    {
+      "question": "The journalist\u2019s _____ depended on verifying claims before publishing them.",
+      "choices": [
+        "Jeopardize",
+        "Circumvent",
+        "Propensity",
+        "Integrity"
+      ],
+      "correctIndex": 3,
+      "definition": "honesty; strong moral principles; wholeness",
+      "word": "integrity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mirth most nearly means:",
+      "choices": [
+        "To list one by one; to count",
+        "Joy; amusement; laughter",
+        "A natural tendency; inclination",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 1,
+      "definition": "joy; amusement; laughter",
+      "word": "mirth"
+    },
+    {
+      "question": "The novel turns political _____ into personal betrayal when two allies want the same power.",
+      "choices": [
+        "Placid",
+        "Exquisite",
+        "Gargantuan",
+        "Rivalry"
+      ],
+      "correctIndex": 3,
+      "definition": "competition between opponents",
+      "word": "rivalry",
+      "contextVariant": 4
+    }
+  ]
+}

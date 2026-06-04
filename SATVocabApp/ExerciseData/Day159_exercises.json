@@ -1,0 +1,380 @@
+{
+  "day": 159,
+  "questions": [
+    {
+      "question": "Ascetic most nearly means:",
+      "choices": [
+        "A feeling or state of intense excitement and happiness",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "Appearing to be one thing while actually being another; professed"
+      ],
+      "correctIndex": 1,
+      "definition": "practicing severe self-discipline; leading a life of austere self-denial",
+      "word": "ascetic"
+    },
+    {
+      "question": "Nothing _____ d the grief in the first months \u2014 the expressions of sympathy received, the rituals performed, the passage of time beginning \u2014 and the essay is about the specific quality of a grief that resists _____ ment.",
+      "choices": [
+        "Bias",
+        "Assuage",
+        "Apostasy",
+        "Apparatus"
+      ],
+      "correctIndex": 1,
+      "definition": "to make an unpleasant feeling less intense; to soothe or satisfy",
+      "word": "assuage",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deft most nearly means:",
+      "choices": [
+        "To provide evidence of; to bear witness to; to affirm as true",
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "Skillful and quick in movements; neatly and dexterously performed",
+        "Showing strong feeling; forceful; passionate and intense"
+      ],
+      "correctIndex": 2,
+      "definition": "skillful and quick in movements; neatly and dexterously performed",
+      "word": "deft"
+    },
+    {
+      "question": "The _____ praise \u2014 the specific excess of the positive assessment, the superlatives accumulated beyond what the work warranted \u2014 told the recipient something about the praiser that was more useful than the praise itself.",
+      "choices": [
+        "Conundrum",
+        "Bias",
+        "Apparatus",
+        "Effusive"
+      ],
+      "correctIndex": 3,
+      "definition": "expressing gratitude or emotion in an unrestrained way; gushing",
+      "word": "effusive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Enervate most nearly means:",
+      "choices": [
+        "Having a great deal of money; wealthy; prosperous",
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "To weaken; to cause to feel drained of energy or vitality"
+      ],
+      "correctIndex": 3,
+      "definition": "to weaken; to cause to feel drained of energy or vitality",
+      "word": "enervate"
+    },
+    {
+      "question": "The photograph _____ d the period more accurately than the historical account \u2014 the specific details of the material world carrying information about how things actually were that the account, selecting and interpreting, had filtered out.",
+      "choices": [
+        "Evoke",
+        "Deft",
+        "Bias",
+        "Humility"
+      ],
+      "correctIndex": 0,
+      "definition": "to bring or recall to the conscious mind; to summon a feeling or response",
+      "word": "evoke",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mellifluous most nearly means:",
+      "choices": [
+        "Pleasingly smooth and musical in sound; sweet-sounding",
+        "A person who tells anecdotes in a skillful and amusing way",
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "Appearing to be one thing while actually being another; professed"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasingly smooth and musical in sound; sweet-sounding",
+      "word": "mellifluous"
+    },
+    {
+      "question": "She _____ d the error with the specific combination of firmness and care that indicated she was addressing the behavior and not the person \u2014 the reproach being precise enough to be heard as information rather than as judgment.",
+      "choices": [
+        "Evoke",
+        "Tractable",
+        "Reprove",
+        "Enervate"
+      ],
+      "correctIndex": 2,
+      "definition": "to express disapproval of; to rebuke or scold gently",
+      "word": "reprove",
+      "contextVariant": 1
+    },
+    {
+      "question": "Seditious most nearly means:",
+      "choices": [
+        "Inciting or causing rebellion against the authority of a state",
+        "To make an unpleasant feeling less intense; to soothe or satisfy",
+        "Speaking fluently and at length; using or containing too many words",
+        "Treating sexual matters in an indecent way; obscenely titillating"
+      ],
+      "correctIndex": 0,
+      "definition": "inciting or causing rebellion against the authority of a state",
+      "word": "seditious"
+    },
+    {
+      "question": "The _____ witness \u2014 the testimony arriving in a continuous stream, each answer extending into adjacent territory, each question producing more than it had asked for \u2014 was both more informative and harder to use than the succinct one.",
+      "choices": [
+        "Bias",
+        "Affluent",
+        "Devoid",
+        "Voluble"
+      ],
+      "correctIndex": 3,
+      "definition": "speaking fluently and at length; using or containing too many words",
+      "word": "voluble",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affluent most nearly means:",
+      "choices": [
+        "To suggest or hint in an indirect way; to introduce gradually or craftily",
+        "Having a great deal of money; wealthy; prosperous",
+        "A person who tells anecdotes in a skillful and amusing way",
+        "Inciting or causing rebellion against the authority of a state"
+      ],
+      "correctIndex": 1,
+      "definition": "having a great deal of money; wealthy; prosperous",
+      "word": "affluent"
+    },
+    {
+      "question": "The essay examines intellectual _____ \u2014 the departure from a previously held framework \u2014 and asks whether it is always a form of growth, always a form of betrayal, or sometimes one and sometimes the other depending on whether the departure is earned.",
+      "choices": [
+        "Slipshod",
+        "Devoid",
+        "Apostasy",
+        "Insinuate"
+      ],
+      "correctIndex": 2,
+      "definition": "the abandonment or renunciation of a religious or political belief",
+      "word": "apostasy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Apparatus most nearly means:",
+      "choices": [
+        "Occurring or done before the usual or proper time; too early",
+        "Expressing gratitude or emotion in an unrestrained way; gushing",
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "To suggest or hint in an indirect way; to introduce gradually or craftily"
+      ],
+      "correctIndex": 2,
+      "definition": "the technical equipment needed for a purpose; the structure of an organization",
+      "word": "apparatus"
+    },
+    {
+      "question": "She _____ ed to the quality of the work in the letter not because she had been asked to but because she had observed what she was _____ ing to and believed the observation should be on the record.",
+      "choices": [
+        "Slipshod",
+        "Detached",
+        "Attest",
+        "Affluent"
+      ],
+      "correctIndex": 2,
+      "definition": "to provide evidence of; to bear witness to; to affirm as true",
+      "word": "attest",
+      "contextVariant": 3
+    },
+    {
+      "question": "Bias most nearly means:",
+      "choices": [
+        "Belonging naturally; essential to the nature of something; inherent",
+        "A disproportionate weight in favor of or against one thing; prejudice",
+        "A modest view of one's own importance; freedom from pride or arrogance",
+        "To make an unpleasant feeling less intense; to soothe or satisfy"
+      ],
+      "correctIndex": 1,
+      "definition": "a disproportionate weight in favor of or against one thing; prejudice",
+      "word": "bias"
+    },
+    {
+      "question": "She found herself in the _____ of having to respond to an accusation that was partly true \u2014 neither confirming it nor denying it being the available positions, and both being, in different ways, dishonest.",
+      "choices": [
+        "Devoid",
+        "Enervate",
+        "Raconteur",
+        "Conundrum"
+      ],
+      "correctIndex": 3,
+      "definition": "a confusing and difficult problem; a riddle with a pun in the answer",
+      "word": "conundrum",
+      "contextVariant": 3
+    },
+    {
+      "question": "Detached most nearly means:",
+      "choices": [
+        "Separate; not connected; emotionally aloof or objective",
+        "Having a great deal of money; wealthy; prosperous",
+        "Occurring or done before the usual or proper time; too early",
+        "Pleasingly smooth and musical in sound; sweet-sounding"
+      ],
+      "correctIndex": 0,
+      "definition": "separate; not connected; emotionally aloof or objective",
+      "word": "detached"
+    },
+    {
+      "question": "The essay examines arguments that are _____ of evidence \u2014 the claim offered without the support it would require for acceptance \u2014 and asks whether such arguments can be distinguished from arguments whose evidence is present but weak.",
+      "choices": [
+        "Apparatus",
+        "Devoid",
+        "Sparse",
+        "Attest"
+      ],
+      "correctIndex": 1,
+      "definition": "entirely lacking or free from something; completely without",
+      "word": "devoid",
+      "contextVariant": 2
+    },
+    {
+      "question": "Euphoria most nearly means:",
+      "choices": [
+        "Occurring or done before the usual or proper time; too early",
+        "A feeling or state of intense excitement and happiness",
+        "Appearing to be one thing while actually being another; professed",
+        "A person who tells anecdotes in a skillful and amusing way"
+      ],
+      "correctIndex": 1,
+      "definition": "a feeling or state of intense excitement and happiness",
+      "word": "euphoria"
+    },
+    {
+      "question": "The essay examines _____ as a cognitive virtue \u2014 the accurate assessment of one's own limits \u2014 rather than as a social virtue \u2014 the performance of modesty \u2014 and asks what the distinction produces in practice.",
+      "choices": [
+        "Conundrum",
+        "Seditious",
+        "Humility",
+        "Premature"
+      ],
+      "correctIndex": 2,
+      "definition": "a modest view of one's own importance; freedom from pride or arrogance",
+      "word": "humility",
+      "contextVariant": 2
+    },
+    {
+      "question": "Insinuate most nearly means:",
+      "choices": [
+        "Having a great deal of money; wealthy; prosperous",
+        "A disproportionate weight in favor of or against one thing; prejudice",
+        "Easy to control or deal with; willing to comply; manageable",
+        "To suggest or hint in an indirect way; to introduce gradually or craftily"
+      ],
+      "correctIndex": 3,
+      "definition": "to suggest or hint in an indirect way; to introduce gradually or craftily",
+      "word": "insinuate"
+    },
+    {
+      "question": "The essay asks whether any value is truly _____ \u2014 independent of all context and all valuing subjects \u2014 or whether the _____ /instrumental distinction is always relative to a context that gives it meaning.",
+      "choices": [
+        "Apostasy",
+        "Intrinsic",
+        "Devoid",
+        "Attest"
+      ],
+      "correctIndex": 1,
+      "definition": "belonging naturally; essential to the nature of something; inherent",
+      "word": "intrinsic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ostensible most nearly means:",
+      "choices": [
+        "Entirely lacking or free from something; completely without",
+        "Appearing to be one thing while actually being another; professed",
+        "Practicing severe self-discipline; leading a life of austere self-denial",
+        "To express disapproval of; to rebuke or scold gently"
+      ],
+      "correctIndex": 1,
+      "definition": "appearing to be one thing while actually being another; professed",
+      "word": "ostensible"
+    },
+    {
+      "question": "The essay examines _____ closure in decision-making \u2014 the adoption of a solution before the problem is fully understood \u2014 and asks whether _____ closure is always a failure of process or whether it is sometimes an appropriate response to time pressure.",
+      "choices": [
+        "Enervate",
+        "Raconteur",
+        "Premature",
+        "Vehement"
+      ],
+      "correctIndex": 2,
+      "definition": "occurring or done before the usual or proper time; too early",
+      "word": "premature",
+      "contextVariant": 2
+    },
+    {
+      "question": "Raconteur most nearly means:",
+      "choices": [
+        "To bring or recall to the conscious mind; to summon a feeling or response",
+        "A person who tells anecdotes in a skillful and amusing way",
+        "Thinly dispersed or scattered; not dense; meager",
+        "The technical equipment needed for a purpose; the structure of an organization"
+      ],
+      "correctIndex": 1,
+      "definition": "a person who tells anecdotes in a skillful and amusing way",
+      "word": "raconteur"
+    },
+    {
+      "question": "The essay examines _____ content in different media and asks whether the _____ ness is a property of the content or of the relationship between the content and the audience, finding that the same material can be _____ in one context and clinical in another.",
+      "choices": [
+        "Devoid",
+        "Deft",
+        "Conundrum",
+        "Salacious"
+      ],
+      "correctIndex": 3,
+      "definition": "treating sexual matters in an indecent way; obscenely titillating",
+      "word": "salacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Slipshod most nearly means:",
+      "choices": [
+        "To make an unpleasant feeling less intense; to soothe or satisfy",
+        "To express disapproval of; to rebuke or scold gently",
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "Practicing severe self-discipline; leading a life of austere self-denial"
+      ],
+      "correctIndex": 2,
+      "definition": "characterized by lack of care or attention; slovenly and carelessly done",
+      "word": "slipshod"
+    },
+    {
+      "question": "The _____ prose \u2014 each sentence doing the work of three, nothing included that wasn't load-bearing \u2014 was either the product of extraordinary discipline or of a sensibility for which the alternative was not abundance but noise.",
+      "choices": [
+        "Sparse",
+        "Attest",
+        "Insinuate",
+        "Deft"
+      ],
+      "correctIndex": 0,
+      "definition": "thinly dispersed or scattered; not dense; meager",
+      "word": "sparse",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tractable most nearly means:",
+      "choices": [
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "Having a great deal of money; wealthy; prosperous",
+        "Inciting or causing rebellion against the authority of a state",
+        "Easy to control or deal with; willing to comply; manageable"
+      ],
+      "correctIndex": 3,
+      "definition": "easy to control or deal with; willing to comply; manageable",
+      "word": "tractable"
+    },
+    {
+      "question": "She was _____ in her defense of the position not because she was certain she was right \u2014 she had significant doubts \u2014 but because she was certain that the alternative being offered was wrong, and the certainty about the alternative was greater than the uncertainty about her position.",
+      "choices": [
+        "Vehement",
+        "Salacious",
+        "Seditious",
+        "Evoke"
+      ],
+      "correctIndex": 0,
+      "definition": "showing strong feeling; forceful; passionate and intense",
+      "word": "vehement",
+      "contextVariant": 3
+    }
+  ]
+}

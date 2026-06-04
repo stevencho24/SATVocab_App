@@ -3,7 +3,7 @@
 //  SAT Vocab App
 //
 //  One question at a time; progress bar (correct/total); wrong questions re-added to end with shuffled choices.
-//  Week 1 only (Day 1–7); other weeks show "Coming soon".
+//  Loads `Day{N}_exercises.json` for the global day (shows "Coming soon" only if the file is missing).
 //
 
 import SwiftUI

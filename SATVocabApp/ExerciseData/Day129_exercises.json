@@ -1,0 +1,255 @@
+{
+  "day": 129,
+  "questions": [
+    {
+      "question": "Accolade most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "An award or privilege granted as recognition of excellence",
+        "To yearn to possess something belonging to someone else",
+        "Not suitable or appropriate; not apt or fitting"
+      ],
+      "correctIndex": 1,
+      "definition": "an award or privilege granted as recognition of excellence",
+      "word": "accolade"
+    },
+    {
+      "question": "The instruction was _____ in a way that the person giving it had not intended \u2014 the language clear to someone who shared the background assumptions and opaque to someone who didn't \u2014 and the different interpretations produced different actions, both of which could be defended against the instruction.",
+      "choices": [
+        "Enthrall",
+        "Ambiguous",
+        "Temerity",
+        "Imperious"
+      ],
+      "correctIndex": 1,
+      "definition": "open to more than one interpretation; not having one obvious meaning",
+      "word": "ambiguous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Covet most nearly means:",
+      "choices": [
+        "To keep someone away from other people; to isolate",
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "To yearn to possess something belonging to someone else",
+        "Elaborately adorned; using many ornaments or intricate design"
+      ],
+      "correctIndex": 2,
+      "definition": "to yearn to possess something belonging to someone else",
+      "word": "covet"
+    },
+    {
+      "question": "Her professional _____ \u2014 the three principles she had articulated early and returned to when decisions were uncertain \u2014 was less a set of rules than a set of commitments that functioned as the framework within which the rules operated.",
+      "choices": [
+        "Innuendo",
+        "Seclude",
+        "Ornate",
+        "Credo"
+      ],
+      "correctIndex": 3,
+      "definition": "a statement of the beliefs or aims that guide a person's actions; a creed",
+      "word": "credo",
+      "contextVariant": 1
+    },
+    {
+      "question": "Disconsolate most nearly means:",
+      "choices": [
+        "Unable to be reached or entered; not available or understood by most people",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "Unable to be comforted; deeply unhappy"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be comforted; deeply unhappy",
+      "word": "disconsolate"
+    },
+    {
+      "question": "The novel _____ ed her in a way that she found difficult to account for after the fact \u2014 the plot was familiar, the characters were not exceptional, and yet she had read it in a single sitting in a state that she associated with the best reading she had done.",
+      "choices": [
+        "Imperious",
+        "Ambiguous",
+        "Seclude",
+        "Enthrall"
+      ],
+      "correctIndex": 3,
+      "definition": "to capture the fascinated attention of; to enchant",
+      "word": "enthrall",
+      "contextVariant": 1
+    },
+    {
+      "question": "Inapt most nearly means:",
+      "choices": [
+        "Not suitable or appropriate; not apt or fitting",
+        "To keep someone away from other people; to isolate",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "Fearless and adventurous; undaunted in the face of danger"
+      ],
+      "correctIndex": 0,
+      "definition": "not suitable or appropriate; not apt or fitting",
+      "word": "inapt"
+    },
+    {
+      "question": "The experiment _____ d the hypothesis not by proving the opposite \u2014 experiments rarely do \u2014 but by demonstrating that the predicted effect did not occur under the conditions the hypothesis required, which was sufficient to require the hypothesis to be abandoned or significantly modified.",
+      "choices": [
+        "Refute",
+        "Animosity",
+        "Inapt",
+        "Boisterous"
+      ],
+      "correctIndex": 0,
+      "definition": "to prove a statement or person to be wrong; to deny or contradict",
+      "word": "refute",
+      "contextVariant": 1
+    },
+    {
+      "question": "Seclude most nearly means:",
+      "choices": [
+        "To yearn to possess something belonging to someone else",
+        "To keep someone away from other people; to isolate",
+        "Unable to be comforted; deeply unhappy",
+        "Fearless and adventurous; undaunted in the face of danger"
+      ],
+      "correctIndex": 1,
+      "definition": "to keep someone away from other people; to isolate",
+      "word": "seclude"
+    },
+    {
+      "question": "The junior researcher had the _____ to challenge the founding assumption of the field \u2014 in a paper that was initially dismissed, in a journal that was initially reluctant, against objections that were initially confident \u2014 and turned out to be right.",
+      "choices": [
+        "Boisterous",
+        "Disconsolate",
+        "Temerity",
+        "Credo"
+      ],
+      "correctIndex": 2,
+      "definition": "excessive confidence or boldness; audacity",
+      "word": "temerity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Animosity most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "Unable to be reached or entered; not available or understood by most people",
+        "Unable to be comforted; deeply unhappy"
+      ],
+      "correctIndex": 0,
+      "definition": "strong hostility; active and deep-seated ill will",
+      "word": "animosity"
+    },
+    {
+      "question": "The essay examines _____ knowledge not as inherently valuable but as a form of social capital \u2014 the possession of knowledge that most people don't have establishing membership in the group that does, with all the access and exclusion that membership implies.",
+      "choices": [
+        "Preoccupation",
+        "Arcane",
+        "Temerity",
+        "Refute"
+      ],
+      "correctIndex": 1,
+      "definition": "known or understood by very few; mysterious and obscure",
+      "word": "arcane",
+      "contextVariant": 2
+    },
+    {
+      "question": "Blasphemous most nearly means:",
+      "choices": [
+        "Sacrilegious against something held sacred; profanely irreverent",
+        "An award or privilege granted as recognition of excellence",
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "A statement of the beliefs or aims that guide a person's actions; a creed"
+      ],
+      "correctIndex": 0,
+      "definition": "sacrilegious against something held sacred; profanely irreverent",
+      "word": "blasphemous"
+    },
+    {
+      "question": "The essay examines _____ public space \u2014 the market, the square, the places where the energy of the crowd produces something that no individual in the crowd is responsible for \u2014 and asks whether the _____ ness is a feature of health or of dysfunction.",
+      "choices": [
+        "Boisterous",
+        "Animosity",
+        "Inapt",
+        "Accolade"
+      ],
+      "correctIndex": 0,
+      "definition": "noisy, energetic, and cheerful; rough and rowdy",
+      "word": "boisterous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Imperious most nearly means:",
+      "choices": [
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Arrogant and domineering; expecting unquestioning obedience",
+        "Unable to be reached or entered; not available or understood by most people",
+        "An indirect or subtle reference to something discreditable; an insinuation"
+      ],
+      "correctIndex": 1,
+      "definition": "arrogant and domineering; expecting unquestioning obedience",
+      "word": "imperious"
+    },
+    {
+      "question": "The essay examines _____ ity in democratic governance \u2014 the conditions that make participation technically possible and practically unavailable \u2014 as one of the mechanisms by which formal democracies produce substantively unequal outcomes.",
+      "choices": [
+        "Blasphemous",
+        "Inaccessible",
+        "Enthrall",
+        "Intrepid"
+      ],
+      "correctIndex": 1,
+      "definition": "unable to be reached or entered; not available or understood by most people",
+      "word": "inaccessible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Innuendo most nearly means:",
+      "choices": [
+        "Excessive confidence or boldness; audacity",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "Noisy, energetic, and cheerful; rough and rowdy"
+      ],
+      "correctIndex": 2,
+      "definition": "an indirect or subtle reference to something discreditable; an insinuation",
+      "word": "innuendo"
+    },
+    {
+      "question": "The essay examines _____ exploration not as the absence of danger \u2014 the danger is real and acknowledged \u2014 but as the consistent choice of proceeding despite it, which requires a specific relationship to risk that is neither ignorance nor indifference.",
+      "choices": [
+        "Intrepid",
+        "Inapt",
+        "Blasphemous",
+        "Preoccupation"
+      ],
+      "correctIndex": 0,
+      "definition": "fearless and adventurous; undaunted in the face of danger",
+      "word": "intrepid",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ornate most nearly means:",
+      "choices": [
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Unable to be comforted; deeply unhappy",
+        "A statement of the beliefs or aims that guide a person's actions; a creed",
+        "Arrogant and domineering; expecting unquestioning obedience"
+      ],
+      "correctIndex": 0,
+      "definition": "elaborately adorned; using many ornaments or intricate design",
+      "word": "ornate"
+    },
+    {
+      "question": "The essay examines the _____ of the decade \u2014 the specific anxieties that organized public discourse in that period \u2014 and asks what the _____ reveals about the actual conditions and what it reveals about the interpretive frameworks that made some conditions legible and others not.",
+      "choices": [
+        "Refute",
+        "Preoccupation",
+        "Credo",
+        "Accolade"
+      ],
+      "correctIndex": 1,
+      "definition": "the state of being absorbed in thought; something that dominates one's mind",
+      "word": "preoccupation",
+      "contextVariant": 2
+    }
+  ]
+}

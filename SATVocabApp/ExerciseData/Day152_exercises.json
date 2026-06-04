@@ -1,0 +1,380 @@
+{
+  "day": 152,
+  "questions": [
+    {
+      "question": "Antagonistic most nearly means:",
+      "choices": [
+        "Not important or significant; of no consequence",
+        "To comply with rules, standards, or expectations; to be similar in form",
+        "Severely critical of others; fault-finding",
+        "Showing or feeling opposition or hostility; actively opposing"
+      ],
+      "correctIndex": 3,
+      "definition": "showing or feeling opposition or hostility; actively opposing",
+      "word": "antagonistic"
+    },
+    {
+      "question": "The _____ response to the minor inconvenience \u2014 the anger immediate, intense, disproportionate \u2014 was the response that the people around him had learned to manage rather than to examine, because examination would have required acknowledgment of what the anger was actually about.",
+      "choices": [
+        "Choleric",
+        "Mesmerize",
+        "Deleterious",
+        "Fabricate"
+      ],
+      "correctIndex": 0,
+      "definition": "bad-tempered and irritable; easily angered",
+      "word": "choleric",
+      "contextVariant": 1
+    },
+    {
+      "question": "Degenerate most nearly means:",
+      "choices": [
+        "Having lost the qualities normal to its kind; to deteriorate morally",
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "Having great power or influence; producing a strong effect",
+        "Impossible to understand or interpret; mysterious"
+      ],
+      "correctIndex": 0,
+      "definition": "having lost the qualities normal to its kind; to deteriorate morally",
+      "word": "degenerate"
+    },
+    {
+      "question": "The expression was _____ \u2014 the face doing nothing that allowed the observer to infer the state behind it \u2014 and the _____ ability was either a professional discipline or a temperamental fact, and the people in the room had different theories.",
+      "choices": [
+        "Preface",
+        "Confound",
+        "Wade",
+        "Inscrutable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to understand or interpret; mysterious",
+      "word": "inscrutable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mesmerize most nearly means:",
+      "choices": [
+        "Extreme poverty; a very small or inadequate supply",
+        "Not influenced by strong emotion; impartial and rational",
+        "Having lost the qualities normal to its kind; to deteriorate morally",
+        "To hold the attention of completely; to hypnotize"
+      ],
+      "correctIndex": 3,
+      "definition": "to hold the attention of completely; to hypnotize",
+      "word": "mesmerize"
+    },
+    {
+      "question": "The _____ approach to the difficult topic \u2014 circling it rather than addressing it directly, arriving at the center through the periphery \u2014 was either appropriate (the direct approach would have closed the conversation) or avoidant (the indirect approach never reached the center).",
+      "choices": [
+        "Ignominy",
+        "Unwitting",
+        "Oblique",
+        "Consensus"
+      ],
+      "correctIndex": 2,
+      "definition": "neither parallel nor perpendicular; not expressed directly; indirect",
+      "word": "oblique",
+      "contextVariant": 1
+    },
+    {
+      "question": "Penury most nearly means:",
+      "choices": [
+        "Carried out with minimal effort; routine and without care",
+        "Extreme poverty; a very small or inadequate supply",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "To call on for authority or as a justification; to summon; to cite"
+      ],
+      "correctIndex": 1,
+      "definition": "extreme poverty; a very small or inadequate supply",
+      "word": "penury"
+    },
+    {
+      "question": "The _____ to the collection \u2014 written twenty years after the poems \u2014 was a document of the distance between the poet who had written the poems and the person who was now explaining them, and the distance was the most interesting thing in the book.",
+      "choices": [
+        "Confound",
+        "Penury",
+        "Dejected",
+        "Preface"
+      ],
+      "correctIndex": 3,
+      "definition": "an introduction to a book or speech; to introduce with preliminary remarks",
+      "word": "preface",
+      "contextVariant": 1
+    },
+    {
+      "question": "Submissive most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "Ready to conform to the authority of another; meekly obedient",
+        "Bad-tempered and irritable; easily angered",
+        "To cause surprise or confusion; to mix up; to prove wrong"
+      ],
+      "correctIndex": 1,
+      "definition": "ready to conform to the authority of another; meekly obedient",
+      "word": "submissive"
+    },
+    {
+      "question": "The _____ participant in the scheme \u2014 present at the meetings, introducing the parties, providing the access, without understanding the purpose to which the access was being put \u2014 was legally innocent and practically complicit, a combination that the law doesn't always know what to do with.",
+      "choices": [
+        "Unwitting",
+        "Censorious",
+        "Mesmerize",
+        "Degenerate"
+      ],
+      "correctIndex": 0,
+      "definition": "not aware of the full facts; unintentional",
+      "word": "unwitting",
+      "contextVariant": 1
+    },
+    {
+      "question": "Analogous most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "Giving the impression that something bad is about to happen; threatening",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "Feeling sad and dispirited; downcast"
+      ],
+      "correctIndex": 0,
+      "definition": "comparable in certain respects; similar in function but different in origin",
+      "word": "analogous"
+    },
+    {
+      "question": "The essay examines _____ public culture \u2014 the tendency to evaluate every public action against an implicit standard and to find it failing \u2014 and asks whether this _____ ness is a form of high standards or a form of hostility toward the vulnerability that public action requires.",
+      "choices": [
+        "Inscrutable",
+        "Choleric",
+        "Nostalgia",
+        "Censorious"
+      ],
+      "correctIndex": 3,
+      "definition": "severely critical of others; fault-finding",
+      "word": "censorious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conform most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "To comply with rules, standards, or expectations; to be similar in form",
+        "Not important or significant; of no consequence",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 1,
+      "definition": "to comply with rules, standards, or expectations; to be similar in form",
+      "word": "conform"
+    },
+    {
+      "question": "The result _____ ed the expert consensus \u2014 the finding so different from what the models predicted that the initial response was to question the methodology rather than the models \u2014 in a sequence that the essay treats as the standard response to _____ ing results.",
+      "choices": [
+        "Censorious",
+        "Inscrutable",
+        "Confound",
+        "Analogous"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause surprise or confusion; to mix up; to prove wrong",
+      "word": "confound",
+      "contextVariant": 3
+    },
+    {
+      "question": "Consensus most nearly means:",
+      "choices": [
+        "To hold the attention of completely; to hypnotize",
+        "General agreement; a view held by most members of a group",
+        "To spread throughout and penetrate every part of; to pervade",
+        "Showing or feeling opposition or hostility; actively opposing"
+      ],
+      "correctIndex": 1,
+      "definition": "general agreement; a view held by most members of a group",
+      "word": "consensus"
+    },
+    {
+      "question": "She was _____ after the rejection in a way that she hadn't anticipated \u2014 the preparation for the rejection hadn't prepared her for the experience of it, which was worse than the scenario she had rehearsed.",
+      "choices": [
+        "Dejected",
+        "Perfunctory",
+        "Oblique",
+        "Inconsequential"
+      ],
+      "correctIndex": 0,
+      "definition": "feeling sad and dispirited; downcast",
+      "word": "dejected",
+      "contextVariant": 3
+    },
+    {
+      "question": "Deleterious most nearly means:",
+      "choices": [
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "Extreme poverty; a very small or inadequate supply",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Causing harm or damage; injurious to health or well-being"
+      ],
+      "correctIndex": 3,
+      "definition": "causing harm or damage; injurious to health or well-being",
+      "word": "deleterious"
+    },
+    {
+      "question": "She gave the _____ account when asked for her opinion \u2014 the recitation of what each side had said, the identification of what was uncertain \u2014 and the person asking her found it frustrating and useful in approximately equal measure.",
+      "choices": [
+        "Dispassionate",
+        "Ignominy",
+        "Evanescent",
+        "Fabricate"
+      ],
+      "correctIndex": 0,
+      "definition": "not influenced by strong emotion; impartial and rational",
+      "word": "dispassionate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Evanescent most nearly means:",
+      "choices": [
+        "Extreme poverty; a very small or inadequate supply",
+        "Soon passing out of sight or existence; quickly fading",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "An introduction to a book or speech; to introduce with preliminary remarks"
+      ],
+      "correctIndex": 1,
+      "definition": "soon passing out of sight or existence; quickly fading",
+      "word": "evanescent"
+    },
+    {
+      "question": "She _____ d an excuse for the absence \u2014 technically accurate in each component, false in the impression it created \u2014 and felt the specific discomfort of a deception that couldn't be classified as lying.",
+      "choices": [
+        "Fabricate",
+        "Inconsequential",
+        "Inscrutable",
+        "Conform"
+      ],
+      "correctIndex": 0,
+      "definition": "to invent facts in order to deceive; to construct or manufacture",
+      "word": "fabricate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Ignominy most nearly means:",
+      "choices": [
+        "Public shame or disgrace; dishonor",
+        "Extreme poverty; a very small or inadequate supply",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To hold the attention of completely; to hypnotize"
+      ],
+      "correctIndex": 0,
+      "definition": "public shame or disgrace; dishonor",
+      "word": "ignominy"
+    },
+    {
+      "question": "She found the concern _____ not because it was objectively small \u2014 it was \u2014 but because the available attention was genuinely limited, and allocating it to this concern would have displaced attention from something she found more significant.",
+      "choices": [
+        "Censorious",
+        "Evanescent",
+        "Inconsequential",
+        "Wade"
+      ],
+      "correctIndex": 2,
+      "definition": "not important or significant; of no consequence",
+      "word": "inconsequential",
+      "contextVariant": 3
+    },
+    {
+      "question": "Invoke most nearly means:",
+      "choices": [
+        "Neither parallel nor perpendicular; not expressed directly; indirect",
+        "To call on for authority or as a justification; to summon; to cite",
+        "An introduction to a book or speech; to introduce with preliminary remarks",
+        "Severely critical of others; fault-finding"
+      ],
+      "correctIndex": 1,
+      "definition": "to call on for authority or as a justification; to summon; to cite",
+      "word": "invoke"
+    },
+    {
+      "question": "His _____ quality \u2014 the ease with which he found the comic dimension of a situation \u2014 was what made him good company and what made him difficult to have a serious conversation with when the situation required one.",
+      "choices": [
+        "Jocular",
+        "Censorious",
+        "Mesmerize",
+        "Confound"
+      ],
+      "correctIndex": 0,
+      "definition": "fond of or characterized by joking; playful and humorous",
+      "word": "jocular",
+      "contextVariant": 3
+    },
+    {
+      "question": "Nostalgia most nearly means:",
+      "choices": [
+        "To invent facts in order to deceive; to construct or manufacture",
+        "To call on for authority or as a justification; to summon; to cite",
+        "A sentimental longing for the past; a wistful affection for former times",
+        "Soon passing out of sight or existence; quickly fading"
+      ],
+      "correctIndex": 2,
+      "definition": "a sentimental longing for the past; a wistful affection for former times",
+      "word": "nostalgia"
+    },
+    {
+      "question": "The _____ cloud formation \u2014 the specific combination of color, altitude, and movement that the forecasters used as a warning indicator \u2014 was visible from the highway in a way that anyone with the relevant knowledge would have read correctly and that most drivers did not.",
+      "choices": [
+        "Ominous",
+        "Unwitting",
+        "Jocular",
+        "Ignominy"
+      ],
+      "correctIndex": 0,
+      "definition": "giving the impression that something bad is about to happen; threatening",
+      "word": "ominous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Perfunctory most nearly means:",
+      "choices": [
+        "An introduction to a book or speech; to introduce with preliminary remarks",
+        "Showing or feeling opposition or hostility; actively opposing",
+        "Ready to conform to the authority of another; meekly obedient",
+        "Carried out with minimal effort; routine and without care"
+      ],
+      "correctIndex": 3,
+      "definition": "carried out with minimal effort; routine and without care",
+      "word": "perfunctory"
+    },
+    {
+      "question": "The essay examines how a single assumption can _____ an entire field \u2014 organizing what questions are asked, what counts as evidence, what counts as an answer \u2014 in a way that becomes invisible precisely because it is everywhere.",
+      "choices": [
+        "Penury",
+        "Preface",
+        "Jocular",
+        "Permeate"
+      ],
+      "correctIndex": 3,
+      "definition": "to spread throughout and penetrate every part of; to pervade",
+      "word": "permeate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Potent most nearly means:",
+      "choices": [
+        "Having great power or influence; producing a strong effect",
+        "Fond of or characterized by joking; playful and humorous",
+        "Not important or significant; of no consequence",
+        "To hold the attention of completely; to hypnotize"
+      ],
+      "correctIndex": 0,
+      "definition": "having great power or influence; producing a strong effect",
+      "word": "potent"
+    },
+    {
+      "question": "The essay examines what it takes to _____ into a difficult conversation \u2014 the conditions that make the _____ ing possible, the things that make it feel like too much, and what it costs to avoid the _____ ing when the situation requires it.",
+      "choices": [
+        "Wade",
+        "Permeate",
+        "Dejected",
+        "Evanescent"
+      ],
+      "correctIndex": 0,
+      "definition": "to walk through water or difficult terrain; to tackle something difficult",
+      "word": "wade",
+      "contextVariant": 2
+    }
+  ]
+}

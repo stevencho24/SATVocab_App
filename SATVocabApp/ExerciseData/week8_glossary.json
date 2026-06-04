@@ -1,0 +1,458 @@
+{
+  "description": "Definitions and numbered context sentences (1–6) for Week 8 words (Day 50–54 batches). Slot 1 is first exposure; slots 2–6 rotate for review batches in generated exercises. Meaning questions use other words' definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "adhere": "to stick to; to follow closely",
+    "jeopardize": "to put at risk; to endanger",
+    "exquisite": "extremely beautiful or delicate; excellent",
+    "delude": "to mislead; to trick into believing something false",
+    "gargantuan": "enormous; gigantic",
+    "propensity": "a natural tendency; inclination",
+    "enumerate": "to list one by one; to count",
+    "placid": "calm and peaceful; not easily upset",
+    "expedite": "to speed up; to make faster",
+    "apathy": "lack of interest or concern; indifference",
+    "ingenue": "an innocent or naive young woman; a naïve person",
+    "irresolute": "uncertain; indecisive",
+    "insightful": "showing deep understanding",
+    "perspicacious": "keenly perceptive; sharp in understanding",
+    "affinity": "a natural liking; a close connection",
+    "soporific": "causing sleep; drowsy",
+    "modicum": "a small amount",
+    "satirical": "using humor or irony to criticize",
+    "bucolic": "pleasantly rural; pastoral",
+    "eulogy": "a speech or writing praising someone, often after death",
+    "grim": "serious and gloomy; harsh",
+    "teem": "to be full of; to swarm with",
+    "relent": "to become less strict or intense; to give in",
+    "buoyancy": "ability to float; cheerfulness",
+    "meticulous": "very careful and precise",
+    "disingenuous": "not sincere; pretending to be honest",
+    "persevere": "to continue despite difficulty",
+    "habituate": "to make accustomed; to condition",
+    "shroud": "to cover or hide; a cloth covering",
+    "disprove": "to show to be false",
+    "bewilder": "to confuse greatly; to puzzle",
+    "bolster": "to support or strengthen",
+    "remonstrance": "a forceful protest; a strong objection",
+    "exorbitant": "unreasonably high; excessive",
+    "supplant": "to replace; to take the place of",
+    "vulgar": "crude; lacking good taste; common",
+    "fathom": "to understand deeply; (also) a measure of depth",
+    "lavish": "very generous or extravagant; abundant",
+    "decadence": "moral or cultural decline, often with luxury and excess",
+    "disconcert": "to unsettle; to disturb confidence",
+    "exuberant": "full of energy and enthusiasm",
+    "categorical": "absolute; without exceptions; definite",
+    "diffident": "shy; lacking self-confidence",
+    "deprecate": "to criticize; to express disapproval; to belittle",
+    "myopic": "shortsighted; lacking long-term view",
+    "monolithic": "massive and uniform; large and unchanging",
+    "egalitarian": "believing in equal rights and opportunities",
+    "anecdote": "a short, interesting story about a real incident",
+    "ostentatious": "showy; designed to impress",
+    "resolution": "a firm decision; a formal statement; clarity"
+  },
+  "contextSentences": {
+    "adhere": {
+      "1": "The lab required everyone to _____ to strict safety rules, even when the experiment seemed routine.",
+      "2": "Tape wouldn’t _____ to the dusty wall, so she wiped it clean before hanging the poster.",
+      "3": "Good leaders _____ to their values when pressure makes shortcuts tempting.",
+      "4": "If you _____ to the schedule, the project stays manageable and deadlines don’t pile up.",
+      "5": "The glaze didn’t _____ evenly, leaving streaks across the pottery after firing.",
+      "6": "The coach reminded players to _____ to the plan instead of chasing the ball impulsively."
+    },
+    "jeopardize": {
+      "1": "Copying homework might feel easy now, but it could _____ your trust with teachers and your own learning.",
+      "2": "One careless post can _____ a scholarship application if it violates the code of conduct.",
+      "3": "They refused to _____ the rescue by going out in the storm without proper equipment.",
+      "4": "Cutting corners on materials would _____ the bridge’s safety for decades.",
+      "5": "He didn’t want to _____ the friendship, so he apologized before the argument escalated.",
+      "6": "Delaying repairs could _____ the entire system if one part fails under strain."
+    },
+    "exquisite": {
+      "1": "The museum displayed an _____ necklace so finely made that it looked like it belonged in a fairy tale.",
+      "2": "Her essay had _____ clarity, with every example supporting the thesis exactly.",
+      "3": "The chef served an _____ dessert—light, balanced, and not overly sweet.",
+      "4": "He had _____ taste in music, noticing small details others missed.",
+      "5": "The fabric was _____ but fragile, tearing if you pulled it too hard.",
+      "6": "The photographer captured an _____ moment of sunlight breaking through rain clouds."
+    },
+    "delude": {
+      "1": "He didn’t want to _____ himself into thinking the problem would disappear without action.",
+      "2": "Advertising can _____ buyers by promising results that the product can’t actually deliver.",
+      "3": "She was careful not to _____ her teammates with false optimism about the score.",
+      "4": "The con artist tried to _____ investors with impressive charts that hid missing data.",
+      "5": "He had _____d himself into believing talent mattered more than practice, so he avoided hard work.",
+      "6": "The essay warns that people sometimes _____ themselves because the truth feels too costly."
+    },
+    "gargantuan": {
+      "1": "The stadium looked _____ from the sidewalk, a wall of concrete that swallowed the skyline.",
+      "2": "They faced a _____ task: rebuilding the town’s water system before summer heat arrived.",
+      "3": "The company earned a _____ profit, yet still claimed it couldn’t afford raises.",
+      "4": "A _____ wave crashed over the pier and sent tourists running for higher ground.",
+      "5": "The final exam felt _____ until she broke it into smaller sections and studied steadily.",
+      "6": "The novel describes a _____ palace that symbolizes the ruler’s unchecked power."
+    },
+    "propensity": {
+      "1": "He has a _____ for procrastination, so he sets timers to force himself to start early.",
+      "2": "The study found a _____ for risk-taking in teens, especially when friends were watching.",
+      "3": "Her _____ for detail made her a strong editor, catching inconsistencies quickly.",
+      "4": "A _____ toward anger doesn’t excuse behavior, but it can explain why conflict repeats.",
+      "5": "The coach noticed his _____ to give up after one mistake and worked on resilience.",
+      "6": "The biography suggests his _____ for applause shaped his politics more than ideology did."
+    },
+    "enumerate": {
+      "1": "Before closing the meeting, the manager asked the team to _____ the next steps in order.",
+      "2": "The detective tried to _____ every person who had access to the file that went missing.",
+      "3": "She could _____ the reasons she was upset, which helped her explain them calmly.",
+      "4": "The instructions _____ the parts needed, so nobody had to guess what to bring.",
+      "5": "In his essay, he _____s three examples, then shows how each supports the claim.",
+      "6": "The judge asked the witness to _____ the events from the start, without skipping details."
+    },
+    "placid": {
+      "1": "The lake looked _____ at dawn, reflecting the mountains like a mirror.",
+      "2": "He remained _____ during the argument, which made the other person calm down too.",
+      "3": "Her _____ expression hid the fact that she was nervous about the interview.",
+      "4": "The dog was surprisingly _____ around children, even when they were loud.",
+      "5": "A _____ voice from the pilot helped passengers relax during turbulence.",
+      "6": "The memoir contrasts his outwardly _____ life with the chaos he carried inside."
+    },
+    "expedite": {
+      "1": "The hospital created a fast-track line to _____ treatment for patients with urgent symptoms.",
+      "2": "She emailed the form directly to _____ approval instead of waiting for regular mail.",
+      "3": "To _____ the repair, the mechanic ordered the part overnight even though it cost more.",
+      "4": "Clear instructions can _____ learning, because students spend less time guessing what to do.",
+      "5": "The manager hired extra staff to _____ shipping during the holiday rush.",
+      "6": "They tried to _____ the vote, but members demanded time to read the proposal first."
+    },
+    "apathy": {
+      "1": "The teacher worried that _____, not laziness, explained why students stopped turning in work.",
+      "2": "Voter _____ can rise when people believe outcomes won’t change no matter what they do.",
+      "3": "He felt a strange _____ after the loss, as if grief hadn’t reached him yet.",
+      "4": "The campaign tried to break through public _____ by sharing personal stories, not slogans.",
+      "5": "Their _____ toward safety rules shocked her; they treated warnings like jokes.",
+      "6": "The essay argues that _____ is dangerous because it allows injustice to continue quietly."
+    },
+    "ingenue": {
+      "1": "In the film, the _____ moves to the city believing everyone is kind, and the plot follows her first hard lessons.",
+      "2": "She played the _____ on stage—wide-eyed, sincere, and easy for others to manipulate.",
+      "3": "He wasn’t an _____ anymore; he recognized the trick as soon as the salesman dodged questions.",
+      "4": "The novel uses an _____ character to show how institutions exploit innocence.",
+      "5": "At her first job, she felt like an _____ among experienced coworkers who knew office politics.",
+      "6": "The director cast her as the _____ because her voice and posture projected genuine openness."
+    },
+    "irresolute": {
+      "1": "He sounded _____ on the phone, changing his mind about the plan every few minutes.",
+      "2": "An _____ leader can stall a team, because nobody knows which direction will be chosen.",
+      "3": "She was _____ at first, but once she compared the options, the decision became clear.",
+      "4": "His _____ response—‘maybe’ and ‘we’ll see’—frustrated friends who needed a real answer.",
+      "5": "The narrator’s _____ tone suggests fear of commitment rather than lack of intelligence.",
+      "6": "If you feel _____, writing pros and cons can turn vague feelings into a plan."
+    },
+    "insightful": {
+      "1": "Her most _____ comment connected two themes the class had treated as separate.",
+      "2": "The documentary is _____, explaining not just what happened but why people acted as they did.",
+      "3": "He gave an _____ answer by pointing to the hidden assumption behind the question.",
+      "4": "Even a short, _____ observation can change how you read the entire passage.",
+      "5": "The coach’s _____ feedback focused on one fix that improved everything else.",
+      "6": "The reviewer called the book _____ because it exposed motivations the characters wouldn’t admit."
+    },
+    "perspicacious": {
+      "1": "The journalist was _____, noticing the contradiction in the official statement before anyone else did.",
+      "2": "Her _____ reading of the poem caught the irony that most students missed.",
+      "3": "A _____ investor looks past hype and studies how a company actually makes money.",
+      "4": "He seemed _____ in debate, anticipating the counterargument before it was spoken.",
+      "5": "The detective’s _____ questions revealed which witnesses had rehearsed their stories.",
+      "6": "Being _____ means seeing patterns early, not just memorizing facts after the outcome."
+    },
+    "affinity": {
+      "1": "She felt an immediate _____ for the program because it combined science with public service.",
+      "2": "His _____ for languages made pronunciation practice feel like a puzzle, not a chore.",
+      "3": "The two artists formed an _____ based on shared values, even though their styles differed.",
+      "4": "He has an _____ with his grandmother, calling her whenever he feels overwhelmed.",
+      "5": "The survey measured people’s _____ for risk by asking what they would give up for security.",
+      "6": "Their _____ for the neighborhood grew after volunteering there each weekend."
+    },
+    "soporific": {
+      "1": "The speaker’s monotone was so _____ that half the audience yawned before the first slide ended.",
+      "2": "Warm tea can have a mildly _____ effect, making it easier to fall asleep.",
+      "3": "The documentary’s pacing was _____, lingering too long on details without a story thread.",
+      "4": "He avoided the _____ medication before driving, because it made him drowsy.",
+      "5": "Her voice, soft and steady, was oddly _____ for the anxious child.",
+      "6": "The textbook’s style was _____, but the content was still important to learn."
+    },
+    "modicum": {
+      "1": "With a _____ of patience, he waited for the clerk to finish helping the elderly customer ahead of him.",
+      "2": "The plan showed a _____ of realism, acknowledging costs instead of pretending everything was free.",
+      "3": "She asked for a _____ of privacy after the story spread through the school.",
+      "4": "Even a _____ of evidence can shift an argument if it undermines a key assumption.",
+      "5": "He had a _____ of experience, enough to start but not enough to lead alone.",
+      "6": "A _____ of kindness—one sincere message—changed how she saw the whole team."
+    },
+    "satirical": {
+      "1": "The show is _____, mocking politicians by exaggerating their speeches until the flaws are obvious.",
+      "2": "Her _____ essay used humor to criticize consumer culture without sounding preachy.",
+      "3": "The cartoon’s _____ punchline made people laugh, then think about what they accept as normal.",
+      "4": "He misread the article as literal, missing its _____ tone entirely.",
+      "5": "A _____ novel can be more persuasive than a rant because it exposes hypocrisy through story.",
+      "6": "The teacher explained that _____ writing often says the opposite of what it really believes."
+    },
+    "bucolic": {
+      "1": "They rented a _____ cabin where the loudest sound at night was wind in the trees.",
+      "2": "The painting’s _____ scene—sheep, hills, and a creek—felt like an escape from city noise.",
+      "3": "His memoir romanticizes a _____ childhood, but he also admits the work was exhausting.",
+      "4": "The town looks _____ in postcards, yet jobs are scarce and young people leave.",
+      "5": "She preferred a _____ campus with open fields rather than a dense urban setting.",
+      "6": "The film contrasts _____ landscapes with tense family arguments to create irony."
+    },
+    "eulogy": {
+      "1": "At the funeral, her brother delivered a _____ that honored their father’s kindness without pretending he was perfect.",
+      "2": "The _____ made everyone laugh and cry, because it included small stories only close friends knew.",
+      "3": "He dreaded writing the _____, afraid he’d forget the details that mattered most.",
+      "4": "In her _____, she thanked nurses who cared for him during his final weeks.",
+      "5": "The teacher assigned a practice _____ so students could learn to praise someone with specific evidence.",
+      "6": "The community’s _____ for the coach ended with a promise to keep the program alive."
+    },
+    "grim": {
+      "1": "The forecast was _____: the fire would reach the next town by morning unless the wind changed.",
+      "2": "He wore a _____ expression as he read the report, already preparing for hard choices.",
+      "3": "The novel doesn’t flinch from _____ realities, showing how poverty shapes every decision.",
+      "4": "After the accident, the family faced a _____ recovery process with months of therapy.",
+      "5": "She tried to stay hopeful, but the numbers looked _____ and kept getting worse.",
+      "6": "The judge’s _____ warning made it clear that another violation would mean jail time."
+    },
+    "teem": {
+      "1": "In spring the pond begins to _____ with tadpoles, insects, and tiny fish.",
+      "2": "The market streets _____ed with shoppers, vendors, and the smell of fried food.",
+      "3": "Her notebook seemed to _____ with ideas once she finally chose a topic.",
+      "4": "The detective knew the alley would _____ with witnesses if he arrived quickly after the crash.",
+      "5": "The essay describes a city that _____s with ambition, where everyone is chasing the next opportunity.",
+      "6": "After the rains, the field began to _____ with wildflowers that had been dormant for months."
+    },
+    "relent": {
+      "1": "After hours of arguing, he finally _____ed and agreed to compromise on the schedule.",
+      "2": "The storm did not _____, battering the coast all night with wind and rain.",
+      "3": "She refused to _____ on her ethics, even when money was tight.",
+      "4": "The teacher would not _____ until every student understood the key concept.",
+      "5": "His criticism didn’t _____, and the constant pressure exhausted the team.",
+      "6": "The novel shows a character who won’t _____, pursuing justice even when allies abandon him."
+    },
+    "buoyancy": {
+      "1": "Her _____ helped the group survive a difficult week; she kept finding small reasons to laugh.",
+      "2": "The boat’s _____ made it stable even when waves hit the side unexpectedly.",
+      "3": "After the rejection, he tried to regain his emotional _____ by going for a run and calling a friend.",
+      "4": "The experiment measured the liquid’s _____ to explain why some objects floated better than others.",
+      "5": "His natural _____ can sound careless, but it often hides hard work.",
+      "6": "The memoir celebrates _____—the ability to stay hopeful without denying reality."
+    },
+    "meticulous": {
+      "1": "She is _____ about citations, checking every page number before submitting the paper.",
+      "2": "The engineer’s _____ planning prevented the launch from failing under pressure.",
+      "3": "A _____ chef tastes constantly, adjusting salt and heat until the flavor is balanced.",
+      "4": "He kept a _____ log of expenses so the audit would be painless.",
+      "5": "The detective was _____ in reconstructing the timeline, verifying each witness’s location.",
+      "6": "Her _____ handwriting made the lab notes easy for others to reproduce."
+    },
+    "disingenuous": {
+      "1": "His apology sounded _____, because he smiled while saying he ‘regretted’ the harm.",
+      "2": "It felt _____ to claim ignorance when the warning email had been sent twice.",
+      "3": "The ad was criticized as _____ for pretending to care about the planet while selling wasteful products.",
+      "4": "She found his compliment _____, as if it were meant to manipulate rather than encourage.",
+      "5": "The essay calls the argument _____ because it cherry-picks facts and ignores the rest.",
+      "6": "A _____ question can trap someone, pretending to seek truth while really aiming to embarrass."
+    },
+    "persevere": {
+      "1": "She had to _____ through weeks of practice before her essays began to improve noticeably.",
+      "2": "The climbers decided to _____ despite cold wind, moving slowly and checking each step.",
+      "3": "He would _____ when others quit, returning to the problem each day until it worked.",
+      "4": "The coach told the team to _____ after the early loss and focus on the season as a whole.",
+      "5": "In the memoir, the author learns to _____ without pretending the struggle is easy.",
+      "6": "If you _____, small daily effort becomes a skill that outlasts motivation."
+    },
+    "habituate": {
+      "1": "The trainer worked to _____ the dog to loud noises so fireworks wouldn’t cause panic.",
+      "2": "If you _____ yourself to constant notifications, quiet can feel uncomfortable at first.",
+      "3": "She tried to _____ the class to reading every day by starting with short, engaging passages.",
+      "4": "Commuters can become _____d to delays and stop expecting trains to be on time.",
+      "5": "The essay warns that people can be _____d to injustice if it becomes routine.",
+      "6": "He learned to _____ himself to early mornings by setting the same bedtime all week."
+    },
+    "shroud": {
+      "1": "Fog began to _____ the harbor, hiding ships until their horns were the only clue they were near.",
+      "2": "The company tried to _____ the scandal in vague language, but leaked documents told the story clearly.",
+      "3": "A heavy curtain seemed to _____ the stage, making the audience wait in suspense.",
+      "4": "She didn’t want to _____ her feelings, but she also wasn’t ready to share them publicly.",
+      "5": "The report criticized leaders who _____ decisions in secrecy and avoid accountability.",
+      "6": "The mountain peak was _____ed in clouds, appearing and disappearing as the wind shifted."
+    },
+    "disprove": {
+      "1": "One counterexample was enough to _____ the claim that the software ‘never’ crashes.",
+      "2": "The scientist designed an experiment that could _____ her own hypothesis if results didn’t match.",
+      "3": "He tried to _____ the rumor by showing receipts, timestamps, and messages.",
+      "4": "The defense couldn’t _____ the evidence, so they focused on reducing the sentence.",
+      "5": "The essay asks readers to look for facts that could _____ their assumptions, not just confirm them.",
+      "6": "To _____ the myth, the museum displayed letters showing what actually happened."
+    },
+    "bewilder": {
+      "1": "The new interface seemed designed to _____ users, hiding basic settings behind three menus.",
+      "2": "Her sudden change of attitude would _____ anyone, especially after weeks of agreement.",
+      "3": "The instructions were so vague they _____ed even experienced technicians.",
+      "4": "He was _____ed by the question, because it assumed facts he had never heard before.",
+      "5": "The plot twist didn’t shock the audience; it merely _____ed them and raised more questions.",
+      "6": "Tourists looked _____ed by the subway map until a local explained the color-coded lines."
+    },
+    "bolster": {
+      "1": "The principal used data to _____ the case for smaller class sizes.",
+      "2": "A good night’s sleep can _____ memory, making studying more effective.",
+      "3": "The charity event helped _____ local food banks before winter demand rose.",
+      "4": "He tried to _____ his confidence by practicing the speech in front of friends.",
+      "5": "The report was written to _____ public support for the policy ahead of the vote.",
+      "6": "They added steel beams to _____ the old bridge so it could carry heavier trucks."
+    },
+    "remonstrance": {
+      "1": "Her _____ was polite but firm, explaining why the new rule would punish the wrong students.",
+      "2": "The neighborhood association sent a _____ to the city council about rising noise and traffic.",
+      "3": "He offered a _____ after being interrupted for the third time, asking the group to follow the agenda.",
+      "4": "The memo served as a formal _____, objecting to the budget cuts in writing.",
+      "5": "Even after their _____, management refused to change the policy.",
+      "6": "The novel opens with a _____ against tyranny, delivered as a speech to the crowd."
+    },
+    "exorbitant": {
+      "1": "The clinic charged an _____ fee for a five-minute visit, leaving patients furious.",
+      "2": "Rent became _____ after the new development arrived, pushing longtime residents out.",
+      "3": "He paid an _____ price for the rare book, convinced it would only get harder to find.",
+      "4": "The report criticized the _____ cost of the project compared to similar cities’ systems.",
+      "5": "An _____ interest rate can trap people in debt even when they pay every month.",
+      "6": "She refused the offer because the company demanded an _____ amount of unpaid overtime."
+    },
+    "supplant": {
+      "1": "The new technology may _____ older jobs, so the program offered retraining instead of denial.",
+      "2": "She didn’t want to _____ her mentor; she wanted to build on what he started.",
+      "3": "Streaming services quickly _____d DVDs for most households.",
+      "4": "The challenger aimed to _____ the incumbent by focusing on local issues voters cared about.",
+      "5": "In the ecosystem, invasive plants can _____ native species and change the soil itself.",
+      "6": "The essay argues that convenience can quietly _____ patience as a cultural value."
+    },
+    "vulgar": {
+      "1": "He made a _____ remark in class, and the teacher stopped the discussion immediately.",
+      "2": "The critic called the mansion’s décor _____ because it screamed wealth without any taste.",
+      "3": "She didn’t mind casual speech, but she disliked _____ jokes that targeted people’s bodies.",
+      "4": "The ad felt _____, using tragedy to sell a product as if grief were a marketing tool.",
+      "5": "The novel contrasts refined manners with _____ behavior to expose hypocrisy.",
+      "6": "He tried to sound funny, but the _____ insult made him seem cruel instead."
+    },
+    "fathom": {
+      "1": "She couldn’t _____ why he would lie about something so easy to verify.",
+      "2": "It took him a week to _____ the math concept, but once he did, everything clicked.",
+      "3": "The community struggled to _____ the scale of the disaster after seeing the damage in daylight.",
+      "4": "I can _____ your frustration, but we still need a plan for what happens next.",
+      "5": "The essay invites readers to _____ the author’s fear by tracing the images across the passage.",
+      "6": "He stared at the bill, unable to _____ how the cost had doubled in one month."
+    },
+    "lavish": {
+      "1": "They threw a _____ party with live music, but most guests remembered the kindness more than the cost.",
+      "2": "Her praise was _____, thanking each volunteer by name and describing what they contributed.",
+      "3": "The mayor was criticized for _____ spending on décor while schools needed repairs.",
+      "4": "He received a _____ scholarship that covered tuition, housing, and even books.",
+      "5": "The film shows a _____ lifestyle that looks glamorous until the debts are revealed.",
+      "6": "She didn’t want anything _____—just enough time and space to finish the project well."
+    },
+    "decadence": {
+      "1": "The historian argues that the empire’s _____ masked deeper instability at its borders.",
+      "2": "Critics saw the resort as a symbol of _____, with luxury pools built beside drought-stricken villages.",
+      "3": "The novel portrays _____ not as fun, but as emptiness—pleasure that can’t satisfy.",
+      "4": "He worried that constant upgrades created a culture of _____ where nothing was ever ‘enough.’",
+      "5": "The essay connects _____ to moral drift, when comfort becomes more important than responsibility.",
+      "6": "Even in their _____, the characters feel anxious, as if they know the party can’t last."
+    },
+    "disconcert": {
+      "1": "The unexpected question seemed to _____ him, and he stalled by repeating the prompt.",
+      "2": "Her calm smile did not _____ the crowd; it made them trust her more.",
+      "3": "It can _____ customers when prices change without explanation or warning.",
+      "4": "The silence after his joke _____ed him, because he realized it wasn’t funny to anyone else.",
+      "5": "The sudden knock at midnight would _____ anyone, especially in a quiet neighborhood.",
+      "6": "The report’s contradictions _____ed readers, who weren’t sure which numbers to believe."
+    },
+    "exuberant": {
+      "1": "Her _____ greeting made new students feel welcomed before the first class even started.",
+      "2": "The crowd’s _____ cheers shook the bleachers as the final goal went in.",
+      "3": "He was too _____ to sleep, replaying the good news in his head all night.",
+      "4": "The novel opens with an _____ celebration, then gradually reveals the costs behind it.",
+      "5": "His _____ confidence sometimes annoyed teammates, but it also kept spirits up.",
+      "6": "The puppy’s _____ energy made quiet study sessions nearly impossible."
+    },
+    "categorical": {
+      "1": "Her refusal was _____: no exceptions, no negotiations, no ‘maybe later.’",
+      "2": "The rules were written in _____ terms so nobody could claim they misunderstood.",
+      "3": "He made a _____ claim that the policy ‘always’ fails, but he offered no data.",
+      "4": "The judge gave a _____ warning that further violations would lead to jail time.",
+      "5": "A _____ answer can be reassuring, but it can also ignore nuance when reality is complex.",
+      "6": "The contract’s language was _____, leaving little room for creative interpretation."
+    },
+    "diffident": {
+      "1": "She sounded _____ in class, but her written answers showed she understood the material deeply.",
+      "2": "His _____ smile suggested he didn’t expect anyone to take his idea seriously.",
+      "3": "A _____ student may need encouragement to speak, even when they have strong insights.",
+      "4": "He was too _____ to ask for help, so he struggled longer than necessary.",
+      "5": "The interview began with a _____ tone, but she grew more confident as she explained her work.",
+      "6": "The novel portrays a _____ character who gradually learns to claim space in the world."
+    },
+    "deprecate": {
+      "1": "The professor would not _____ the students’ questions, treating every attempt as worth respect.",
+      "2": "She tends to _____ her own achievements, calling hard work ‘luck’ even when it isn’t.",
+      "3": "The memo seemed to _____ the concerns, labeling them ‘noise’ instead of addressing them.",
+      "4": "He didn’t mean to _____ her culture, but the joke made it sound that way.",
+      "5": "Critics _____d the film as shallow, yet audiences found it honest and moving.",
+      "6": "The coach warned players not to _____ opponents; arrogance leads to careless mistakes."
+    },
+    "myopic": {
+      "1": "It was _____ to cut maintenance to save money, because the repairs later cost ten times more.",
+      "2": "A _____ focus on test scores can make schools ignore creativity and curiosity.",
+      "3": "He took a _____ view of the problem, blaming one person instead of the broken system.",
+      "4": "The report criticized the city’s _____ planning, which ignored rising sea levels.",
+      "5": "She tried to avoid a _____ decision by asking how today’s choice would look in five years.",
+      "6": "The essay argues that a _____ culture prizes speed now and pays for it later."
+    },
+    "monolithic": {
+      "1": "The company looked _____ from the outside, but inside it was divided into competing teams.",
+      "2": "The fortress was _____, a single block of stone that made the valley feel small.",
+      "3": "Treating any community as _____ ignores the diversity of experiences within it.",
+      "4": "His view of history was too _____, as if one cause explained every event.",
+      "5": "The novel portrays a _____ government that crushes dissent by controlling information.",
+      "6": "The professor warned against monolithic thinking, urging students to seek nuance instead."
+    },
+    "egalitarian": {
+      "1": "The group tried to be _____, rotating leadership so no single voice dominated decisions.",
+      "2": "An _____ classroom encourages participation from everyone, not just the loudest students.",
+      "3": "The movement’s _____ ideals clashed with the reality of who still held power behind the scenes.",
+      "4": "They designed an _____ pay structure, narrowing the gap between executives and staff.",
+      "5": "The essay argues that truly _____ policies require more than slogans—they require enforcement.",
+      "6": "In the novel, an _____ community struggles when scarcity tests its commitment to fairness."
+    },
+    "anecdote": {
+      "1": "He opened the speech with an _____ about missing the bus, then connected it to why schedules matter.",
+      "2": "A single _____ can be memorable, but it’s not the same as evidence from many cases.",
+      "3": "The teacher used an _____ to make the abstract concept feel real and human.",
+      "4": "Her _____ about her first job explained why she cares so much about mentoring interns.",
+      "5": "The article relied on _____s instead of data, which made the claim feel weak.",
+      "6": "In the memoir, each chapter begins with a brief _____ that frames the lesson learned."
+    },
+    "ostentatious": {
+      "1": "His _____ watch flashed under the lights, as if he wanted everyone to notice what it cost.",
+      "2": "The party felt _____, with rented sports cars lined up for photos outside the venue.",
+      "3": "She preferred simple jewelry and found _____ displays of wealth uncomfortable.",
+      "4": "The critic called the mansion’s décor _____, more about showing off than living well.",
+      "5": "An _____ donation announcement can help fundraising, but it can also feel like self-promotion.",
+      "6": "The novel uses _____ clothing to reveal insecurity, not confidence, in the character."
+    },
+    "resolution": {
+      "1": "With a firm _____, she decided to study thirty minutes a day and actually stuck to it.",
+      "2": "The photo’s _____ was so high you could see individual raindrops on the window.",
+      "3": "After hours of debate, the council passed a _____ condemning the policy and demanding change.",
+      "4": "He admired her _____ to quit smoking, even when stress made the temptation strong.",
+      "5": "The conflict ended not with victory but with a quiet _____ that both sides needed to cooperate.",
+      "6": "The essay reaches its _____ by returning to the opening question and answering it directly."
+    }
+  }
+}
+

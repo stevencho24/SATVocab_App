@@ -1,0 +1,380 @@
+{
+  "day": 40,
+  "questions": [
+    {
+      "question": "Abbreviate most nearly means:",
+      "choices": [
+        "Fast and energetic in a wild way",
+        "Hard to control or solve; stubborn",
+        "To shorten a word or text",
+        "Easily angered; irritable"
+      ],
+      "correctIndex": 2,
+      "definition": "to shorten a word or text",
+      "word": "abbreviate"
+    },
+    {
+      "question": "After weeks of negotiation, the two countries signed an _____ that lowered tariffs and reopened ports.",
+      "choices": [
+        "Accord",
+        "Futile",
+        "Improvise",
+        "Condone"
+      ],
+      "correctIndex": 0,
+      "definition": "agreement; harmony",
+      "word": "accord",
+      "contextVariant": 1
+    },
+    {
+      "question": "Brusque most nearly means:",
+      "choices": [
+        "Abrupt and blunt in manner",
+        "To forbid officially; to outlaw",
+        "To respect deeply; to venerate",
+        "Unnecessary; more than needed"
+      ],
+      "correctIndex": 0,
+      "definition": "abrupt and blunt in manner",
+      "word": "brusque"
+    },
+    {
+      "question": "The author uses _____ language\u2014phrases you\u2019d hear at lunch\u2014to make the essay feel personal.",
+      "choices": [
+        "Colloquial",
+        "Accord",
+        "Frenetic",
+        "Commemorate"
+      ],
+      "correctIndex": 0,
+      "definition": "informal; conversational",
+      "word": "colloquial",
+      "contextVariant": 1
+    },
+    {
+      "question": "Condone most nearly means:",
+      "choices": [
+        "A strong verbal or written attack on someone or something",
+        "Sensitivity in dealing with others; diplomacy",
+        "Out of place; not matching",
+        "To approve of or allow (something wrong) to continue"
+      ],
+      "correctIndex": 3,
+      "definition": "to approve of or allow (something wrong) to continue",
+      "word": "condone"
+    },
+    {
+      "question": "It was _____ to argue with the automated form; it rejected every attempt the same way.",
+      "choices": [
+        "Contend",
+        "Tact",
+        "Accord",
+        "Futile"
+      ],
+      "correctIndex": 3,
+      "definition": "pointless; incapable of producing results",
+      "word": "futile",
+      "contextVariant": 1
+    },
+    {
+      "question": "Incongruous most nearly means:",
+      "choices": [
+        "Ridiculous; wildly unreasonable",
+        "Abrupt and blunt in manner",
+        "To create or perform without preparation",
+        "Out of place; not matching"
+      ],
+      "correctIndex": 3,
+      "definition": "out of place; not matching",
+      "word": "incongruous"
+    },
+    {
+      "question": "The _____ was painful: he preached honesty, yet he was the one forging signatures.",
+      "choices": [
+        "Preservation",
+        "Irony",
+        "Mimic",
+        "Absurd"
+      ],
+      "correctIndex": 1,
+      "definition": "a contrast between expectation and reality; a meaning opposite to what is said",
+      "word": "irony",
+      "contextVariant": 1
+    },
+    {
+      "question": "Predecessor most nearly means:",
+      "choices": [
+        "Ridiculous; wildly unreasonable",
+        "Someone who held a position before another; earlier version",
+        "A strong verbal or written attack on someone or something",
+        "Out of place; not matching"
+      ],
+      "correctIndex": 1,
+      "definition": "someone who held a position before another; earlier version",
+      "word": "predecessor"
+    },
+    {
+      "question": "The editor cut the _____ adjectives so the argument stayed sharp and direct.",
+      "choices": [
+        "Tact",
+        "Colloquial",
+        "Superfluous",
+        "Proscribe"
+      ],
+      "correctIndex": 2,
+      "definition": "unnecessary; more than needed",
+      "word": "superfluous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abdicate most nearly means:",
+      "choices": [
+        "To give up power or responsibility, especially a throne",
+        "Hard to control or solve; stubborn",
+        "A strong verbal or written attack on someone or something",
+        "To decrease gradually; to diminish"
+      ],
+      "correctIndex": 0,
+      "definition": "to give up power or responsibility, especially a throne",
+      "word": "abdicate"
+    },
+    {
+      "question": "The rumor sounded _____, but it spread anyway because it was entertaining.",
+      "choices": [
+        "Recapitulate",
+        "Proscribe",
+        "Absurd",
+        "Irascible"
+      ],
+      "correctIndex": 2,
+      "definition": "ridiculous; wildly unreasonable",
+      "word": "absurd",
+      "contextVariant": 2
+    },
+    {
+      "question": "Commemorate most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "To imitate closely, often to ridicule or copy",
+        "To honor the memory of; to mark with a ceremony",
+        "A contrast between expectation and reality; a meaning opposite to what is said"
+      ],
+      "correctIndex": 2,
+      "definition": "to honor the memory of; to mark with a ceremony",
+      "word": "commemorate"
+    },
+    {
+      "question": "The lawyer would _____ that intent matters as much as outcome in the case.",
+      "choices": [
+        "Colloquial",
+        "Tact",
+        "Preservation",
+        "Contend"
+      ],
+      "correctIndex": 3,
+      "definition": "to argue; to struggle or compete",
+      "word": "contend",
+      "contextVariant": 3
+    },
+    {
+      "question": "Frenetic most nearly means:",
+      "choices": [
+        "Impossible to doubt; unquestionable",
+        "Sensitivity in dealing with others; diplomacy",
+        "Fast and energetic in a wild way",
+        "Not having the necessary skill; incapable"
+      ],
+      "correctIndex": 2,
+      "definition": "fast and energetic in a wild way",
+      "word": "frenetic"
+    },
+    {
+      "question": "With no map and fading daylight, the hikers _____d a shelter from branches and a tarp.",
+      "choices": [
+        "Futile",
+        "Improvise",
+        "Recapitulate",
+        "Polemic"
+      ],
+      "correctIndex": 1,
+      "definition": "to create or perform without preparation",
+      "word": "improvise",
+      "contextVariant": 3
+    },
+    {
+      "question": "Incompetent most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "A contrast between expectation and reality; a meaning opposite to what is said",
+        "To create or perform without preparation",
+        "Impossible to doubt; unquestionable"
+      ],
+      "correctIndex": 0,
+      "definition": "not having the necessary skill; incapable",
+      "word": "incompetent"
+    },
+    {
+      "question": "The chart provided _____ proof that emissions had risen, contradicting the company\u2019s claims.",
+      "choices": [
+        "Contend",
+        "Superfluous",
+        "Abdicate",
+        "Indubitable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to doubt; unquestionable",
+      "word": "indubitable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Intractable most nearly means:",
+      "choices": [
+        "To imitate closely, often to ridicule or copy",
+        "Hard to control or solve; stubborn",
+        "To create or perform without preparation",
+        "A contrast between expectation and reality; a meaning opposite to what is said"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to control or solve; stubborn",
+      "word": "intractable"
+    },
+    {
+      "question": "His _____ comments in class made students reluctant to participate.",
+      "choices": [
+        "Incompetent",
+        "Condone",
+        "Irascible",
+        "Superfluous"
+      ],
+      "correctIndex": 2,
+      "definition": "easily angered; irritable",
+      "word": "irascible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Mimic most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "Hard to control or solve; stubborn",
+        "Ridiculous; wildly unreasonable",
+        "To imitate closely, often to ridicule or copy"
+      ],
+      "correctIndex": 3,
+      "definition": "to imitate closely, often to ridicule or copy",
+      "word": "mimic"
+    },
+    {
+      "question": "Even a _____ chance felt worth taking, because the alternative was doing nothing.",
+      "choices": [
+        "Predecessor",
+        "Tact",
+        "Minuscule",
+        "Superfluous"
+      ],
+      "correctIndex": 2,
+      "definition": "very small; tiny",
+      "word": "minuscule",
+      "contextVariant": 2
+    },
+    {
+      "question": "Moribund most nearly means:",
+      "choices": [
+        "Not having the necessary skill; incapable",
+        "Dying; in decline; stagnant",
+        "To argue; to struggle or compete",
+        "Unnecessary; more than needed"
+      ],
+      "correctIndex": 1,
+      "definition": "dying; in decline; stagnant",
+      "word": "moribund"
+    },
+    {
+      "question": "His _____ drew applause from supporters but convinced few skeptics, because it attacked motives instead of evidence.",
+      "choices": [
+        "Futile",
+        "Polemic",
+        "Accord",
+        "Commemorate"
+      ],
+      "correctIndex": 1,
+      "definition": "a strong verbal or written attack on someone or something",
+      "word": "polemic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Preservation most nearly means:",
+      "choices": [
+        "Agreement; harmony",
+        "A strong verbal or written attack on someone or something",
+        "To respect deeply; to venerate",
+        "The act of keeping something safe or intact"
+      ],
+      "correctIndex": 3,
+      "definition": "the act of keeping something safe or intact",
+      "word": "preservation"
+    },
+    {
+      "question": "The treaty sought to _____ chemical weapons by making inspections mandatory.",
+      "choices": [
+        "Proscribe",
+        "Minuscule",
+        "Recapitulate",
+        "Intractable"
+      ],
+      "correctIndex": 0,
+      "definition": "to forbid officially; to outlaw",
+      "word": "proscribe",
+      "contextVariant": 3
+    },
+    {
+      "question": "Recapitulate most nearly means:",
+      "choices": [
+        "Very small; tiny",
+        "To summarize; to restate briefly",
+        "A strong verbal or written attack on someone or something",
+        "Ridiculous; wildly unreasonable"
+      ],
+      "correctIndex": 1,
+      "definition": "to summarize; to restate briefly",
+      "word": "recapitulate"
+    },
+    {
+      "question": "In some families, children are taught to _____ elders by listening before speaking.",
+      "choices": [
+        "Commemorate",
+        "Minuscule",
+        "Proscribe",
+        "Revere"
+      ],
+      "correctIndex": 3,
+      "definition": "to respect deeply; to venerate",
+      "word": "revere",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tact most nearly means:",
+      "choices": [
+        "Impossible to doubt; unquestionable",
+        "Ridiculous; wildly unreasonable",
+        "Very small; tiny",
+        "Sensitivity in dealing with others; diplomacy"
+      ],
+      "correctIndex": 3,
+      "definition": "sensitivity in dealing with others; diplomacy",
+      "word": "tact"
+    },
+    {
+      "question": "Her patience started to _____ after the third unanswered message from the landlord.",
+      "choices": [
+        "Polemic",
+        "Incongruous",
+        "Absurd",
+        "Wane"
+      ],
+      "correctIndex": 3,
+      "definition": "to decrease gradually; to diminish",
+      "word": "wane",
+      "contextVariant": 3
+    }
+  ]
+}

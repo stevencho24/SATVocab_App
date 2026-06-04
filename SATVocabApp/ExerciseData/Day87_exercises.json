@@ -1,0 +1,255 @@
+{
+  "day": 87,
+  "questions": [
+    {
+      "question": "Clairvoyant most nearly means:",
+      "choices": [
+        "Demanding; requiring great effort or precision",
+        "Mercy; lenience",
+        "Great fear; to fear intensely",
+        "Able to foresee; seemingly psychic"
+      ],
+      "correctIndex": 3,
+      "definition": "able to foresee; seemingly psychic",
+      "word": "clairvoyant"
+    },
+    {
+      "question": "The defense attorney made a passionate plea for _____, arguing that his client's entire criminal history stemmed from a childhood without stability, support, or any viable alternative.",
+      "choices": [
+        "Clemency",
+        "Relish",
+        "Autonomy",
+        "Dread"
+      ],
+      "correctIndex": 0,
+      "definition": "mercy; lenience",
+      "word": "clemency",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dread most nearly means:",
+      "choices": [
+        "Challenging established beliefs; attacking traditions",
+        "Great fear; to fear intensely",
+        "To enjoy greatly; enjoyment",
+        "Cruel, oppressive rule"
+      ],
+      "correctIndex": 1,
+      "definition": "great fear; to fear intensely",
+      "word": "dread"
+    },
+    {
+      "question": "Public opinion proved _____ in a way that surprised even seasoned politicians \u2014 the candidate who was leading by twelve points in October was trailing by eight by election day.",
+      "choices": [
+        "Wistful",
+        "Autonomy",
+        "Rejuvenate",
+        "Fickle"
+      ],
+      "correctIndex": 3,
+      "definition": "changing quickly; inconsistent",
+      "word": "fickle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Finesse most nearly means:",
+      "choices": [
+        "To make young or fresh again; to renew",
+        "Cruel, oppressive rule",
+        "Skillful handling; subtle strategy",
+        "Loud and harsh; grating"
+      ],
+      "correctIndex": 2,
+      "definition": "skillful handling; subtle strategy",
+      "word": "finesse"
+    },
+    {
+      "question": "Two weeks away from the city completely _____d her \u2014 she returned to the office with ideas she hadn't been able to generate in months of grinding through the same routine.",
+      "choices": [
+        "Strident",
+        "Compunction",
+        "Rejuvenate",
+        "Elude"
+      ],
+      "correctIndex": 2,
+      "definition": "to make young or fresh again; to renew",
+      "word": "rejuvenate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Resilient most nearly means:",
+      "choices": [
+        "To reveal; to make known",
+        "To accuse; to charge with wrongdoing",
+        "A feeling of guilt or unease about wrongdoing",
+        "Able to recover quickly; tough"
+      ],
+      "correctIndex": 3,
+      "definition": "able to recover quickly; tough",
+      "word": "resilient"
+    },
+    {
+      "question": "His _____ delivery undermined what might have been a reasonable argument \u2014 the harsh, grinding tone made listeners defensive rather than persuaded, even those who were initially sympathetic.",
+      "choices": [
+        "Constrain",
+        "Strident",
+        "Fickle",
+        "Iconoclastic"
+      ],
+      "correctIndex": 1,
+      "definition": "loud and harsh; grating",
+      "word": "strident",
+      "contextVariant": 1
+    },
+    {
+      "question": "Tyranny most nearly means:",
+      "choices": [
+        "To reveal; to make known",
+        "Able to recover quickly; tough",
+        "Cruel, oppressive rule",
+        "A feeling of guilt or unease about wrongdoing"
+      ],
+      "correctIndex": 2,
+      "definition": "cruel, oppressive rule",
+      "word": "tyranny"
+    },
+    {
+      "question": "He grew _____ whenever the conversation turned to the summers he had spent at his grandfather's farm \u2014 a place that no longer existed in any form he would recognize.",
+      "choices": [
+        "Resilient",
+        "Autonomy",
+        "Wistful",
+        "Impeach"
+      ],
+      "correctIndex": 2,
+      "definition": "sadly longing; reflective",
+      "word": "wistful",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affable most nearly means:",
+      "choices": [
+        "A feeling of guilt or unease about wrongdoing",
+        "Challenging established beliefs; attacking traditions",
+        "To restrict; to limit; to force",
+        "Friendly and easy to talk to"
+      ],
+      "correctIndex": 3,
+      "definition": "friendly and easy to talk to",
+      "word": "affable"
+    },
+    {
+      "question": "The region had been pushing for political _____ for decades, arguing that decisions about local land, resources, and culture should be made locally, not by a distant capital.",
+      "choices": [
+        "Wistful",
+        "Elude",
+        "Autonomy",
+        "Clemency"
+      ],
+      "correctIndex": 2,
+      "definition": "self-rule; independence",
+      "word": "autonomy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Compunction most nearly means:",
+      "choices": [
+        "Cruel, oppressive rule",
+        "To accuse; to charge with wrongdoing",
+        "To restrict; to limit; to force",
+        "A feeling of guilt or unease about wrongdoing"
+      ],
+      "correctIndex": 3,
+      "definition": "a feeling of guilt or unease about wrongdoing",
+      "word": "compunction"
+    },
+    {
+      "question": "The tiny stage forced the cast to _____ their movement so dramatically that the director had to rethink every scene involving more than three actors.",
+      "choices": [
+        "Resilient",
+        "Constrain",
+        "Clemency",
+        "Impeach"
+      ],
+      "correctIndex": 1,
+      "definition": "to restrict; to limit; to force",
+      "word": "constrain",
+      "contextVariant": 2
+    },
+    {
+      "question": "Disclose most nearly means:",
+      "choices": [
+        "Friendly and easy to talk to",
+        "To reveal; to make known",
+        "Self-rule; independence",
+        "To accuse; to charge with wrongdoing"
+      ],
+      "correctIndex": 1,
+      "definition": "to reveal; to make known",
+      "word": "disclose"
+    },
+    {
+      "question": "Sleep seemed to _____ him every night that week, his mind cycling through the conversation he wished he'd handled differently, replaying it until four in the morning.",
+      "choices": [
+        "Affable",
+        "Impeach",
+        "Elude",
+        "Wistful"
+      ],
+      "correctIndex": 2,
+      "definition": "to escape; to avoid capture or understanding",
+      "word": "elude",
+      "contextVariant": 2
+    },
+    {
+      "question": "Exacting most nearly means:",
+      "choices": [
+        "Friendly and easy to talk to",
+        "Changing quickly; inconsistent",
+        "Demanding; requiring great effort or precision",
+        "Skillful handling; subtle strategy"
+      ],
+      "correctIndex": 2,
+      "definition": "demanding; requiring great effort or precision",
+      "word": "exacting"
+    },
+    {
+      "question": "The artist was deliberately _____, rejecting the gallery's expectations and submitting work that made the selection committee deeply uncomfortable \u2014 which she considered a sign of success.",
+      "choices": [
+        "Clemency",
+        "Elude",
+        "Iconoclastic",
+        "Rejuvenate"
+      ],
+      "correctIndex": 2,
+      "definition": "challenging established beliefs; attacking traditions",
+      "word": "iconoclastic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impeach most nearly means:",
+      "choices": [
+        "Great fear; to fear intensely",
+        "To accuse; to charge with wrongdoing",
+        "Friendly and easy to talk to",
+        "Skillful handling; subtle strategy"
+      ],
+      "correctIndex": 1,
+      "definition": "to accuse; to charge with wrongdoing",
+      "word": "impeach"
+    },
+    {
+      "question": "He didn't _____ confrontation in general, but he found himself genuinely enjoying this particular argument because his opponent was intelligent and the stakes were real.",
+      "choices": [
+        "Fickle",
+        "Elude",
+        "Strident",
+        "Relish"
+      ],
+      "correctIndex": 3,
+      "definition": "to enjoy greatly; enjoyment",
+      "word": "relish",
+      "contextVariant": 2
+    }
+  ]
+}

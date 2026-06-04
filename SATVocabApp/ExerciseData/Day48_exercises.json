@@ -1,0 +1,505 @@
+{
+  "day": 48,
+  "questions": [
+    {
+      "question": "Abrasive most nearly means:",
+      "choices": [
+        "To get around by strategy or trickery",
+        "Honesty; strong moral principles; wholeness",
+        "Harsh or irritating; rough",
+        "Approval; praise"
+      ],
+      "correctIndex": 2,
+      "definition": "harsh or irritating; rough",
+      "word": "abrasive"
+    },
+    {
+      "question": "She chose to _____ from dessert, not because she hated it, but because she had a goal.",
+      "choices": [
+        "Copious",
+        "Abstain",
+        "Circumvent",
+        "Abrasive"
+      ],
+      "correctIndex": 1,
+      "definition": "to choose not to do something; to refrain",
+      "word": "abstain",
+      "contextVariant": 3
+    },
+    {
+      "question": "Amicable most nearly means:",
+      "choices": [
+        "Provoking anger or strong reactions; irritating",
+        "To resist openly; to refuse to obey",
+        "A crack or split, often deep",
+        "Friendly; peaceable"
+      ],
+      "correctIndex": 3,
+      "definition": "friendly; peaceable",
+      "word": "amicable"
+    },
+    {
+      "question": "He smiled at the teacher\u2019s _____ after finally mastering the proof.",
+      "choices": [
+        "Amicable",
+        "Decry",
+        "Approbation",
+        "Obliterate"
+      ],
+      "correctIndex": 2,
+      "definition": "approval; praise",
+      "word": "approbation",
+      "contextVariant": 3
+    },
+    {
+      "question": "Charlatan most nearly means:",
+      "choices": [
+        "A fraud; someone who pretends to have expertise",
+        "To get around by strategy or trickery",
+        "To grow or develop successfully; to thrive",
+        "Unable to be explained; puzzling"
+      ],
+      "correctIndex": 0,
+      "definition": "a fraud; someone who pretends to have expertise",
+      "word": "charlatan"
+    },
+    {
+      "question": "Companies sometimes _____ regulations by moving operations to places with weaker enforcement.",
+      "choices": [
+        "Conversant",
+        "Integrity",
+        "Competent",
+        "Circumvent"
+      ],
+      "correctIndex": 3,
+      "definition": "to get around by strategy or trickery",
+      "word": "circumvent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Collusion most nearly means:",
+      "choices": [
+        "Secret cooperation for a dishonest purpose",
+        "Abundant; plentiful",
+        "Willing to please; agreeable",
+        "A temporary agreement to stop fighting"
+      ],
+      "correctIndex": 0,
+      "definition": "secret cooperation for a dishonest purpose",
+      "word": "collusion"
+    },
+    {
+      "question": "She felt more _____ after practicing the interview questions with a mentor.",
+      "choices": [
+        "Competent",
+        "Flippant",
+        "Obliterate",
+        "Contrite"
+      ],
+      "correctIndex": 0,
+      "definition": "capable; having the necessary skill",
+      "word": "competent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Complaisant most nearly means:",
+      "choices": [
+        "To decorate; to add details, sometimes exaggerating",
+        "Just beginning to exist or develop; emerging",
+        "Too slight to be noticed",
+        "Willing to please; agreeable"
+      ],
+      "correctIndex": 3,
+      "definition": "willing to please; agreeable",
+      "word": "complaisant"
+    },
+    {
+      "question": "After the argument, he came back _____ and asked what he could do to repair the trust.",
+      "choices": [
+        "Rectify",
+        "Impeccable",
+        "Contrite",
+        "Defy"
+      ],
+      "correctIndex": 2,
+      "definition": "genuinely sorry; remorseful",
+      "word": "contrite",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conversant most nearly means:",
+      "choices": [
+        "Joy; amusement; laughter",
+        "Genuinely sorry; remorseful",
+        "To correct; to make right",
+        "Familiar and comfortable with a topic"
+      ],
+      "correctIndex": 3,
+      "definition": "familiar and comfortable with a topic",
+      "word": "conversant"
+    },
+    {
+      "question": "The chef used _____ garlic, and the dish overwhelmed every other flavor on the plate.",
+      "choices": [
+        "Facetious",
+        "Copious",
+        "Abrasive",
+        "Judicious"
+      ],
+      "correctIndex": 1,
+      "definition": "abundant; plentiful",
+      "word": "copious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Decry most nearly means:",
+      "choices": [
+        "To publicly criticize; to denounce",
+        "Honesty; strong moral principles; wholeness",
+        "To choose not to do something; to refrain",
+        "Genuinely sorry; remorseful"
+      ],
+      "correctIndex": 0,
+      "definition": "to publicly criticize; to denounce",
+      "word": "decry"
+    },
+    {
+      "question": "He would _____ his doctor\u2019s orders, then complain when his recovery took longer.",
+      "choices": [
+        "Circumvent",
+        "Embellish",
+        "Decry",
+        "Defy"
+      ],
+      "correctIndex": 3,
+      "definition": "to resist openly; to refuse to obey",
+      "word": "defy",
+      "contextVariant": 3
+    },
+    {
+      "question": "Derived most nearly means:",
+      "choices": [
+        "A crack or split, often deep",
+        "Provoking anger or strong reactions; irritating",
+        "Joking inappropriately; not meant to be taken seriously",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 3,
+      "definition": "obtained from; developed from a source",
+      "word": "derived"
+    },
+    {
+      "question": "He wasn\u2019t very _____ with tools, so assembling the bike took all afternoon.",
+      "choices": [
+        "Dexterous",
+        "Inexplicable",
+        "Amicable",
+        "Impeccable"
+      ],
+      "correctIndex": 0,
+      "definition": "skillful, especially with the hands",
+      "word": "dexterous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Distract most nearly means:",
+      "choices": [
+        "Genuinely sorry; remorseful",
+        "To get around by strategy or trickery",
+        "To draw attention away; to divert",
+        "To choose not to do something; to refrain"
+      ],
+      "correctIndex": 2,
+      "definition": "to draw attention away; to divert",
+      "word": "distract"
+    },
+    {
+      "question": "The scrapbook was _____ed with ticket stubs and handwritten notes from each trip.",
+      "choices": [
+        "Distract",
+        "Embellish",
+        "Amicable",
+        "Decry"
+      ],
+      "correctIndex": 1,
+      "definition": "to decorate; to add details, sometimes exaggerating",
+      "word": "embellish",
+      "contextVariant": 4
+    },
+    {
+      "question": "Facetious most nearly means:",
+      "choices": [
+        "Returning to an earlier, worse state; reversing progress",
+        "Willing to please; agreeable",
+        "Joking inappropriately; not meant to be taken seriously",
+        "Very small; tiny"
+      ],
+      "correctIndex": 2,
+      "definition": "joking inappropriately; not meant to be taken seriously",
+      "word": "facetious"
+    },
+    {
+      "question": "The argument created a _____ in the friend group that lasted through the summer.",
+      "choices": [
+        "Nascent",
+        "Fissure",
+        "Derived",
+        "Charlatan"
+      ],
+      "correctIndex": 1,
+      "definition": "a crack or split, often deep",
+      "word": "fissure",
+      "contextVariant": 2
+    },
+    {
+      "question": "Flippant most nearly means:",
+      "choices": [
+        "Unable to be explained; puzzling",
+        "Genuinely sorry; remorseful",
+        "Not showing serious thought; casually disrespectful",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 2,
+      "definition": "not showing serious thought; casually disrespectful",
+      "word": "flippant"
+    },
+    {
+      "question": "Rumors _____ in the absence of clear information, spreading faster than facts.",
+      "choices": [
+        "Rectify",
+        "Flourish",
+        "Derived",
+        "Collusion"
+      ],
+      "correctIndex": 1,
+      "definition": "to grow or develop successfully; to thrive",
+      "word": "flourish",
+      "contextVariant": 3
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Provoking anger or strong reactions; irritating",
+        "Unable to be explained; puzzling",
+        "Flawless; without fault",
+        "Stealthily harmful; gradually dangerous"
+      ],
+      "correctIndex": 2,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "Her confidence rose in _____ steps, the kind you notice only when you look back.",
+      "choices": [
+        "Approbation",
+        "Imperceptible",
+        "Inflammatory",
+        "Retract"
+      ],
+      "correctIndex": 1,
+      "definition": "too slight to be noticed",
+      "word": "imperceptible",
+      "contextVariant": 3
+    },
+    {
+      "question": "Inexplicable most nearly means:",
+      "choices": [
+        "Willing to please; agreeable",
+        "Returning to an earlier, worse state; reversing progress",
+        "Unable to be explained; puzzling",
+        "Flawless; without fault"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be explained; puzzling",
+      "word": "inexplicable"
+    },
+    {
+      "question": "He posted an _____ comment, then acted surprised when the conversation turned hostile.",
+      "choices": [
+        "Abrasive",
+        "Inflammatory",
+        "Obliterate",
+        "Dexterous"
+      ],
+      "correctIndex": 1,
+      "definition": "provoking anger or strong reactions; irritating",
+      "word": "inflammatory",
+      "contextVariant": 2
+    },
+    {
+      "question": "Insidious most nearly means:",
+      "choices": [
+        "Stealthily harmful; gradually dangerous",
+        "To decorate; to add details, sometimes exaggerating",
+        "Showing good judgment; wise",
+        "Approval; praise"
+      ],
+      "correctIndex": 0,
+      "definition": "stealthily harmful; gradually dangerous",
+      "word": "insidious"
+    },
+    {
+      "question": "The engineer refused to sign off on the bridge until he was sure its _____ was sound.",
+      "choices": [
+        "Flourish",
+        "Rectify",
+        "Conversant",
+        "Integrity"
+      ],
+      "correctIndex": 3,
+      "definition": "honesty; strong moral principles; wholeness",
+      "word": "integrity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Judicious most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "Harsh or irritating; rough",
+        "To choose not to do something; to refrain",
+        "Joy; amusement; laughter"
+      ],
+      "correctIndex": 0,
+      "definition": "showing good judgment; wise",
+      "word": "judicious"
+    },
+    {
+      "question": "Even a _____ delay can cause missed connections when flights are scheduled tightly.",
+      "choices": [
+        "Fissure",
+        "Minute",
+        "Amicable",
+        "Charlatan"
+      ],
+      "correctIndex": 1,
+      "definition": "very small; tiny",
+      "word": "minute",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mirth most nearly means:",
+      "choices": [
+        "Joy; amusement; laughter",
+        "Skillful, especially with the hands",
+        "Too slight to be noticed",
+        "Showing good judgment; wise"
+      ],
+      "correctIndex": 0,
+      "definition": "joy; amusement; laughter",
+      "word": "mirth"
+    },
+    {
+      "question": "The movement was still _____, meeting in basements before it filled public squares.",
+      "choices": [
+        "Imperceptible",
+        "Inexplicable",
+        "Nascent",
+        "Flourish"
+      ],
+      "correctIndex": 2,
+      "definition": "just beginning to exist or develop; emerging",
+      "word": "nascent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Obliterate most nearly means:",
+      "choices": [
+        "Very small; tiny",
+        "Reasoning; the underlying justification",
+        "Joking inappropriately; not meant to be taken seriously",
+        "To destroy completely; to wipe out"
+      ],
+      "correctIndex": 3,
+      "definition": "to destroy completely; to wipe out",
+      "word": "obliterate"
+    },
+    {
+      "question": "He couldn\u2019t _____ his nerves with deep breaths alone, so he asked for extra time.",
+      "choices": [
+        "Inexplicable",
+        "Pacify",
+        "Flourish",
+        "Rectify"
+      ],
+      "correctIndex": 1,
+      "definition": "to calm down; to bring peace to",
+      "word": "pacify",
+      "contextVariant": 4
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "To calm down; to bring peace to",
+        "Abundant; plentiful",
+        "To take back; to withdraw a statement",
+        "Reasoning; the underlying justification"
+      ],
+      "correctIndex": 3,
+      "definition": "reasoning; the underlying justification",
+      "word": "rationale"
+    },
+    {
+      "question": "He wanted to _____ the situation, but first he had to admit he was wrong.",
+      "choices": [
+        "Judicious",
+        "Retract",
+        "Mirth",
+        "Rectify"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct; to make right",
+      "word": "rectify",
+      "contextVariant": 4
+    },
+    {
+      "question": "Regressive most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "Too slight to be noticed",
+        "Abundant; plentiful",
+        "Returning to an earlier, worse state; reversing progress"
+      ],
+      "correctIndex": 3,
+      "definition": "returning to an earlier, worse state; reversing progress",
+      "word": "regressive"
+    },
+    {
+      "question": "Once the rumor spread, it was hard to _____, no matter how many times she denied it.",
+      "choices": [
+        "Retract",
+        "Truce",
+        "Inexplicable",
+        "Rationale"
+      ],
+      "correctIndex": 0,
+      "definition": "to take back; to withdraw a statement",
+      "word": "retract",
+      "contextVariant": 4
+    },
+    {
+      "question": "Rivalry most nearly means:",
+      "choices": [
+        "Stealthily harmful; gradually dangerous",
+        "A temporary agreement to stop fighting",
+        "Competition between opponents",
+        "Obtained from; developed from a source"
+      ],
+      "correctIndex": 2,
+      "definition": "competition between opponents",
+      "word": "rivalry"
+    },
+    {
+      "question": "The siblings called a _____ after their mother asked them to stop fighting at dinner.",
+      "choices": [
+        "Truce",
+        "Dexterous",
+        "Rectify",
+        "Collusion"
+      ],
+      "correctIndex": 0,
+      "definition": "a temporary agreement to stop fighting",
+      "word": "truce",
+      "contextVariant": 4
+    }
+  ]
+}

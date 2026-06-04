@@ -1,0 +1,457 @@
+{
+  "description": "Definitions and numbered context sentences (1–6) for Week 4 words (Day 22–26 batches). Slot 1 is first exposure; slots 2–6 rotate for review batches in generated exercises. Meaning questions use other words' definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "predispose": "to make someone liable or inclined beforehand",
+    "sybarite": "a person devoted to luxury and pleasure",
+    "haphazard": "lacking order or plan; random",
+    "indispensable": "absolutely necessary; not dispensable",
+    "mitigate": "to make less severe, serious, or painful",
+    "implement": "to put into effect; a tool or utensil",
+    "comparable": "able to be likened; similar in quality or amount",
+    "debilitate": "to make weak or infirm",
+    "pedantic": "overly concerned with minor rules or details; narrowly academic",
+    "precocious": "developed earlier than usual; mature for one's age",
+    "itinerant": "traveling from place to place; wandering",
+    "caress": "to touch gently and lovingly",
+    "manifest": "to display or show plainly; clear; a shipping list",
+    "exasperate": "to irritate intensely; frustrate",
+    "unpredictable": "not able to be predicted; uncertain",
+    "paramount": "more important than anything else; supreme",
+    "eminent": "famous and respected within a profession",
+    "reminiscence": "a story told about past experiences; the act of remembering",
+    "exploit": "to use selfishly or unethically; a bold or heroic act",
+    "artifice": "clever trickery; skillful contrivance",
+    "suppress": "to put down by force; to prevent expression",
+    "implausible": "unlikely to be true; unconvincing",
+    "genuflect": "to lower one's body by bending one knee to the ground, especially in worship",
+    "curative": "able to cure; relating to healing",
+    "nomadic": "living by moving from place to place; roaming",
+    "prompt": "to cause or bring about; done without delay",
+    "obtuse": "annoyingly insensitive or slow to understand; blunt angle",
+    "blatant": "obvious and offensive; brazen",
+    "moratorium": "a temporary prohibition or suspension",
+    "voluminous": "occupying much space; large in quantity",
+    "ebullient": "cheerful and full of energy; bubbling with enthusiasm",
+    "dilettante": "a person who cultivates an area of interest superficially; amateur",
+    "breach": "a gap or violation; to break through",
+    "archaic": "very old or old-fashioned",
+    "disputatious": "fond of arguing; inclined to dispute",
+    "illicit": "forbidden by law, rules, or custom",
+    "veracious": "truthful; honest",
+    "salient": "most noticeable or important; projecting",
+    "sporadic": "occurring irregularly; scattered",
+    "equanimity": "mental calmness and composure, especially in difficult situations",
+    "circumscribe": "to limit narrowly; to draw a line around",
+    "acrimonious": "angry and bitter",
+    "effect": "a result or consequence; (verb) to bring about",
+    "inane": "silly; lacking sense",
+    "illegible": "impossible or nearly impossible to read",
+    "melancholy": "a deep, persistent sadness; gloomy",
+    "penitent": "feeling or showing sorrow and regret for wrongdoing",
+    "allege": "to claim without proof; assert",
+    "concur": "to agree; happen together",
+    "eschew": "to deliberately avoid; abstain from"
+  },
+  "contextSentences": {
+    "predispose": {
+      "1": "A family history of diabetes can _____ a person toward careful blood-sugar monitoring.",
+      "2": "Trauma may _____ survivors to flinch at loud noises years later.",
+      "3": "The study did not _____ participants to cheat; it only removed reminders of honesty.",
+      "4": "Genes might _____ athletes to excel at endurance, not at sprinting.",
+      "5": "Bias in hiring can _____ managers to overlook qualified candidates with unfamiliar names.",
+      "6": "Diet and sleep _____ mood more than many people admit on Monday mornings."
+    },
+    "sybarite": {
+      "1": "The novel's _____ spent fortunes on silk sheets while workers slept in sheds.",
+      "2": "He played the charming _____, sampling every dessert cart the cruise offered.",
+      "3": "Critics called the mayor a _____ for approving stadium luxury boxes during a budget crisis.",
+      "4": "She denied being a _____; the spa weekend was her first splurge in years.",
+      "5": "Ancient _____ imported snow to cool their dining rooms before refrigeration.",
+      "6": "The memoir mocked Silicon Valley _____ who bragged about artisanal water."
+    },
+    "haphazard": {
+      "1": "_____ stacking in the warehouse slowed every shipment during the holiday rush.",
+      "2": "Her notes were _____ scribbles only she could decode before exams.",
+      "3": "The town grew in _____ fashion, cul-de-sacs colliding with old farm lanes.",
+      "4": "Rescue teams feared _____ distribution of aid that skipped the neediest blocks.",
+      "5": "He arranged books in _____ color blocks that annoyed librarians but pleased his eye.",
+      "6": "The defense was _____; players wandered without marking anyone."
+    },
+    "indispensable": {
+      "1": "Clean water is _____ to surgery; the field hospital rationed every liter.",
+      "2": "She became _____ to the campaign, the only staffer who could calm the candidate.",
+      "3": "The old debugger felt _____ until a junior engineer rebuilt the toolchain.",
+      "4": "Trust is _____ to any partnership that survives a downturn.",
+      "5": "Salt was once _____ for preserving meat before refrigeration spread.",
+      "6": "His humor, though irreverent, proved _____ during months of grim deadlines."
+    },
+    "mitigate": {
+      "1": "Sandbags could only _____ the flood, not stop it from reaching the clinic.",
+      "2": "The apology did little to _____ the harm caused by the leaked photos.",
+      "3": "Trees along highways _____ noise for neighborhoods behind the berm.",
+      "4": "Lawyers sought a plea to _____ the sentence without denying guilt.",
+      "5": "Masks helped _____ viral spread until vaccines arrived.",
+      "6": "Diplomats hoped trade concessions would _____ the ally's anger over the spy scandal."
+    },
+    "implement": {
+      "1": "The district struggled to _____ the new curriculum before standardized tests began.",
+      "2": "Farmers _____ drip irrigation that cut water use by a third.",
+      "3": "The treaty was signed but never _____, so borders stayed tense.",
+      "4": "The surgeon chose a blunt _____ to reduce tissue damage.",
+      "5": "Software teams _____ features users had demanded for years.",
+      "6": "She _____ a buddy system so no intern worked night shifts alone."
+    },
+    "comparable": {
+      "1": "The two datasets were not _____; one sampled cities, the other rural towns.",
+      "2": "Her second novel achieved _____ sales to her debut, surprising skeptics.",
+      "3": "No private grief feels _____ to another, yet people still reach for parallels.",
+      "4": "The injury was _____ to what sidelined him last season.",
+      "5": "Rents here are _____ to much larger cities, which frustrates local workers.",
+      "6": "Critics found the remake barely _____ to the original's wit."
+    },
+    "debilitate": {
+      "1": "The fever _____ him for a week, leaving stairs an ordeal.",
+      "2": "Chronic pain can _____ judgment as surely as lack of sleep.",
+      "3": "Budget cuts _____ the agency until inspectors quit in frustration.",
+      "4": "The virus _____ bat populations, cascading through insect populations next.",
+      "5": "Guilt _____ her voice until she could barely read the statement aloud.",
+      "6": "Heat and thirst _____ the hikers before the rescue chopper arrived."
+    },
+    "pedantic": {
+      "1": "His _____ corrections of slang made friends afraid to tell stories around him.",
+      "2": "The manual's _____ tone insulted experts who needed specs, not lectures.",
+      "3": "Students tuned out the _____ professor who spent half the hour on footnotes.",
+      "4": "Editors stripped _____ asides that slowed the thriller's pace.",
+      "5": "She tried not to sound _____ when explaining grammar to non-native speakers.",
+      "6": "The debate collapsed into _____ disputes about dictionary editions."
+    },
+    "precocious": {
+      "1": "The _____ child read newspapers at five and questioned politicians at picnics.",
+      "2": "_____ talent can isolate young artists from peers who still play tag.",
+      "3": "The vine bore _____ fruit, ripening weeks ahead of neighboring plots.",
+      "4": "Her _____ wit charmed adults and annoyed classmates.",
+      "5": "Vets warned that _____ growth in giant breeds strains joints.",
+      "6": "Critics called the debut novel _____; its author was barely nineteen."
+    },
+    "itinerant": {
+      "1": "_____ judges once rode circuits through frontier towns without courthouses.",
+      "2": "The farm hired _____ workers who followed harvests from state to state.",
+      "3": "_____ preachers set up tents at county fairs, saving souls between corn dogs.",
+      "4": "Her _____ life as a consultant meant she knew airport codes better than neighbors.",
+      "5": "Scholars traced _____ metalworkers who spread techniques along trade routes.",
+      "6": "The band embraced an _____ summer, sleeping on couches between gigs."
+    },
+    "caress": {
+      "1": "She would _____ the old dog's ears until his breathing slowed.",
+      "2": "Wind seemed to _____ the wheat into silver waves at sunset.",
+      "3": "He did not _____ power; he seized it bluntly the moment rivals hesitated.",
+      "4": "The violinist _____ the strings so softly the note barely arrived.",
+      "5": "Moonlight _____ the snow, turning the yard into quiet brightness.",
+      "6": "Critics said the film _____ its audience with nostalgia instead of challenging them."
+    },
+    "manifest": {
+      "1": "Symptoms may _____ days after infection, complicating contact tracing.",
+      "2": "The protest _____ public anger that polls had underestimated.",
+      "3": "She tried to _____ calm though her hands shook on the podium.",
+      "4": "Customs matched the crate to its _____ before releasing the shipment.",
+      "5": "Dreams _____ fears we suppress while awake.",
+      "6": "Talent _____ early in athletes who outrun coaches' expectations."
+    },
+    "exasperate": {
+      "1": "Delays _____ travelers who missed connections through no fault of their own.",
+      "2": "His habit of humming during exams _____ the entire lecture hall.",
+      "3": "Bureaucratic loops _____ applicants until many gave up on benefits.",
+      "4": "The puppy's chewing _____ her until training finally stuck.",
+      "5": "Sarcasm from the bench _____ lawyers who were already losing patience.",
+      "6": "Slow internet _____ remote workers during every video call."
+    },
+    "unpredictable": {
+      "1": "March weather here is _____; snow and shorts appear in the same week.",
+      "2": "The patient's _____ reactions to medication worried the care team.",
+      "3": "_____ plot twists thrilled some viewers and annoyed others.",
+      "4": "Tides seemed _____ until sailors learned the moon's clockwork pull.",
+      "5": "His mood grew _____ after sleep deprivation stacked with grief.",
+      "6": "Startups live with _____ cash flow long before profits appear."
+    },
+    "paramount": {
+      "1": "Safety was _____; the show would not go on until inspectors signed off.",
+      "2": "National security was cited as _____ over privacy in the heated hearing.",
+      "3": "For the chef, flavor remained _____ even when influencers demanded neon color.",
+      "4": "Loyalty to family felt _____ until the subpoena arrived.",
+      "5": "The studio considered opening weekend _____ to greenlighting the sequel.",
+      "6": "In triage, saving the most lives is _____; fairness comes second."
+    },
+    "eminent": {
+      "1": "_____ surgeons flew in to consult on the rare heart defect.",
+      "2": "The panel featured three _____ historians and one fiery journalist.",
+      "3": "She became _____ in cryptography without seeking the spotlight.",
+      "4": "An _____ failure still stains the general's memoirs decades later.",
+      "5": "The university recruited an _____ physicist by building a whole new lab.",
+      "6": "Local papers noted the _____ visitor only after fans mobbed the cafe."
+    },
+    "reminiscence": {
+      "1": "Thanksgiving turned into hours of _____ about relatives no one had seen in years.",
+      "2": "The novel opens with an old soldier's _____ of a battle he barely survived.",
+      "3": "Bittersweet _____ colored their reunion, laughter edged with grief.",
+      "4": "Therapists cautioned that _____ can distort trauma into neat narratives.",
+      "5": "The band's liner notes read like _____ of vans that broke down in snow.",
+      "6": "Her _____ of Paris mixed real cafés with scenes from movies she loved."
+    },
+    "exploit": {
+      "1": "Hackers _____ a flaw in the firmware before the patch shipped.",
+      "2": "The mine _____ child labor until inspectors leaked photos abroad.",
+      "3": "The hiker's _____ of the cliff made the cover of an adventure magazine.",
+      "4": "Studios _____ nostalgic soundtracks to sell tickets to thin plots.",
+      "5": "Farmers _____ the river until salmon runs collapsed.",
+      "6": "She refused to _____ her assistant's ideas without credit."
+    },
+    "artifice": {
+      "1": "The magician's _____ depended on mirrors, not supernatural power.",
+      "2": "Voters tired of campaign _____ when promises evaporated after Election Day.",
+      "3": "Makeup and lighting hid the weariness, but close friends saw through the _____.",
+      "4": "The treaty was legal _____ designed to delay enforcement indefinitely.",
+      "5": "Nature needs no _____; designers often borrow its patterns wholesale.",
+      "6": "His charm felt like _____, smooth and rehearsed, never quite sincere."
+    },
+    "suppress": {
+      "1": "The regime tried to _____ dissent by shutting down newspapers.",
+      "2": "He could not _____ a grin when the rival team fumbled.",
+      "3": "The drug _____ appetite enough that patients had to monitor nutrition.",
+      "4": "Wildfires _____ under snow can smolder until spring winds revive them.",
+      "5": "She _____ a cough during the concert, afraid to disturb the aria.",
+      "6": "Evidence suggested the company _____ safety reports for years."
+    },
+    "implausible": {
+      "1": "His alibi was _____; traffic cameras showed his car blocks from the scene.",
+      "2": "The movie's twist felt _____ even within its cartoon logic.",
+      "3": "Critics found the happy ending _____ after such relentless tragedy.",
+      "4": "It is not _____ that bees recognize human faces; studies keep surprising us.",
+      "5": "The CEO's claim of ignorance sounded _____ to investigators.",
+      "6": "She patched an _____ plot hole with a dream sequence audiences mocked."
+    },
+    "genuflect": {
+      "1": "Pilgrims _____ before the altar, knees stiff from the long climb.",
+      "2": "He refused to _____ to power that demanded humiliation, not respect.",
+      "3": "The candidate seemed to _____ before donors, praising them in every speech.",
+      "4": "The old injury made it painful to _____ during the long service.",
+      "5": "Courtiers had to _____ in hallways when the monarch passed.",
+      "6": "Critics accused artists of _____ to trends instead of following inner vision."
+    },
+    "curative": {
+      "1": "The spa marketed mineral baths as _____ though science offered mixed verdicts.",
+      "2": "Antibiotics are not _____ for viral infections, yet patients still demand them.",
+      "3": "She sought _____ conversation more than advice after the diagnosis.",
+      "4": "Folk remedies rarely prove _____ under controlled trials.",
+      "5": "Fresh air felt _____ after weeks breathing recirculated cabin air.",
+      "6": "The town believed the spring's _____ powers until typhoid traced to its pipes."
+    },
+    "nomadic": {
+      "1": "_____ herders followed grass that shifted with the rains.",
+      "2": "Digital _____ workers logged in from Bali, Lisbon, and Reykjavik in one month.",
+      "3": "The band embraced a _____ tour schedule that frayed relationships at home.",
+      "4": "Ancient _____ traders spread languages along desert routes.",
+      "5": "_____ bees abandon hives when pesticides poison their forage.",
+      "6": "His _____ childhood left him fluent in goodbyes."
+    },
+    "prompt": {
+      "1": "The leak _____ a crisis meeting that lasted until dawn.",
+      "2": "Her _____ reply saved the deal before investors walked away.",
+      "3": "Guilt _____ him to confess though lawyers advised silence.",
+      "4": "The teacher gave _____ feedback that students could apply the same week.",
+      "5": "A _____ payment discount encouraged early settlement of invoices.",
+      "6": "Smoke _____ the sprinkler system, soaking the inventory."
+    },
+    "obtuse": {
+      "1": "How _____ could he be, missing every hint that she wanted to leave?",
+      "2": "The _____ student finally grasped the proof after the third explanation.",
+      "3": "An _____ angle in the roof trapped rainwater until beams rotted.",
+      "4": "Her _____ refusal to apologize widened the rift with her sister.",
+      "5": "Critics called the film's moral stance deliberately _____, refusing easy villains.",
+      "6": "The CEO's _____ jokes at the layoff meeting sparked immediate backlash."
+    },
+    "blatant": {
+      "1": "_____ plagiarism cost the columnist her job within forty-eight hours.",
+      "2": "The favoritism was _____, yet HR claimed policies were followed.",
+      "3": "He told a _____ lie on camera, smiling as if truth were irrelevant.",
+      "4": "_____ product placement interrupted the scene every ninety seconds.",
+      "5": "The kickback scheme was _____ enough that auditors spotted it in a day.",
+      "6": "She enjoyed _____ colors—orange boots, purple coat—that shocked the boardroom."
+    },
+    "moratorium": {
+      "1": "The city declared a _____ on new short-term rentals until housing studies finished.",
+      "2": "Environmentalists sought a _____ on deep-sea mining until ecosystems were mapped.",
+      "3": "The league imposed a _____ on trades during the investigation.",
+      "4": "Parents pushed for a _____ on phone use in middle school hallways.",
+      "5": "The bank announced a _____ on foreclosures after the hurricane.",
+      "6": "Activists failed to win a _____ on facial recognition at airports."
+    },
+    "voluminous": {
+      "1": "She arrived with _____ notes that filled two rolling suitcases.",
+      "2": "The judge wore _____ robes that brushed the steps as she climbed.",
+      "3": "_____ correspondence buried the clue detectives needed for months.",
+      "4": "The novelist's _____ output intimidated peers who struggled with one book a decade.",
+      "5": "Clouds of _____ skirts swept the ballroom floor at the costume gala.",
+      "6": "The archive's _____ files chronicled every petty dispute in the factory's history."
+    },
+    "ebullient": {
+      "1": "The _____ host kept the fundraiser lively even when donations lagged.",
+      "2": "She was less _____ after the red-eye, but still thanked every volunteer.",
+      "3": "_____ chatter filled the green room before the band took the stage.",
+      "4": "His _____ optimism annoyed realists yet motivated the exhausted crew.",
+      "5": "Champagne made the already _____ crowd downright reckless.",
+      "6": "The puppy's _____ leaps knocked over a vase within minutes."
+    },
+    "dilettante": {
+      "1": "Critics dismissed him as a _____ who collected instruments he could barely tune.",
+      "2": "She feared being labeled a _____ if she published poems without a degree.",
+      "3": "The salon welcomed _____ thinkers who sparked ideas professionals polished later.",
+      "4": "_____ historians quote one archive and declare a revolution solved.",
+      "5": "He moved from painting to coding like a restless _____, mastering neither.",
+      "6": "Wealthy _____ funded expeditions they joined only for photo opportunities."
+    },
+    "breach": {
+      "1": "The alleged _____ of contract cost the startup its largest client when investors pulled out.",
+      "2": "Hackers exploited a _____ in the firewall before IT noticed traffic spikes.",
+      "3": "Divers slipped through a _____ in the reef wall into deeper blue.",
+      "4": "His apology could not repair the _____ of trust after the secret leaked.",
+      "5": "Soldiers rushed the _____ in the city wall before dawn.",
+      "6": "The dam's _____ flooded farms miles downstream."
+    },
+    "archaic": {
+      "1": "The law relied on _____ language that modern judges struggled to interpret.",
+      "2": "His _____ insistence on handwritten thank-you notes charmed some, annoyed others.",
+      "3": "_____ spelling in the manuscript suggested an earlier copyist.",
+      "4": "The factory still used _____ presses that required three operators each.",
+      "5": "Rituals felt _____ yet comforting during the uncertain winter.",
+      "6": "Scholars debated whether the rule was _____ wisdom or obsolete prejudice."
+    },
+    "disputatious": {
+      "1": "The _____ panelists talked over one another until moderators cut microphones.",
+      "2": "Law school rewards _____ minds that poke holes in every premise.",
+      "3": "His _____ nature exhausted friends who wanted calm dinners, not debates.",
+      "4": "_____ students can energize seminars—or derail them entirely.",
+      "5": "The couple's _____ holiday letters amused relatives who knew their politics.",
+      "6": "Philosophers are trained to be _____ without becoming cruel."
+    },
+    "illicit": {
+      "1": "_____ trade in antiquities funds looting of unguarded dig sites.",
+      "2": "They shared an _____ glance across the conference table, knowing the merger was doomed.",
+      "3": "The raid uncovered an _____ lab in the suburban basement.",
+      "4": "Rumors swirled about _____ payments to umpires after the controversial series.",
+      "5": "She refused to copy the _____ key, even when locked out in the rain.",
+      "6": "Journalists exposed an _____ romance that compromised the judge's impartiality."
+    },
+    "veracious": {
+      "1": "Jurors trusted the _____ witness who admitted what she could not see clearly.",
+      "2": "The memoir aimed to be _____ even when truth made the author look foolish.",
+      "3": "Satellites provide _____ data compared with anecdotal fishing reports.",
+      "4": "Children can be brutally _____ about relatives' new haircuts.",
+      "5": "Historians prize _____ archives over flattering court chronicles.",
+      "6": "His reputation as a _____ broker drew clients tired of hype."
+    },
+    "salient": {
+      "1": "The _____ point of the speech was buried under twenty minutes of jokes.",
+      "2": "Red roofs were the most _____ feature in the aerial photo of the village.",
+      "3": "Teeth _____ enough to snag a lip worried the orthodontist.",
+      "4": "Risk maps highlight _____ hazards like floodplains and fault lines.",
+      "5": "She listed the _____ arguments before addressing weaker side notes.",
+      "6": "The issue became _____ only after wildfires reached wealthy suburbs."
+    },
+    "sporadic": {
+      "1": "_____ gunfire kept rescuers ducking between alleys all night.",
+      "2": "She practiced piano with _____ discipline, improving only in bursts.",
+      "3": "The disease appeared in _____ clusters that baffled epidemiologists.",
+      "4": "Rainfall was _____ enough that farmers irrigated every other row.",
+      "5": "_____ protests erupted after each leaked video, then faded for weeks.",
+      "6": "Cell service remained _____ along the mountain highway."
+    },
+    "equanimity": {
+      "1": "The surgeon's _____ reassured the team when monitors screamed alarms.",
+      "2": "Meditation did not grant instant _____; it trained him to notice panic earlier.",
+      "3": "She lost her _____ when the airline lost both bags and the car seat.",
+      "4": "Critics admired the diplomat's _____ during insults that would enrage most people.",
+      "5": "Stoics pursued _____ without pretending pain did not exist.",
+      "6": "His _____ cracked only when he learned his mentor had betrayed him."
+    },
+    "circumscribe": {
+      "1": "Budget cuts _____ the agency's mandate until it could barely inspect imports.",
+      "2": "Tradition _____ her choices more tightly than any law.",
+      "3": "The treaty _____ naval patrols to a narrow corridor both sides could monitor.",
+      "4": "Parents tried not to _____ their children's dreams with practical warnings too early.",
+      "5": "The map _____ the disputed territory with a dotted line neighbors ignored.",
+      "6": "Pain _____ his world to the distance between bed and bathroom."
+    },
+    "acrimonious": {
+      "1": "The divorce grew _____; even pet custody required armed bailiffs.",
+      "2": "_____ tweets between campaigns alarmed voters who wanted policy debates.",
+      "3": "Union talks turned _____ when the company threatened mass layoffs.",
+      "4": "He remembered an _____ debate club round that ended friendships for a semester.",
+      "5": "The merger's _____ collapse left both CEOs blaming the other on cable news.",
+      "6": "Neighbors exchanged _____ notes over the fence until the city intervened."
+    },
+    "effect": {
+      "1": "The _____ of the medicine took hours, leaving her anxious in the waiting room.",
+      "2": "Cool teachers can _____ real curiosity in students who feared the subject.",
+      "3": "The special _____ in the film cost more than the entire indie budget.",
+      "4": "Sanctions failed to _____ the policy change diplomats demanded.",
+      "5": "Photoshop _____ smoothed her skin until she looked plastic.",
+      "6": "Cause and _____ blur in complex systems where feedback loops reign."
+    },
+    "inane": {
+      "1": "The meeting devolved into _____ chatter about fonts on the slide deck.",
+      "2": "He dismissed the rumor as _____ gossip spread by bored interns.",
+      "3": "_____ quiz shows dominated the network until ratings finally collapsed.",
+      "4": "Her _____ grin after the prank convinced no one she felt sorry.",
+      "5": "Philosophers rarely tolerate _____ questions without reframing them.",
+      "6": "The villain's _____ monologue gave the hero time to escape."
+    },
+    "illegible": {
+      "1": "The prescription was _____; the pharmacist called the clinic twice.",
+      "2": "Water damage left the diary _____ except for a few bold headings.",
+      "3": "His _____ signature on contracts cost the firm a fortune in disputes.",
+      "4": "Spray paint tags were deliberately _____ to outsiders, coded for crews.",
+      "5": "Doctors joked that _____ charts were a leading cause of medical errors.",
+      "6": "The fax arrived _____ after the storm scrambled the line."
+    },
+    "melancholy": {
+      "1": "Autumn rain brought a pleasant _____ that suited her reflective mood.",
+      "2": "The novel's _____ ending left readers staring out windows.",
+      "3": "He played _____ jazz standards alone in the empty club.",
+      "4": "_____ hung over the town after the factory's final whistle.",
+      "5": "Therapists distinguished _____ from depression by duration and function.",
+      "6": "The painting's _____ blues made the fruit look almost too ripe."
+    },
+    "penitent": {
+      "1": "The _____ thief returned the wallet with a note apologizing for desperation.",
+      "2": "She arrived _____ before the committee, accepting blame without excuses.",
+      "3": "Judges sometimes reduce sentences when defendants seem genuinely _____.",
+      "4": "The _____ pilgrim crawled the last mile on bruised knees.",
+      "5": "He was less _____ once cameras left and donors stopped watching.",
+      "6": "Monks heard _____ confessions until candlelight failed."
+    },
+    "allege": {
+      "1": "Prosecutors _____ fraud, but the trial would test whether evidence followed.",
+      "2": "Tabloids _____ affairs that celebrities deny with lawyers on speed dial.",
+      "3": "Victims _____ abuse for years before an investigation opened.",
+      "4": "The report _____ bias in hiring without naming individual managers.",
+      "5": "He refused to _____ misconduct without documents to shield whistleblowers.",
+      "6": "Historians _____ conspiracy where archives offer only silence."
+    },
+    "concur": {
+      "1": "Two specialists _____ on the diagnosis after reviewing the same scans.",
+      "2": "We _____ that the deadline was unrealistic and asked for another week.",
+      "3": "Symptoms may _____ with stress, complicating treatment plans.",
+      "4": "Judges rarely _____ on every detail, yet the verdict was unanimous.",
+      "5": "Their vacations did not _____; they saw each other only on video calls.",
+      "6": "Critics seldom _____ on which novel deserves the prize."
+    },
+    "eschew": {
+      "1": "She chose to _____ social media, reading books on the commute instead.",
+      "2": "The community _____s alcohol, hosting dances with sparkling cider.",
+      "3": "Writers who _____ adverbs still sneak them in during revisions.",
+      "4": "He tried to _____ drama, yet drama found him in every group chat.",
+      "5": "Monks _____ worldly goods, owning only robes and begging bowls.",
+      "6": "The diet _____s sugar so strictly that fruit became a forbidden treat."
+    }
+  }
+}

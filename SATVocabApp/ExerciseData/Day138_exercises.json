@@ -1,0 +1,380 @@
+{
+  "day": 138,
+  "questions": [
+    {
+      "question": "Abhor most nearly means:",
+      "choices": [
+        "Lively and vigorous; full of energy and enthusiasm",
+        "Gentle and kind; not harmful; favorable",
+        "To regard with disgust and hatred; to detest",
+        "Remaining calm in difficult situations; not easily upset"
+      ],
+      "correctIndex": 2,
+      "definition": "to regard with disgust and hatred; to detest",
+      "word": "abhor"
+    },
+    {
+      "question": "The _____ leader was not the one who never made mistakes but the one who, when mistakes were made, identified them clearly, took responsibility without qualification, and changed the conditions that had made the mistake possible.",
+      "choices": [
+        "Gauche",
+        "Accountable",
+        "Intuition",
+        "Paragon"
+      ],
+      "correctIndex": 1,
+      "definition": "required to explain or justify one's actions; responsible to others",
+      "word": "accountable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ambivalent most nearly means:",
+      "choices": [
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "Having mixed or contradictory feelings about something",
+        "To tend to meet at a point; to come together from different directions",
+        "To treat without proper respect; small in degree or amount; an insult"
+      ],
+      "correctIndex": 1,
+      "definition": "having mixed or contradictory feelings about something",
+      "word": "ambivalent"
+    },
+    {
+      "question": "He became _____ in conversation when he felt genuinely heard \u2014 the energy becoming available when the performance of managing the impression was no longer required \u2014 in a way that was visible and that made people seek his company.",
+      "choices": [
+        "Convince",
+        "Animated",
+        "Poignant",
+        "Converge"
+      ],
+      "correctIndex": 1,
+      "definition": "lively and vigorous; full of energy and enthusiasm",
+      "word": "animated",
+      "contextVariant": 5
+    },
+    {
+      "question": "Anonymous most nearly means:",
+      "choices": [
+        "Distrustful of human sincerity or goodness; skeptical of motives",
+        "Showing contempt; scornful and disrespectful",
+        "Not identified by name; lacking distinctive character",
+        "Lacking experience, wisdom, or judgment; unsophisticated"
+      ],
+      "correctIndex": 2,
+      "definition": "not identified by name; lacking distinctive character",
+      "word": "anonymous"
+    },
+    {
+      "question": "His manner was _____ in a way that made him easy to underestimate \u2014 the gentleness of the approach concealing a strategic intelligence that the people who took the _____ ness at face value consistently found themselves on the wrong side of.",
+      "choices": [
+        "Benign",
+        "Converge",
+        "Docile",
+        "Pompous"
+      ],
+      "correctIndex": 0,
+      "definition": "gentle and kind; not harmful; favorable",
+      "word": "benign",
+      "contextVariant": 5
+    },
+    {
+      "question": "Contemptuous most nearly means:",
+      "choices": [
+        "Ready to accept control or instruction; submissive and obedient",
+        "A loud and impassioned noise or disturbance; public commotion",
+        "Lacking social grace; awkward and unsophisticated in manner",
+        "Showing contempt; scornful and disrespectful"
+      ],
+      "correctIndex": 3,
+      "definition": "showing contempt; scornful and disrespectful",
+      "word": "contemptuous"
+    },
+    {
+      "question": "The technologies began to _____ in ways that created opportunities that neither had produced separately \u2014 the combination of mobile connectivity and location awareness producing applications that had no precursor in either technology.",
+      "choices": [
+        "Animated",
+        "Postulate",
+        "Reservation",
+        "Converge"
+      ],
+      "correctIndex": 3,
+      "definition": "to tend to meet at a point; to come together from different directions",
+      "word": "converge",
+      "contextVariant": 4
+    },
+    {
+      "question": "Convince most nearly means:",
+      "choices": [
+        "Showing contempt; scornful and disrespectful",
+        "To cause someone to believe firmly; to persuade by argument or evidence",
+        "Required to explain or justify one's actions; responsible to others",
+        "Lacking social grace; awkward and unsophisticated in manner"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause someone to believe firmly; to persuade by argument or evidence",
+      "word": "convince"
+    },
+    {
+      "question": "His _____ worldview had been formed by a specific set of experiences and was applied to situations that the experiences hadn't prepared it for \u2014 the _____ ism accurate in some domains and error-inducing in others, with no reliable way to tell which was which.",
+      "choices": [
+        "Plausible",
+        "Animated",
+        "Cynical",
+        "Uproar"
+      ],
+      "correctIndex": 2,
+      "definition": "distrustful of human sincerity or goodness; skeptical of motives",
+      "word": "cynical",
+      "contextVariant": 4
+    },
+    {
+      "question": "Docile most nearly means:",
+      "choices": [
+        "Ready to accept control or instruction; submissive and obedient",
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "A large impressive building; a complex system or organization",
+        "To regard with disgust and hatred; to detest"
+      ],
+      "correctIndex": 0,
+      "definition": "ready to accept control or instruction; submissive and obedient",
+      "word": "docile"
+    },
+    {
+      "question": "The _____ of the welfare state \u2014 the specific architecture of benefits, obligations, and institutions built over forty years \u2014 was not dismantled by a single decision but by a sequence of small changes each of which appeared marginal and collectively constituted a transformation.",
+      "choices": [
+        "Pompous",
+        "Ambivalent",
+        "Abhor",
+        "Edifice"
+      ],
+      "correctIndex": 3,
+      "definition": "a large impressive building; a complex system or organization",
+      "word": "edifice",
+      "contextVariant": 4
+    },
+    {
+      "question": "Gauche most nearly means:",
+      "choices": [
+        "A loud and impassioned noise or disturbance; public commotion",
+        "Having sharp powers of judgment; astute and clever",
+        "A doubt or misgiving; an area set aside for a particular purpose",
+        "Lacking social grace; awkward and unsophisticated in manner"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking social grace; awkward and unsophisticated in manner",
+      "word": "gauche"
+    },
+    {
+      "question": "The _____ at the dinner table was the most honest about their priorities \u2014 which were good food, good wine, and good conversation \u2014 while the people who claimed more elevated motivations were also clearly enjoying the food, the wine, and the conversation.",
+      "choices": [
+        "Poignant",
+        "Postulate",
+        "Benign",
+        "Hedonist"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who believes pleasure is the chief good in life",
+      "word": "hedonist",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inept most nearly means:",
+      "choices": [
+        "To regard with disgust and hatred; to detest",
+        "A doubt or misgiving; an area set aside for a particular purpose",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "Lacking skill or ability; not suitable or appropriate"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking skill or ability; not suitable or appropriate",
+      "word": "inept"
+    },
+    {
+      "question": "The _____ that something was wrong \u2014 the sense that the numbers didn't add up, the feeling that the explanation was too smooth \u2014 preceded the specific identification of the error by three weeks and was what made the search for the error begin.",
+      "choices": [
+        "Intuition",
+        "Slight",
+        "Converge",
+        "Repudiate"
+      ],
+      "correctIndex": 0,
+      "definition": "the ability to understand something instinctively without conscious reasoning",
+      "word": "intuition",
+      "contextVariant": 4
+    },
+    {
+      "question": "Lofty most nearly means:",
+      "choices": [
+        "Distrustful of human sincerity or goodness; skeptical of motives",
+        "Of imposing height; aloof; noble in character or ambition",
+        "A loud and impassioned noise or disturbance; public commotion",
+        "Lacking social grace; awkward and unsophisticated in manner"
+      ],
+      "correctIndex": 1,
+      "definition": "of imposing height; aloof; noble in character or ambition",
+      "word": "lofty"
+    },
+    {
+      "question": "The _____ reading of the text \u2014 taking every claim at face value, accepting the stated motive as the actual one \u2014 was the reading that the text was designed to produce and the one that the critical approach was designed to resist.",
+      "choices": [
+        "Animated",
+        "Plausible",
+        "Pompous",
+        "Naive"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking experience, wisdom, or judgment; unsophisticated",
+      "word": "naive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Paragon most nearly means:",
+      "choices": [
+        "Having sharp powers of judgment; astute and clever",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "The ability to understand something instinctively without conscious reasoning",
+        "To regard with disgust and hatred; to detest"
+      ],
+      "correctIndex": 1,
+      "definition": "a model of excellence; a person or thing regarded as a perfect example",
+      "word": "paragon"
+    },
+    {
+      "question": "He found the competing hypothesis _____ \u2014 it fit the data about as well as his own \u2014 and the experience of having a _____ alternative changed his relationship to his own position in ways that weren't visible in the published version.",
+      "choices": [
+        "Unflappable",
+        "Convince",
+        "Plausible",
+        "Naive"
+      ],
+      "correctIndex": 2,
+      "definition": "seemingly reasonable or probable; appearing valid or acceptable",
+      "word": "plausible",
+      "contextVariant": 5
+    },
+    {
+      "question": "Poignant most nearly means:",
+      "choices": [
+        "Showing contempt; scornful and disrespectful",
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "A loud and impassioned noise or disturbance; public commotion",
+        "To tend to meet at a point; to come together from different directions"
+      ],
+      "correctIndex": 1,
+      "definition": "evoking a keen sense of sadness or regret; deeply moving",
+      "word": "poignant"
+    },
+    {
+      "question": "She found the _____ quality of the professional gathering \u2014 the performances of importance, the management of status \u2014 more exhausting than the formal proceedings, which at least had a purpose the exhaustion was in service of.",
+      "choices": [
+        "Pompous",
+        "Uproar",
+        "Inept",
+        "Unflappable"
+      ],
+      "correctIndex": 0,
+      "definition": "showing excessive self-importance; pretentiously grand in manner",
+      "word": "pompous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Postulate most nearly means:",
+      "choices": [
+        "To assume as a basis for reasoning; a fundamental premise",
+        "To treat without proper respect; small in degree or amount; an insult",
+        "Of imposing height; aloof; noble in character or ambition",
+        "Lacking skill or ability; not suitable or appropriate"
+      ],
+      "correctIndex": 0,
+      "definition": "to assume as a basis for reasoning; a fundamental premise",
+      "word": "postulate"
+    },
+    {
+      "question": "The organization _____ d the founding document \u2014 the mission statement that had organized the first decade \u2014 not because the mission had changed but because the statement had been used to justify things the mission hadn't contemplated.",
+      "choices": [
+        "Repudiate",
+        "Pompous",
+        "Cynical",
+        "Hedonist"
+      ],
+      "correctIndex": 0,
+      "definition": "to refuse to accept or be associated with; to reject as wrong",
+      "word": "repudiate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reservation most nearly means:",
+      "choices": [
+        "A large impressive building; a complex system or organization",
+        "A doubt or misgiving; an area set aside for a particular purpose",
+        "Distrustful of human sincerity or goodness; skeptical of motives",
+        "The ability to understand something instinctively without conscious reasoning"
+      ],
+      "correctIndex": 1,
+      "definition": "a doubt or misgiving; an area set aside for a particular purpose",
+      "word": "reservation"
+    },
+    {
+      "question": "The discovery _____ d the scientific community not by proving a hypothesis but by making a question suddenly visible \u2014 by demonstrating that the thing they had assumed was settled was actually open, and that the opening was fertile.",
+      "choices": [
+        "Inept",
+        "Rouse",
+        "Naive",
+        "Plausible"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause to stir from sleep or inactivity; to awaken or excite",
+      "word": "rouse",
+      "contextVariant": 5
+    },
+    {
+      "question": "Shrewd most nearly means:",
+      "choices": [
+        "Having sharp powers of judgment; astute and clever",
+        "To assume as a basis for reasoning; a fundamental premise",
+        "Ready to accept control or instruction; submissive and obedient",
+        "A loud and impassioned noise or disturbance; public commotion"
+      ],
+      "correctIndex": 0,
+      "definition": "having sharp powers of judgment; astute and clever",
+      "word": "shrewd"
+    },
+    {
+      "question": "The _____ figure at the back of the photograph \u2014 almost absent, barely composed, technically marginal \u2014 was the one the essay centered, because the marginality was the point: the person whose presence the photograph recorded without intending to.",
+      "choices": [
+        "Abhor",
+        "Naive",
+        "Slight",
+        "Postulate"
+      ],
+      "correctIndex": 2,
+      "definition": "to treat without proper respect; small in degree or amount; an insult",
+      "word": "slight",
+      "contextVariant": 5
+    },
+    {
+      "question": "Unflappable most nearly means:",
+      "choices": [
+        "To cause someone to believe firmly; to persuade by argument or evidence",
+        "A model of excellence; a person or thing regarded as a perfect example",
+        "To treat without proper respect; small in degree or amount; an insult",
+        "Remaining calm in difficult situations; not easily upset"
+      ],
+      "correctIndex": 3,
+      "definition": "remaining calm in difficult situations; not easily upset",
+      "word": "unflappable"
+    },
+    {
+      "question": "The political _____ had a specific structure \u2014 the initial reaction, the amplification, the counter-reaction, the cooling \u2014 that was consistent across different triggering events and told the essay more about the media environment than about the events that triggered it.",
+      "choices": [
+        "Reservation",
+        "Converge",
+        "Uproar",
+        "Shrewd"
+      ],
+      "correctIndex": 2,
+      "definition": "a loud and impassioned noise or disturbance; public commotion",
+      "word": "uproar",
+      "contextVariant": 5
+    }
+  ]
+}

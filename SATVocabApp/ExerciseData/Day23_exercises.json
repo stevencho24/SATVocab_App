@@ -1,0 +1,255 @@
+{
+  "day": 23,
+  "questions": [
+    {
+      "question": "Safety was ______; the show would not go on until inspectors signed off.",
+      "choices": [
+        "Itinerant",
+        "Paramount",
+        "Manifest",
+        "Exploit"
+      ],
+      "correctIndex": 1,
+      "definition": "more important than anything else; supreme",
+      "word": "paramount",
+      "contextVariant": 1
+    },
+    {
+      "question": "The magician's ______ depended on mirrors, not supernatural power.",
+      "choices": [
+        "Itinerant",
+        "Artifice",
+        "Exploit",
+        "Unpredictable"
+      ],
+      "correctIndex": 1,
+      "definition": "clever trickery; skillful contrivance",
+      "word": "artifice",
+      "contextVariant": 1
+    },
+    {
+      "question": "Unpredictable most nearly means:",
+      "choices": [
+        "More important than anything else; supreme",
+        "Clever trickery; skillful contrivance",
+        "Famous and respected within a profession",
+        "Not able to be predicted; uncertain"
+      ],
+      "correctIndex": 3,
+      "definition": "not able to be predicted; uncertain",
+      "word": "unpredictable"
+    },
+    {
+      "question": "Thanksgiving turned into hours of ______ about relatives no one had seen in years.",
+      "choices": [
+        "Eminent",
+        "Manifest",
+        "Reminiscence",
+        "Exploit"
+      ],
+      "correctIndex": 2,
+      "definition": "a story told about past experiences; the act of remembering",
+      "word": "reminiscence",
+      "contextVariant": 1
+    },
+    {
+      "question": "She would ______ the old dog's ears until his breathing slowed.",
+      "choices": [
+        "Itinerant",
+        "Caress",
+        "Reminiscence",
+        "Exasperate"
+      ],
+      "correctIndex": 1,
+      "definition": "to touch gently and lovingly",
+      "word": "caress",
+      "contextVariant": 1
+    },
+    {
+      "question": "Eminent most nearly means:",
+      "choices": [
+        "To display or show plainly; clear; a shipping list",
+        "Not able to be predicted; uncertain",
+        "Clever trickery; skillful contrivance",
+        "Famous and respected within a profession"
+      ],
+      "correctIndex": 3,
+      "definition": "famous and respected within a profession",
+      "word": "eminent"
+    },
+    {
+      "question": "Delays ______ travelers who missed connections through no fault of their own.",
+      "choices": [
+        "Eminent",
+        "Itinerant",
+        "Reminiscence",
+        "Exasperate"
+      ],
+      "correctIndex": 3,
+      "definition": "to irritate intensely; frustrate",
+      "word": "exasperate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Itinerant most nearly means:",
+      "choices": [
+        "To display or show plainly; clear; a shipping list",
+        "Traveling from place to place; wandering",
+        "Clever trickery; skillful contrivance",
+        "More important than anything else; supreme"
+      ],
+      "correctIndex": 1,
+      "definition": "traveling from place to place; wandering",
+      "word": "itinerant"
+    },
+    {
+      "question": "Exploit most nearly means:",
+      "choices": [
+        "Clever trickery; skillful contrivance",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To irritate intensely; frustrate",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 1,
+      "definition": "to use selfishly or unethically; a bold or heroic act",
+      "word": "exploit"
+    },
+    {
+      "question": "Manifest most nearly means:",
+      "choices": [
+        "A story told about past experiences; the act of remembering",
+        "To touch gently and lovingly",
+        "To irritate intensely; frustrate",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 3,
+      "definition": "to display or show plainly; clear; a shipping list",
+      "word": "manifest"
+    },
+    {
+      "question": "Haphazard most nearly means:",
+      "choices": [
+        "To touch gently and lovingly",
+        "A story told about past experiences; the act of remembering",
+        "Lacking order or plan; random",
+        "Clever trickery; skillful contrivance"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking order or plan; random",
+      "word": "haphazard"
+    },
+    {
+      "question": "Pedantic most nearly means:",
+      "choices": [
+        "Famous and respected within a profession",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "To put into effect; a tool or utensil",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 1,
+      "definition": "overly concerned with minor rules or details; narrowly academic",
+      "word": "pedantic"
+    },
+    {
+      "question": "Farmers ______ drip irrigation that cut water use by a third.",
+      "choices": [
+        "Precocious",
+        "Reminiscence",
+        "Itinerant",
+        "Implement"
+      ],
+      "correctIndex": 3,
+      "definition": "to put into effect; a tool or utensil",
+      "word": "implement",
+      "contextVariant": 2
+    },
+    {
+      "question": "Chronic pain can ______ judgment as surely as lack of sleep.",
+      "choices": [
+        "Debilitate",
+        "Paramount",
+        "Itinerant",
+        "Unpredictable"
+      ],
+      "correctIndex": 0,
+      "definition": "to make weak or infirm",
+      "word": "debilitate",
+      "contextVariant": 2
+    },
+    {
+      "question": "He played the charming ______, sampling every dessert cart the cruise offered.",
+      "choices": [
+        "Sybarite",
+        "Exploit",
+        "Indispensable",
+        "Itinerant"
+      ],
+      "correctIndex": 0,
+      "definition": "a person devoted to luxury and pleasure",
+      "word": "sybarite",
+      "contextVariant": 2
+    },
+    {
+      "question": "______ talent can isolate young artists from peers who still play tag.",
+      "choices": [
+        "Caress",
+        "Implement",
+        "Precocious",
+        "Mitigate"
+      ],
+      "correctIndex": 2,
+      "definition": "developed earlier than usual; mature for one's age",
+      "word": "precocious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Comparable most nearly means:",
+      "choices": [
+        "Able to be likened; similar in quality or amount",
+        "Famous and respected within a profession",
+        "Developed earlier than usual; mature for one's age",
+        "To put into effect; a tool or utensil"
+      ],
+      "correctIndex": 0,
+      "definition": "able to be likened; similar in quality or amount",
+      "word": "comparable"
+    },
+    {
+      "question": "She became ______ to the campaign, the only staffer who could calm the candidate.",
+      "choices": [
+        "Indispensable",
+        "Unpredictable",
+        "Mitigate",
+        "Pedantic"
+      ],
+      "correctIndex": 0,
+      "definition": "absolutely necessary; not dispensable",
+      "word": "indispensable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Predispose most nearly means:",
+      "choices": [
+        "Famous and respected within a profession",
+        "Traveling from place to place; wandering",
+        "To make someone liable or inclined beforehand",
+        "Absolutely necessary; not dispensable"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone liable or inclined beforehand",
+      "word": "predispose"
+    },
+    {
+      "question": "Mitigate most nearly means:",
+      "choices": [
+        "To put into effect; a tool or utensil",
+        "To touch gently and lovingly",
+        "Developed earlier than usual; mature for one's age",
+        "To make less severe, serious, or painful"
+      ],
+      "correctIndex": 3,
+      "definition": "to make less severe, serious, or painful",
+      "word": "mitigate"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 164,
+  "questions": [
+    {
+      "question": "Acumen most nearly means:",
+      "choices": [
+        "Extremely complex and difficult to follow; having many coils or twists",
+        "Experienced indirectly through the feelings or actions of another person",
+        "The ability to make good judgments; keen insight and mental sharpness",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing"
+      ],
+      "correctIndex": 2,
+      "definition": "the ability to make good judgments; keen insight and mental sharpness",
+      "word": "acumen"
+    },
+    {
+      "question": "The _____ review \u2014 the systematic examination of every relevant study, the accounting for every methodological variation, the synthesis that tried to hold all of it \u2014 was either the appropriate response to the complexity of the question or a response that produced a document too large to use.",
+      "choices": [
+        "Comprehensive",
+        "Convoluted",
+        "Abet",
+        "Folly"
+      ],
+      "correctIndex": 0,
+      "definition": "complete; including all or nearly all elements; thorough in scope",
+      "word": "comprehensive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Consecrate most nearly means:",
+      "choices": [
+        "Experienced indirectly through the feelings or actions of another person",
+        "To be a sign or warning of something about to happen; to foreshadow",
+        "Extremely complex and difficult to follow; having many coils or twists",
+        "To make something sacred; to formally dedicate to a religious or divine purpose"
+      ],
+      "correctIndex": 3,
+      "definition": "to make something sacred; to formally dedicate to a religious or divine purpose",
+      "word": "consecrate"
+    },
+    {
+      "question": "The _____ explanation \u2014 the one that required understanding each step before the next step made sense, and that had seven steps \u2014 was accurate, complete, and practically useless because the people who needed it couldn't follow it and the people who could had already inferred it.",
+      "choices": [
+        "Convoluted",
+        "Indeterminate",
+        "Acumen",
+        "Halting"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely complex and difficult to follow; having many coils or twists",
+      "word": "convoluted",
+      "contextVariant": 1
+    },
+    {
+      "question": "Indeterminate most nearly means:",
+      "choices": [
+        "Not exactly known; vague; not settled or decided",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "Not connected with or relevant to something; not applicable",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act"
+      ],
+      "correctIndex": 0,
+      "definition": "not exactly known; vague; not settled or decided",
+      "word": "indeterminate"
+    },
+    {
+      "question": "The objection was _____ to the argument \u2014 it addressed a claim the argument hadn't made \u2014 and was effective precisely because the distinction between the actual claim and the addressed claim was not immediately visible to most of the audience.",
+      "choices": [
+        "Indeterminate",
+        "Provocative",
+        "Irrelevant",
+        "Deplore"
+      ],
+      "correctIndex": 2,
+      "definition": "not connected with or relevant to something; not applicable",
+      "word": "irrelevant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Meander most nearly means:",
+      "choices": [
+        "Extremely distasteful; unacceptable; in conflict with",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "The highest point; a small pointed turret; the most successful point of something",
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown"
+      ],
+      "correctIndex": 1,
+      "definition": "to follow a winding path; to talk or write at length in a wandering fashion",
+      "word": "meander"
+    },
+    {
+      "question": "The _____ reference \u2014 the specific citation that only specialists would recognize \u2014 was either evidence of the author's erudition (they had read everything relevant) or evidence of the author's audience (they were writing for specialists and not for anyone else).",
+      "choices": [
+        "Specious",
+        "Pinnacle",
+        "Obscure",
+        "Acumen"
+      ],
+      "correctIndex": 2,
+      "definition": "not discovered or known; unclear; to keep from being seen; minor and unknown",
+      "word": "obscure",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pinnacle most nearly means:",
+      "choices": [
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Not connected with or relevant to something; not applicable",
+        "The highest point; a small pointed turret; the most successful point of something",
+        "Experienced indirectly through the feelings or actions of another person"
+      ],
+      "correctIndex": 2,
+      "definition": "the highest point; a small pointed turret; the most successful point of something",
+      "word": "pinnacle"
+    },
+    {
+      "question": "The survey data _____ ed a shift \u2014 the numbers not yet decisive but moving in a direction that the trend, if it continued, would make decisive \u2014 and the essay was about what to do with _____ ings: how to act on information that predicts without determining.",
+      "choices": [
+        "Comprehensive",
+        "Indeterminate",
+        "Repugnant",
+        "Portend"
+      ],
+      "correctIndex": 3,
+      "definition": "to be a sign or warning of something about to happen; to foreshadow",
+      "word": "portend",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abet most nearly means:",
+      "choices": [
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "The ability to make good judgments; keen insight and mental sharpness"
+      ],
+      "correctIndex": 1,
+      "definition": "to encourage or assist someone to do something wrong; to aid in wrongdoing",
+      "word": "abet"
+    },
+    {
+      "question": "The essay examines what actually _____ s \u2014 what reduces the intensity of grief, loss, and disappointment \u2014 and finds that what is most often offered (words of reassurance, the reframing of the loss, the reminder of what remains) is less effective than simple presence.",
+      "choices": [
+        "Portend",
+        "Console",
+        "Indeterminate",
+        "Deplore"
+      ],
+      "correctIndex": 1,
+      "definition": "to comfort someone in distress; an interface or panel for controlling equipment",
+      "word": "console",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deplore most nearly means:",
+      "choices": [
+        "Experienced indirectly through the feelings or actions of another person",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "To follow a winding path; to talk or write at length in a wandering fashion",
+        "Long life; the long duration of a service, tenure, or period"
+      ],
+      "correctIndex": 1,
+      "definition": "to feel or express strong disapproval of; to feel or express grief about",
+      "word": "deplore"
+    },
+    {
+      "question": "The essay examines the retrospective identification of _____ \u2014 the labeling of past decisions as obviously wrong \u2014 and asks whether the label serves analysis (identifying what conditions produce it) or serves the need to distinguish the present from the past (we would not have made that mistake).",
+      "choices": [
+        "Folly",
+        "Halting",
+        "Deplore",
+        "Comprehensive"
+      ],
+      "correctIndex": 0,
+      "definition": "lack of good sense; a costly or absurd undertaking; a foolish act",
+      "word": "folly",
+      "contextVariant": 2
+    },
+    {
+      "question": "Halting most nearly means:",
+      "choices": [
+        "The highest point; a small pointed turret; the most successful point of something",
+        "To be a sign or warning of something about to happen; to foreshadow",
+        "Hesitant; stopping and starting repeatedly; slow and uncertain",
+        "Not discovered or known; unclear; to keep from being seen; minor and unknown"
+      ],
+      "correctIndex": 2,
+      "definition": "hesitant; stopping and starting repeatedly; slow and uncertain",
+      "word": "halting"
+    },
+    {
+      "question": "The essay examines what accounts for the _____ of certain ideas \u2014 the philosophical positions, the artistic movements, the social practices that persist \u2014 and finds that the most consistent factor is adaptability: the capacity to respond to changed conditions without losing the core that made them recognizable.",
+      "choices": [
+        "Comprehensive",
+        "Vicarious",
+        "Longevity",
+        "Repugnant"
+      ],
+      "correctIndex": 2,
+      "definition": "long life; the long duration of a service, tenure, or period",
+      "word": "longevity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Provocative most nearly means:",
+      "choices": [
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "Lack of good sense; a costly or absurd undertaking; a foolish act",
+        "Extremely complex and difficult to follow; having many coils or twists",
+        "Causing anger or another strong reaction; arousing sexual desire; stimulating thought"
+      ],
+      "correctIndex": 3,
+      "definition": "causing anger or another strong reaction; arousing sexual desire; stimulating thought",
+      "word": "provocative"
+    },
+    {
+      "question": "The essay examines what makes something _____ \u2014 the specific combination of features that produce moral revulsion \u2014 and asks whether the revulsion is evidence of genuine wrongness, a reliable intuition, or a cultural encoding that tracks something other than harm.",
+      "choices": [
+        "Repugnant",
+        "Indeterminate",
+        "Acumen",
+        "Vicarious"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely distasteful; unacceptable; in conflict with",
+      "word": "repugnant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Specious most nearly means:",
+      "choices": [
+        "To encourage or assist someone to do something wrong; to aid in wrongdoing",
+        "To feel or express strong disapproval of; to feel or express grief about",
+        "To comfort someone in distress; an interface or panel for controlling equipment",
+        "Superficially plausible but actually wrong; misleading in appearance"
+      ],
+      "correctIndex": 3,
+      "definition": "superficially plausible but actually wrong; misleading in appearance",
+      "word": "specious"
+    },
+    {
+      "question": "The essay examines _____ ambition \u2014 the investment of unfulfilled aspirations in the achievements of another person \u2014 as a relational pattern that can produce both genuine support and a specific form of pressure that the supported person experiences as obligation.",
+      "choices": [
+        "Acumen",
+        "Vicarious",
+        "Convoluted",
+        "Obscure"
+      ],
+      "correctIndex": 1,
+      "definition": "experienced indirectly through the feelings or actions of another person",
+      "word": "vicarious",
+      "contextVariant": 2
+    }
+  ]
+}

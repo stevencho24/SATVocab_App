@@ -1,0 +1,255 @@
+{
+  "day": 35,
+  "questions": [
+    {
+      "question": "Acrimonious most nearly means:",
+      "choices": [
+        "Most noticeable or important; projecting",
+        "Angry and bitter",
+        "Fond of arguing; inclined to dispute",
+        "To limit narrowly; to draw a line around"
+      ],
+      "correctIndex": 1,
+      "definition": "angry and bitter",
+      "word": "acrimonious"
+    },
+    {
+      "question": "The report _____ bias in hiring without naming individual managers.",
+      "choices": [
+        "Allege",
+        "Acrimonious",
+        "Illicit",
+        "Penitent"
+      ],
+      "correctIndex": 0,
+      "definition": "to claim without proof; assert",
+      "word": "allege",
+      "contextVariant": 4
+    },
+    {
+      "question": "Archaic most nearly means:",
+      "choices": [
+        "Very old or old-fashioned",
+        "To deliberately avoid; abstain from",
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "A result or consequence; (verb) to bring about"
+      ],
+      "correctIndex": 0,
+      "definition": "very old or old-fashioned",
+      "word": "archaic"
+    },
+    {
+      "question": "His apology could not repair the _____ of trust after the secret leaked.",
+      "choices": [
+        "Disputatious",
+        "Breach",
+        "Eschew",
+        "Archaic"
+      ],
+      "correctIndex": 1,
+      "definition": "a gap or violation; to break through",
+      "word": "breach",
+      "contextVariant": 4
+    },
+    {
+      "question": "Circumscribe most nearly means:",
+      "choices": [
+        "Forbidden by law, rules, or custom",
+        "Impossible or nearly impossible to read",
+        "To deliberately avoid; abstain from",
+        "To limit narrowly; to draw a line around"
+      ],
+      "correctIndex": 3,
+      "definition": "to limit narrowly; to draw a line around",
+      "word": "circumscribe"
+    },
+    {
+      "question": "Judges rarely _____ on every detail, yet the verdict was unanimous.",
+      "choices": [
+        "Concur",
+        "Effect",
+        "Inane",
+        "Illicit"
+      ],
+      "correctIndex": 0,
+      "definition": "to agree; happen together",
+      "word": "concur",
+      "contextVariant": 4
+    },
+    {
+      "question": "Dilettante most nearly means:",
+      "choices": [
+        "A person who cultivates an area of interest superficially; amateur",
+        "Occurring irregularly; scattered",
+        "To limit narrowly; to draw a line around",
+        "Feeling or showing sorrow and regret for wrongdoing"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who cultivates an area of interest superficially; amateur",
+      "word": "dilettante"
+    },
+    {
+      "question": "_____ students can energize seminars\u2014or derail them entirely.",
+      "choices": [
+        "Illicit",
+        "Penitent",
+        "Salient",
+        "Disputatious"
+      ],
+      "correctIndex": 3,
+      "definition": "fond of arguing; inclined to dispute",
+      "word": "disputatious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ebullient most nearly means:",
+      "choices": [
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "A gap or violation; to break through",
+        "Most noticeable or important; projecting",
+        "A deep, persistent sadness; gloomy"
+      ],
+      "correctIndex": 0,
+      "definition": "cheerful and full of energy; bubbling with enthusiasm",
+      "word": "ebullient"
+    },
+    {
+      "question": "Sanctions failed to _____ the policy change diplomats demanded.",
+      "choices": [
+        "Dilettante",
+        "Eschew",
+        "Illicit",
+        "Effect"
+      ],
+      "correctIndex": 3,
+      "definition": "a result or consequence; (verb) to bring about",
+      "word": "effect",
+      "contextVariant": 4
+    },
+    {
+      "question": "Equanimity most nearly means:",
+      "choices": [
+        "Very old or old-fashioned",
+        "Most noticeable or important; projecting",
+        "Mental calmness and composure, especially in difficult situations",
+        "To deliberately avoid; abstain from"
+      ],
+      "correctIndex": 2,
+      "definition": "mental calmness and composure, especially in difficult situations",
+      "word": "equanimity"
+    },
+    {
+      "question": "He tried to _____ drama, yet drama found him in every group chat.",
+      "choices": [
+        "Eschew",
+        "Illicit",
+        "Equanimity",
+        "Illegible"
+      ],
+      "correctIndex": 0,
+      "definition": "to deliberately avoid; abstain from",
+      "word": "eschew",
+      "contextVariant": 4
+    },
+    {
+      "question": "Illegible most nearly means:",
+      "choices": [
+        "Impossible or nearly impossible to read",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To deliberately avoid; abstain from",
+        "Angry and bitter"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible or nearly impossible to read",
+      "word": "illegible"
+    },
+    {
+      "question": "Rumors swirled about _____ payments to umpires after the controversial series.",
+      "choices": [
+        "Illegible",
+        "Illicit",
+        "Allege",
+        "Effect"
+      ],
+      "correctIndex": 1,
+      "definition": "forbidden by law, rules, or custom",
+      "word": "illicit",
+      "contextVariant": 4
+    },
+    {
+      "question": "Inane most nearly means:",
+      "choices": [
+        "A person who cultivates an area of interest superficially; amateur",
+        "Truthful; honest",
+        "Most noticeable or important; projecting",
+        "Silly; lacking sense"
+      ],
+      "correctIndex": 3,
+      "definition": "silly; lacking sense",
+      "word": "inane"
+    },
+    {
+      "question": "_____ hung over the town after the factory's final whistle.",
+      "choices": [
+        "Allege",
+        "Dilettante",
+        "Melancholy",
+        "Acrimonious"
+      ],
+      "correctIndex": 2,
+      "definition": "a deep, persistent sadness; gloomy",
+      "word": "melancholy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Penitent most nearly means:",
+      "choices": [
+        "To agree; happen together",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "Impossible or nearly impossible to read",
+        "To claim without proof; assert"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling or showing sorrow and regret for wrongdoing",
+      "word": "penitent"
+    },
+    {
+      "question": "Risk maps highlight _____ hazards like floodplains and fault lines.",
+      "choices": [
+        "Illicit",
+        "Salient",
+        "Effect",
+        "Ebullient"
+      ],
+      "correctIndex": 1,
+      "definition": "most noticeable or important; projecting",
+      "word": "salient",
+      "contextVariant": 4
+    },
+    {
+      "question": "Sporadic most nearly means:",
+      "choices": [
+        "Mental calmness and composure, especially in difficult situations",
+        "Occurring irregularly; scattered",
+        "Forbidden by law, rules, or custom",
+        "Impossible or nearly impossible to read"
+      ],
+      "correctIndex": 1,
+      "definition": "occurring irregularly; scattered",
+      "word": "sporadic"
+    },
+    {
+      "question": "Children can be brutally _____ about relatives' new haircuts.",
+      "choices": [
+        "Equanimity",
+        "Veracious",
+        "Salient",
+        "Inane"
+      ],
+      "correctIndex": 1,
+      "definition": "truthful; honest",
+      "word": "veracious",
+      "contextVariant": 4
+    }
+  ]
+}

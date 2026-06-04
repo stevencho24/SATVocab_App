@@ -1,0 +1,380 @@
+{
+  "day": 34,
+  "questions": [
+    {
+      "question": "Artifice most nearly means:",
+      "choices": [
+        "Absolutely necessary; not dispensable",
+        "Occupying much space; large in quantity",
+        "More important than anything else; supreme",
+        "Clever trickery; skillful contrivance"
+      ],
+      "correctIndex": 3,
+      "definition": "clever trickery; skillful contrivance",
+      "word": "artifice"
+    },
+    {
+      "question": "The kickback scheme was _____ enough that auditors spotted it in a day.",
+      "choices": [
+        "Eminent",
+        "Moratorium",
+        "Reminiscence",
+        "Blatant"
+      ],
+      "correctIndex": 3,
+      "definition": "obvious and offensive; brazen",
+      "word": "blatant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Caress most nearly means:",
+      "choices": [
+        "To lower one's body by bending one knee to the ground, especially in worship",
+        "To touch gently and lovingly",
+        "Clever trickery; skillful contrivance",
+        "Unlikely to be true; unconvincing"
+      ],
+      "correctIndex": 1,
+      "definition": "to touch gently and lovingly",
+      "word": "caress"
+    },
+    {
+      "question": "Critics found the remake barely _____ to the original's wit.",
+      "choices": [
+        "Comparable",
+        "Eminent",
+        "Prompt",
+        "Haphazard"
+      ],
+      "correctIndex": 0,
+      "definition": "able to be likened; similar in quality or amount",
+      "word": "comparable",
+      "contextVariant": 6
+    },
+    {
+      "question": "Curative most nearly means:",
+      "choices": [
+        "Able to cure; relating to healing",
+        "To irritate intensely; frustrate",
+        "Unlikely to be true; unconvincing",
+        "To make less severe, serious, or painful"
+      ],
+      "correctIndex": 0,
+      "definition": "able to cure; relating to healing",
+      "word": "curative"
+    },
+    {
+      "question": "Heat and thirst _____ the hikers before the rescue chopper arrived.",
+      "choices": [
+        "Indispensable",
+        "Debilitate",
+        "Paramount",
+        "Prompt"
+      ],
+      "correctIndex": 1,
+      "definition": "to make weak or infirm",
+      "word": "debilitate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Eminent most nearly means:",
+      "choices": [
+        "To put down by force; to prevent expression",
+        "To make less severe, serious, or painful",
+        "Famous and respected within a profession",
+        "To make someone liable or inclined beforehand"
+      ],
+      "correctIndex": 2,
+      "definition": "famous and respected within a profession",
+      "word": "eminent"
+    },
+    {
+      "question": "Slow internet _____ remote workers during every video call.",
+      "choices": [
+        "Itinerant",
+        "Exasperate",
+        "Blatant",
+        "Sybarite"
+      ],
+      "correctIndex": 1,
+      "definition": "to irritate intensely; frustrate",
+      "word": "exasperate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Exploit most nearly means:",
+      "choices": [
+        "To cause or bring about; done without delay",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To put down by force; to prevent expression",
+        "Overly concerned with minor rules or details; narrowly academic"
+      ],
+      "correctIndex": 1,
+      "definition": "to use selfishly or unethically; a bold or heroic act",
+      "word": "exploit"
+    },
+    {
+      "question": "Courtiers had to _____ in hallways when the monarch passed.",
+      "choices": [
+        "Voluminous",
+        "Reminiscence",
+        "Genuflect",
+        "Blatant"
+      ],
+      "correctIndex": 2,
+      "definition": "to lower one's body by bending one knee to the ground, especially in worship",
+      "word": "genuflect",
+      "contextVariant": 5
+    },
+    {
+      "question": "Haphazard most nearly means:",
+      "choices": [
+        "To put down by force; to prevent expression",
+        "To lower one's body by bending one knee to the ground, especially in worship",
+        "Lacking order or plan; random",
+        "Able to cure; relating to healing"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking order or plan; random",
+      "word": "haphazard"
+    },
+    {
+      "question": "The CEO's claim of ignorance sounded _____ to investigators.",
+      "choices": [
+        "Itinerant",
+        "Eminent",
+        "Implausible",
+        "Sybarite"
+      ],
+      "correctIndex": 2,
+      "definition": "unlikely to be true; unconvincing",
+      "word": "implausible",
+      "contextVariant": 5
+    },
+    {
+      "question": "Implement most nearly means:",
+      "choices": [
+        "To put into effect; a tool or utensil",
+        "Occupying much space; large in quantity",
+        "To lower one's body by bending one knee to the ground, especially in worship",
+        "Able to be likened; similar in quality or amount"
+      ],
+      "correctIndex": 0,
+      "definition": "to put into effect; a tool or utensil",
+      "word": "implement"
+    },
+    {
+      "question": "His humor, though irreverent, proved _____ during months of grim deadlines.",
+      "choices": [
+        "Reminiscence",
+        "Indispensable",
+        "Moratorium",
+        "Blatant"
+      ],
+      "correctIndex": 1,
+      "definition": "absolutely necessary; not dispensable",
+      "word": "indispensable",
+      "contextVariant": 6
+    },
+    {
+      "question": "Itinerant most nearly means:",
+      "choices": [
+        "To display or show plainly; clear; a shipping list",
+        "Overly concerned with minor rules or details; narrowly academic",
+        "To touch gently and lovingly",
+        "Traveling from place to place; wandering"
+      ],
+      "correctIndex": 3,
+      "definition": "traveling from place to place; wandering",
+      "word": "itinerant"
+    },
+    {
+      "question": "Talent _____ early in athletes who outrun coaches' expectations.",
+      "choices": [
+        "Blatant",
+        "Manifest",
+        "Implement",
+        "Precocious"
+      ],
+      "correctIndex": 1,
+      "definition": "to display or show plainly; clear; a shipping list",
+      "word": "manifest",
+      "contextVariant": 6
+    },
+    {
+      "question": "Mitigate most nearly means:",
+      "choices": [
+        "To put down by force; to prevent expression",
+        "Lacking order or plan; random",
+        "To make less severe, serious, or painful",
+        "Absolutely necessary; not dispensable"
+      ],
+      "correctIndex": 2,
+      "definition": "to make less severe, serious, or painful",
+      "word": "mitigate"
+    },
+    {
+      "question": "The bank announced a _____ on foreclosures after the hurricane.",
+      "choices": [
+        "Prompt",
+        "Itinerant",
+        "Exploit",
+        "Moratorium"
+      ],
+      "correctIndex": 3,
+      "definition": "a temporary prohibition or suspension",
+      "word": "moratorium",
+      "contextVariant": 5
+    },
+    {
+      "question": "Nomadic most nearly means:",
+      "choices": [
+        "To make weak or infirm",
+        "To display or show plainly; clear; a shipping list",
+        "To make less severe, serious, or painful",
+        "Living by moving from place to place; roaming"
+      ],
+      "correctIndex": 3,
+      "definition": "living by moving from place to place; roaming",
+      "word": "nomadic"
+    },
+    {
+      "question": "Critics called the film's moral stance deliberately _____, refusing easy villains.",
+      "choices": [
+        "Prompt",
+        "Mitigate",
+        "Obtuse",
+        "Indispensable"
+      ],
+      "correctIndex": 2,
+      "definition": "annoyingly insensitive or slow to understand; blunt angle",
+      "word": "obtuse",
+      "contextVariant": 5
+    },
+    {
+      "question": "Paramount most nearly means:",
+      "choices": [
+        "Occupying much space; large in quantity",
+        "Developed earlier than usual; mature for one's age",
+        "To make less severe, serious, or painful",
+        "More important than anything else; supreme"
+      ],
+      "correctIndex": 3,
+      "definition": "more important than anything else; supreme",
+      "word": "paramount"
+    },
+    {
+      "question": "The debate collapsed into _____ disputes about dictionary editions.",
+      "choices": [
+        "Implausible",
+        "Pedantic",
+        "Implement",
+        "Blatant"
+      ],
+      "correctIndex": 1,
+      "definition": "overly concerned with minor rules or details; narrowly academic",
+      "word": "pedantic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Precocious most nearly means:",
+      "choices": [
+        "Absolutely necessary; not dispensable",
+        "Developed earlier than usual; mature for one's age",
+        "To irritate intensely; frustrate",
+        "To touch gently and lovingly"
+      ],
+      "correctIndex": 1,
+      "definition": "developed earlier than usual; mature for one's age",
+      "word": "precocious"
+    },
+    {
+      "question": "Diet and sleep _____ mood more than many people admit on Monday mornings.",
+      "choices": [
+        "Predispose",
+        "Artifice",
+        "Caress",
+        "Eminent"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone liable or inclined beforehand",
+      "word": "predispose",
+      "contextVariant": 6
+    },
+    {
+      "question": "Prompt most nearly means:",
+      "choices": [
+        "Traveling from place to place; wandering",
+        "A temporary prohibition or suspension",
+        "To make weak or infirm",
+        "To cause or bring about; done without delay"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause or bring about; done without delay",
+      "word": "prompt"
+    },
+    {
+      "question": "Her _____ of Paris mixed real caf\u00e9s with scenes from movies she loved.",
+      "choices": [
+        "Reminiscence",
+        "Implausible",
+        "Indispensable",
+        "Haphazard"
+      ],
+      "correctIndex": 0,
+      "definition": "a story told about past experiences; the act of remembering",
+      "word": "reminiscence",
+      "contextVariant": 6
+    },
+    {
+      "question": "Suppress most nearly means:",
+      "choices": [
+        "Traveling from place to place; wandering",
+        "To put down by force; to prevent expression",
+        "To cause or bring about; done without delay",
+        "To touch gently and lovingly"
+      ],
+      "correctIndex": 1,
+      "definition": "to put down by force; to prevent expression",
+      "word": "suppress"
+    },
+    {
+      "question": "The memoir mocked Silicon Valley _____ who bragged about artisanal water.",
+      "choices": [
+        "Nomadic",
+        "Sybarite",
+        "Itinerant",
+        "Artifice"
+      ],
+      "correctIndex": 1,
+      "definition": "a person devoted to luxury and pleasure",
+      "word": "sybarite",
+      "contextVariant": 6
+    },
+    {
+      "question": "Unpredictable most nearly means:",
+      "choices": [
+        "Living by moving from place to place; roaming",
+        "A temporary prohibition or suspension",
+        "Occupying much space; large in quantity",
+        "Not able to be predicted; uncertain"
+      ],
+      "correctIndex": 3,
+      "definition": "not able to be predicted; uncertain",
+      "word": "unpredictable"
+    },
+    {
+      "question": "Clouds of _____ skirts swept the ballroom floor at the costume gala.",
+      "choices": [
+        "Comparable",
+        "Voluminous",
+        "Precocious",
+        "Nomadic"
+      ],
+      "correctIndex": 1,
+      "definition": "occupying much space; large in quantity",
+      "word": "voluminous",
+      "contextVariant": 5
+    }
+  ]
+}

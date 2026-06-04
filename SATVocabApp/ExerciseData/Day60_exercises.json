@@ -1,0 +1,380 @@
+{
+  "day": 60,
+  "questions": [
+    {
+      "question": "Aggregate most nearly means:",
+      "choices": [
+        "Dull and offering nothing stimulating; insipid",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "A whole formed by combining several elements; to collect into a whole",
+        "A person who vigorously supports a cause; to support or defend actively"
+      ],
+      "correctIndex": 2,
+      "definition": "a whole formed by combining several elements; to collect into a whole",
+      "word": "aggregate"
+    },
+    {
+      "question": "The muscles had begun to _____ during the months of inactivity \u2014 the cast came off to reveal a limb that was visibly smaller than it had been, and the physical therapist explained that rebuilding would take longer than the injury itself.",
+      "choices": [
+        "Atrophy",
+        "Belie",
+        "Resplendent",
+        "Vapid"
+      ],
+      "correctIndex": 0,
+      "definition": "to waste away or decline through disuse or lack of nourishment",
+      "word": "atrophy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Belie most nearly means:",
+      "choices": [
+        "To give a false impression of; to contradict",
+        "Great respect and admiration; to respect and admire highly",
+        "Brilliantly dazzling in appearance; splendid",
+        "Bizarre and strange; strikingly unusual"
+      ],
+      "correctIndex": 0,
+      "definition": "to give a false impression of; to contradict",
+      "word": "belie"
+    },
+    {
+      "question": "The anonymous _____ had funded the clinic for eleven years without any public acknowledgment, communicating through a foundation whose name gave nothing away \u2014 a largesse so private that the staff who depended on it did not know whose it was.",
+      "choices": [
+        "Betray",
+        "Revelation",
+        "Benefactor",
+        "Atrophy"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who gives financial or other support to a person or cause",
+      "word": "benefactor",
+      "contextVariant": 1
+    },
+    {
+      "question": "Champion most nearly means:",
+      "choices": [
+        "A person who vigorously supports a cause; to support or defend actively",
+        "An act that goes against a rule, law, or moral standard",
+        "Harsh and uncompromising; bare and desolate",
+        "Moderate in behavior or climate; not extreme"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who vigorously supports a cause; to support or defend actively",
+      "word": "champion"
+    },
+    {
+      "question": "The essay argues that civil _____ is not defined by politeness but by the commitment to engage with what the other person actually said rather than a version of it that is easier to refute.",
+      "choices": [
+        "Champion",
+        "Pious",
+        "Discourse",
+        "Esteem"
+      ],
+      "correctIndex": 2,
+      "definition": "written or spoken communication on a topic; to speak or write at length",
+      "word": "discourse",
+      "contextVariant": 1
+    },
+    {
+      "question": "Esteem most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "Great respect and admiration; to respect and admire highly",
+        "Bizarre and strange; strikingly unusual",
+        "A person who gives financial or other support to a person or cause"
+      ],
+      "correctIndex": 1,
+      "definition": "great respect and admiration; to respect and admire highly",
+      "word": "esteem"
+    },
+    {
+      "question": "The evidence was _____ in ways the prosecution had not fully accounted for \u2014 each piece individually plausible, but the chain they formed required so many inferential steps that any one of them could break the whole.",
+      "choices": [
+        "Defer",
+        "Outlandish",
+        "Frail",
+        "Condescend"
+      ],
+      "correctIndex": 2,
+      "definition": "weak and delicate; easily damaged or broken",
+      "word": "frail",
+      "contextVariant": 1
+    },
+    {
+      "question": "Transgression most nearly means:",
+      "choices": [
+        "An act that goes against a rule, law, or moral standard",
+        "Extremely poor; lacking the basic necessities of life",
+        "Written or spoken communication on a topic; to speak or write at length",
+        "Barely sufficient; meager and less than needed"
+      ],
+      "correctIndex": 0,
+      "definition": "an act that goes against a rule, law, or moral standard",
+      "word": "transgression"
+    },
+    {
+      "question": "The conversation was _____ in a way that exhausted her more than silence would have \u2014 the exchange of pleasantries that never became anything else, the social maintenance work that produced nothing worth having.",
+      "choices": [
+        "Advocate",
+        "Surfeit",
+        "Vapid",
+        "Outlandish"
+      ],
+      "correctIndex": 2,
+      "definition": "dull and offering nothing stimulating; insipid",
+      "word": "vapid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Acerbic most nearly means:",
+      "choices": [
+        "A whole formed by combining several elements; to collect into a whole",
+        "An elaborate solo vocal piece in an opera",
+        "Sharp and harsh in tone; biting and acid in speech",
+        "One and only; existing alone; the underside of a foot or shoe"
+      ],
+      "correctIndex": 2,
+      "definition": "sharp and harsh in tone; biting and acid in speech",
+      "word": "acerbic"
+    },
+    {
+      "question": "The essay examines what it means to _____ for someone who cannot _____ for themselves \u2014 the question of whose voice is elevated, whose interpretation prevails, and what accountability exists when the representation is wrong.",
+      "choices": [
+        "Vapid",
+        "Aggregate",
+        "Advocate",
+        "Champion"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who publicly supports a cause; to publicly recommend",
+      "word": "advocate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Aloof most nearly means:",
+      "choices": [
+        "Cool and distant; not friendly or forthcoming",
+        "To put off to a later time; to yield to another's judgment or authority",
+        "Open contempt; to treat with contempt or disdain",
+        "To act as if superior to others; to patronize"
+      ],
+      "correctIndex": 0,
+      "definition": "cool and distant; not friendly or forthcoming",
+      "word": "aloof"
+    },
+    {
+      "question": "The essay uses the operatic _____ as a metaphor for the political speech that is designed not to convey information but to produce a feeling \u2014 a sustained emotional statement delivered to an audience prepared to receive it.",
+      "choices": [
+        "Aria",
+        "Destitute",
+        "Aloof",
+        "Revelation"
+      ],
+      "correctIndex": 0,
+      "definition": "an elaborate solo vocal piece in an opera",
+      "word": "aria",
+      "contextVariant": 3
+    },
+    {
+      "question": "Betray most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "To be disloyal to; to reveal secret information harmfully",
+        "A person who gives financial or other support to a person or cause",
+        "Devoutly religious; making a show of virtue or religion"
+      ],
+      "correctIndex": 1,
+      "definition": "to be disloyal to; to reveal secret information harmfully",
+      "word": "betray"
+    },
+    {
+      "question": "The essay analyzes how _____ ing behavior functions in organizations: when senior people explain obvious things to junior ones, the message about relative status is often louder than the content of the explanation.",
+      "choices": [
+        "Discourse",
+        "Novel",
+        "Outlandish",
+        "Condescend"
+      ],
+      "correctIndex": 3,
+      "definition": "to act as if superior to others; to patronize",
+      "word": "condescend",
+      "contextVariant": 2
+    },
+    {
+      "question": "Convivial most nearly means:",
+      "choices": [
+        "An act that goes against a rule, law, or moral standard",
+        "Friendly and lively; fond of good company and festivity",
+        "A surprising and previously unknown fact made known",
+        "New and original; not previously known"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly and lively; fond of good company and festivity",
+      "word": "convivial"
+    },
+    {
+      "question": "The essay argues that the habit of _____ring to authority can be adaptive in stable institutions and catastrophic in corrupt ones, which is why the virtue of deference is always context-dependent.",
+      "choices": [
+        "Champion",
+        "Defer",
+        "Aloof",
+        "Atrophy"
+      ],
+      "correctIndex": 1,
+      "definition": "to put off to a later time; to yield to another's judgment or authority",
+      "word": "defer",
+      "contextVariant": 3
+    },
+    {
+      "question": "Destitute most nearly means:",
+      "choices": [
+        "A person who vigorously supports a cause; to support or defend actively",
+        "Extremely poor; lacking the basic necessities of life",
+        "Sharp and harsh in tone; biting and acid in speech",
+        "Dull and offering nothing stimulating; insipid"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely poor; lacking the basic necessities of life",
+      "word": "destitute"
+    },
+    {
+      "question": "She found the combination of materials _____ in a way that warranted further investigation \u2014 it wasn't just unusual, it produced properties that neither material exhibited separately.",
+      "choices": [
+        "Aloof",
+        "Novel",
+        "Aggregate",
+        "Condescend"
+      ],
+      "correctIndex": 1,
+      "definition": "new and original; not previously known",
+      "word": "novel",
+      "contextVariant": 3
+    },
+    {
+      "question": "Outlandish most nearly means:",
+      "choices": [
+        "A whole formed by combining several elements; to collect into a whole",
+        "Friendly and lively; fond of good company and festivity",
+        "Bizarre and strange; strikingly unusual",
+        "To put off to a later time; to yield to another's judgment or authority"
+      ],
+      "correctIndex": 2,
+      "definition": "bizarre and strange; strikingly unusual",
+      "word": "outlandish"
+    },
+    {
+      "question": "The essay distinguishes between _____ behavior \u2014 acts motivated by sincere religious conviction \u2014 and the performance of religiosity, which is aimed at an audience and requires visibility to function.",
+      "choices": [
+        "Pious",
+        "Esteem",
+        "Advocate",
+        "Scorn"
+      ],
+      "correctIndex": 0,
+      "definition": "devoutly religious; making a show of virtue or religion",
+      "word": "pious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Resplendent most nearly means:",
+      "choices": [
+        "Brilliantly dazzling in appearance; splendid",
+        "Moderate in behavior or climate; not extreme",
+        "An elaborate solo vocal piece in an opera",
+        "Dull and offering nothing stimulating; insipid"
+      ],
+      "correctIndex": 0,
+      "definition": "brilliantly dazzling in appearance; splendid",
+      "word": "resplendent"
+    },
+    {
+      "question": "The essay examines religious _____ as a category of knowledge \u2014 asking what it means to claim that something was communicated divinely and how such a claim can be evaluated by anyone outside the experience.",
+      "choices": [
+        "Defer",
+        "Frail",
+        "Novel",
+        "Revelation"
+      ],
+      "correctIndex": 3,
+      "definition": "a surprising and previously unknown fact made known",
+      "word": "revelation",
+      "contextVariant": 2
+    },
+    {
+      "question": "Scanty most nearly means:",
+      "choices": [
+        "Barely sufficient; meager and less than needed",
+        "Great respect and admiration; to respect and admire highly",
+        "To give a false impression of; to contradict",
+        "A surprising and previously unknown fact made known"
+      ],
+      "correctIndex": 0,
+      "definition": "barely sufficient; meager and less than needed",
+      "word": "scanty"
+    },
+    {
+      "question": "He _____ ed the shortcut not because it was technically impermissible but because taking it would have been beneath his own standard, and he held himself to a standard the rules didn't require.",
+      "choices": [
+        "Convivial",
+        "Scorn",
+        "Belie",
+        "Vapid"
+      ],
+      "correctIndex": 1,
+      "definition": "open contempt; to treat with contempt or disdain",
+      "word": "scorn",
+      "contextVariant": 3
+    },
+    {
+      "question": "Sole most nearly means:",
+      "choices": [
+        "To act as if superior to others; to patronize",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "To give a false impression of; to contradict",
+        "To waste away or decline through disuse or lack of nourishment"
+      ],
+      "correctIndex": 1,
+      "definition": "one and only; existing alone; the underside of a foot or shoe",
+      "word": "sole"
+    },
+    {
+      "question": "The essay presents a _____ conclusion: the intervention had no effect. Not a mixed result, not an ambiguous one \u2014 none. The data required that honesty even though the researchers would have preferred otherwise.",
+      "choices": [
+        "Defer",
+        "Temperate",
+        "Stark",
+        "Champion"
+      ],
+      "correctIndex": 2,
+      "definition": "harsh and uncompromising; bare and desolate",
+      "word": "stark",
+      "contextVariant": 2
+    },
+    {
+      "question": "Surfeit most nearly means:",
+      "choices": [
+        "A surprising and previously unknown fact made known",
+        "Extremely poor; lacking the basic necessities of life",
+        "To put off to a later time; to yield to another's judgment or authority",
+        "An excessive amount of something; to supply or feed to excess"
+      ],
+      "correctIndex": 3,
+      "definition": "an excessive amount of something; to supply or feed to excess",
+      "word": "surfeit"
+    },
+    {
+      "question": "His _____ response to the provocation surprised his opponents, who had expected anger and received instead a measured statement that addressed every accusation without matching its tone.",
+      "choices": [
+        "Betray",
+        "Temperate",
+        "Benefactor",
+        "Champion"
+      ],
+      "correctIndex": 1,
+      "definition": "moderate in behavior or climate; not extreme",
+      "word": "temperate",
+      "contextVariant": 3
+    }
+  ]
+}

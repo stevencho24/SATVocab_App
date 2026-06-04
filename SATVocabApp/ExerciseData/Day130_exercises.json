@@ -1,0 +1,380 @@
+{
+  "day": 130,
+  "questions": [
+    {
+      "question": "Abandon most nearly means:",
+      "choices": [
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "Intended for or understood by only a small group; abstruse",
+        "The state of being holy or sacred; ultimate importance and inviolability"
+      ],
+      "correctIndex": 0,
+      "definition": "to give up completely; to leave a place or person; unrestrained freedom",
+      "word": "abandon"
+    },
+    {
+      "question": "The _____ dismissal of the safety concern \u2014 the quick reassurance, the failure to investigate, the implicit message that raising the concern had been an overreaction \u2014 was the institutional response that the subsequent investigation identified as the proximate cause of the incident.",
+      "choices": [
+        "Seclude",
+        "Covet",
+        "Inapt",
+        "Cavalier"
+      ],
+      "correctIndex": 3,
+      "definition": "showing a lack of proper concern; treating serious matters without care",
+      "word": "cavalier",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dissuade most nearly means:",
+      "choices": [
+        "Excessive confidence or boldness; audacity",
+        "Not suitable or appropriate; not apt or fitting",
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "To persuade someone not to take a course of action"
+      ],
+      "correctIndex": 3,
+      "definition": "to persuade someone not to take a course of action",
+      "word": "dissuade"
+    },
+    {
+      "question": "The _____ knowledge was _____ for structural reasons \u2014 the specific training required to access it was long, expensive, and available only in specific institutional contexts \u2014 rather than because the knowledge itself was inherently resistant to wider communication.",
+      "choices": [
+        "Esoteric",
+        "Refute",
+        "Concede",
+        "Accolade"
+      ],
+      "correctIndex": 0,
+      "definition": "intended for or understood by only a small group; abstruse",
+      "word": "esoteric",
+      "contextVariant": 1
+    },
+    {
+      "question": "Evidence most nearly means:",
+      "choices": [
+        "The available facts indicating whether something is true; information used to establish facts",
+        "A short period of rest from something difficult; a temporary delay",
+        "To capture the fascinated attention of; to enchant",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 0,
+      "definition": "the available facts indicating whether something is true; information used to establish facts",
+      "word": "evidence"
+    },
+    {
+      "question": "The _____ capacity for language \u2014 the specific ability to acquire any human language from minimal exposure, present in all typical human infants \u2014 is the example the essay uses to establish the concept of a domain-specific, biologically specified ability.",
+      "choices": [
+        "Recalcitrant",
+        "Enthrall",
+        "Pernicious",
+        "Innate"
+      ],
+      "correctIndex": 3,
+      "definition": "inborn; existing from birth; natural, not acquired",
+      "word": "innate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Marginal most nearly means:",
+      "choices": [
+        "To keep someone away from other people; to isolate",
+        "Of secondary or minor importance; at the edge or boundary",
+        "Very weak or slight; of little substance; barely holding together",
+        "Inborn; existing from birth; natural, not acquired"
+      ],
+      "correctIndex": 1,
+      "definition": "of secondary or minor importance; at the edge or boundary",
+      "word": "marginal"
+    },
+    {
+      "question": "The _____ element of the coalition \u2014 the faction that refused to accept the negotiated compromise \u2014 had leverage disproportionate to its size because the compromise required unanimity, and the leverage was what the faction was using rather than what the essay had claimed it was using.",
+      "choices": [
+        "Dissuade",
+        "Ambiguous",
+        "Inapt",
+        "Recalcitrant"
+      ],
+      "correctIndex": 3,
+      "definition": "having an obstinately uncooperative attitude; stubbornly resistant",
+      "word": "recalcitrant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Respite most nearly means:",
+      "choices": [
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Intended for or understood by only a small group; abstruse",
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "A short period of rest from something difficult; a temporary delay"
+      ],
+      "correctIndex": 3,
+      "definition": "a short period of rest from something difficult; a temporary delay",
+      "word": "respite"
+    },
+    {
+      "question": "The _____ ing policy \u2014 changing direction with each new piece of evidence, each new political calculation \u2014 communicated not responsiveness but uncertainty, and the uncertainty was more costly than any single wrong direction would have been.",
+      "choices": [
+        "Vacillate",
+        "Credo",
+        "Temerity",
+        "Marginal"
+      ],
+      "correctIndex": 0,
+      "definition": "to waver between different opinions or actions; to fluctuate",
+      "word": "vacillate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Accolade most nearly means:",
+      "choices": [
+        "An award or privilege granted as recognition of excellence",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "To keep someone away from other people; to isolate",
+        "To yearn to possess something belonging to someone else"
+      ],
+      "correctIndex": 0,
+      "definition": "an award or privilege granted as recognition of excellence",
+      "word": "accolade"
+    },
+    {
+      "question": "The essay examines _____ evidence \u2014 evidence that can be read as supporting different, incompatible conclusions \u2014 and asks what methodological principles should govern the choice between interpretations when the evidence itself doesn't force one.",
+      "choices": [
+        "Vacillate",
+        "Respite",
+        "Ambiguous",
+        "Accolade"
+      ],
+      "correctIndex": 2,
+      "definition": "open to more than one interpretation; not having one obvious meaning",
+      "word": "ambiguous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Cerebral most nearly means:",
+      "choices": [
+        "Relating to the intellect; intellectual rather than emotional",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "Inborn; existing from birth; natural, not acquired",
+        "Having an obstinately uncooperative attitude; stubbornly resistant"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to the intellect; intellectual rather than emotional",
+      "word": "cerebral"
+    },
+    {
+      "question": "He _____ d the territory on the left flank of the argument in order to defend the center \u2014 a strategic retreat that his opponents read as weakness and that turned out to be the move that saved the core position.",
+      "choices": [
+        "Concede",
+        "Enthrall",
+        "Putrid",
+        "Sanctity"
+      ],
+      "correctIndex": 0,
+      "definition": "to admit that something is true or valid after resisting it; to yield or surrender",
+      "word": "concede",
+      "contextVariant": 3
+    },
+    {
+      "question": "Covet most nearly means:",
+      "choices": [
+        "To persuade someone not to take a course of action",
+        "Open to more than one interpretation; not having one obvious meaning",
+        "Relating to the intellect; intellectual rather than emotional",
+        "To yearn to possess something belonging to someone else"
+      ],
+      "correctIndex": 3,
+      "definition": "to yearn to possess something belonging to someone else",
+      "word": "covet"
+    },
+    {
+      "question": "The essay examines the _____ as a form \u2014 the explicit statement of belief that organizes practice \u2014 and asks whether the _____ precedes the practice (guiding it) or follows the practice (justifying it), finding that the relationship is more complicated than either account allows.",
+      "choices": [
+        "Cavalier",
+        "Credo",
+        "Tenuous",
+        "Accolade"
+      ],
+      "correctIndex": 1,
+      "definition": "a statement of the beliefs or aims that guide a person's actions; a creed",
+      "word": "credo",
+      "contextVariant": 2
+    },
+    {
+      "question": "Disconsolate most nearly means:",
+      "choices": [
+        "Unable to be comforted; deeply unhappy",
+        "Inborn; existing from birth; natural, not acquired",
+        "Not suitable or appropriate; not apt or fitting",
+        "An award or privilege granted as recognition of excellence"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to be comforted; deeply unhappy",
+      "word": "disconsolate"
+    },
+    {
+      "question": "The essay examines what _____ s audiences \u2014 what produces the absorption that makes the rest of the world temporarily unavailable \u2014 and identifies it as the specific combination of novelty and pattern that requires active engagement while providing enough structure to guide it.",
+      "choices": [
+        "Ambiguous",
+        "Sedate",
+        "Inapt",
+        "Enthrall"
+      ],
+      "correctIndex": 3,
+      "definition": "to capture the fascinated attention of; to enchant",
+      "word": "enthrall",
+      "contextVariant": 2
+    },
+    {
+      "question": "Foster most nearly means:",
+      "choices": [
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "Very weak or slight; of little substance; barely holding together",
+        "To persuade someone not to take a course of action",
+        "To encourage the development of something; to bring up a child not one's own"
+      ],
+      "correctIndex": 3,
+      "definition": "to encourage the development of something; to bring up a child not one's own",
+      "word": "foster"
+    },
+    {
+      "question": "The essay examines _____ institutional responses \u2014 the correct tool applied to the wrong problem \u2014 as a category of failure distinct from inadequate tools applied to the right problem, noting that each requires different corrections.",
+      "choices": [
+        "Recalcitrant",
+        "Mercenary",
+        "Putrid",
+        "Inapt"
+      ],
+      "correctIndex": 3,
+      "definition": "not suitable or appropriate; not apt or fitting",
+      "word": "inapt",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inhibit most nearly means:",
+      "choices": [
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "The state of being holy or sacred; ultimate importance and inviolability",
+        "To capture the fascinated attention of; to enchant"
+      ],
+      "correctIndex": 1,
+      "definition": "to hinder or restrain an action or process; to make someone feel constrained",
+      "word": "inhibit"
+    },
+    {
+      "question": "She was not _____ \u2014 money mattered to her in the normal way, not in the organizing way \u2014 and the offer that was supposed to change her decision didn't, because what she was actually deciding about was not available for purchase.",
+      "choices": [
+        "Cavalier",
+        "Pernicious",
+        "Inapt",
+        "Mercenary"
+      ],
+      "correctIndex": 3,
+      "definition": "primarily concerned with money; motivated by greed rather than principle",
+      "word": "mercenary",
+      "contextVariant": 3
+    },
+    {
+      "question": "Pernicious most nearly means:",
+      "choices": [
+        "To waver between different opinions or actions; to fluctuate",
+        "An award or privilege granted as recognition of excellence",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "Unable to be comforted; deeply unhappy"
+      ],
+      "correctIndex": 2,
+      "definition": "having a harmful effect, especially in a gradual or subtle way; deadly",
+      "word": "pernicious"
+    },
+    {
+      "question": "The _____ conditions in the facility were documented in photographs that the agency then sought to suppress \u2014 the documentation of the _____ ness being treated as a greater problem than the _____ ness itself.",
+      "choices": [
+        "Cerebral",
+        "Putrid",
+        "Concede",
+        "Enthrall"
+      ],
+      "correctIndex": 1,
+      "definition": "decomposed and smelling very bad; morally reprehensible",
+      "word": "putrid",
+      "contextVariant": 3
+    },
+    {
+      "question": "Refute most nearly means:",
+      "choices": [
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "Intended for or understood by only a small group; abstruse"
+      ],
+      "correctIndex": 2,
+      "definition": "to prove a statement or person to be wrong; to deny or contradict",
+      "word": "refute"
+    },
+    {
+      "question": "She had organized her professional life around the _____ of her time for thinking \u2014 the blocks protected, the interruptions refused, the cost of the protection visible in relationships that required the availability she was reserving for the work.",
+      "choices": [
+        "Sanctity",
+        "Cerebral",
+        "Inhibit",
+        "Tenuous"
+      ],
+      "correctIndex": 0,
+      "definition": "the state of being holy or sacred; ultimate importance and inviolability",
+      "word": "sanctity",
+      "contextVariant": 3
+    },
+    {
+      "question": "Seclude most nearly means:",
+      "choices": [
+        "An award or privilege granted as recognition of excellence",
+        "To keep someone away from other people; to isolate",
+        "To yearn to possess something belonging to someone else",
+        "A short period of rest from something difficult; a temporary delay"
+      ],
+      "correctIndex": 1,
+      "definition": "to keep someone away from other people; to isolate",
+      "word": "seclude"
+    },
+    {
+      "question": "The patient was _____ d for the procedure not because the procedure required it but because the patient's anxiety made it necessary \u2014 a decision that the clinical notes recorded as a medical judgment and that was partly a management decision.",
+      "choices": [
+        "Sedate",
+        "Marginal",
+        "Foster",
+        "Inhibit"
+      ],
+      "correctIndex": 0,
+      "definition": "calm and dignified; to administer a sedative drug to",
+      "word": "sedate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Temerity most nearly means:",
+      "choices": [
+        "Excessive confidence or boldness; audacity",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "An award or privilege granted as recognition of excellence"
+      ],
+      "correctIndex": 0,
+      "definition": "excessive confidence or boldness; audacity",
+      "word": "temerity"
+    },
+    {
+      "question": "Her _____ grip on the argument \u2014 the sense that she was holding something together that kept trying to come apart \u2014 was the signal she had learned to recognize as an indication that the argument needed more work rather than better presentation.",
+      "choices": [
+        "Respite",
+        "Putrid",
+        "Abandon",
+        "Tenuous"
+      ],
+      "correctIndex": 3,
+      "definition": "very weak or slight; of little substance; barely holding together",
+      "word": "tenuous",
+      "contextVariant": 3
+    }
+  ]
+}

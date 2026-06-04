@@ -1,0 +1,380 @@
+{
+  "day": 103,
+  "questions": [
+    {
+      "question": "Adversary most nearly means:",
+      "choices": [
+        "Mercy; lenience",
+        "An opponent; an enemy",
+        "Loud and harsh; grating",
+        "A threat; a danger"
+      ],
+      "correctIndex": 1,
+      "definition": "an opponent; an enemy",
+      "word": "adversary"
+    },
+    {
+      "question": "A robust dataset can _____ or challenge a hypothesis with equal validity \u2014 the scientist's job is to report what the data shows, not to decide in advance what the answer should be.",
+      "choices": [
+        "Affirm",
+        "Candor",
+        "Finesse",
+        "Discord"
+      ],
+      "correctIndex": 0,
+      "definition": "to state firmly; to confirm",
+      "word": "affirm",
+      "contextVariant": 5
+    },
+    {
+      "question": "Audacious most nearly means:",
+      "choices": [
+        "Changing quickly; inconsistent",
+        "Sadly longing; reflective",
+        "Bold; daring",
+        "Loud and harsh; grating"
+      ],
+      "correctIndex": 2,
+      "definition": "bold; daring",
+      "word": "audacious"
+    },
+    {
+      "question": "The oil spill left a visible _____ across twelve miles of coastline, killing the intertidal ecosystem and making the shoreline unusable for tourism or fishing for years.",
+      "choices": [
+        "Fickle",
+        "Dread",
+        "Blight",
+        "Tyranny"
+      ],
+      "correctIndex": 2,
+      "definition": "to damage or ruin; a harmful condition",
+      "word": "blight",
+      "contextVariant": 5
+    },
+    {
+      "question": "Candor most nearly means:",
+      "choices": [
+        "Honesty; openness",
+        "Great fear; to fear intensely",
+        "To make young or fresh again; to renew",
+        "To state firmly; to confirm"
+      ],
+      "correctIndex": 0,
+      "definition": "honesty; openness",
+      "word": "candor"
+    },
+    {
+      "question": "The essay uses _____ loyalty as a metaphor for unconditional trust \u2014 the kind that does not require explanation, does not keep score, and does not flinch when the cost becomes clear.",
+      "choices": [
+        "Fickle",
+        "Canine",
+        "Clemency",
+        "Strident"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to dogs",
+      "word": "canine",
+      "contextVariant": 5
+    },
+    {
+      "question": "Clairvoyant most nearly means:",
+      "choices": [
+        "To damage or ruin; a harmful condition",
+        "Able to foresee; seemingly psychic",
+        "Vague; unclear",
+        "Great fear; to fear intensely"
+      ],
+      "correctIndex": 1,
+      "definition": "able to foresee; seemingly psychic",
+      "word": "clairvoyant"
+    },
+    {
+      "question": "A plea for _____ does not erase guilt, but it invites the court to consider whether the full weight of punishment serves justice or merely satisfies anger.",
+      "choices": [
+        "Fickle",
+        "Surmise",
+        "Clemency",
+        "Blight"
+      ],
+      "correctIndex": 2,
+      "definition": "mercy; lenience",
+      "word": "clemency",
+      "contextVariant": 5
+    },
+    {
+      "question": "Discord most nearly means:",
+      "choices": [
+        "Treacherous; disloyal",
+        "Vague; unclear",
+        "Conflict; lack of harmony",
+        "Honesty; openness"
+      ],
+      "correctIndex": 2,
+      "definition": "conflict; lack of harmony",
+      "word": "discord"
+    },
+    {
+      "question": "He tried not to _____ the conversation he needed to have with his parents, telling himself it was necessary and that avoiding it would only make things worse \u2014 but he kept delaying.",
+      "choices": [
+        "Tyranny",
+        "Blight",
+        "Resilient",
+        "Dread"
+      ],
+      "correctIndex": 3,
+      "definition": "great fear; to fear intensely",
+      "word": "dread",
+      "contextVariant": 5
+    },
+    {
+      "question": "Encumber most nearly means:",
+      "choices": [
+        "Able to foresee; seemingly psychic",
+        "An opponent; an enemy",
+        "Cruel, oppressive rule",
+        "To burden; to weigh down"
+      ],
+      "correctIndex": 3,
+      "definition": "to burden; to weigh down",
+      "word": "encumber"
+    },
+    {
+      "question": "She feared her own confidence was _____: it surged when things were going well but collapsed entirely at the first setback, which made long projects particularly difficult to sustain.",
+      "choices": [
+        "Scarce",
+        "Menace",
+        "Perfidious",
+        "Fickle"
+      ],
+      "correctIndex": 3,
+      "definition": "changing quickly; inconsistent",
+      "word": "fickle",
+      "contextVariant": 5
+    },
+    {
+      "question": "Finesse most nearly means:",
+      "choices": [
+        "Treacherous; disloyal",
+        "Skillful handling; subtle strategy",
+        "Dull; without energy",
+        "So small it can be ignored"
+      ],
+      "correctIndex": 1,
+      "definition": "skillful handling; subtle strategy",
+      "word": "finesse"
+    },
+    {
+      "question": "The complaint wasn't _____ at all \u2014 underneath what looked like a petty grievance was a pattern of behavior that, once investigated, turned out to be consistent and serious.",
+      "choices": [
+        "Frivolous",
+        "Rejuvenate",
+        "Finesse",
+        "Discord"
+      ],
+      "correctIndex": 0,
+      "definition": "not serious; trivial",
+      "word": "frivolous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Lackluster most nearly means:",
+      "choices": [
+        "Rare; in short supply",
+        "Dull; without energy",
+        "Conflict; lack of harmony",
+        "Cruel, oppressive rule"
+      ],
+      "correctIndex": 1,
+      "definition": "dull; without energy",
+      "word": "lackluster"
+    },
+    {
+      "question": "The approaching storm posed a serious _____ to the coastal homes built on sand rather than bedrock \u2014 the sea wall looked reassuring right up until it was overtopped.",
+      "choices": [
+        "Clairvoyant",
+        "Menace",
+        "Lackluster",
+        "Candor"
+      ],
+      "correctIndex": 1,
+      "definition": "a threat; a danger",
+      "word": "menace",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nebulous most nearly means:",
+      "choices": [
+        "Skillful handling; subtle strategy",
+        "Dull; without energy",
+        "Loud and harsh; grating",
+        "Vague; unclear"
+      ],
+      "correctIndex": 3,
+      "definition": "vague; unclear",
+      "word": "nebulous"
+    },
+    {
+      "question": "His role in the final outcome was essentially _____, since the major decisions had already been made before he joined the project, and his suggestions changed none of them.",
+      "choices": [
+        "Negligible",
+        "Clairvoyant",
+        "Encumber",
+        "Menace"
+      ],
+      "correctIndex": 0,
+      "definition": "so small it can be ignored",
+      "word": "negligible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ossify most nearly means:",
+      "choices": [
+        "A threat; a danger",
+        "To calm or bring under control; to conquer",
+        "To become rigid or fixed; to harden",
+        "To guess from limited evidence"
+      ],
+      "correctIndex": 2,
+      "definition": "to become rigid or fixed; to harden",
+      "word": "ossify"
+    },
+    {
+      "question": "They came to fear the _____ clause buried in the contract: it allowed the partner to terminate the agreement without notice, taking the customer list and the intellectual property with them.",
+      "choices": [
+        "Blight",
+        "Affirm",
+        "Audacious",
+        "Perfidious"
+      ],
+      "correctIndex": 3,
+      "definition": "treacherous; disloyal",
+      "word": "perfidious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Preempt most nearly means:",
+      "choices": [
+        "Rare; in short supply",
+        "Relating to dogs",
+        "To act before; to prevent by acting first",
+        "Bold; daring"
+      ],
+      "correctIndex": 2,
+      "definition": "to act before; to prevent by acting first",
+      "word": "preempt"
+    },
+    {
+      "question": "The coach introduced entirely new drills in the second half of the season to _____ a team that had grown stale, complacent, and visibly bored with their own routine.",
+      "choices": [
+        "Fickle",
+        "Blight",
+        "Adversary",
+        "Rejuvenate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make young or fresh again; to renew",
+      "word": "rejuvenate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Resilient most nearly means:",
+      "choices": [
+        "Skillful handling; subtle strategy",
+        "Sadly longing; reflective",
+        "Able to recover quickly; tough",
+        "To state firmly; to confirm"
+      ],
+      "correctIndex": 2,
+      "definition": "able to recover quickly; tough",
+      "word": "resilient"
+    },
+    {
+      "question": "Food was so _____ during the siege that families rationed a single loaf across a week, and even that became difficult to find in the third month.",
+      "choices": [
+        "Scarce",
+        "Dread",
+        "Affirm",
+        "Turbulent"
+      ],
+      "correctIndex": 0,
+      "definition": "rare; in short supply",
+      "word": "scarce",
+      "contextVariant": 4
+    },
+    {
+      "question": "Strident most nearly means:",
+      "choices": [
+        "Loud and harsh; grating",
+        "To guess from limited evidence",
+        "Treacherous; disloyal",
+        "Dull; without energy"
+      ],
+      "correctIndex": 0,
+      "definition": "loud and harsh; grating",
+      "word": "strident"
+    },
+    {
+      "question": "Soft music and dim lighting helped _____ the anxious child, gradually lowering the intensity of the environment until she could breathe normally and stop crying.",
+      "choices": [
+        "Affirm",
+        "Resilient",
+        "Audacious",
+        "Subdue"
+      ],
+      "correctIndex": 3,
+      "definition": "to calm or bring under control; to conquer",
+      "word": "subdue",
+      "contextVariant": 4
+    },
+    {
+      "question": "Surmise most nearly means:",
+      "choices": [
+        "To guess from limited evidence",
+        "To act before; to prevent by acting first",
+        "Dull; without energy",
+        "To calm or bring under control; to conquer"
+      ],
+      "correctIndex": 0,
+      "definition": "to guess from limited evidence",
+      "word": "surmise"
+    },
+    {
+      "question": "The sea was too _____ to sail \u2014 eight-foot swells, sixty-knot winds, and visibility down to fifty meters \u2014 conditions that would have been dangerous even for a vessel twice the size.",
+      "choices": [
+        "Encumber",
+        "Clairvoyant",
+        "Dread",
+        "Turbulent"
+      ],
+      "correctIndex": 3,
+      "definition": "stormy; chaotic; unstable",
+      "word": "turbulent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Tyranny most nearly means:",
+      "choices": [
+        "A threat; a danger",
+        "To act before; to prevent by acting first",
+        "Cruel, oppressive rule",
+        "Stormy; chaotic; unstable"
+      ],
+      "correctIndex": 2,
+      "definition": "cruel, oppressive rule",
+      "word": "tyranny"
+    },
+    {
+      "question": "His _____ tone when he talked about the old neighborhood told the interviewer that what he felt wasn't nostalgia for buildings, but grief for who he'd been when he lived there.",
+      "choices": [
+        "Wistful",
+        "Strident",
+        "Candor",
+        "Turbulent"
+      ],
+      "correctIndex": 0,
+      "definition": "sadly longing; reflective",
+      "word": "wistful",
+      "contextVariant": 5
+    }
+  ]
+}

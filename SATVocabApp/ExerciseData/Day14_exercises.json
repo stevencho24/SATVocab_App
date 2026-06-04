@@ -1,0 +1,630 @@
+{
+  "day": 14,
+  "questions": [
+    {
+      "question": "For years, poor drainage and frost heave had quietly ______ the farmhouse foundation, weakening load-bearing walls until hairline cracks spidered across the upstairs plaster.",
+      "choices": [
+        "Ingenuous",
+        "Laconic",
+        "Undermine",
+        "Tangible"
+      ],
+      "correctIndex": 2,
+      "definition": "to weaken gradually or secretly",
+      "word": "undermine",
+      "contextVariant": 5
+    },
+    {
+      "question": "Rancorous most nearly means:",
+      "choices": [
+        "Rapid increase in number or spread",
+        "Characterized by bitter resentment",
+        "Agreement or harmony between people or things",
+        "Sedate, respectable, and unadventurous"
+      ],
+      "correctIndex": 1,
+      "definition": "characterized by bitter resentment",
+      "word": "rancorous"
+    },
+    {
+      "question": "At the reunion banquet, the veteran's ______ toast raised a chipped glass and offered only, 'To those who didn't come home,' leaving the room in silence longer than any speech could have.",
+      "choices": [
+        "Subsidize",
+        "Laconic",
+        "Cryptic",
+        "Despot"
+      ],
+      "correctIndex": 1,
+      "definition": "using very few words",
+      "word": "laconic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Aesthetic most nearly means:",
+      "choices": [
+        "Humorously coarse or irreverent",
+        "Relating to beauty or artistic taste",
+        "Old-fashioned; out of date",
+        "Requiring much effort; painstaking"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to beauty or artistic taste",
+      "word": "aesthetic"
+    },
+    {
+      "question": "Antiquated most nearly means:",
+      "choices": [
+        "Humorously coarse or irreverent",
+        "Unable to exist or work together",
+        "Very attentive to detail; hard to please",
+        "Old-fashioned; out of date"
+      ],
+      "correctIndex": 3,
+      "definition": "old-fashioned; out of date",
+      "word": "antiquated"
+    },
+    {
+      "question": "After the stillbirth, her grief felt ______ to friends who stood nearby with casseroles, knowing any sentence starting 'at least' would shrink a loss that had no tidy moral.",
+      "choices": [
+        "Ineffable",
+        "Detractor",
+        "Pervasive",
+        "Subsidize"
+      ],
+      "correctIndex": 0,
+      "definition": "too great or sacred to be expressed in words",
+      "word": "ineffable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Obsequious most nearly means:",
+      "choices": [
+        "To support financially, often by a government",
+        "Unable to exist or work together",
+        "Excessively eager to please or obey",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively eager to please or obey",
+      "word": "obsequious"
+    },
+    {
+      "question": "After midnight calls from counsel, the exhausted board chose to ______ quietly, signing the hostile merger rather than burn cash fighting institutional shareholders in Delaware court.",
+      "choices": [
+        "Improvident",
+        "Ingenuous",
+        "Acquiesce",
+        "Undermine"
+      ],
+      "correctIndex": 2,
+      "definition": "to accept or agree without protest",
+      "word": "acquiesce",
+      "contextVariant": 3
+    },
+    {
+      "question": "The new COO ran leadership workshops aimed at building a more ______ culture—one where product, legal, and sales actually shared customer data instead of guarding spreadsheets like private fortresses.",
+      "choices": [
+        "Ineffable",
+        "Cohesive",
+        "Ribald",
+        "Detractor"
+      ],
+      "correctIndex": 1,
+      "definition": "forming a united whole; sticking together",
+      "word": "cohesive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Engaged but honest, they admitted their life ambitions were emotionally ______: she yearned to restore her grandparents' orchard remotely while he chased promotions in glass downtown towers.",
+      "choices": [
+        "Incompatible",
+        "Proliferation",
+        "Cryptic",
+        "Pervasive"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to exist or work together",
+      "word": "incompatible",
+      "contextVariant": 3
+    },
+    {
+      "question": "Graduate students mistook obscurity for ______, packing conference papers with jargon that hid weaker arguments than their peers' plainspoken drafts.",
+      "choices": [
+        "Profundity",
+        "Undermine",
+        "Solemn",
+        "Pervasive"
+      ],
+      "correctIndex": 0,
+      "definition": "great depth of meaning or insight",
+      "word": "profundity",
+      "contextVariant": 5
+    },
+    {
+      "question": "During conservatory juries, master teachers spoke of elusive ______ between ear and hand, that rare hour when études stop feeling like math and start singing without conscious effort.",
+      "choices": [
+        "Detrimental",
+        "Staid",
+        "Pedestrian",
+        "Concord"
+      ],
+      "correctIndex": 3,
+      "definition": "agreement or harmony between people or things",
+      "word": "concord",
+      "contextVariant": 3
+    },
+    {
+      "question": "Divergent most nearly means:",
+      "choices": [
+        "Not providing for the future; wasteful",
+        "Self-satisfied to a fault; smug",
+        "Wise and discerning; shrewd",
+        "Moving apart; differing from a standard"
+      ],
+      "correctIndex": 3,
+      "definition": "moving apart; differing from a standard",
+      "word": "divergent"
+    },
+    {
+      "question": "Emulate most nearly means:",
+      "choices": [
+        "To imitate with effort to equal or surpass",
+        "Capable of being touched; real",
+        "Excessively eager to please or obey",
+        "Characterized by bitter resentment"
+      ],
+      "correctIndex": 0,
+      "definition": "to imitate with effort to equal or surpass",
+      "word": "emulate"
+    },
+    {
+      "question": "Traffic engineers insist good highway signage must be ______: drivers hurtling at seventy miles per hour need to grasp a merge warning in the second before they pass the gantry.",
+      "choices": [
+        "Fastidious",
+        "Abase",
+        "Succinct",
+        "Antiquated"
+      ],
+      "correctIndex": 2,
+      "definition": "expressed clearly in few words",
+      "word": "succinct",
+      "contextVariant": 4
+    },
+    {
+      "question": "Fluid most nearly means:",
+      "choices": [
+        "Smooth and flowing; able to change readily",
+        "Characterized by bitter resentment",
+        "Great joy and celebration",
+        "Spreading widely throughout"
+      ],
+      "correctIndex": 0,
+      "definition": "smooth and flowing; able to change readily",
+      "word": "fluid"
+    },
+    {
+      "question": "Facing walkouts at previews, the playwright defended her ______ Restoration dialogue as historically accurate to tavern speech, not merely modern shock value dressed in petticoats.",
+      "choices": [
+        "Detrimental",
+        "Ribald",
+        "Solemn",
+        "Ingenuous"
+      ],
+      "correctIndex": 1,
+      "definition": "humorously coarse or irreverent",
+      "word": "ribald",
+      "contextVariant": 3
+    },
+    {
+      "question": "Retired from finance, he passed evenings on ______ chess puzzles that required weeks of algebraic notation before a single satisfying breakthrough move revealed itself.",
+      "choices": [
+        "Emulate",
+        "Exotic",
+        "Ribald",
+        "Abstruse"
+      ],
+      "correctIndex": 3,
+      "definition": "hard to understand; obscure",
+      "word": "abstruse",
+      "contextVariant": 5
+    },
+    {
+      "question": "At the dig site, senior archaeologists dismissed cable-news ______ that the coastal ruin was Atlantis, demanding stratigraphy and carbon dates instead of drone footage.",
+      "choices": [
+        "Churlish",
+        "Speculation",
+        "Sagacious",
+        "Abstruse"
+      ],
+      "correctIndex": 1,
+      "definition": "theory without firm evidence; risky investment",
+      "word": "speculation",
+      "contextVariant": 4
+    },
+    {
+      "question": "Improvident most nearly means:",
+      "choices": [
+        "Rapid increase in number or spread",
+        "Old-fashioned; out of date",
+        "Not providing for the future; wasteful",
+        "Humorously coarse or irreverent"
+      ],
+      "correctIndex": 2,
+      "definition": "not providing for the future; wasteful",
+      "word": "improvident"
+    },
+    {
+      "question": "Investigative podcasts compared the tech CEO to a corner-office ______, surrounded by VPs too scared to deliver bad quarterly news until a short-seller published leaked spreadsheets.",
+      "choices": [
+        "Abase",
+        "Subsidize",
+        "Sagacious",
+        "Despot"
+      ],
+      "correctIndex": 3,
+      "definition": "a ruler with absolute, often cruel power",
+      "word": "despot",
+      "contextVariant": 3
+    },
+    {
+      "question": "The legacy compiler spat out an ______ error code; bleary engineers spent a full day tracing stack logs before discovering the culprit was a one-character typo in a header path.",
+      "choices": [
+        "Cryptic",
+        "Fluid",
+        "Adroit",
+        "Sagacious"
+      ],
+      "correctIndex": 0,
+      "definition": "mysterious or obscure in meaning",
+      "word": "cryptic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pervasive most nearly means:",
+      "choices": [
+        "To weaken gradually or secretly",
+        "To accept or agree without protest",
+        "Obviously offensive; glaring",
+        "Spreading widely throughout"
+      ],
+      "correctIndex": 3,
+      "definition": "spreading widely throughout",
+      "word": "pervasive"
+    },
+    {
+      "question": "Kneeling for staged forgiveness beside a sponsor's logo, the talk-show host seemed to ______ himself before millions—an image that shocked viewers who remembered his war-correspondent career.",
+      "choices": [
+        "Abase",
+        "Euphemism",
+        "Detractor",
+        "Complacent"
+      ],
+      "correctIndex": 0,
+      "definition": "to lower in rank, prestige, or self-respect",
+      "word": "abase",
+      "contextVariant": 5
+    },
+    {
+      "question": "After the municipal water report came back clean, paying six dollars for branded bottled water at the stadium struck her as morally ______ when refill stations stood fifty feet away.",
+      "choices": [
+        "Solemn",
+        "Ludicrous",
+        "Pervasive",
+        "Jubilation"
+      ],
+      "correctIndex": 1,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Acclaim most nearly means:",
+      "choices": [
+        "Enthusiastic public praise",
+        "To imitate with effort to equal or surpass",
+        "Ordinary; lacking imagination",
+        "Unhealthily fixated on death or unpleasant topics"
+      ],
+      "correctIndex": 0,
+      "definition": "enthusiastic public praise",
+      "word": "acclaim"
+    },
+    {
+      "question": "Burnt by yes-men, angel investors sought ______ counsel from advisers willing to torch half the slides in a glossy pitch deck instead of praising imaginary addressable markets.",
+      "choices": [
+        "Sagacious",
+        "Tangible",
+        "Cryptic",
+        "Abase"
+      ],
+      "correctIndex": 0,
+      "definition": "wise and discerning; shrewd",
+      "word": "sagacious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Complacent most nearly means:",
+      "choices": [
+        "To accept or agree without protest",
+        "Mysterious or obscure in meaning",
+        "Clever and skillful in action",
+        "Self-satisfied to a fault; smug"
+      ],
+      "correctIndex": 3,
+      "definition": "self-satisfied to a fault; smug",
+      "word": "complacent"
+    },
+    {
+      "question": "Rebuilding savings after bankruptcy, she took a deliberately ______ approach to household budgeting, logging every grocery receipt in a spreadsheet instead of relying on ballpark estimates.",
+      "choices": [
+        "Succinct",
+        "Detractor",
+        "Proliferation",
+        "Laborious"
+      ],
+      "correctIndex": 3,
+      "definition": "requiring much effort; painstaking",
+      "word": "laborious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Incisive most nearly means:",
+      "choices": [
+        "Not providing for the future; wasteful",
+        "Clear and sharp; penetrating in thought",
+        "Absurd; ridiculous",
+        "Obviously offensive; glaring"
+      ],
+      "correctIndex": 1,
+      "definition": "clear and sharp; penetrating in thought",
+      "word": "incisive"
+    },
+    {
+      "question": "Fastidious most nearly means:",
+      "choices": [
+        "Moving apart; differing from a standard",
+        "Rude; mean-spirited",
+        "Unable to exist or work together",
+        "Very attentive to detail; hard to please"
+      ],
+      "correctIndex": 3,
+      "definition": "very attentive to detail; hard to please",
+      "word": "fastidious"
+    },
+    {
+      "question": "Morbid most nearly means:",
+      "choices": [
+        "Great depth of meaning or insight",
+        "Expressed clearly in few words",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Showing a disrespectful attitude; belittling"
+      ],
+      "correctIndex": 2,
+      "definition": "unhealthily fixated on death or unpleasant topics",
+      "word": "morbid"
+    },
+    {
+      "question": "Pedestrian most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "A ruler with absolute, often cruel power",
+        "Characterized by bitter resentment",
+        "Ordinary; lacking imagination"
+      ],
+      "correctIndex": 3,
+      "definition": "ordinary; lacking imagination",
+      "word": "pedestrian"
+    },
+    {
+      "question": "Jubilation most nearly means:",
+      "choices": [
+        "Agreement or harmony between people or things",
+        "Great joy and celebration",
+        "To support financially, often by a government",
+        "Rapid increase in number or spread"
+      ],
+      "correctIndex": 1,
+      "definition": "great joy and celebration",
+      "word": "jubilation"
+    },
+    {
+      "question": "Flagrant most nearly means:",
+      "choices": [
+        "Characterized by bitter resentment",
+        "Obviously offensive; glaring",
+        "Unhealthily fixated on death or unpleasant topics",
+        "To imitate with effort to equal or surpass"
+      ],
+      "correctIndex": 1,
+      "definition": "obviously offensive; glaring",
+      "word": "flagrant"
+    },
+    {
+      "question": "The cartoonist insisted the caricature wasn't ______, but immigrant-rights groups read the exaggerated features and speech bubbles as a racial slur and organized a boycott of the paper.",
+      "choices": [
+        "Derogatory",
+        "Emulate",
+        "Laconic",
+        "Pedestrian"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a disrespectful attitude; belittling",
+      "word": "derogatory",
+      "contextVariant": 4
+    },
+    {
+      "question": "Detractor most nearly means:",
+      "choices": [
+        "One who belittles or disparages",
+        "Requiring much effort; painstaking",
+        "To imitate with effort to equal or surpass",
+        "Absurd; ridiculous"
+      ],
+      "correctIndex": 0,
+      "definition": "one who belittles or disparages",
+      "word": "detractor"
+    },
+    {
+      "question": "Cardiac rehab nurses pointed out that the benefits of daily walking became ______ within weeks when home cuffs showed measurably lower morning blood pressure printed on graph paper.",
+      "choices": [
+        "Ludicrous",
+        "Abase",
+        "Connoisseur",
+        "Tangible"
+      ],
+      "correctIndex": 3,
+      "definition": "capable of being touched; real",
+      "word": "tangible",
+      "contextVariant": 3
+    },
+    {
+      "question": "Subsidize most nearly means:",
+      "choices": [
+        "Great depth of meaning or insight",
+        "Theory without firm evidence; risky investment",
+        "To support financially, often by a government",
+        "Harmful; causing damage"
+      ],
+      "correctIndex": 2,
+      "definition": "to support financially, often by a government",
+      "word": "subsidize"
+    },
+    {
+      "question": "Exotic most nearly means:",
+      "choices": [
+        "Foreign; strikingly unusual",
+        "Moving apart; differing from a standard",
+        "Sedate, respectable, and unadventurous",
+        "Wise and discerning; shrewd"
+      ],
+      "correctIndex": 0,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Ingenuous most nearly means:",
+      "choices": [
+        "Not providing for the future; wasteful",
+        "Clever and skillful in action",
+        "Too great or sacred to be expressed in words",
+        "Innocent or naive; frank"
+      ],
+      "correctIndex": 3,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    },
+    {
+      "question": "On paper the finance conference looked ______—gray suits, hotel ballroom carpeting, endless bottled water—but billion-dollar acquisitions still closed in whispered hallway conversations between sessions.",
+      "choices": [
+        "Detrimental",
+        "Cohesive",
+        "Fluid",
+        "Staid"
+      ],
+      "correctIndex": 3,
+      "definition": "sedate, respectable, and unadventurous",
+      "word": "staid",
+      "contextVariant": 4
+    },
+    {
+      "question": "During the outbreak, epidemiologists watched the ______ of vaccine misinformation on encrypted chats outpace understaffed moderators who could barely slow duplicate posts, let alone erase them.",
+      "choices": [
+        "Proliferation",
+        "Pedestrian",
+        "Cohesive",
+        "Divergent"
+      ],
+      "correctIndex": 0,
+      "definition": "rapid increase in number or spread",
+      "word": "proliferation",
+      "contextVariant": 3
+    },
+    {
+      "question": "Adroit most nearly means:",
+      "choices": [
+        "Using very few words",
+        "Clever and skillful in action",
+        "Very attentive to detail; hard to please",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 1,
+      "definition": "clever and skillful in action",
+      "word": "adroit"
+    },
+    {
+      "question": "Comprehend most nearly means:",
+      "choices": [
+        "To grasp mentally; understand fully",
+        "Clear and sharp; penetrating in thought",
+        "Agreement or harmony between people or things",
+        "Rude; mean-spirited"
+      ],
+      "correctIndex": 0,
+      "definition": "to grasp mentally; understand fully",
+      "word": "comprehend"
+    },
+    {
+      "question": "Facing a skeptical suburb, the city council favored the budget ______ 'revenue enhancement' because blunt talk of a 'tax hike' had tested disastrously in last year's focus groups.",
+      "choices": [
+        "Euphemism",
+        "Fastidious",
+        "Adroit",
+        "Subsidize"
+      ],
+      "correctIndex": 0,
+      "definition": "a mild or indirect word substituted for a harsh one",
+      "word": "euphemism",
+      "contextVariant": 5
+    },
+    {
+      "question": "Connoisseur most nearly means:",
+      "choices": [
+        "An expert judge in matters of taste",
+        "A ruler with absolute, often cruel power",
+        "Clear and sharp; penetrating in thought",
+        "Mysterious or obscure in meaning"
+      ],
+      "correctIndex": 0,
+      "definition": "an expert judge in matters of taste",
+      "word": "connoisseur"
+    },
+    {
+      "question": "For many first-generation students, commencement was less a party than a ______ handoff—relatives in borrowed suits, financial-aid exit interviews, the moment childhood formally ended in paperwork.",
+      "choices": [
+        "Fastidious",
+        "Pedestrian",
+        "Concord",
+        "Solemn"
+      ],
+      "correctIndex": 3,
+      "definition": "serious and dignified; formal",
+      "word": "solemn",
+      "contextVariant": 5
+    },
+    {
+      "question": "Employees soon realized the conglomerate merger was ______ to real innovation, burying promising prototypes under legal review layers that rewarded only the safest incremental tweaks.",
+      "choices": [
+        "Tangible",
+        "Incisive",
+        "Detrimental",
+        "Detractor"
+      ],
+      "correctIndex": 2,
+      "definition": "harmful; causing damage",
+      "word": "detrimental",
+      "contextVariant": 5
+    },
+    {
+      "question": "Churlish most nearly means:",
+      "choices": [
+        "Serious and dignified; formal",
+        "Very attentive to detail; hard to please",
+        "Characterized by bitter resentment",
+        "Rude; mean-spirited"
+      ],
+      "correctIndex": 3,
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    }
+  ]
+}

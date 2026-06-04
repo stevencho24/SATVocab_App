@@ -1,0 +1,255 @@
+{
+  "day": 38,
+  "questions": [
+    {
+      "question": "Adamant most nearly means:",
+      "choices": [
+        "To imitate closely, often to ridicule or copy",
+        "To create or perform without preparation",
+        "Annoying; irritating",
+        "Unyielding; refusing to change one\u2019s mind"
+      ],
+      "correctIndex": 3,
+      "definition": "unyielding; refusing to change one\u2019s mind",
+      "word": "adamant"
+    },
+    {
+      "question": "New ventilation systems helped _____ the air quality in classrooms near the highway.",
+      "choices": [
+        "Proscribe",
+        "Ameliorate",
+        "Contend",
+        "Imbue"
+      ],
+      "correctIndex": 1,
+      "definition": "to make better; to improve",
+      "word": "ameliorate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Bemuse most nearly means:",
+      "choices": [
+        "To confuse; to bewilder",
+        "To create or perform without preparation",
+        "To respect deeply; to venerate",
+        "Unyielding; refusing to change one\u2019s mind"
+      ],
+      "correctIndex": 0,
+      "definition": "to confuse; to bewilder",
+      "word": "bemuse"
+    },
+    {
+      "question": "As the main _____ of the scholarship fund, she could finally afford textbooks and rent.",
+      "choices": [
+        "Beneficiary",
+        "Mimic",
+        "Lucid",
+        "Irksome"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who receives benefits or profits",
+      "word": "beneficiary",
+      "contextVariant": 1
+    },
+    {
+      "question": "Cadence most nearly means:",
+      "choices": [
+        "A rhythmic flow of sounds; beat",
+        "To create or perform without preparation",
+        "Impossible to doubt; unquestionable",
+        "Unyielding; refusing to change one\u2019s mind"
+      ],
+      "correctIndex": 0,
+      "definition": "a rhythmic flow of sounds; beat",
+      "word": "cadence"
+    },
+    {
+      "question": "The director tried to _____ the scene with tension by cutting the music and slowing the camera.",
+      "choices": [
+        "Proscribe",
+        "Imbue",
+        "Indubitable",
+        "Intractable"
+      ],
+      "correctIndex": 1,
+      "definition": "to fill or inspire with a quality or feeling",
+      "word": "imbue",
+      "contextVariant": 1
+    },
+    {
+      "question": "Irksome most nearly means:",
+      "choices": [
+        "Annoying; irritating",
+        "To summarize; to restate briefly",
+        "Excessively submissive; overly eager to please",
+        "To fill or inspire with a quality or feeling"
+      ],
+      "correctIndex": 0,
+      "definition": "annoying; irritating",
+      "word": "irksome"
+    },
+    {
+      "question": "Her explanation was so _____ that even students new to the topic could follow every step.",
+      "choices": [
+        "Ameliorate",
+        "Lucid",
+        "Imbue",
+        "Servile"
+      ],
+      "correctIndex": 1,
+      "definition": "clear and easy to understand",
+      "word": "lucid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Servile most nearly means:",
+      "choices": [
+        "To imitate closely, often to ridicule or copy",
+        "To fill or inspire with a quality or feeling",
+        "To respect deeply; to venerate",
+        "Excessively submissive; overly eager to please"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively submissive; overly eager to please",
+      "word": "servile"
+    },
+    {
+      "question": "A _____ shift in tone signaled that the author no longer trusted the narrator\u2019s account.",
+      "choices": [
+        "Mimic",
+        "Lucid",
+        "Subtle",
+        "Adamant"
+      ],
+      "correctIndex": 2,
+      "definition": "delicate or hard to notice; not obvious",
+      "word": "subtle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Contend most nearly means:",
+      "choices": [
+        "To argue; to struggle or compete",
+        "A person who receives benefits or profits",
+        "Clear and easy to understand",
+        "To make better; to improve"
+      ],
+      "correctIndex": 0,
+      "definition": "to argue; to struggle or compete",
+      "word": "contend"
+    },
+    {
+      "question": "The chef learned to _____ meals from whatever ingredients were left at the end of the night.",
+      "choices": [
+        "Subtle",
+        "Indubitable",
+        "Adamant",
+        "Improvise"
+      ],
+      "correctIndex": 3,
+      "definition": "to create or perform without preparation",
+      "word": "improvise",
+      "contextVariant": 2
+    },
+    {
+      "question": "Incompetent most nearly means:",
+      "choices": [
+        "Hard to control or solve; stubborn",
+        "To confuse; to bewilder",
+        "Not having the necessary skill; incapable",
+        "Delicate or hard to notice; not obvious"
+      ],
+      "correctIndex": 2,
+      "definition": "not having the necessary skill; incapable",
+      "word": "incompetent"
+    },
+    {
+      "question": "Her talent was _____; even rivals admitted she was the fastest runner on the team.",
+      "choices": [
+        "Beneficiary",
+        "Intractable",
+        "Indubitable",
+        "Incompetent"
+      ],
+      "correctIndex": 2,
+      "definition": "impossible to doubt; unquestionable",
+      "word": "indubitable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Intractable most nearly means:",
+      "choices": [
+        "Impossible to doubt; unquestionable",
+        "Hard to control or solve; stubborn",
+        "To decrease gradually; to diminish",
+        "Clear and easy to understand"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to control or solve; stubborn",
+      "word": "intractable"
+    },
+    {
+      "question": "Some students _____ the teacher\u2019s gestures, thinking it was funny until they saw her expression.",
+      "choices": [
+        "Improvise",
+        "Mimic",
+        "Contend",
+        "Subtle"
+      ],
+      "correctIndex": 1,
+      "definition": "to imitate closely, often to ridicule or copy",
+      "word": "mimic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Proscribe most nearly means:",
+      "choices": [
+        "To respect deeply; to venerate",
+        "To confuse; to bewilder",
+        "To forbid officially; to outlaw",
+        "To summarize; to restate briefly"
+      ],
+      "correctIndex": 2,
+      "definition": "to forbid officially; to outlaw",
+      "word": "proscribe"
+    },
+    {
+      "question": "The teacher had students _____ the argument to prove they understood the logic, not just the vocabulary.",
+      "choices": [
+        "Intractable",
+        "Ameliorate",
+        "Cadence",
+        "Recapitulate"
+      ],
+      "correctIndex": 3,
+      "definition": "to summarize; to restate briefly",
+      "word": "recapitulate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Revere most nearly means:",
+      "choices": [
+        "Excessively submissive; overly eager to please",
+        "To make better; to improve",
+        "To respect deeply; to venerate",
+        "A person who receives benefits or profits"
+      ],
+      "correctIndex": 2,
+      "definition": "to respect deeply; to venerate",
+      "word": "revere"
+    },
+    {
+      "question": "The moon seemed to _____ behind thin clouds, a pale coin fading in and out.",
+      "choices": [
+        "Wane",
+        "Mimic",
+        "Improvise",
+        "Irksome"
+      ],
+      "correctIndex": 0,
+      "definition": "to decrease gradually; to diminish",
+      "word": "wane",
+      "contextVariant": 2
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 107,
+  "questions": [
+    {
+      "question": "Affect most nearly means:",
+      "choices": [
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "Calm, peaceful, and untroubled; tranquil",
+        "To regard as probable; to act in advance of; to look forward to"
+      ],
+      "correctIndex": 1,
+      "definition": "to have an effect on; to touch the feelings of; also: an emotional state",
+      "word": "affect"
+    },
+    {
+      "question": "She was _____ before the presentation in the way of someone who cares about the outcome \u2014 a state she had learned to use rather than suppress, since the anxiety sharpened her attention in ways that calm would not have.",
+      "choices": [
+        "Rudimentary",
+        "Saturate",
+        "Apprehensive",
+        "Anticipate"
+      ],
+      "correctIndex": 2,
+      "definition": "anxious or fearful that something bad will happen",
+      "word": "apprehensive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conciliatory most nearly means:",
+      "choices": [
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Tired and bored from overexposure to something; cynically weary",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "Intended to make less angry or more friendly; seeking peace or agreement"
+      ],
+      "correctIndex": 3,
+      "definition": "intended to make less angry or more friendly; seeking peace or agreement",
+      "word": "conciliatory"
+    },
+    {
+      "question": "The proposal was _____ in the one thing the committee had specified as non-negotiable \u2014 a gap the proposers seemed unaware of, which raised questions about whether they had read the specification or understood what the committee was trying to accomplish.",
+      "choices": [
+        "Ungainly",
+        "Serene",
+        "Deficient",
+        "Apprehensive"
+      ],
+      "correctIndex": 2,
+      "definition": "not having enough of a required quality; lacking something essential",
+      "word": "deficient",
+      "contextVariant": 1
+    },
+    {
+      "question": "Infuse most nearly means:",
+      "choices": [
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "Involving or limited to basic principles; undeveloped or primitive",
+        "To fill something completely; to cause to absorb as much as possible",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones"
+      ],
+      "correctIndex": 0,
+      "definition": "to fill or pervade with a quality; to steep in liquid to extract properties",
+      "word": "infuse"
+    },
+    {
+      "question": "The _____ reviewer had seen too many mediocre exhibitions to be moved by another technically competent one \u2014 the accumulated exposure having raised the threshold for genuine response to a height that only a few works per year could clear.",
+      "choices": [
+        "Jaded",
+        "Dilatory",
+        "Boon",
+        "Anticipate"
+      ],
+      "correctIndex": 0,
+      "definition": "tired and bored from overexposure to something; cynically weary",
+      "word": "jaded",
+      "contextVariant": 1
+    },
+    {
+      "question": "Mundane most nearly means:",
+      "choices": [
+        "Lasting only for a short time; passing through without settling",
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "To regard as probable; to act in advance of; to look forward to",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+      "word": "mundane"
+    },
+    {
+      "question": "The _____ understanding she had of the legal requirements was enough to know that she needed better understanding before proceeding \u2014 which is, the essay argues, the most useful thing a _____ understanding can do.",
+      "choices": [
+        "Serene",
+        "Dilatory",
+        "Ungainly",
+        "Rudimentary"
+      ],
+      "correctIndex": 3,
+      "definition": "involving or limited to basic principles; undeveloped or primitive",
+      "word": "rudimentary",
+      "contextVariant": 1
+    },
+    {
+      "question": "Serene most nearly means:",
+      "choices": [
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "To regard as probable; to act in advance of; to look forward to",
+        "Calm, peaceful, and untroubled; tranquil",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 2,
+      "definition": "calm, peaceful, and untroubled; tranquil",
+      "word": "serene"
+    },
+    {
+      "question": "The _____ construction \u2014 the too-long sentence, the clause arriving after the point it modified \u2014 was revised not because it was incorrect but because the awkwardness required the reader to do work that the argument shouldn't cost them.",
+      "choices": [
+        "Affect",
+        "Abominable",
+        "Ungainly",
+        "Anticipate"
+      ],
+      "correctIndex": 2,
+      "definition": "awkward and clumsy in movement or shape",
+      "word": "ungainly",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abominable most nearly means:",
+      "choices": [
+        "Causing moral revulsion; extremely unpleasant or bad",
+        "Anxious or fearful that something bad will happen",
+        "Of the same kind; uniform throughout; lacking variety",
+        "Familiar with many countries and cultures; free from local or national limitations"
+      ],
+      "correctIndex": 0,
+      "definition": "causing moral revulsion; extremely unpleasant or bad",
+      "word": "abominable"
+    },
+    {
+      "question": "The essay examines how institutions _____ the needs of populations they serve and argues that the quality of this _____ ation is the primary determinant of institutional effectiveness \u2014 since systems designed for the modal case routinely fail the cases that differ from it.",
+      "choices": [
+        "Deficient",
+        "Rudimentary",
+        "Mundane",
+        "Anticipate"
+      ],
+      "correctIndex": 3,
+      "definition": "to regard as probable; to act in advance of; to look forward to",
+      "word": "anticipate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Boon most nearly means:",
+      "choices": [
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "To regard as probable; to act in advance of; to look forward to",
+        "A thing that is helpful or beneficial; a blessing or benefit",
+        "Not having enough of a required quality; lacking something essential"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing that is helpful or beneficial; a blessing or benefit",
+      "word": "boon"
+    },
+    {
+      "question": "The essay examines the _____ ideal \u2014 the citizen of the world, committed to humanity rather than to any particular nation \u2014 and asks what it requires in practice, noting that abstract commitment to all humanity is easier than concrete commitment to any particular community.",
+      "choices": [
+        "Cosmopolitan",
+        "Dilatory",
+        "Homogeneous",
+        "Saturate"
+      ],
+      "correctIndex": 0,
+      "definition": "familiar with many countries and cultures; free from local or national limitations",
+      "word": "cosmopolitan",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dilatory most nearly means:",
+      "choices": [
+        "Not having enough of a required quality; lacking something essential",
+        "Of the same kind; uniform throughout; lacking variety",
+        "Slow to act; intended to cause delay",
+        "Calm, peaceful, and untroubled; tranquil"
+      ],
+      "correctIndex": 2,
+      "definition": "slow to act; intended to cause delay",
+      "word": "dilatory"
+    },
+    {
+      "question": "The essay argues that the _____ curriculum assumes a _____ student population that has not existed in any institution the essay examines \u2014 the assumption of uniformity being itself a statement about whose presence was expected and whose was provisional.",
+      "choices": [
+        "Rudimentary",
+        "Dilatory",
+        "Sonorous",
+        "Homogeneous"
+      ],
+      "correctIndex": 3,
+      "definition": "of the same kind; uniform throughout; lacking variety",
+      "word": "homogeneous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sardonic most nearly means:",
+      "choices": [
+        "Lasting only for a short time; passing through without settling",
+        "Tired and bored from overexposure to something; cynically weary",
+        "Grimly mocking or cynical; dryly humorous in a cutting way",
+        "Causing moral revulsion; extremely unpleasant or bad"
+      ],
+      "correctIndex": 2,
+      "definition": "grimly mocking or cynical; dryly humorous in a cutting way",
+      "word": "sardonic"
+    },
+    {
+      "question": "The essay examines how narratives _____ culture \u2014 how the same story, repeated across enough media and contexts, becomes the default frame through which new evidence is interpreted \u2014 and asks what it takes to _____ a new narrative into the same position.",
+      "choices": [
+        "Dilatory",
+        "Conciliatory",
+        "Saturate",
+        "Ungainly"
+      ],
+      "correctIndex": 2,
+      "definition": "to fill something completely; to cause to absorb as much as possible",
+      "word": "saturate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sonorous most nearly means:",
+      "choices": [
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+        "Having a pleasingly rich and full sound; using imposing language",
+        "Tired and bored from overexposure to something; cynically weary",
+        "Calm, peaceful, and untroubled; tranquil"
+      ],
+      "correctIndex": 1,
+      "definition": "having a pleasingly rich and full sound; using imposing language",
+      "word": "sonorous"
+    },
+    {
+      "question": "The essay examines _____ populations \u2014 those moving through a city without settling \u2014 not as peripheral but as central to understanding how cities actually function, since the _____ population provides services, generates demand, and is systematically underrepresented in the governance of the places it passes through.",
+      "choices": [
+        "Anticipate",
+        "Abominable",
+        "Transient",
+        "Sonorous"
+      ],
+      "correctIndex": 2,
+      "definition": "lasting only for a short time; passing through without settling",
+      "word": "transient",
+      "contextVariant": 2
+    }
+  ]
+}

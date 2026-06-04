@@ -1,0 +1,255 @@
+{
+  "day": 149,
+  "questions": [
+    {
+      "question": "Analogous most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "Giving the impression that something bad is about to happen; threatening",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "Having or showing a lack of thought or intelligence; empty of meaning"
+      ],
+      "correctIndex": 0,
+      "definition": "comparable in certain respects; similar in function but different in origin",
+      "word": "analogous"
+    },
+    {
+      "question": "The pressure to _____ \u2014 unspoken, ambient, operating through the social cost of nonconformity rather than through any explicit requirement \u2014 was the subject of the essay, which argued that the unspoken variety was more powerful than the explicit one precisely because it was harder to name and therefore harder to resist.",
+      "choices": [
+        "Vacuous",
+        "Voracious",
+        "Profligate",
+        "Conform"
+      ],
+      "correctIndex": 3,
+      "definition": "to comply with rules, standards, or expectations; to be similar in form",
+      "word": "conform",
+      "contextVariant": 1
+    },
+    {
+      "question": "Confound most nearly means:",
+      "choices": [
+        "Having a very eager appetite; consuming large amounts greedily",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To comply with rules, standards, or expectations; to be similar in form",
+        "Recklessly extravagant; having no moral restraint; dissolute"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause surprise or confusion; to mix up; to prove wrong",
+      "word": "confound"
+    },
+    {
+      "question": "The _____ quality of the letter \u2014 the sentences that stopped short, the observations that didn't follow through, the absence of the forward-looking energy that had characterized earlier correspondence \u2014 was the first signal that something had changed that the subsequent news confirmed.",
+      "choices": [
+        "Inconsequential",
+        "Dejected",
+        "Defunct",
+        "Humble"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling sad and dispirited; downcast",
+      "word": "dejected",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dispassionate most nearly means:",
+      "choices": [
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "Spoken or done without preparation; improvised",
+        "Having or showing a lack of thought or intelligence; empty of meaning",
+        "Not influenced by strong emotion; impartial and rational"
+      ],
+      "correctIndex": 3,
+      "definition": "not influenced by strong emotion; impartial and rational",
+      "word": "dispassionate"
+    },
+    {
+      "question": "The _____ d evidence was convincing precisely because it was specific \u2014 the false details chosen to match what the actual evidence would have looked like if it had been real \u2014 in a construction designed to survive scrutiny that didn't examine the source.",
+      "choices": [
+        "Dispassionate",
+        "Confound",
+        "Ominous",
+        "Fabricate"
+      ],
+      "correctIndex": 3,
+      "definition": "to invent facts in order to deceive; to construct or manufacture",
+      "word": "fabricate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Inconsequential most nearly means:",
+      "choices": [
+        "To reduce in extent or quantity; to impose a restriction on",
+        "Comparable in certain respects; similar in function but different in origin",
+        "Not important or significant; of no consequence",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful"
+      ],
+      "correctIndex": 2,
+      "definition": "not important or significant; of no consequence",
+      "word": "inconsequential"
+    },
+    {
+      "question": "The _____ manner in the difficult meeting was either appropriate \u2014 lightening a tension that was preventing the conversation from being productive \u2014 or inappropriate \u2014 treating as comedy something that deserved to be treated as serious \u2014 and the assessment depended on whether the tension was the problem.",
+      "choices": [
+        "Jocular",
+        "Novelty",
+        "Defunct",
+        "Ominous"
+      ],
+      "correctIndex": 0,
+      "definition": "fond of or characterized by joking; playful and humorous",
+      "word": "jocular",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ominous most nearly means:",
+      "choices": [
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "Having great power or influence; producing a strong effect",
+        "Fond of or characterized by joking; playful and humorous",
+        "Giving the impression that something bad is about to happen; threatening"
+      ],
+      "correctIndex": 3,
+      "definition": "giving the impression that something bad is about to happen; threatening",
+      "word": "ominous"
+    },
+    {
+      "question": "The _____ combination of the images \u2014 the specific juxtaposition that neither image produced on its own \u2014 was the essay's central exhibit: evidence that meaning is not in the elements but in the relationship between them.",
+      "choices": [
+        "Potent",
+        "Curtail",
+        "Ominous",
+        "Insolent"
+      ],
+      "correctIndex": 0,
+      "definition": "having great power or influence; producing a strong effect",
+      "word": "potent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Calamity most nearly means:",
+      "choices": [
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "To reduce in extent or quantity; to impose a restriction on",
+        "Having great power or influence; producing a strong effect",
+        "An event causing great harm or damage; a serious disaster"
+      ],
+      "correctIndex": 3,
+      "definition": "an event causing great harm or damage; a serious disaster",
+      "word": "calamity"
+    },
+    {
+      "question": "The essay examines what it means to _____ rights \u2014 the formal reduction of protections that had been established \u2014 as distinct from failing to establish them in the first place, noting that the _____ ment is experienced as loss in a way that the original absence is not.",
+      "choices": [
+        "Voracious",
+        "Curtail",
+        "Extemporaneous",
+        "Fabricate"
+      ],
+      "correctIndex": 1,
+      "definition": "to reduce in extent or quantity; to impose a restriction on",
+      "word": "curtail",
+      "contextVariant": 2
+    },
+    {
+      "question": "Defunct most nearly means:",
+      "choices": [
+        "Having great power or influence; producing a strong effect",
+        "No longer existing or functioning; dead or inoperative",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "Recklessly extravagant; having no moral restraint; dissolute"
+      ],
+      "correctIndex": 1,
+      "definition": "no longer existing or functioning; dead or inoperative",
+      "word": "defunct"
+    },
+    {
+      "question": "The essay examines _____ speech as a specific skill \u2014 the ability to organize thoughts under conditions of time pressure, without notes, for an audience that is present \u2014 and argues that it is related to but distinct from written argument.",
+      "choices": [
+        "Extemporaneous",
+        "Ominous",
+        "Fabricate",
+        "Defunct"
+      ],
+      "correctIndex": 0,
+      "definition": "spoken or done without preparation; improvised",
+      "word": "extemporaneous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Humble most nearly means:",
+      "choices": [
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "To reduce in extent or quantity; to impose a restriction on",
+        "No longer existing or functioning; dead or inoperative",
+        "The quality of being new and original; a new or unfamiliar thing"
+      ],
+      "correctIndex": 0,
+      "definition": "not proud or arrogant; modest; to lower in rank or self-estimation",
+      "word": "humble"
+    },
+    {
+      "question": "The essay examines _____ institutional behavior \u2014 the organization that treats the people it serves with contempt \u2014 and argues that _____ ence is not simply bad manners but a structural signal about whose needs the institution considers itself accountable to.",
+      "choices": [
+        "Insolent",
+        "Conform",
+        "Voracious",
+        "Humble"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a rude and arrogant lack of respect; presumptuously disrespectful",
+      "word": "insolent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Novelty most nearly means:",
+      "choices": [
+        "The quality of being new and original; a new or unfamiliar thing",
+        "Having a very eager appetite; consuming large amounts greedily",
+        "Having or showing a lack of thought or intelligence; empty of meaning",
+        "Feeling sad and dispirited; downcast"
+      ],
+      "correctIndex": 0,
+      "definition": "the quality of being new and original; a new or unfamiliar thing",
+      "word": "novelty"
+    },
+    {
+      "question": "The essay examines _____ resource use not as individual failure but as institutional design \u2014 the specific incentive structures that reward consumption without consequences for the people making the consumption decisions.",
+      "choices": [
+        "Calamity",
+        "Profligate",
+        "Inconsequential",
+        "Insolent"
+      ],
+      "correctIndex": 1,
+      "definition": "recklessly extravagant; having no moral restraint; dissolute",
+      "word": "profligate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Vacuous most nearly means:",
+      "choices": [
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "Spoken or done without preparation; improvised",
+        "Feeling sad and dispirited; downcast",
+        "Having or showing a lack of thought or intelligence; empty of meaning"
+      ],
+      "correctIndex": 3,
+      "definition": "having or showing a lack of thought or intelligence; empty of meaning",
+      "word": "vacuous"
+    },
+    {
+      "question": "The essay examines _____ capital \u2014 investment that seeks maximum return without regard for the conditions of the communities and workers it operates in \u2014 and asks whether _____ ness is an inherent feature of the system or a contingent feature of insufficient constraint.",
+      "choices": [
+        "Vacuous",
+        "Voracious",
+        "Jocular",
+        "Profligate"
+      ],
+      "correctIndex": 1,
+      "definition": "having a very eager appetite; consuming large amounts greedily",
+      "word": "voracious",
+      "contextVariant": 2
+    }
+  ]
+}

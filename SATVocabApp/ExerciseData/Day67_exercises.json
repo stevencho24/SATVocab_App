@@ -1,0 +1,380 @@
+{
+  "day": 67,
+  "questions": [
+    {
+      "question": "Abrasive most nearly means:",
+      "choices": [
+        "Stealthily harmful; gradually dangerous",
+        "To stick to; to follow closely",
+        "Harsh or irritating; rough",
+        "To get around by strategy or trickery"
+      ],
+      "correctIndex": 2,
+      "definition": "harsh or irritating; rough",
+      "word": "abrasive"
+    },
+    {
+      "question": "The coach reminded players to _____ to the plan instead of chasing the ball impulsively.",
+      "choices": [
+        "Eulogy",
+        "Placid",
+        "Adhere",
+        "Rivalry"
+      ],
+      "correctIndex": 2,
+      "definition": "to stick to; to follow closely",
+      "word": "adhere",
+      "contextVariant": 6
+    },
+    {
+      "question": "Affinity most nearly means:",
+      "choices": [
+        "Extremely beautiful or delicate; excellent",
+        "To speed up; to make faster",
+        "A natural tendency; inclination",
+        "A natural liking; a close connection"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural liking; a close connection",
+      "word": "affinity"
+    },
+    {
+      "question": "The essay argues that _____ is dangerous because it allows injustice to continue quietly.",
+      "choices": [
+        "Gargantuan",
+        "Apathy",
+        "Eulogy",
+        "Satirical"
+      ],
+      "correctIndex": 1,
+      "definition": "lack of interest or concern; indifference",
+      "word": "apathy",
+      "contextVariant": 6
+    },
+    {
+      "question": "Bucolic most nearly means:",
+      "choices": [
+        "An innocent or naive young woman; a na\u00efve person",
+        "Causing sleep; drowsy",
+        "A small amount",
+        "Pleasantly rural; pastoral"
+      ],
+      "correctIndex": 3,
+      "definition": "pleasantly rural; pastoral",
+      "word": "bucolic"
+    },
+    {
+      "question": "Hackers look for ways to _____ security, often by tricking humans rather than breaking code.",
+      "choices": [
+        "Circumvent",
+        "Ingenue",
+        "Affinity",
+        "Fissure"
+      ],
+      "correctIndex": 0,
+      "definition": "to get around by strategy or trickery",
+      "word": "circumvent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Competent most nearly means:",
+      "choices": [
+        "To speed up; to make faster",
+        "Not showing serious thought; casually disrespectful",
+        "Capable; having the necessary skill",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 2,
+      "definition": "capable; having the necessary skill",
+      "word": "competent"
+    },
+    {
+      "question": "The essay warns that people sometimes _____ themselves because the truth feels too costly.",
+      "choices": [
+        "Delude",
+        "Enumerate",
+        "Jeopardize",
+        "Expedite"
+      ],
+      "correctIndex": 0,
+      "definition": "to mislead; to trick into believing something false",
+      "word": "delude",
+      "contextVariant": 6
+    },
+    {
+      "question": "Enumerate most nearly means:",
+      "choices": [
+        "To list one by one; to count",
+        "Lack of interest or concern; indifference",
+        "Joy; amusement; laughter",
+        "A speech or writing praising someone, often after death"
+      ],
+      "correctIndex": 0,
+      "definition": "to list one by one; to count",
+      "word": "enumerate"
+    },
+    {
+      "question": "The community\u2019s _____ for the coach ended with a promise to keep the program alive.",
+      "choices": [
+        "Delude",
+        "Irresolute",
+        "Flippant",
+        "Eulogy"
+      ],
+      "correctIndex": 3,
+      "definition": "a speech or writing praising someone, often after death",
+      "word": "eulogy",
+      "contextVariant": 6
+    },
+    {
+      "question": "Expedite most nearly means:",
+      "choices": [
+        "To list one by one; to count",
+        "To speed up; to make faster",
+        "To mislead; to trick into believing something false",
+        "To put at risk; to endanger"
+      ],
+      "correctIndex": 1,
+      "definition": "to speed up; to make faster",
+      "word": "expedite"
+    },
+    {
+      "question": "The photographer captured an _____ moment of sunlight breaking through rain clouds.",
+      "choices": [
+        "Mirth",
+        "Exquisite",
+        "Apathy",
+        "Perspicacious"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely beautiful or delicate; excellent",
+      "word": "exquisite",
+      "contextVariant": 6
+    },
+    {
+      "question": "Fissure most nearly means:",
+      "choices": [
+        "Competition between opponents",
+        "A crack or split, often deep",
+        "An innocent or naive young woman; a na\u00efve person",
+        "Keenly perceptive; sharp in understanding"
+      ],
+      "correctIndex": 1,
+      "definition": "a crack or split, often deep",
+      "word": "fissure"
+    },
+    {
+      "question": "The judge warned the defendant not to be _____ during testimony.",
+      "choices": [
+        "Placid",
+        "Insightful",
+        "Bucolic",
+        "Flippant"
+      ],
+      "correctIndex": 3,
+      "definition": "not showing serious thought; casually disrespectful",
+      "word": "flippant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Gargantuan most nearly means:",
+      "choices": [
+        "Extremely beautiful or delicate; excellent",
+        "Enormous; gigantic",
+        "Stealthily harmful; gradually dangerous",
+        "A natural tendency; inclination"
+      ],
+      "correctIndex": 1,
+      "definition": "enormous; gigantic",
+      "word": "gargantuan"
+    },
+    {
+      "question": "The senator condemned the _____ speech, saying it encouraged hatred rather than solutions.",
+      "choices": [
+        "Delude",
+        "Inflammatory",
+        "Insightful",
+        "Bucolic"
+      ],
+      "correctIndex": 1,
+      "definition": "provoking anger or strong reactions; irritating",
+      "word": "inflammatory",
+      "contextVariant": 5
+    },
+    {
+      "question": "Ingenue most nearly means:",
+      "choices": [
+        "A small amount",
+        "Honesty; strong moral principles; wholeness",
+        "An innocent or naive young woman; a na\u00efve person",
+        "Using humor or irony to criticize"
+      ],
+      "correctIndex": 2,
+      "definition": "an innocent or naive young woman; a na\u00efve person",
+      "word": "ingenue"
+    },
+    {
+      "question": "At first the app\u2019s tracking seemed harmless, but its _____ data collection raised privacy concerns.",
+      "choices": [
+        "Fissure",
+        "Insidious",
+        "Gargantuan",
+        "Exquisite"
+      ],
+      "correctIndex": 1,
+      "definition": "stealthily harmful; gradually dangerous",
+      "word": "insidious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Insightful most nearly means:",
+      "choices": [
+        "To put at risk; to endanger",
+        "A small amount",
+        "Showing deep understanding",
+        "Competition between opponents"
+      ],
+      "correctIndex": 2,
+      "definition": "showing deep understanding",
+      "word": "insightful"
+    },
+    {
+      "question": "Without _____, the organization\u2019s mission statement is just marketing.",
+      "choices": [
+        "Bucolic",
+        "Inflammatory",
+        "Integrity",
+        "Jeopardize"
+      ],
+      "correctIndex": 2,
+      "definition": "honesty; strong moral principles; wholeness",
+      "word": "integrity",
+      "contextVariant": 5
+    },
+    {
+      "question": "Irresolute most nearly means:",
+      "choices": [
+        "A speech or writing praising someone, often after death",
+        "Competition between opponents",
+        "Uncertain; indecisive",
+        "A small amount"
+      ],
+      "correctIndex": 2,
+      "definition": "uncertain; indecisive",
+      "word": "irresolute"
+    },
+    {
+      "question": "Delaying repairs could _____ the entire system if one part fails under strain.",
+      "choices": [
+        "Jeopardize",
+        "Adhere",
+        "Bucolic",
+        "Affinity"
+      ],
+      "correctIndex": 0,
+      "definition": "to put at risk; to endanger",
+      "word": "jeopardize",
+      "contextVariant": 6
+    },
+    {
+      "question": "Mirth most nearly means:",
+      "choices": [
+        "A crack or split, often deep",
+        "Keenly perceptive; sharp in understanding",
+        "Stealthily harmful; gradually dangerous",
+        "Joy; amusement; laughter"
+      ],
+      "correctIndex": 3,
+      "definition": "joy; amusement; laughter",
+      "word": "mirth"
+    },
+    {
+      "question": "A _____ of kindness\u2014one sincere message\u2014changed how she saw the whole team.",
+      "choices": [
+        "Modicum",
+        "Insidious",
+        "Delude",
+        "Fissure"
+      ],
+      "correctIndex": 0,
+      "definition": "a small amount",
+      "word": "modicum",
+      "contextVariant": 6
+    },
+    {
+      "question": "Perspicacious most nearly means:",
+      "choices": [
+        "Uncertain; indecisive",
+        "Extremely beautiful or delicate; excellent",
+        "Keenly perceptive; sharp in understanding",
+        "A natural tendency; inclination"
+      ],
+      "correctIndex": 2,
+      "definition": "keenly perceptive; sharp in understanding",
+      "word": "perspicacious"
+    },
+    {
+      "question": "The memoir contrasts his outwardly _____ life with the chaos he carried inside.",
+      "choices": [
+        "Exquisite",
+        "Insidious",
+        "Placid",
+        "Delude"
+      ],
+      "correctIndex": 2,
+      "definition": "calm and peaceful; not easily upset",
+      "word": "placid",
+      "contextVariant": 6
+    },
+    {
+      "question": "Propensity most nearly means:",
+      "choices": [
+        "Lack of interest or concern; indifference",
+        "Harsh or irritating; rough",
+        "Keenly perceptive; sharp in understanding",
+        "A natural tendency; inclination"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural tendency; inclination",
+      "word": "propensity"
+    },
+    {
+      "question": "The coach tried to keep the _____ from becoming dangerous by banning fights and taunts.",
+      "choices": [
+        "Rivalry",
+        "Exquisite",
+        "Insightful",
+        "Fissure"
+      ],
+      "correctIndex": 0,
+      "definition": "competition between opponents",
+      "word": "rivalry",
+      "contextVariant": 5
+    },
+    {
+      "question": "Satirical most nearly means:",
+      "choices": [
+        "Showing deep understanding",
+        "To mislead; to trick into believing something false",
+        "Extremely beautiful or delicate; excellent",
+        "Using humor or irony to criticize"
+      ],
+      "correctIndex": 3,
+      "definition": "using humor or irony to criticize",
+      "word": "satirical"
+    },
+    {
+      "question": "The textbook\u2019s style was _____, but the content was still important to learn.",
+      "choices": [
+        "Mirth",
+        "Competent",
+        "Soporific",
+        "Ingenue"
+      ],
+      "correctIndex": 2,
+      "definition": "causing sleep; drowsy",
+      "word": "soporific",
+      "contextVariant": 6
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 78,
+  "questions": [
+    {
+      "question": "Deference most nearly means:",
+      "choices": [
+        "Respectful submission to another's judgment or authority",
+        "Not genuine; false or fake",
+        "Unconventional in behavior; deviating from accepted norms",
+        "Not certain or fixed; done without confidence; provisional"
+      ],
+      "correctIndex": 0,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference"
+    },
+    {
+      "question": "The essay finds the paradox _____ rather than troubling \u2014 the contradiction at the center is precisely what makes the subject interesting, which is why the essay was written rather than simply resolved.",
+      "choices": [
+        "Equivocal",
+        "Enigma",
+        "Delectable",
+        "Opportune"
+      ],
+      "correctIndex": 2,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Eccentric most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Unconventional in behavior; deviating from accepted norms",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "Requiring or using great effort and energy"
+      ],
+      "correctIndex": 1,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric"
+    },
+    {
+      "question": "The market's behavior remained an _____ to analysts who had reliable models for every other variable \u2014 the model worked until it didn't, and the reason it stopped working was the one thing nobody had thought to account for.",
+      "choices": [
+        "Premeditated",
+        "Imperturbable",
+        "Incredulous",
+        "Enigma"
+      ],
+      "correctIndex": 3,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma",
+      "contextVariant": 1
+    },
+    {
+      "question": "Equivocal most nearly means:",
+      "choices": [
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Unable to be upset or excited; calm at all times",
+        "Highly enjoyable, especially to the taste; delicious",
+        "Ambiguous; open to multiple interpretations; deliberately unclear"
+      ],
+      "correctIndex": 3,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal"
+    },
+    {
+      "question": "The inbox had been _____ d with messages since the announcement \u2014 not hostile, mostly, but requiring responses that each individually deserved care and that collectively had overwhelmed the time available to give them.",
+      "choices": [
+        "Deference",
+        "Eccentric",
+        "Tentative",
+        "Inundate"
+      ],
+      "correctIndex": 3,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Partisan most nearly means:",
+      "choices": [
+        "Respectful submission to another's judgment or authority",
+        "Not genuine; false or fake",
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Planned before it is done; calculated in advance"
+      ],
+      "correctIndex": 2,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan"
+    },
+    {
+      "question": "The _____ who had been confidently wrong in every major prediction of the previous decade was invited to discuss what the new year would bring \u2014 a pattern of accountability that would have been puzzling in any other domain.",
+      "choices": [
+        "Coerce",
+        "Enigma",
+        "Pundit",
+        "Equivocal"
+      ],
+      "correctIndex": 2,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit",
+      "contextVariant": 1
+    },
+    {
+      "question": "Strenuous most nearly means:",
+      "choices": [
+        "Requiring or using great effort and energy",
+        "Respectful submission to another's judgment or authority",
+        "Unwilling or unable to believe; showing disbelief",
+        "Excessive and unpleasant sentimentality"
+      ],
+      "correctIndex": 0,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous"
+    },
+    {
+      "question": "The _____ agreement reached at the end of the session was not binding \u2014 it was a signal about where the parties' interests overlapped enough to make a formal agreement worth pursuing \u2014 and it performed that function accurately.",
+      "choices": [
+        "Eccentric",
+        "Enigma",
+        "Dogged",
+        "Tentative"
+      ],
+      "correctIndex": 3,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative",
+      "contextVariant": 1
+    },
+    {
+      "question": "Coerce most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "To overwhelm with a large volume; to flood",
+        "Persistently determined; not giving up easily",
+        "Impossible to subdue or defeat; very stubborn"
+      ],
+      "correctIndex": 0,
+      "definition": "to compel by force or threat; to persuade with pressure",
+      "word": "coerce"
+    },
+    {
+      "question": "The _____ pursuit of a position that evidence had undermined was not courage but stubbornness, and the two looked identical from a distance in ways that made them easy to confuse.",
+      "choices": [
+        "Founder",
+        "Incredulous",
+        "Dogged",
+        "Partisan"
+      ],
+      "correctIndex": 2,
+      "definition": "persistently determined; not giving up easily",
+      "word": "dogged",
+      "contextVariant": 4
+    },
+    {
+      "question": "Founder most nearly means:",
+      "choices": [
+        "Unable to be upset or excited; calm at all times",
+        "Highly enjoyable, especially to the taste; delicious",
+        "To fail completely; to fill with water and sink",
+        "Well-chosen or well-timed; occurring at a favorable moment"
+      ],
+      "correctIndex": 2,
+      "definition": "to fail completely; to fill with water and sink",
+      "word": "founder"
+    },
+    {
+      "question": "The surgeon's _____ focus during the unexpected complication was the product of years of preparation for exactly that kind of moment \u2014 not indifference to the risk but training designed to keep the risk from disrupting the response.",
+      "choices": [
+        "Treacle",
+        "Tentative",
+        "Premeditated",
+        "Imperturbable"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be upset or excited; calm at all times",
+      "word": "imperturbable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incredulous most nearly means:",
+      "choices": [
+        "Unwilling or unable to believe; showing disbelief",
+        "Excessive and unpleasant sentimentality",
+        "Impossible to subdue or defeat; very stubborn",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 0,
+      "definition": "unwilling or unable to believe; showing disbelief",
+      "word": "incredulous"
+    },
+    {
+      "question": "The _____ spirit of the community was visible in the speed of recovery \u2014 the clearing, the rebuilding, the return of ordinary life \u2014 not because the disaster hadn't been real but because the determination to resume was equally real.",
+      "choices": [
+        "Enigma",
+        "Indomitable",
+        "Pundit",
+        "Founder"
+      ],
+      "correctIndex": 1,
+      "definition": "impossible to subdue or defeat; very stubborn",
+      "word": "indomitable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Opportune most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Impossible to subdue or defeat; very stubborn",
+        "Unable to be upset or excited; calm at all times",
+        "Well-chosen or well-timed; occurring at a favorable moment"
+      ],
+      "correctIndex": 3,
+      "definition": "well-chosen or well-timed; occurring at a favorable moment",
+      "word": "opportune"
+    },
+    {
+      "question": "The deception was _____ in a way that made it worse \u2014 not a lie told under pressure, not an omission made in the confusion of the moment, but a narrative constructed in advance and maintained consistently.",
+      "choices": [
+        "Spurious",
+        "Premeditated",
+        "Equivocal",
+        "Partisan"
+      ],
+      "correctIndex": 1,
+      "definition": "planned before it is done; calculated in advance",
+      "word": "premeditated",
+      "contextVariant": 4
+    },
+    {
+      "question": "Spurious most nearly means:",
+      "choices": [
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Unconventional in behavior; deviating from accepted norms",
+        "Not genuine; false or fake",
+        "To fail completely; to fill with water and sink"
+      ],
+      "correctIndex": 2,
+      "definition": "not genuine; false or fake",
+      "word": "spurious"
+    },
+    {
+      "question": "The novel's third act descended into _____ in ways the first two had avoided \u2014 the characters' sharp edges sanded down, the ambiguous resolution resolved too cleanly, the emotional satisfaction produced at the cost of honesty.",
+      "choices": [
+        "Tentative",
+        "Treacle",
+        "Founder",
+        "Eccentric"
+      ],
+      "correctIndex": 1,
+      "definition": "excessive and unpleasant sentimentality",
+      "word": "treacle",
+      "contextVariant": 4
+    }
+  ]
+}

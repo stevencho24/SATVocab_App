@@ -1,0 +1,505 @@
+{
+  "day": 13,
+  "questions": [
+    {
+      "question": "Low clouds and a distant brass band made the harbor memorial feel doubly ______, each muffled note hanging in gray air above families clutching laminated portraits.",
+      "choices": [
+        "Cryptic",
+        "Solemn",
+        "Emulate",
+        "Pervasive"
+      ],
+      "correctIndex": 1,
+      "definition": "serious and dignified; formal",
+      "word": "solemn",
+      "contextVariant": 4
+    },
+    {
+      "question": "Fluid most nearly means:",
+      "choices": [
+        "Foreign; strikingly unusual",
+        "Showing a disrespectful attitude; belittling",
+        "Enthusiastic public praise",
+        "Smooth and flowing; able to change readily"
+      ],
+      "correctIndex": 3,
+      "definition": "smooth and flowing; able to change readily",
+      "word": "fluid"
+    },
+    {
+      "question": "Across three rounds of scholarship interviews, her smile remained just ______ enough that panelists argued afterward whether she had been bored, amused, or quietly judging their questions.",
+      "choices": [
+        "Flagrant",
+        "Abstruse",
+        "Cryptic",
+        "Connoisseur"
+      ],
+      "correctIndex": 2,
+      "definition": "mysterious or obscure in meaning",
+      "word": "cryptic",
+      "contextVariant": 3
+    },
+    {
+      "question": "Spread through anonymous forums, the rumor was calculated to ______ confidence in the regional bank, encouraging small depositors to line up at branches though regulators insisted reserves were sound.",
+      "choices": [
+        "Abase",
+        "Undermine",
+        "Laconic",
+        "Comprehend"
+      ],
+      "correctIndex": 1,
+      "definition": "to weaken gradually or secretly",
+      "word": "undermine",
+      "contextVariant": 4
+    },
+    {
+      "question": "Snow already erasing the trail markers, the ______ village elder advised the foreign trekkers to wait out the storm in the stone hut rather than march hungry into the avalanche-prone pass.",
+      "choices": [
+        "Cohesive",
+        "Sagacious",
+        "Morbid",
+        "Profundity"
+      ],
+      "correctIndex": 1,
+      "definition": "wise and discerning; shrewd",
+      "word": "sagacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "The scholarship student's cover story—that aliens had tractor-beamed his term paper—was so ______ the AP Lit teacher photocopied it for a unit on unreliable narrators and shifting tone.",
+      "choices": [
+        "Laborious",
+        "Adroit",
+        "Solemn",
+        "Ludicrous"
+      ],
+      "correctIndex": 3,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Despite sinking poll numbers, the columnist refused to ______ her ideological rival in print, even when editors dangled bonuses for a nastier takedown of his voting record.",
+      "choices": [
+        "Derogatory",
+        "Improvident",
+        "Abase",
+        "Obsequious"
+      ],
+      "correctIndex": 2,
+      "definition": "to lower in rank, prestige, or self-respect",
+      "word": "abase",
+      "contextVariant": 4
+    },
+    {
+      "question": "Arriving with bright blue hair and a nose ring, she hoped to shock her ______ suburban relatives before the annual reunion photograph on the golf-club lawn.",
+      "choices": [
+        "Speculation",
+        "Obsequious",
+        "Detrimental",
+        "Staid"
+      ],
+      "correctIndex": 3,
+      "definition": "sedate, respectable, and unadventurous",
+      "word": "staid",
+      "contextVariant": 3
+    },
+    {
+      "question": "Exotic most nearly means:",
+      "choices": [
+        "Harmful; causing damage",
+        "Obviously offensive; glaring",
+        "Foreign; strikingly unusual",
+        "Requiring much effort; painstaking"
+      ],
+      "correctIndex": 2,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Barefoot pilgrims described an ______ calm inside the marble shrine, a pressurized hush that guidebooks kept failing to capture with words like 'serene' or 'holy.'",
+      "choices": [
+        "Adroit",
+        "Fastidious",
+        "Ludicrous",
+        "Ineffable"
+      ],
+      "correctIndex": 3,
+      "definition": "too great or sacred to be expressed in words",
+      "word": "ineffable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obsequious most nearly means:",
+      "choices": [
+        "Requiring much effort; painstaking",
+        "Excessively eager to please or obey",
+        "Relating to beauty or artistic taste",
+        "To grasp mentally; understand fully"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively eager to please or obey",
+      "word": "obsequious"
+    },
+    {
+      "question": "Incisive most nearly means:",
+      "choices": [
+        "Great depth of meaning or insight",
+        "Spreading widely throughout",
+        "Too great or sacred to be expressed in words",
+        "Clear and sharp; penetrating in thought"
+      ],
+      "correctIndex": 3,
+      "definition": "clear and sharp; penetrating in thought",
+      "word": "incisive"
+    },
+    {
+      "question": "Across three law reviews, scholars sparred over an ______ liability carve-out buried on page four hundred of the revised trade agreement, disagreeing on whether it voided local environmental suits.",
+      "choices": [
+        "Euphemism",
+        "Abstruse",
+        "Laborious",
+        "Cohesive"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to understand; obscure",
+      "word": "abstruse",
+      "contextVariant": 4
+    },
+    {
+      "question": "Connoisseur most nearly means:",
+      "choices": [
+        "Hard to understand; obscure",
+        "Enthusiastic public praise",
+        "Very attentive to detail; hard to please",
+        "An expert judge in matters of taste"
+      ],
+      "correctIndex": 3,
+      "definition": "an expert judge in matters of taste",
+      "word": "connoisseur"
+    },
+    {
+      "question": "Comprehend most nearly means:",
+      "choices": [
+        "To grasp mentally; understand fully",
+        "Smooth and flowing; able to change readily",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Relating to beauty or artistic taste"
+      ],
+      "correctIndex": 0,
+      "definition": "to grasp mentally; understand fully",
+      "word": "comprehend"
+    },
+    {
+      "question": "Pervasive most nearly means:",
+      "choices": [
+        "Requiring much effort; painstaking",
+        "To grasp mentally; understand fully",
+        "A mild or indirect word substituted for a harsh one",
+        "Spreading widely throughout"
+      ],
+      "correctIndex": 3,
+      "definition": "spreading widely throughout",
+      "word": "pervasive"
+    },
+    {
+      "question": "Improvident most nearly means:",
+      "choices": [
+        "Requiring much effort; painstaking",
+        "Great depth of meaning or insight",
+        "Clear and sharp; penetrating in thought",
+        "Not providing for the future; wasteful"
+      ],
+      "correctIndex": 3,
+      "definition": "not providing for the future; wasteful",
+      "word": "improvident"
+    },
+    {
+      "question": "Emulate most nearly means:",
+      "choices": [
+        "To imitate with effort to equal or surpass",
+        "Showing a disrespectful attitude; belittling",
+        "Agreement or harmony between people or things",
+        "Harmful; causing damage"
+      ],
+      "correctIndex": 0,
+      "definition": "to imitate with effort to equal or surpass",
+      "word": "emulate"
+    },
+    {
+      "question": "On a good night in the small club, a truly ______ jazz quartet locks tempo, dynamics, and accent so tightly that listeners forget there are four separate voices onstage.",
+      "choices": [
+        "Obsequious",
+        "Cohesive",
+        "Speculation",
+        "Acclaim"
+      ],
+      "correctIndex": 1,
+      "definition": "forming a united whole; sticking together",
+      "word": "cohesive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Antiquated most nearly means:",
+      "choices": [
+        "Old-fashioned; out of date",
+        "To weaken gradually or secretly",
+        "Smooth and flowing; able to change readily",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 0,
+      "definition": "old-fashioned; out of date",
+      "word": "antiquated"
+    },
+    {
+      "question": "Adroit most nearly means:",
+      "choices": [
+        "Great depth of meaning or insight",
+        "Enthusiastic public praise",
+        "Clever and skillful in action",
+        "A mild or indirect word substituted for a harsh one"
+      ],
+      "correctIndex": 2,
+      "definition": "clever and skillful in action",
+      "word": "adroit"
+    },
+    {
+      "question": "Detractor most nearly means:",
+      "choices": [
+        "One who belittles or disparages",
+        "Capable of being touched; real",
+        "Using very few words",
+        "To grasp mentally; understand fully"
+      ],
+      "correctIndex": 0,
+      "definition": "one who belittles or disparages",
+      "word": "detractor"
+    },
+    {
+      "question": "Flagrant most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "Wise and discerning; shrewd",
+        "An expert judge in matters of taste",
+        "Very attentive to detail; hard to please"
+      ],
+      "correctIndex": 0,
+      "definition": "obviously offensive; glaring",
+      "word": "flagrant"
+    },
+    {
+      "question": "Divergent most nearly means:",
+      "choices": [
+        "Expressed clearly in few words",
+        "To weaken gradually or secretly",
+        "Moving apart; differing from a standard",
+        "A mild or indirect word substituted for a harsh one"
+      ],
+      "correctIndex": 2,
+      "definition": "moving apart; differing from a standard",
+      "word": "divergent"
+    },
+    {
+      "question": "Jubilation most nearly means:",
+      "choices": [
+        "Excessively eager to please or obey",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Agreement or harmony between people or things",
+        "Great joy and celebration"
+      ],
+      "correctIndex": 3,
+      "definition": "great joy and celebration",
+      "word": "jubilation"
+    },
+    {
+      "question": "After the levee broke, soybean farmers faced ______ weeks clearing debris, hauling river mud bucket by bucket off fields they would not plant again until inspectors certified the soil safe.",
+      "choices": [
+        "Emulate",
+        "Staid",
+        "Laborious",
+        "Laconic"
+      ],
+      "correctIndex": 2,
+      "definition": "requiring much effort; painstaking",
+      "word": "laborious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pedestrian most nearly means:",
+      "choices": [
+        "Too great or sacred to be expressed in words",
+        "Old-fashioned; out of date",
+        "Clear and sharp; penetrating in thought",
+        "Ordinary; lacking imagination"
+      ],
+      "correctIndex": 3,
+      "definition": "ordinary; lacking imagination",
+      "word": "pedestrian"
+    },
+    {
+      "question": "Morbid most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "One who belittles or disparages",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Smooth and flowing; able to change readily"
+      ],
+      "correctIndex": 2,
+      "definition": "unhealthily fixated on death or unpleasant topics",
+      "word": "morbid"
+    },
+    {
+      "question": "Reviewers split over whether the novel's meditative ______ justified its glacial pace or merely masked a thin plot that could have been summarized on a napkin.",
+      "choices": [
+        "Ludicrous",
+        "Divergent",
+        "Profundity",
+        "Flagrant"
+      ],
+      "correctIndex": 2,
+      "definition": "great depth of meaning or insight",
+      "word": "profundity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Crude futures swung wildly on trader ______ that sanctions on the petrostate might lift, even though diplomats insisted no draft agreement yet existed.",
+      "choices": [
+        "Detrimental",
+        "Speculation",
+        "Abstruse",
+        "Cohesive"
+      ],
+      "correctIndex": 1,
+      "definition": "theory without firm evidence; risky investment",
+      "word": "speculation",
+      "contextVariant": 3
+    },
+    {
+      "question": "Pediatricians warned parents that constant screen glow before bed can be ______ to healthy sleep architecture, delaying melatonin and the brain's shift into deeper, restorative cycles.",
+      "choices": [
+        "Cohesive",
+        "Detrimental",
+        "Ludicrous",
+        "Euphemism"
+      ],
+      "correctIndex": 1,
+      "definition": "harmful; causing damage",
+      "word": "detrimental",
+      "contextVariant": 4
+    },
+    {
+      "question": "Fastidious most nearly means:",
+      "choices": [
+        "Very attentive to detail; hard to please",
+        "Relating to beauty or artistic taste",
+        "Agreement or harmony between people or things",
+        "Expressed clearly in few words"
+      ],
+      "correctIndex": 0,
+      "definition": "very attentive to detail; hard to please",
+      "word": "fastidious"
+    },
+    {
+      "question": "After deployments, many veterans rely on grim bureaucratic ______—'neutralized' or 'eliminated' instead of 'killed'—to discuss firefights at the kitchen table without flinching at their own children.",
+      "choices": [
+        "Euphemism",
+        "Concord",
+        "Connoisseur",
+        "Undermine"
+      ],
+      "correctIndex": 0,
+      "definition": "a mild or indirect word substituted for a harsh one",
+      "word": "euphemism",
+      "contextVariant": 4
+    },
+    {
+      "question": "Acclaim most nearly means:",
+      "choices": [
+        "Enthusiastic public praise",
+        "Clever and skillful in action",
+        "Mysterious or obscure in meaning",
+        "Foreign; strikingly unusual"
+      ],
+      "correctIndex": 0,
+      "definition": "enthusiastic public praise",
+      "word": "acclaim"
+    },
+    {
+      "question": "Aesthetic most nearly means:",
+      "choices": [
+        "Very attentive to detail; hard to please",
+        "Relating to beauty or artistic taste",
+        "Old-fashioned; out of date",
+        "Too great or sacred to be expressed in words"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to beauty or artistic taste",
+      "word": "aesthetic"
+    },
+    {
+      "question": "Along the seasonal trade route, nomadic bands maintained practical ______ for a year—fair barter, shared wells—until drought shrank grazing land and old blood feuds reignited.",
+      "choices": [
+        "Acclaim",
+        "Cohesive",
+        "Cryptic",
+        "Concord"
+      ],
+      "correctIndex": 3,
+      "definition": "agreement or harmony between people or things",
+      "word": "concord",
+      "contextVariant": 2
+    },
+    {
+      "question": "Peer reviewers told the materials lab that after years of computational theory they owed the world some ______ proof—a physical prototype investors could heft in a trade-show booth.",
+      "choices": [
+        "Tangible",
+        "Incisive",
+        "Detrimental",
+        "Abase"
+      ],
+      "correctIndex": 0,
+      "definition": "capable of being touched; real",
+      "word": "tangible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Across departments, his internal emails were almost comically ______, listing only ISO dates and file names with no greeting, as if politeness were a bandwidth tax he refused to pay.",
+      "choices": [
+        "Adroit",
+        "Cryptic",
+        "Laconic",
+        "Succinct"
+      ],
+      "correctIndex": 2,
+      "definition": "using very few words",
+      "word": "laconic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Editors at the metro daily discovered that slipping ______ nicknames into headlines—mocking a councilwoman's weight—cost the columnist her syndication deal within a week of reader protests.",
+      "choices": [
+        "Divergent",
+        "Derogatory",
+        "Flagrant",
+        "Detrimental"
+      ],
+      "correctIndex": 1,
+      "definition": "showing a disrespectful attitude; belittling",
+      "word": "derogatory",
+      "contextVariant": 3
+    },
+    {
+      "question": "Slid under the dean's door, his ______ resignation letter—two courteous sentences citing burnout—left HR scrambling to schedule exit interviews before the accreditation visit.",
+      "choices": [
+        "Cryptic",
+        "Fluid",
+        "Succinct",
+        "Laborious"
+      ],
+      "correctIndex": 2,
+      "definition": "expressed clearly in few words",
+      "word": "succinct",
+      "contextVariant": 3
+    }
+  ]
+}

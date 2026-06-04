@@ -1,0 +1,630 @@
+{
+  "day": 84,
+  "questions": [
+    {
+      "question": "Abstemious most nearly means:",
+      "choices": [
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Aggressively greedy; excessively grasping",
+        "An excess or overabundance of something",
+        "Not self-indulgent; restrained, especially in eating and drinking"
+      ],
+      "correctIndex": 3,
+      "definition": "not self-indulgent; restrained, especially in eating and drinking",
+      "word": "abstemious"
+    },
+    {
+      "question": "They had _____ ed the system to expect clean data, which meant that when corrupted data entered the pipeline, the system had no defenses \u2014 the assumption of quality had been built in so deeply that the absence of quality wasn't treated as a signal.",
+      "choices": [
+        "Accustom",
+        "Plethora",
+        "Equivocal",
+        "Compelling"
+      ],
+      "correctIndex": 0,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom",
+      "contextVariant": 5
+    },
+    {
+      "question": "Adulation most nearly means:",
+      "choices": [
+        "Excessive and often flattering admiration",
+        "Worn out or ruined because of age or neglect",
+        "An excess or overabundance of something",
+        "Easily irritated; childishly sulky"
+      ],
+      "correctIndex": 0,
+      "definition": "excessive and often flattering admiration",
+      "word": "adulation"
+    },
+    {
+      "question": "She was _____ in the specific way of someone who has thought about a subject for a long time and has learned, through trial and error, which formulation of the idea reaches most people \u2014 the precision is experiential, not just intellectual.",
+      "choices": [
+        "Incense",
+        "Articulate",
+        "Exigency",
+        "Deference"
+      ],
+      "correctIndex": 1,
+      "definition": "able to express ideas clearly and effectively; to express or explain clearly",
+      "word": "articulate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Assiduous most nearly means:",
+      "choices": [
+        "Existing as a natural and permanent part of something",
+        "Showing great care, persistence, and effort; diligent",
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 1,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous"
+    },
+    {
+      "question": "The crisis served as a _____ for reforms that had been proposed for a decade \u2014 the proposals were ready, the resistance had been the obstacle, and the crisis changed the political cost of maintaining the resistance.",
+      "choices": [
+        "Equivocal",
+        "Catalyst",
+        "Sedulous",
+        "Assiduous"
+      ],
+      "correctIndex": 1,
+      "definition": "something that causes or accelerates change without being permanently affected",
+      "word": "catalyst",
+      "contextVariant": 4
+    },
+    {
+      "question": "Chronicle most nearly means:",
+      "choices": [
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "A factual written account of events in order of occurrence",
+        "To strengthen against attack or weakness; to reinforce",
+        "Not showing due respect; boldly rude or disrespectful"
+      ],
+      "correctIndex": 1,
+      "definition": "a factual written account of events in order of occurrence",
+      "word": "chronicle"
+    },
+    {
+      "question": "He was _____ in the interview in ways that disappointed the reporter expecting candor \u2014 giving accurate information in forms that could not be used as headlines, which was its own form of skill.",
+      "choices": [
+        "Circumspect",
+        "Eccentric",
+        "Disseminate",
+        "Deter"
+      ],
+      "correctIndex": 0,
+      "definition": "careful to consider all circumstances and possible consequences before acting",
+      "word": "circumspect",
+      "contextVariant": 3
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "Requiring or using great effort and energy",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Showing dedication and careful, persistent work",
+        "Evoking strong interest or conviction; impossible to resist or ignore"
+      ],
+      "correctIndex": 3,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The _____ handling of the disagreement \u2014 the specific phrasing, the acknowledgment of the other party's position, the avoidance of anything that would require a response in kind \u2014 was a skill she had developed out of necessity and had come to regard as a virtue.",
+      "choices": [
+        "Strenuous",
+        "Decorous",
+        "Wanton",
+        "Nadir"
+      ],
+      "correctIndex": 1,
+      "definition": "conforming to accepted standards of good taste and proper behavior",
+      "word": "decorous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Decrepit most nearly means:",
+      "choices": [
+        "Not showing due respect; boldly rude or disrespectful",
+        "Easily irritated; childishly sulky",
+        "Worn out or ruined because of age or neglect",
+        "To make familiar with something through repeated exposure"
+      ],
+      "correctIndex": 2,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit"
+    },
+    {
+      "question": "The culture of _____ in the organization \u2014 the refusal to question senior leadership even when evidence clearly supported questioning \u2014 was identified in the post-mortem as the proximate cause of the failure that an earlier challenge would have prevented.",
+      "choices": [
+        "Catalyst",
+        "Deference",
+        "Fortify",
+        "Partisan"
+      ],
+      "correctIndex": 1,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference",
+      "contextVariant": 5
+    },
+    {
+      "question": "Delectable most nearly means:",
+      "choices": [
+        "To strengthen against attack or weakness; to reinforce",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Highly enjoyable, especially to the taste; delicious",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 2,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable"
+    },
+    {
+      "question": "A _____ search is one that covers ground without a plan \u2014 useful for discovery, since you might find things you weren't looking for, and ineffective for retrieval, since the absence of a framework means you can't be sure you haven't missed what you needed.",
+      "choices": [
+        "Disavow",
+        "Remunerative",
+        "Desultory",
+        "Exigency"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory",
+      "contextVariant": 5
+    },
+    {
+      "question": "Deter most nearly means:",
+      "choices": [
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "Worn out or ruined because of age or neglect",
+        "Liable to sudden, violent increase or release; tending to cause strong reactions",
+        "To discourage from doing something through fear or doubt"
+      ],
+      "correctIndex": 3,
+      "definition": "to discourage from doing something through fear or doubt",
+      "word": "deter"
+    },
+    {
+      "question": "The scientific community _____ d the findings after replication attempts failed \u2014 not by questioning the original researchers' honesty but by following the standard process by which a finding that cannot be reproduced is removed from the body of established knowledge.",
+      "choices": [
+        "Furtive",
+        "Pundit",
+        "Disavow",
+        "Delectable"
+      ],
+      "correctIndex": 2,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disseminate most nearly means:",
+      "choices": [
+        "To spread information or ideas widely",
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "An urgent need or demand requiring immediate action",
+        "Deliberate and unprovoked; merciless; sexually unrestrained"
+      ],
+      "correctIndex": 0,
+      "definition": "to spread information or ideas widely",
+      "word": "disseminate"
+    },
+    {
+      "question": "He had become _____ in ways he didn't notice \u2014 the routines, the specific requirements, the things he refused without examination \u2014 and the people closest to him had stopped mentioning them because the mention was no longer producing change.",
+      "choices": [
+        "Perpetuate",
+        "Eccentric",
+        "Chronicle",
+        "Circumspect"
+      ],
+      "correctIndex": 1,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric",
+      "contextVariant": 5
+    },
+    {
+      "question": "Enigma most nearly means:",
+      "choices": [
+        "To make familiar with something through repeated exposure",
+        "A person or thing that is mysterious and difficult to understand",
+        "The lowest point; the worst moment of a particular situation",
+        "Ambiguous; open to multiple interpretations; deliberately unclear"
+      ],
+      "correctIndex": 1,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma"
+    },
+    {
+      "question": "The evidence was _____ enough that reasonable scientists disagreed about what it implied \u2014 not because any of them were careless but because the data genuinely supported more than one interpretation of the underlying mechanism.",
+      "choices": [
+        "Desultory",
+        "Equivocal",
+        "Inimitable",
+        "Fortify"
+      ],
+      "correctIndex": 1,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal",
+      "contextVariant": 5
+    },
+    {
+      "question": "Exigency most nearly means:",
+      "choices": [
+        "To strengthen against attack or weakness; to reinforce",
+        "An urgent need or demand requiring immediate action",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "Unconventional in behavior; deviating from accepted norms"
+      ],
+      "correctIndex": 1,
+      "definition": "an urgent need or demand requiring immediate action",
+      "word": "exigency"
+    },
+    {
+      "question": "The mixture was _____ under conditions that the storage protocol hadn't anticipated \u2014 the temperature combination, the humidity, the specific combination with the adjacent material \u2014 in a gap between what the safety guidelines covered and what the facility actually contained.",
+      "choices": [
+        "Compelling",
+        "Perpetuate",
+        "Explosive",
+        "Venal"
+      ],
+      "correctIndex": 2,
+      "definition": "liable to sudden, violent increase or release; tending to cause strong reactions",
+      "word": "explosive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Fortify most nearly means:",
+      "choices": [
+        "To overwhelm with a large volume; to flood",
+        "To strengthen against attack or weakness; to reinforce",
+        "Existing as a natural and permanent part of something",
+        "Beyond what is normal or natural; extraordinary"
+      ],
+      "correctIndex": 1,
+      "definition": "to strengthen against attack or weakness; to reinforce",
+      "word": "fortify"
+    },
+    {
+      "question": "Her _____ manner in the archives \u2014 moving quickly past the volumes she was actually consulting, slowing at the ones she wasn't \u2014 suggested that she had identified what she was looking for and had reasons not to advertise the identification.",
+      "choices": [
+        "Fortify",
+        "Exigency",
+        "Furtive",
+        "Remunerative"
+      ],
+      "correctIndex": 2,
+      "definition": "attempting to avoid notice; secretive and sly",
+      "word": "furtive",
+      "contextVariant": 3
+    },
+    {
+      "question": "Gaudy most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "An expert who comments publicly on a subject",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Extravagantly bright or showy in a tasteless way"
+      ],
+      "correctIndex": 3,
+      "definition": "extravagantly bright or showy in a tasteless way",
+      "word": "gaudy"
+    },
+    {
+      "question": "The noise _____ ed concentration in ways that the employees had stopped noticing \u2014 adaptation to the condition having occurred at the cost of the ability to notice how much the condition was costing them.",
+      "choices": [
+        "Hamper",
+        "Pundit",
+        "Enigma",
+        "Exigency"
+      ],
+      "correctIndex": 0,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper",
+      "contextVariant": 5
+    },
+    {
+      "question": "Impartial most nearly means:",
+      "choices": [
+        "To strengthen against attack or weakness; to reinforce",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Treating all competitors equally; not favoring any side; fair"
+      ],
+      "correctIndex": 3,
+      "definition": "treating all competitors equally; not favoring any side; fair",
+      "word": "impartial"
+    },
+    {
+      "question": "The child's _____ challenge to the authority's reasoning \u2014 'But why?' asked for the fourth time, with the same genuine puzzlement \u2014 was either a lesson in the limits of the authority's knowledge or a lesson in the purpose of authority, depending on how it was answered.",
+      "choices": [
+        "Impudent",
+        "Remunerative",
+        "Deter",
+        "Plethora"
+      ],
+      "correctIndex": 0,
+      "definition": "not showing due respect; boldly rude or disrespectful",
+      "word": "impudent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Incense most nearly means:",
+      "choices": [
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Something that causes or accelerates change without being permanently affected",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 0,
+      "definition": "to make someone extremely angry; also a fragrant substance burned for its scent",
+      "word": "incense"
+    },
+    {
+      "question": "He was _____ in his department for a specific quality: the ability to take credit in terms that were technically accurate and effectively dishonest, a skill that people who were angry about it couldn't quite describe clearly enough to challenge.",
+      "choices": [
+        "Exigency",
+        "Gaudy",
+        "Infamous",
+        "Sedulous"
+      ],
+      "correctIndex": 2,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inherent most nearly means:",
+      "choices": [
+        "To make familiar with something through repeated exposure",
+        "Aggressively greedy; excessively grasping",
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "Existing as a natural and permanent part of something"
+      ],
+      "correctIndex": 3,
+      "definition": "existing as a natural and permanent part of something",
+      "word": "inherent"
+    },
+    {
+      "question": "A brand becomes _____ when its most distinctive features are so deeply embedded in the product's actual quality that separating them from the imitation is what distinguishes the authentic version from the copy.",
+      "choices": [
+        "Equivocal",
+        "Inundate",
+        "Wanton",
+        "Inimitable"
+      ],
+      "correctIndex": 3,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable",
+      "contextVariant": 5
+    },
+    {
+      "question": "Intrigue most nearly means:",
+      "choices": [
+        "Highly enjoyable, especially to the taste; delicious",
+        "Treating all competitors equally; not favoring any side; fair",
+        "A person or thing that is mysterious and difficult to understand",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 3,
+      "definition": "to arouse curiosity or fascination; also a secret plot or scheme",
+      "word": "intrigue"
+    },
+    {
+      "question": "She was _____ d with requests in the weeks after the profile was published, from people who had found her name and assumed the profile meant she had both time and interest in hearing from them.",
+      "choices": [
+        "Inundate",
+        "Hamper",
+        "Decrepit",
+        "Equivocal"
+      ],
+      "correctIndex": 0,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Nadir most nearly means:",
+      "choices": [
+        "Easily irritated; childishly sulky",
+        "Aggressively greedy; excessively grasping",
+        "To make familiar with something through repeated exposure",
+        "The lowest point; the worst moment of a particular situation"
+      ],
+      "correctIndex": 3,
+      "definition": "the lowest point; the worst moment of a particular situation",
+      "word": "nadir"
+    },
+    {
+      "question": "The _____ press had always existed, but the current version differed from its predecessors in having lost the convention that partisanship should be disclosed \u2014 which had previously allowed readers to adjust their reading accordingly.",
+      "choices": [
+        "Inherent",
+        "Furtive",
+        "Wanton",
+        "Partisan"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan",
+      "contextVariant": 5
+    },
+    {
+      "question": "Peevish most nearly means:",
+      "choices": [
+        "To hinder or obstruct the movement or progress of",
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "Easily irritated; childishly sulky",
+        "To deny any knowledge of or responsibility for; to repudiate"
+      ],
+      "correctIndex": 2,
+      "definition": "easily irritated; childishly sulky",
+      "word": "peevish"
+    },
+    {
+      "question": "She refused to _____ the story she had been told about her family's history once she had evidence that the story was false \u2014 even though the false version was more flattering and had been told for so long that correcting it required a significant reorientation.",
+      "choices": [
+        "Equivocal",
+        "Perpetuate",
+        "Strenuous",
+        "Remunerative"
+      ],
+      "correctIndex": 1,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Plethora most nearly means:",
+      "choices": [
+        "Requiring or using great effort and energy",
+        "Careful to consider all circumstances and possible consequences before acting",
+        "Financially rewarding; producing profit or payment",
+        "An excess or overabundance of something"
+      ],
+      "correctIndex": 3,
+      "definition": "an excess or overabundance of something",
+      "word": "plethora"
+    },
+    {
+      "question": "The patient's _____ recovery \u2014 faster and more complete than the evidence for her condition's typical progression would have predicted \u2014 was documented carefully and without explanation, the documentation being the honest response to something the available framework couldn't account for.",
+      "choices": [
+        "Furtive",
+        "Preternatural",
+        "Rapacious",
+        "Abstemious"
+      ],
+      "correctIndex": 1,
+      "definition": "beyond what is normal or natural; extraordinary",
+      "word": "preternatural",
+      "contextVariant": 4
+    },
+    {
+      "question": "Provoke most nearly means:",
+      "choices": [
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Requiring or using great effort and energy",
+        "The lowest point; the worst moment of a particular situation"
+      ],
+      "correctIndex": 1,
+      "definition": "to stimulate a reaction; to deliberately anger or irritate",
+      "word": "provoke"
+    },
+    {
+      "question": "The essay distinguishes between the _____ and the expert: the expert has deep knowledge of a narrow domain; the _____ has the willingness to opine publicly about questions that exceed that domain, and audiences tend to reward rather than penalize the excess.",
+      "choices": [
+        "Perpetuate",
+        "Pundit",
+        "Impudent",
+        "Equivocal"
+      ],
+      "correctIndex": 1,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit",
+      "contextVariant": 5
+    },
+    {
+      "question": "Rapacious most nearly means:",
+      "choices": [
+        "Highly enjoyable, especially to the taste; delicious",
+        "Aggressively greedy; excessively grasping",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Notorious for a bad quality or deed; having a very bad reputation"
+      ],
+      "correctIndex": 1,
+      "definition": "aggressively greedy; excessively grasping",
+      "word": "rapacious"
+    },
+    {
+      "question": "She took the less _____ offer because the other variables \u2014 the work itself, the people she would work with, the scope for development \u2014 were so much better that treating income as the primary variable would have been an error.",
+      "choices": [
+        "Decorous",
+        "Strenuous",
+        "Remunerative",
+        "Circumspect"
+      ],
+      "correctIndex": 2,
+      "definition": "financially rewarding; producing profit or payment",
+      "word": "remunerative",
+      "contextVariant": 4
+    },
+    {
+      "question": "Sedulous most nearly means:",
+      "choices": [
+        "Financially rewarding; producing profit or payment",
+        "Showing dedication and careful, persistent work",
+        "Existing as a natural and permanent part of something",
+        "Able to express ideas clearly and effectively; to express or explain clearly"
+      ],
+      "correctIndex": 1,
+      "definition": "showing dedication and careful, persistent work",
+      "word": "sedulous"
+    },
+    {
+      "question": "The negotiation was _____ in ways that formal accounts of diplomacy tend to omit \u2014 the hours in small rooms, the careful listening, the discipline of not responding to provocation, all of it exhausting in ways that the outcome didn't visibly record.",
+      "choices": [
+        "Strenuous",
+        "Disseminate",
+        "Equivocal",
+        "Preternatural"
+      ],
+      "correctIndex": 0,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Tantamount most nearly means:",
+      "choices": [
+        "Something that causes or accelerates change without being permanently affected",
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "So distinctive as to be impossible to copy",
+        "To overwhelm with a large volume; to flood"
+      ],
+      "correctIndex": 1,
+      "definition": "equivalent in seriousness or effect to; virtually the same as",
+      "word": "tantamount"
+    },
+    {
+      "question": "The diagnosis was _____ enough that the treatment options remained open \u2014 the clinical picture fit more than one condition, and committing too early to one interpretation risked missing the alternative that better fit the complete picture.",
+      "choices": [
+        "Inimitable",
+        "Tentative",
+        "Disavow",
+        "Articulate"
+      ],
+      "correctIndex": 1,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative",
+      "contextVariant": 5
+    },
+    {
+      "question": "Venal most nearly means:",
+      "choices": [
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "Existing as a natural and permanent part of something",
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 0,
+      "definition": "open to bribery; motivated by personal gain at the expense of integrity",
+      "word": "venal"
+    },
+    {
+      "question": "The logging practices were _____ in the sense of being beyond what any economic calculation justified \u2014 the extraction rate exceeding any sustainable yield by a factor that suggested the operation was not premised on continuation.",
+      "choices": [
+        "Pundit",
+        "Wanton",
+        "Inundate",
+        "Peevish"
+      ],
+      "correctIndex": 1,
+      "definition": "deliberate and unprovoked; merciless; sexually unrestrained",
+      "word": "wanton",
+      "contextVariant": 3
+    }
+  ]
+}

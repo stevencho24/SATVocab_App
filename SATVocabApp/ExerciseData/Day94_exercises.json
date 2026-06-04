@@ -1,0 +1,255 @@
+{
+  "day": 94,
+  "questions": [
+    {
+      "question": "Audible most nearly means:",
+      "choices": [
+        "A thing granted or yielded; an admission that something is true",
+        "Able to be heard; loud enough to be perceived",
+        "To express contempt for; to ridicule or mock",
+        "Vigorous and incisive in expression; penetratingly sharp"
+      ],
+      "correctIndex": 1,
+      "definition": "able to be heard; loud enough to be perceived",
+      "word": "audible"
+    },
+    {
+      "question": "The _____ interior of the office \u2014 white walls, minimal furniture, nothing personal \u2014 communicated a relationship to work that turned out to be accurate: the work was treated as the only relevant variable, and everything else was noise.",
+      "choices": [
+        "Trenchant",
+        "Brevity",
+        "Belligerent",
+        "Austere"
+      ],
+      "correctIndex": 3,
+      "definition": "severe in manner; plain and simple without adornment",
+      "word": "austere",
+      "contextVariant": 1
+    },
+    {
+      "question": "Belligerent most nearly means:",
+      "choices": [
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "Conciseness and exactness of expression; shortness of time",
+        "In a state of disrepair or ruin through neglect"
+      ],
+      "correctIndex": 0,
+      "definition": "hostile and aggressive; engaged in a state of war or conflict",
+      "word": "belligerent"
+    },
+    {
+      "question": "The _____ of the memo \u2014 four sentences, two decisions, three action items \u2014 was itself a communication: it said that the meeting had been conclusive, that the leadership knew what it wanted, and that the time for deliberation was over.",
+      "choices": [
+        "Dilapidated",
+        "Tranquil",
+        "Brevity",
+        "Repeal"
+      ],
+      "correctIndex": 2,
+      "definition": "conciseness and exactness of expression; shortness of time",
+      "word": "brevity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Demolish most nearly means:",
+      "choices": [
+        "To revoke or annul an official law or agreement",
+        "Conciseness and exactness of expression; shortness of time",
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "Nearness in space, time, or relationship"
+      ],
+      "correctIndex": 2,
+      "definition": "to pull or knock down a building; to overwhelmingly defeat",
+      "word": "demolish"
+    },
+    {
+      "question": "The innovation was _____ d by the established practitioners when it was proposed and adopted by them within a decade \u2014 the timeline of ridicule to acceptance being roughly proportional to how threatening the innovation actually was to the existing practice.",
+      "choices": [
+        "Dilapidated",
+        "Listless",
+        "Deride",
+        "Efficacious"
+      ],
+      "correctIndex": 2,
+      "definition": "to express contempt for; to ridicule or mock",
+      "word": "deride",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dilapidated most nearly means:",
+      "choices": [
+        "To make a problem or suffering less severe; to relieve",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Free from disturbance; calm and peaceful",
+        "In a state of disrepair or ruin through neglect"
+      ],
+      "correctIndex": 3,
+      "definition": "in a state of disrepair or ruin through neglect",
+      "word": "dilapidated"
+    },
+    {
+      "question": "The law had been _____ ed in name and not in practice \u2014 the regulations derived from it still in effect, the enforcement mechanisms still funded, the institutional memory still organized around the requirements that were technically no longer law.",
+      "choices": [
+        "Tranquil",
+        "Repeal",
+        "Proximity",
+        "Alleviate"
+      ],
+      "correctIndex": 1,
+      "definition": "to revoke or annul an official law or agreement",
+      "word": "repeal",
+      "contextVariant": 1
+    },
+    {
+      "question": "Thrive most nearly means:",
+      "choices": [
+        "Able to be heard; loud enough to be perceived",
+        "To prosper and flourish; to grow vigorously",
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "A thing granted or yielded; an admission that something is true"
+      ],
+      "correctIndex": 1,
+      "definition": "to prosper and flourish; to grow vigorously",
+      "word": "thrive"
+    },
+    {
+      "question": "The _____ critique in the report \u2014 specific, evidence-based, impossible to dismiss as ideological \u2014 forced the organization to respond with substance rather than the public relations statement it had prepared for a more general challenge.",
+      "choices": [
+        "Repercussion",
+        "Efficacious",
+        "Alleviate",
+        "Trenchant"
+      ],
+      "correctIndex": 3,
+      "definition": "vigorous and incisive in expression; penetratingly sharp",
+      "word": "trenchant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Alleviate most nearly means:",
+      "choices": [
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "To make a problem or suffering less severe; to relieve",
+        "Active at night; occurring during the night",
+        "Conciseness and exactness of expression; shortness of time"
+      ],
+      "correctIndex": 1,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate"
+    },
+    {
+      "question": "The essay examines the _____ as a rhetorical move \u2014 the acknowledgment of a point in the opposing argument that strengthens the writer's own position by demonstrating that the full evidence has been considered.",
+      "choices": [
+        "Brevity",
+        "Concession",
+        "Efficacious",
+        "Demolish"
+      ],
+      "correctIndex": 1,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conflagration most nearly means:",
+      "choices": [
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "An extensive and destructive fire; a large-scale conflict",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Able to be heard; loud enough to be perceived"
+      ],
+      "correctIndex": 1,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration"
+    },
+    {
+      "question": "The essay asks what makes policy _____ \u2014 what distinguishes interventions that produce the change they aim for from those that produce the appearance of addressing the problem while leaving it intact.",
+      "choices": [
+        "Listless",
+        "Brevity",
+        "Efficacious",
+        "Deride"
+      ],
+      "correctIndex": 2,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Listless most nearly means:",
+      "choices": [
+        "To revoke or annul an official law or agreement",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "An extensive and destructive fire; a large-scale conflict",
+        "To express contempt for; to ridicule or mock"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless"
+    },
+    {
+      "question": "The essay examines _____ animals not as curiosities but as evidence of the range of viable strategies for occupying an ecological niche \u2014 the darkness being not an obstacle but a resource to those evolved to use it.",
+      "choices": [
+        "Deride",
+        "Tranquil",
+        "Concession",
+        "Nocturnal"
+      ],
+      "correctIndex": 3,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal",
+      "contextVariant": 2
+    },
+    {
+      "question": "Proximity most nearly means:",
+      "choices": [
+        "To prosper and flourish; to grow vigorously",
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "A thing granted or yielded; an admission that something is true",
+        "Nearness in space, time, or relationship"
+      ],
+      "correctIndex": 3,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity"
+    },
+    {
+      "question": "The essay asks what the _____ s of ubiquitous digital documentation will be for political culture \u2014 whether the existence of a permanent, searchable record of every public statement changes the kinds of risks that political actors are willing to take.",
+      "choices": [
+        "Thrive",
+        "Demolish",
+        "Efficacious",
+        "Repercussion"
+      ],
+      "correctIndex": 3,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion",
+      "contextVariant": 2
+    },
+    {
+      "question": "Tranquil most nearly means:",
+      "choices": [
+        "Nearness in space, time, or relationship",
+        "To prosper and flourish; to grow vigorously",
+        "Free from disturbance; calm and peaceful",
+        "To pull or knock down a building; to overwhelmingly defeat"
+      ],
+      "correctIndex": 2,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil"
+    },
+    {
+      "question": "The essay examines the _____ experience of immigration \u2014 the specific ways in which the same legal process produces entirely different lives depending on country of origin, economic resources, language, and where in the receiving country one settles.",
+      "choices": [
+        "Proximity",
+        "Tranquil",
+        "Variegated",
+        "Audible"
+      ],
+      "correctIndex": 2,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 2
+    }
+  ]
+}

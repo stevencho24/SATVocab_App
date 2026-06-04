@@ -1,0 +1,380 @@
+{
+  "day": 39,
+  "questions": [
+    {
+      "question": "Abdicate most nearly means:",
+      "choices": [
+        "Self-confidence and composure, especially under pressure",
+        "To give up power or responsibility, especially a throne",
+        "Emotionally insensitive; unfeeling",
+        "To confuse; to bewilder"
+      ],
+      "correctIndex": 1,
+      "definition": "to give up power or responsibility, especially a throne",
+      "word": "abdicate"
+    },
+    {
+      "question": "It was _____ to blame the intern for a decision the executives made in writing.",
+      "choices": [
+        "Irksome",
+        "Moribund",
+        "Preservation",
+        "Absurd"
+      ],
+      "correctIndex": 3,
+      "definition": "ridiculous; wildly unreasonable",
+      "word": "absurd",
+      "contextVariant": 1
+    },
+    {
+      "question": "Commemorate most nearly means:",
+      "choices": [
+        "The act of keeping something safe or intact",
+        "Emotionally insensitive; unfeeling",
+        "Ridiculous; wildly unreasonable",
+        "To honor the memory of; to mark with a ceremony"
+      ],
+      "correctIndex": 3,
+      "definition": "to honor the memory of; to mark with a ceremony",
+      "word": "commemorate"
+    },
+    {
+      "question": "The newsroom turned _____ as alerts poured in and editors shouted for confirmation.",
+      "choices": [
+        "Beneficiary",
+        "Subtle",
+        "Felicitous",
+        "Frenetic"
+      ],
+      "correctIndex": 3,
+      "definition": "fast and energetic in a wild way",
+      "word": "frenetic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Irascible most nearly means:",
+      "choices": [
+        "A person who receives benefits or profits",
+        "Easily angered; irritable",
+        "Annoying; irritating",
+        "To give up power or responsibility, especially a throne"
+      ],
+      "correctIndex": 1,
+      "definition": "easily angered; irritable",
+      "word": "irascible"
+    },
+    {
+      "question": "The error was _____, just a misplaced decimal that quietly doubled the budget overnight.",
+      "choices": [
+        "Prosperous",
+        "Minuscule",
+        "Bemuse",
+        "Preservation"
+      ],
+      "correctIndex": 1,
+      "definition": "very small; tiny",
+      "word": "minuscule",
+      "contextVariant": 1
+    },
+    {
+      "question": "Moribund most nearly means:",
+      "choices": [
+        "Excessively submissive; overly eager to please",
+        "Dying; in decline; stagnant",
+        "To give up power or responsibility, especially a throne",
+        "Sleepy; drowsy"
+      ],
+      "correctIndex": 1,
+      "definition": "dying; in decline; stagnant",
+      "word": "moribund"
+    },
+    {
+      "question": "The article wasn\u2019t a balanced analysis; it was a _____ against standardized testing and the culture around it.",
+      "choices": [
+        "Ameliorate",
+        "Abdicate",
+        "Dictate",
+        "Polemic"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong verbal or written attack on someone or something",
+      "word": "polemic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Preservation most nearly means:",
+      "choices": [
+        "Easily angered; irritable",
+        "Emotionally insensitive; unfeeling",
+        "To fill or inspire with a quality or feeling",
+        "The act of keeping something safe or intact"
+      ],
+      "correctIndex": 3,
+      "definition": "the act of keeping something safe or intact",
+      "word": "preservation"
+    },
+    {
+      "question": "With remarkable _____, she corrected his pronunciation without embarrassing him in front of the class.",
+      "choices": [
+        "Bemuse",
+        "Commemorate",
+        "Lucid",
+        "Tact"
+      ],
+      "correctIndex": 3,
+      "definition": "sensitivity in dealing with others; diplomacy",
+      "word": "tact",
+      "contextVariant": 1
+    },
+    {
+      "question": "Adamant most nearly means:",
+      "choices": [
+        "Unyielding; refusing to change one\u2019s mind",
+        "Self-confidence and composure, especially under pressure",
+        "To give up power or responsibility, especially a throne",
+        "To honor the memory of; to mark with a ceremony"
+      ],
+      "correctIndex": 0,
+      "definition": "unyielding; refusing to change one\u2019s mind",
+      "word": "adamant"
+    },
+    {
+      "question": "The union negotiated extra breaks to _____ working conditions during the heat wave.",
+      "choices": [
+        "Chastise",
+        "Absurd",
+        "Ameliorate",
+        "Lucid"
+      ],
+      "correctIndex": 2,
+      "definition": "to make better; to improve",
+      "word": "ameliorate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Aplomb most nearly means:",
+      "choices": [
+        "Self-confidence and composure, especially under pressure",
+        "The act of keeping something safe or intact",
+        "Sensitivity in dealing with others; diplomacy",
+        "Wickedness; moral corruption"
+      ],
+      "correctIndex": 0,
+      "definition": "self-confidence and composure, especially under pressure",
+      "word": "aplomb"
+    },
+    {
+      "question": "Her sudden laughter only _____d him more, because he still didn\u2019t understand the joke.",
+      "choices": [
+        "Frenetic",
+        "Imbue",
+        "Moribund",
+        "Bemuse"
+      ],
+      "correctIndex": 3,
+      "definition": "to confuse; to bewilder",
+      "word": "bemuse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Beneficiary most nearly means:",
+      "choices": [
+        "A person who receives benefits or profits",
+        "Well-chosen and appropriate; apt",
+        "The act of keeping something safe or intact",
+        "Wickedness; moral corruption"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who receives benefits or profits",
+      "word": "beneficiary"
+    },
+    {
+      "question": "Her footsteps set a steady _____ down the hallway, echoing in the empty school.",
+      "choices": [
+        "Polemic",
+        "Callous",
+        "Bemuse",
+        "Cadence"
+      ],
+      "correctIndex": 3,
+      "definition": "a rhythmic flow of sounds; beat",
+      "word": "cadence",
+      "contextVariant": 2
+    },
+    {
+      "question": "Callous most nearly means:",
+      "choices": [
+        "Emotionally insensitive; unfeeling",
+        "Ridiculous; wildly unreasonable",
+        "Dying; in decline; stagnant",
+        "A person who receives benefits or profits"
+      ],
+      "correctIndex": 0,
+      "definition": "emotionally insensitive; unfeeling",
+      "word": "callous"
+    },
+    {
+      "question": "He faced months of _____ online before the full report showed the accusation was false.",
+      "choices": [
+        "Calumny",
+        "Aplomb",
+        "Ameliorate",
+        "Cadence"
+      ],
+      "correctIndex": 0,
+      "definition": "a false and malicious statement; slander",
+      "word": "calumny",
+      "contextVariant": 3
+    },
+    {
+      "question": "Chastise most nearly means:",
+      "choices": [
+        "Self-confidence and composure, especially under pressure",
+        "Successful; thriving, especially financially",
+        "To scold or punish severely",
+        "Wickedness; moral corruption"
+      ],
+      "correctIndex": 2,
+      "definition": "to scold or punish severely",
+      "word": "chastise"
+    },
+    {
+      "question": "Market demand can _____ what products survive, even if engineers prefer a different design.",
+      "choices": [
+        "Tact",
+        "Dictate",
+        "Preservation",
+        "Beneficiary"
+      ],
+      "correctIndex": 1,
+      "definition": "to command; to state for someone to write down",
+      "word": "dictate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Felicitous most nearly means:",
+      "choices": [
+        "Unyielding; refusing to change one\u2019s mind",
+        "Sleepy; drowsy",
+        "Dying; in decline; stagnant",
+        "Well-chosen and appropriate; apt"
+      ],
+      "correctIndex": 3,
+      "definition": "well-chosen and appropriate; apt",
+      "word": "felicitous"
+    },
+    {
+      "question": "Years of training had _____d her movements with confidence that novices couldn\u2019t fake.",
+      "choices": [
+        "Calumny",
+        "Dictate",
+        "Aplomb",
+        "Imbue"
+      ],
+      "correctIndex": 3,
+      "definition": "to fill or inspire with a quality or feeling",
+      "word": "imbue",
+      "contextVariant": 2
+    },
+    {
+      "question": "Irksome most nearly means:",
+      "choices": [
+        "Annoying; irritating",
+        "Successful; thriving, especially financially",
+        "Ridiculous; wildly unreasonable",
+        "Fast and energetic in a wild way"
+      ],
+      "correctIndex": 0,
+      "definition": "annoying; irritating",
+      "word": "irksome"
+    },
+    {
+      "question": "After hours of confusion, he finally wrote a _____ summary that clarified the entire experiment.",
+      "choices": [
+        "Lucid",
+        "Vanity",
+        "Imbue",
+        "Abdicate"
+      ],
+      "correctIndex": 0,
+      "definition": "clear and easy to understand",
+      "word": "lucid",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prosperous most nearly means:",
+      "choices": [
+        "Sensitivity in dealing with others; diplomacy",
+        "Successful; thriving, especially financially",
+        "Easily angered; irritable",
+        "To make better; to improve"
+      ],
+      "correctIndex": 1,
+      "definition": "successful; thriving, especially financially",
+      "word": "prosperous"
+    },
+    {
+      "question": "The memo urged employees not to adopt a _____ tone when disagreeing with clients.",
+      "choices": [
+        "Abdicate",
+        "Irksome",
+        "Absurd",
+        "Servile"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively submissive; overly eager to please",
+      "word": "servile",
+      "contextVariant": 2
+    },
+    {
+      "question": "Somnolent most nearly means:",
+      "choices": [
+        "To give up power or responsibility, especially a throne",
+        "Sleepy; drowsy",
+        "Clear and easy to understand",
+        "To confuse; to bewilder"
+      ],
+      "correctIndex": 1,
+      "definition": "sleepy; drowsy",
+      "word": "somnolent"
+    },
+    {
+      "question": "The perfume was _____, noticeable only when she leaned in for a hug.",
+      "choices": [
+        "Subtle",
+        "Adamant",
+        "Preservation",
+        "Absurd"
+      ],
+      "correctIndex": 0,
+      "definition": "delicate or hard to notice; not obvious",
+      "word": "subtle",
+      "contextVariant": 2
+    },
+    {
+      "question": "Turpitude most nearly means:",
+      "choices": [
+        "Sensitivity in dealing with others; diplomacy",
+        "Wickedness; moral corruption",
+        "Easily angered; irritable",
+        "To give up power or responsibility, especially a throne"
+      ],
+      "correctIndex": 1,
+      "definition": "wickedness; moral corruption",
+      "word": "turpitude"
+    },
+    {
+      "question": "The biography suggests that _____, not ideology, drove many of his decisions.",
+      "choices": [
+        "Commemorate",
+        "Vanity",
+        "Calumny",
+        "Irascible"
+      ],
+      "correctIndex": 1,
+      "definition": "excessive pride in appearance or achievements",
+      "word": "vanity",
+      "contextVariant": 3
+    }
+  ]
+}

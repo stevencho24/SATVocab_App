@@ -1,0 +1,505 @@
+{
+  "day": 83,
+  "questions": [
+    {
+      "question": "Accustom most nearly means:",
+      "choices": [
+        "To make familiar with something through repeated exposure",
+        "Requiring or using great effort and energy",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Unconventional in behavior; deviating from accepted norms"
+      ],
+      "correctIndex": 0,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom"
+    },
+    {
+      "question": "She had received enough _____ by her thirties to have developed a functional relationship with it \u2014 neither dismissing it entirely nor mistaking it for useful information about the work, since the people who gave it most freely were not the people best positioned to evaluate it.",
+      "choices": [
+        "Enigma",
+        "Plethora",
+        "Infamous",
+        "Adulation"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive and often flattering admiration",
+      "word": "adulation",
+      "contextVariant": 2
+    },
+    {
+      "question": "Assiduous most nearly means:",
+      "choices": [
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Showing great care, persistence, and effort; diligent",
+        "Easily irritated; childishly sulky",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 1,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous"
+    },
+    {
+      "question": "The ingredient was added in small quantities specifically because it was a _____: it was not consumed in the reaction but enabled the reaction to proceed at a rate that would otherwise have required temperatures the equipment couldn't sustain.",
+      "choices": [
+        "Strenuous",
+        "Enigma",
+        "Catalyst",
+        "Preternatural"
+      ],
+      "correctIndex": 2,
+      "definition": "something that causes or accelerates change without being permanently affected",
+      "word": "catalyst",
+      "contextVariant": 3
+    },
+    {
+      "question": "Chronicle most nearly means:",
+      "choices": [
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "A factual written account of events in order of occurrence",
+        "A strong, often prejudiced supporter of a party, cause, or person"
+      ],
+      "correctIndex": 2,
+      "definition": "a factual written account of events in order of occurrence",
+      "word": "chronicle"
+    },
+    {
+      "question": "The essay praises _____ decision-making not as caution but as completeness \u2014 the attempt to see all the relevant consequences before committing, which is different from the attempt to see no consequences before committing and calling the speed courage.",
+      "choices": [
+        "Decorous",
+        "Inundate",
+        "Delectable",
+        "Circumspect"
+      ],
+      "correctIndex": 3,
+      "definition": "careful to consider all circumstances and possible consequences before acting",
+      "word": "circumspect",
+      "contextVariant": 2
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "To make something continue indefinitely",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "An urgent need or demand requiring immediate action"
+      ],
+      "correctIndex": 2,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The essay argues that _____ public behavior is not the same as honest public behavior \u2014 the form of decorum often requires not saying the true thing in the way that would accurately convey it, and the compromise between honesty and decorum is where most public speech lives.",
+      "choices": [
+        "Desultory",
+        "Decorous",
+        "Tentative",
+        "Provoke"
+      ],
+      "correctIndex": 1,
+      "definition": "conforming to accepted standards of good taste and proper behavior",
+      "word": "decorous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Decrepit most nearly means:",
+      "choices": [
+        "Worn out or ruined because of age or neglect",
+        "To make familiar with something through repeated exposure",
+        "Respectful submission to another's judgment or authority",
+        "Aggressively greedy; excessively grasping"
+      ],
+      "correctIndex": 0,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit"
+    },
+    {
+      "question": "He showed _____ to local custom not because he was convinced it was correct but because he was a guest, and the obligation of a guest in an unfamiliar context is to observe before concluding.",
+      "choices": [
+        "Strenuous",
+        "Assiduous",
+        "Deference",
+        "Delectable"
+      ],
+      "correctIndex": 2,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference",
+      "contextVariant": 4
+    },
+    {
+      "question": "Delectable most nearly means:",
+      "choices": [
+        "Something that causes or accelerates change without being permanently affected",
+        "To overwhelm with a large volume; to flood",
+        "Excessive and often flattering admiration",
+        "Highly enjoyable, especially to the taste; delicious"
+      ],
+      "correctIndex": 3,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable"
+    },
+    {
+      "question": "The committee's work had become _____ in the months since the original urgency had passed \u2014 meetings where the agenda was long and the decisions were few, effort without direction, motion without momentum.",
+      "choices": [
+        "Circumspect",
+        "Chronicle",
+        "Deference",
+        "Desultory"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory",
+      "contextVariant": 4
+    },
+    {
+      "question": "Disavow most nearly means:",
+      "choices": [
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "Not showing due respect; boldly rude or disrespectful",
+        "Not certain or fixed; done without confidence; provisional",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 0,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow"
+    },
+    {
+      "question": "The essay examines how misinformation _____ s \u2014 the specific mechanisms of sharing, the platform incentives, the cognitive patterns \u2014 and argues that understanding the mechanism is necessary for any intervention that aims to address it rather than its effects.",
+      "choices": [
+        "Intrigue",
+        "Disseminate",
+        "Explosive",
+        "Circumspect"
+      ],
+      "correctIndex": 1,
+      "definition": "to spread information or ideas widely",
+      "word": "disseminate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Eccentric most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "To make someone extremely angry; also a fragrant substance burned for its scent"
+      ],
+      "correctIndex": 0,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric"
+    },
+    {
+      "question": "He remained an _____ to people who had worked with him closely for years \u2014 consistently competent, consistently pleasant, consistently revealing nothing that would allow anyone to answer the question of what he actually wanted.",
+      "choices": [
+        "Eccentric",
+        "Enigma",
+        "Assiduous",
+        "Strenuous"
+      ],
+      "correctIndex": 1,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma",
+      "contextVariant": 4
+    },
+    {
+      "question": "Equivocal most nearly means:",
+      "choices": [
+        "An excess or overabundance of something",
+        "Showing great care, persistence, and effort; diligent",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "Careful to consider all circumstances and possible consequences before acting"
+      ],
+      "correctIndex": 2,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal"
+    },
+    {
+      "question": "The essay examines how _____ is claimed \u2014 how the emergency framing is deployed to justify the suspension of ordinary procedures \u2014 and asks what accountability exists for the declaration itself, noting that the answer is often: very little.",
+      "choices": [
+        "Exigency",
+        "Strenuous",
+        "Chronicle",
+        "Peevish"
+      ],
+      "correctIndex": 0,
+      "definition": "an urgent need or demand requiring immediate action",
+      "word": "exigency",
+      "contextVariant": 2
+    },
+    {
+      "question": "Explosive most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "An excess or overabundance of something",
+        "So distinctive as to be impossible to copy",
+        "Liable to sudden, violent increase or release; tending to cause strong reactions"
+      ],
+      "correctIndex": 3,
+      "definition": "liable to sudden, violent increase or release; tending to cause strong reactions",
+      "word": "explosive"
+    },
+    {
+      "question": "The essay examines _____ ness in bureaucratic culture \u2014 the behavior that happens in the gaps between official processes, in conversations not documented, in decisions technically made by the formal process and actually made before it \u2014 as a feature rather than a deviation.",
+      "choices": [
+        "Furtive",
+        "Exigency",
+        "Compelling",
+        "Delectable"
+      ],
+      "correctIndex": 0,
+      "definition": "attempting to avoid notice; secretive and sly",
+      "word": "furtive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Hamper most nearly means:",
+      "choices": [
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "To make something continue indefinitely",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "To hinder or obstruct the movement or progress of"
+      ],
+      "correctIndex": 3,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper"
+    },
+    {
+      "question": "The essay argues that _____ truth-telling \u2014 saying the uncomfortable true thing to someone who has the power to punish the saying \u2014 is a form of courage that requires distinguishing between what one owes a superior and what one owes the truth.",
+      "choices": [
+        "Impudent",
+        "Chronicle",
+        "Remunerative",
+        "Disavow"
+      ],
+      "correctIndex": 0,
+      "definition": "not showing due respect; boldly rude or disrespectful",
+      "word": "impudent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Incense most nearly means:",
+      "choices": [
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "An excess or overabundance of something",
+        "Aggressively greedy; excessively grasping"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone extremely angry; also a fragrant substance burned for its scent",
+      "word": "incense"
+    },
+    {
+      "question": "The _____ clause in the contract \u2014 the one that had produced three lawsuits and one regulatory investigation \u2014 was still in the standard template, an institutional failure of institutional memory that made the legal team's existence difficult to justify.",
+      "choices": [
+        "Peevish",
+        "Decorous",
+        "Intrigue",
+        "Infamous"
+      ],
+      "correctIndex": 3,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Inherent most nearly means:",
+      "choices": [
+        "Worn out or ruined because of age or neglect",
+        "Existing as a natural and permanent part of something",
+        "To make something continue indefinitely",
+        "To hinder or obstruct the movement or progress of"
+      ],
+      "correctIndex": 1,
+      "definition": "existing as a natural and permanent part of something",
+      "word": "inherent"
+    },
+    {
+      "question": "The original performance was _____ in the specific sense that subsequent productions acknowledged freely: they could do what it did differently, but they couldn't do it as well, and they knew it.",
+      "choices": [
+        "Provoke",
+        "Inimitable",
+        "Explosive",
+        "Plethora"
+      ],
+      "correctIndex": 1,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Intrigue most nearly means:",
+      "choices": [
+        "Something that causes or accelerates change without being permanently affected",
+        "To spread information or ideas widely",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 2,
+      "definition": "to arouse curiosity or fascination; also a secret plot or scheme",
+      "word": "intrigue"
+    },
+    {
+      "question": "The market was _____ d with competing products when the patent expired \u2014 seventy-two new entrants in three years \u2014 in a way that benefited consumers and eliminated the margin that had funded the original research.",
+      "choices": [
+        "Peevish",
+        "Preternatural",
+        "Inundate",
+        "Hamper"
+      ],
+      "correctIndex": 2,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Partisan most nearly means:",
+      "choices": [
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Beyond what is normal or natural; extraordinary",
+        "Ambiguous; open to multiple interpretations; deliberately unclear"
+      ],
+      "correctIndex": 1,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan"
+    },
+    {
+      "question": "She was _____ when tired in a way she knew about herself and managed by not scheduling important conversations for late in the day, when the management was most likely to fail.",
+      "choices": [
+        "Accustom",
+        "Peevish",
+        "Impudent",
+        "Remunerative"
+      ],
+      "correctIndex": 1,
+      "definition": "easily irritated; childishly sulky",
+      "word": "peevish",
+      "contextVariant": 2
+    },
+    {
+      "question": "Perpetuate most nearly means:",
+      "choices": [
+        "Careful to consider all circumstances and possible consequences before acting",
+        "An expert who comments publicly on a subject",
+        "An urgent need or demand requiring immediate action",
+        "To make something continue indefinitely"
+      ],
+      "correctIndex": 3,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate"
+    },
+    {
+      "question": "There was a _____ of explanations for why the project had failed and a striking absence of any explanation that accounted for all the evidence \u2014 which suggested the explanations were being generated by people who had an interest in the question of where blame landed.",
+      "choices": [
+        "Equivocal",
+        "Plethora",
+        "Delectable",
+        "Partisan"
+      ],
+      "correctIndex": 1,
+      "definition": "an excess or overabundance of something",
+      "word": "plethora",
+      "contextVariant": 3
+    },
+    {
+      "question": "Preternatural most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "A person or thing that is mysterious and difficult to understand",
+        "Beyond what is normal or natural; extraordinary",
+        "An urgent need or demand requiring immediate action"
+      ],
+      "correctIndex": 2,
+      "definition": "beyond what is normal or natural; extraordinary",
+      "word": "preternatural"
+    },
+    {
+      "question": "The policy _____ d the resistance it was designed to overcome \u2014 the manner of its introduction generating opposition that its content alone would not have produced \u2014 a failure of implementation that the designers had been warned about and had discounted.",
+      "choices": [
+        "Eccentric",
+        "Provoke",
+        "Impudent",
+        "Inimitable"
+      ],
+      "correctIndex": 1,
+      "definition": "to stimulate a reaction; to deliberately anger or irritate",
+      "word": "provoke",
+      "contextVariant": 3
+    },
+    {
+      "question": "Pundit most nearly means:",
+      "choices": [
+        "An expert who comments publicly on a subject",
+        "Worn out or ruined because of age or neglect",
+        "Showing great care, persistence, and effort; diligent",
+        "Conforming to accepted standards of good taste and proper behavior"
+      ],
+      "correctIndex": 0,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit"
+    },
+    {
+      "question": "Her appetite for information on the subject was _____ \u2014 she consumed every source she could find, followed every footnote, interviewed every available person, with an intensity that her colleagues found admirable and slightly alarming.",
+      "choices": [
+        "Incense",
+        "Disavow",
+        "Equivocal",
+        "Rapacious"
+      ],
+      "correctIndex": 3,
+      "definition": "aggressively greedy; excessively grasping",
+      "word": "rapacious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Remunerative most nearly means:",
+      "choices": [
+        "Not showing due respect; boldly rude or disrespectful",
+        "Financially rewarding; producing profit or payment",
+        "To make something continue indefinitely",
+        "Open to bribery; motivated by personal gain at the expense of integrity"
+      ],
+      "correctIndex": 1,
+      "definition": "financially rewarding; producing profit or payment",
+      "word": "remunerative"
+    },
+    {
+      "question": "She maintained a _____ exercise routine not for its physical effects alone but for the specific quality of attention it produced afterward \u2014 the two hours following the effort were the most productive of her day.",
+      "choices": [
+        "Incense",
+        "Strenuous",
+        "Delectable",
+        "Preternatural"
+      ],
+      "correctIndex": 1,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Tentative most nearly means:",
+      "choices": [
+        "Attempting to avoid notice; secretive and sly",
+        "To arouse curiosity or fascination; also a secret plot or scheme",
+        "To hinder or obstruct the movement or progress of",
+        "Not certain or fixed; done without confidence; provisional"
+      ],
+      "correctIndex": 3,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative"
+    },
+    {
+      "question": "The accusation of _____ behavior was serious enough to require a response and vague enough that the response could be general \u2014 a combination the accusers had chosen deliberately and that the accused had recognized with professional frustration.",
+      "choices": [
+        "Partisan",
+        "Rapacious",
+        "Explosive",
+        "Venal"
+      ],
+      "correctIndex": 3,
+      "definition": "open to bribery; motivated by personal gain at the expense of integrity",
+      "word": "venal",
+      "contextVariant": 3
+    }
+  ]
+}

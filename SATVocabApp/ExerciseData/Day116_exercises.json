@@ -1,0 +1,380 @@
+{
+  "day": 116,
+  "questions": [
+    {
+      "question": "Aversion most nearly means:",
+      "choices": [
+        "To emphasize; to draw a line under; to make more evident",
+        "Having a good reputation; generally regarded as honest and reliable",
+        "Defying authority; not submissive to the authority of a superior",
+        "A strong feeling of dislike or disinclination; a feeling against something"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong feeling of dislike or disinclination; a feeling against something",
+      "word": "aversion"
+    },
+    {
+      "question": "The _____ opening of the piece \u2014 the simultaneous entry of the full ensemble, each instrument at full volume, the key deliberately unestablished \u2014 was either an assault on the conventional expectation of musical coherence or an argument for a different kind of coherence.",
+      "choices": [
+        "Stalwart",
+        "Obsolete",
+        "Cacophonous",
+        "Underscore"
+      ],
+      "correctIndex": 2,
+      "definition": "involving or producing a harsh, discordant mixture of sounds",
+      "word": "cacophonous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Cogent most nearly means:",
+      "choices": [
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "To instruct or improve someone morally or intellectually",
+        "Impressively large or elaborate; pompously exaggerated"
+      ],
+      "correctIndex": 0,
+      "definition": "clear, logical, and convincing; compelling an assent or belief",
+      "word": "cogent"
+    },
+    {
+      "question": "The presentation _____ d the audience in ways that made it difficult to evaluate the underlying claim \u2014 the technical sophistication, the visual production, the confident delivery each contributing to an impression that substituted for scrutiny.",
+      "choices": [
+        "Sully",
+        "Intricate",
+        "Dazzle",
+        "Inadvertent"
+      ],
+      "correctIndex": 2,
+      "definition": "to temporarily blind with bright light; to impress deeply with brilliance",
+      "word": "dazzle",
+      "contextVariant": 1
+    },
+    {
+      "question": "Edify most nearly means:",
+      "choices": [
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "Useful for a particular purpose; convenient but possibly improper",
+        "To instruct or improve someone morally or intellectually",
+        "To steal things of small value; to filch"
+      ],
+      "correctIndex": 2,
+      "definition": "to instruct or improve someone morally or intellectually",
+      "word": "edify"
+    },
+    {
+      "question": "The question of what was _____ was settled by the rules and unsettled by the specific case \u2014 the rules clear in the general case and ambiguous in the specific one, which was why the case was before the committee rather than resolved administratively.",
+      "choices": [
+        "Dazzle",
+        "Permissible",
+        "Inadvertent",
+        "Cacophonous"
+      ],
+      "correctIndex": 1,
+      "definition": "allowed or permitted, especially by law or rules",
+      "word": "permissible",
+      "contextVariant": 1
+    },
+    {
+      "question": "Relinquish most nearly means:",
+      "choices": [
+        "No longer produced or used; out of date",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Impressively large or elaborate; pompously exaggerated",
+        "A scarcity or lack of something; an inadequate supply"
+      ],
+      "correctIndex": 1,
+      "definition": "to voluntarily give up something; to cease to retain or insist on",
+      "word": "relinquish"
+    },
+    {
+      "question": "The _____ source was reputable in the general sense \u2014 long-standing, widely cited, not previously associated with errors of this kind \u2014 but had not been verified for this specific claim, and the general reputation had substituted for the specific verification.",
+      "choices": [
+        "Reputable",
+        "Intricate",
+        "Abash",
+        "Despondent"
+      ],
+      "correctIndex": 0,
+      "definition": "having a good reputation; generally regarded as honest and reliable",
+      "word": "reputable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Sympathetic most nearly means:",
+      "choices": [
+        "Bitter and abusive language; violent verbal criticism",
+        "Showing compassion; relating to or being connected to another",
+        "Allowed or permitted, especially by law or rules",
+        "A story in which characters and events represent abstract moral qualities"
+      ],
+      "correctIndex": 1,
+      "definition": "showing compassion; relating to or being connected to another",
+      "word": "sympathetic"
+    },
+    {
+      "question": "The failure _____ d what the success had concealed \u2014 that the system worked well under the conditions it had been tested in and had not been tested in the conditions it was now being used in.",
+      "choices": [
+        "Inadvertent",
+        "Underscore",
+        "Virulent",
+        "Dazzle"
+      ],
+      "correctIndex": 1,
+      "definition": "to emphasize; to draw a line under; to make more evident",
+      "word": "underscore",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abash most nearly means:",
+      "choices": [
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "In low spirits from loss of hope or courage; very disheartened",
+        "To cause someone to feel embarrassed or ashamed; to disconcert"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause someone to feel embarrassed or ashamed; to disconcert",
+      "word": "abash"
+    },
+    {
+      "question": "The essay examines the _____ as a literary form and argues that it is most effective when the correspondence between the literal and symbolic levels is not one-to-one \u2014 when the allegoric vehicle is generative rather than merely illustrative.",
+      "choices": [
+        "Permissible",
+        "Allegory",
+        "Grandiose",
+        "Expedient"
+      ],
+      "correctIndex": 1,
+      "definition": "a story in which characters and events represent abstract moral qualities",
+      "word": "allegory",
+      "contextVariant": 2
+    },
+    {
+      "question": "Apartheid most nearly means:",
+      "choices": [
+        "A system of institutionalized racial segregation and discrimination",
+        "Having a good reputation; generally regarded as honest and reliable",
+        "To make someone feel more lively and energetic; to animate",
+        "Bitter and abusive language; violent verbal criticism"
+      ],
+      "correctIndex": 0,
+      "definition": "a system of institutionalized racial segregation and discrimination",
+      "word": "apartheid"
+    },
+    {
+      "question": "She received the _____ publicly and privately expressed a disagreement with its basis that she had been advised not to express publicly \u2014 a containment that preserved the formal relationship and produced a resentment that shaped the informal one.",
+      "choices": [
+        "Censure",
+        "Intricate",
+        "Allegory",
+        "Invigorate"
+      ],
+      "correctIndex": 0,
+      "definition": "formal and severe disapproval; to express severe criticism officially",
+      "word": "censure",
+      "contextVariant": 3
+    },
+    {
+      "question": "Dearth most nearly means:",
+      "choices": [
+        "Extremely severe or harmful; bitterly hostile",
+        "A scarcity or lack of something; an inadequate supply",
+        "A story in which characters and events represent abstract moral qualities",
+        "Allowed or permitted, especially by law or rules"
+      ],
+      "correctIndex": 1,
+      "definition": "a scarcity or lack of something; an inadequate supply",
+      "word": "dearth"
+    },
+    {
+      "question": "She was _____ about the prognosis in a way that made practical engagement with the decisions it required more difficult \u2014 the depression preempting the planning, which was the thing that the planning was supposed to help with.",
+      "choices": [
+        "Expedient",
+        "Dazzle",
+        "Allegory",
+        "Despondent"
+      ],
+      "correctIndex": 3,
+      "definition": "in low spirits from loss of hope or courage; very disheartened",
+      "word": "despondent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Expedient most nearly means:",
+      "choices": [
+        "A story in which characters and events represent abstract moral qualities",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Showing compassion; relating to or being connected to another",
+        "Useful for a particular purpose; convenient but possibly improper"
+      ],
+      "correctIndex": 3,
+      "definition": "useful for a particular purpose; convenient but possibly improper",
+      "word": "expedient"
+    },
+    {
+      "question": "The essay examines _____ institutional narratives \u2014 the self-descriptions that attribute historic importance to ordinary operations \u2014 and asks what they produce: motivation in the people who hold them, or self-satisfaction in place of the critical attention that would identify what actually needs to improve.",
+      "choices": [
+        "Despondent",
+        "Grandiose",
+        "Permissible",
+        "Virulent"
+      ],
+      "correctIndex": 1,
+      "definition": "impressively large or elaborate; pompously exaggerated",
+      "word": "grandiose",
+      "contextVariant": 2
+    },
+    {
+      "question": "Heterogeneous most nearly means:",
+      "choices": [
+        "Having a good reputation; generally regarded as honest and reliable",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Diverse in character or content; made up of dissimilar elements",
+        "To steal things of small value; to filch"
+      ],
+      "correctIndex": 2,
+      "definition": "diverse in character or content; made up of dissimilar elements",
+      "word": "heterogeneous"
+    },
+    {
+      "question": "Her _____ paraphrase of his position \u2014 close enough to be recognizable, different enough to be less defensible \u2014 had changed the terms of the debate without either party noticing until the reframing had already been accepted.",
+      "choices": [
+        "Intricate",
+        "Inadvertent",
+        "Reputable",
+        "Permissible"
+      ],
+      "correctIndex": 1,
+      "definition": "not resulting from deliberate planning; accidental or unintentional",
+      "word": "inadvertent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Insubordinate most nearly means:",
+      "choices": [
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "To steal things of small value; to filch",
+        "Defying authority; not submissive to the authority of a superior"
+      ],
+      "correctIndex": 3,
+      "definition": "defying authority; not submissive to the authority of a superior",
+      "word": "insubordinate"
+    },
+    {
+      "question": "The essay examines _____ legal structures \u2014 the dense network of statutes, regulations, and case interpretations that govern a domain \u2014 and asks whether the intricacy serves the regulated parties or primarily serves the professionals who specialize in navigating it.",
+      "choices": [
+        "Stalwart",
+        "Relinquish",
+        "Aversion",
+        "Intricate"
+      ],
+      "correctIndex": 3,
+      "definition": "very complicated or detailed; having many interrelated parts",
+      "word": "intricate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Invigorate most nearly means:",
+      "choices": [
+        "In low spirits from loss of hope or courage; very disheartened",
+        "A strong feeling of dislike or disinclination; a feeling against something",
+        "To make someone feel more lively and energetic; to animate",
+        "Having a good reputation; generally regarded as honest and reliable"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone feel more lively and energetic; to animate",
+      "word": "invigorate"
+    },
+    {
+      "question": "The essay examines how skills become _____ \u2014 not through a single displacement but through the gradual shift in what the market values, a process that is visible in retrospect and almost invisible during the transition.",
+      "choices": [
+        "Abash",
+        "Aversion",
+        "Obsolete",
+        "Grandiose"
+      ],
+      "correctIndex": 2,
+      "definition": "no longer produced or used; out of date",
+      "word": "obsolete",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pilfer most nearly means:",
+      "choices": [
+        "To steal things of small value; to filch",
+        "Useful for a particular purpose; convenient but possibly improper",
+        "To voluntarily give up something; to cease to retain or insist on",
+        "Extremely severe or harmful; bitterly hostile"
+      ],
+      "correctIndex": 0,
+      "definition": "to steal things of small value; to filch",
+      "word": "pilfer"
+    },
+    {
+      "question": "She kept a _____ schedule \u2014 two commitments a day, no more, space between them \u2014 not from laziness but from the finding that density produced a quality of attention she didn't want to produce, and that _____ ness was a working condition.",
+      "choices": [
+        "Obsolete",
+        "Vituperation",
+        "Censure",
+        "Spare"
+      ],
+      "correctIndex": 3,
+      "definition": "additional to what is required; lean and plain; to use sparingly",
+      "word": "spare",
+      "contextVariant": 3
+    },
+    {
+      "question": "Stalwart most nearly means:",
+      "choices": [
+        "Bitter and abusive language; violent verbal criticism",
+        "To instruct or improve someone morally or intellectually",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Diverse in character or content; made up of dissimilar elements"
+      ],
+      "correctIndex": 2,
+      "definition": "loyal, reliable, and hardworking; a staunch and committed person",
+      "word": "stalwart"
+    },
+    {
+      "question": "The essay argues that the fear of _____ ing one's reputation \u2014 of making a claim that turns out to be wrong \u2014 produces a conservatism that _____ s the reputation in a different way: by producing work that is safe rather than significant.",
+      "choices": [
+        "Sully",
+        "Dearth",
+        "Allegory",
+        "Cacophonous"
+      ],
+      "correctIndex": 0,
+      "definition": "to damage or spoil the purity or goodness of; to tarnish",
+      "word": "sully",
+      "contextVariant": 2
+    },
+    {
+      "question": "Virulent most nearly means:",
+      "choices": [
+        "Clear, logical, and convincing; compelling an assent or belief",
+        "Extremely severe or harmful; bitterly hostile",
+        "A strong feeling of dislike or disinclination; a feeling against something",
+        "Formal and severe disapproval; to express severe criticism officially"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely severe or harmful; bitterly hostile",
+      "word": "virulent"
+    },
+    {
+      "question": "The essay examines _____ as a political tool \u2014 the sustained verbal attack designed to damage rather than to argue \u2014 and asks what conditions make it effective, finding that it works against targets who have not prepared for it and who feel the obligation to respond to every charge.",
+      "choices": [
+        "Invigorate",
+        "Vituperation",
+        "Cacophonous",
+        "Stalwart"
+      ],
+      "correctIndex": 1,
+      "definition": "bitter and abusive language; violent verbal criticism",
+      "word": "vituperation",
+      "contextVariant": 2
+    }
+  ]
+}

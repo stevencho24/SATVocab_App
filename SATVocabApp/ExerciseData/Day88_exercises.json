@@ -1,0 +1,380 @@
+{
+  "day": 88,
+  "questions": [
+    {
+      "question": "Audacious most nearly means:",
+      "choices": [
+        "Bold; daring",
+        "Mercy; lenience",
+        "Skillful handling; subtle strategy",
+        "Sadly longing; reflective"
+      ],
+      "correctIndex": 0,
+      "definition": "bold; daring",
+      "word": "audacious"
+    },
+    {
+      "question": "Forty pounds of gear would _____ even an experienced hiker on flat ground \u2014 on a steep incline in summer heat, it turned the trail into an ordeal that lasted twice as long as expected.",
+      "choices": [
+        "Clairvoyant",
+        "Garner",
+        "Negligible",
+        "Encumber"
+      ],
+      "correctIndex": 3,
+      "definition": "to burden; to weigh down",
+      "word": "encumber",
+      "contextVariant": 1
+    },
+    {
+      "question": "Menace most nearly means:",
+      "choices": [
+        "To burden; to weigh down",
+        "Rare; in short supply",
+        "A threat; a danger",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 2,
+      "definition": "a threat; a danger",
+      "word": "menace"
+    },
+    {
+      "question": "His plan was deeply _____ \u2014 he talked confidently about 'disrupting the industry' and 'creating synergies' but could not answer basic questions about timeline, cost, or staffing.",
+      "choices": [
+        "Nebulous",
+        "Tyranny",
+        "Wistful",
+        "Fickle"
+      ],
+      "correctIndex": 0,
+      "definition": "vague; unclear",
+      "word": "nebulous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Negligible most nearly means:",
+      "choices": [
+        "To absorb and incorporate; to take in",
+        "A beginner; someone new to a skill",
+        "Sadly longing; reflective",
+        "So small it can be ignored"
+      ],
+      "correctIndex": 3,
+      "definition": "so small it can be ignored",
+      "word": "negligible"
+    },
+    {
+      "question": "The novel centers on a _____ betrayal \u2014 a general who handed military plans to the enemy not out of ideological conviction, but simply because the enemy paid more.",
+      "choices": [
+        "Absolve",
+        "Assimilate",
+        "Perfidious",
+        "Encumber"
+      ],
+      "correctIndex": 2,
+      "definition": "treacherous; disloyal",
+      "word": "perfidious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Preempt most nearly means:",
+      "choices": [
+        "To act before; to prevent by acting first",
+        "To make young or fresh again; to renew",
+        "Vague; unclear",
+        "Able to foresee; seemingly psychic"
+      ],
+      "correctIndex": 0,
+      "definition": "to act before; to prevent by acting first",
+      "word": "preempt"
+    },
+    {
+      "question": "Clean water was _____ in the weeks following the hurricane \u2014 the treatment plant was offline, distribution was overwhelmed, and bottled supplies ran out in hours at every distribution point.",
+      "choices": [
+        "Scarce",
+        "Clairvoyant",
+        "Novice",
+        "Strident"
+      ],
+      "correctIndex": 0,
+      "definition": "rare; in short supply",
+      "word": "scarce",
+      "contextVariant": 1
+    },
+    {
+      "question": "Subdue most nearly means:",
+      "choices": [
+        "To infer beyond the known data",
+        "To calm or bring under control; to conquer",
+        "Loud and harsh; grating",
+        "Changing quickly; inconsistent"
+      ],
+      "correctIndex": 1,
+      "definition": "to calm or bring under control; to conquer",
+      "word": "subdue"
+    },
+    {
+      "question": "From the empty coffee pot and the stack of notes on the table, she could _____ that her partner had been working through the night again without telling her how anxious he was.",
+      "choices": [
+        "Subdue",
+        "Surmise",
+        "Nebulous",
+        "Resilient"
+      ],
+      "correctIndex": 1,
+      "definition": "to guess from limited evidence",
+      "word": "surmise",
+      "contextVariant": 1
+    },
+    {
+      "question": "Absolve most nearly means:",
+      "choices": [
+        "To calm or bring under control; to conquer",
+        "To free from blame or responsibility; to forgive",
+        "Treacherous; disloyal",
+        "Changing quickly; inconsistent"
+      ],
+      "correctIndex": 1,
+      "definition": "to free from blame or responsibility; to forgive",
+      "word": "absolve"
+    },
+    {
+      "question": "It takes weeks to _____ a new vocabulary word so fully that you use it automatically in speech, rather than consciously reaching for it during a test.",
+      "choices": [
+        "Belittle",
+        "Pallor",
+        "Garner",
+        "Assimilate"
+      ],
+      "correctIndex": 3,
+      "definition": "to absorb and incorporate; to take in",
+      "word": "assimilate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Belittle most nearly means:",
+      "choices": [
+        "To infer beyond the known data",
+        "To burden; to weigh down",
+        "Changing quickly; inconsistent",
+        "To make seem unimportant; to put down"
+      ],
+      "correctIndex": 3,
+      "definition": "to make seem unimportant; to put down",
+      "word": "belittle"
+    },
+    {
+      "question": "He wasn't _____ \u2014 he just paid close attention to small behavioral changes that others ignored, and those changes reliably predicted bigger shifts before they became obvious to anyone else.",
+      "choices": [
+        "Clairvoyant",
+        "Surmise",
+        "Finesse",
+        "Subdue"
+      ],
+      "correctIndex": 0,
+      "definition": "able to foresee; seemingly psychic",
+      "word": "clairvoyant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Clemency most nearly means:",
+      "choices": [
+        "Mercy; lenience",
+        "Vague; unclear",
+        "To free from blame or responsibility; to forgive",
+        "Able to foresee; seemingly psychic"
+      ],
+      "correctIndex": 0,
+      "definition": "mercy; lenience",
+      "word": "clemency"
+    },
+    {
+      "question": "The company's legal team advised executives not to _____ the settlement terms, since public disclosure could invite copycat lawsuits from other claimants.",
+      "choices": [
+        "Tyranny",
+        "Wistful",
+        "Monotonous",
+        "Divulge"
+      ],
+      "correctIndex": 3,
+      "definition": "to reveal (often a secret)",
+      "word": "divulge",
+      "contextVariant": 3
+    },
+    {
+      "question": "Dread most nearly means:",
+      "choices": [
+        "To absorb and incorporate; to take in",
+        "Sadly longing; reflective",
+        "Skillful handling; subtle strategy",
+        "Great fear; to fear intensely"
+      ],
+      "correctIndex": 3,
+      "definition": "great fear; to fear intensely",
+      "word": "dread"
+    },
+    {
+      "question": "He tried to _____ the ending from the clues scattered in the first half of the novel, but the author had deliberately planted false signals to mislead him.",
+      "choices": [
+        "Preempt",
+        "Perfidious",
+        "Extrapolate",
+        "Negligible"
+      ],
+      "correctIndex": 2,
+      "definition": "to infer beyond the known data",
+      "word": "extrapolate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Fickle most nearly means:",
+      "choices": [
+        "To make seem unimportant; to put down",
+        "Vague; unclear",
+        "Changing quickly; inconsistent",
+        "To gather; to obtain"
+      ],
+      "correctIndex": 2,
+      "definition": "changing quickly; inconsistent",
+      "word": "fickle"
+    },
+    {
+      "question": "He used _____ to win the debate rather than volume \u2014 instead of shouting his point louder, he reframed the question so his position was the obvious, reasonable answer.",
+      "choices": [
+        "Scarce",
+        "Finesse",
+        "Resilient",
+        "Rejuvenate"
+      ],
+      "correctIndex": 1,
+      "definition": "skillful handling; subtle strategy",
+      "word": "finesse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Garner most nearly means:",
+      "choices": [
+        "Sadly longing; reflective",
+        "To gather; to obtain",
+        "Mercy; lenience",
+        "To reveal (often a secret)"
+      ],
+      "correctIndex": 1,
+      "definition": "to gather; to obtain",
+      "word": "garner"
+    },
+    {
+      "question": "The assembly line work was so _____ that workers reported losing track of hours, repeating the same hand motion hundreds of times without any variation.",
+      "choices": [
+        "Monotonous",
+        "Clemency",
+        "Pallor",
+        "Belittle"
+      ],
+      "correctIndex": 0,
+      "definition": "dull and repetitive; unvarying",
+      "word": "monotonous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Novice most nearly means:",
+      "choices": [
+        "To infer beyond the known data",
+        "To free from blame or responsibility; to forgive",
+        "A beginner; someone new to a skill",
+        "Mercy; lenience"
+      ],
+      "correctIndex": 2,
+      "definition": "a beginner; someone new to a skill",
+      "word": "novice"
+    },
+    {
+      "question": "His sudden _____ \u2014 cheeks white, lips bloodless \u2014 told the paramedics he was going into shock before he could even describe where the pain was.",
+      "choices": [
+        "Tyranny",
+        "Pallor",
+        "Novice",
+        "Preempt"
+      ],
+      "correctIndex": 1,
+      "definition": "an unhealthy paleness",
+      "word": "pallor",
+      "contextVariant": 3
+    },
+    {
+      "question": "Rejuvenate most nearly means:",
+      "choices": [
+        "To make young or fresh again; to renew",
+        "Dull and repetitive; unvarying",
+        "Bold; daring",
+        "To calm or bring under control; to conquer"
+      ],
+      "correctIndex": 0,
+      "definition": "to make young or fresh again; to renew",
+      "word": "rejuvenate"
+    },
+    {
+      "question": "She proved far more _____ than anyone expected, returning to training just two months after the injury that doctors said would sideline her for an entire year.",
+      "choices": [
+        "Audacious",
+        "Wistful",
+        "Subdue",
+        "Resilient"
+      ],
+      "correctIndex": 3,
+      "definition": "able to recover quickly; tough",
+      "word": "resilient",
+      "contextVariant": 2
+    },
+    {
+      "question": "Strident most nearly means:",
+      "choices": [
+        "Loud and harsh; grating",
+        "So small it can be ignored",
+        "Great fear; to fear intensely",
+        "Skillful handling; subtle strategy"
+      ],
+      "correctIndex": 0,
+      "definition": "loud and harsh; grating",
+      "word": "strident"
+    },
+    {
+      "question": "Her comment about the cafeteria food was _____ to the meeting about student safety \u2014 it might be worth raising, but this was not the time or the agenda.",
+      "choices": [
+        "Tangential",
+        "Strident",
+        "Subdue",
+        "Audacious"
+      ],
+      "correctIndex": 0,
+      "definition": "only loosely related; off-topic",
+      "word": "tangential",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tyranny most nearly means:",
+      "choices": [
+        "Only loosely related; off-topic",
+        "Cruel, oppressive rule",
+        "To guess from limited evidence",
+        "To make seem unimportant; to put down"
+      ],
+      "correctIndex": 1,
+      "definition": "cruel, oppressive rule",
+      "word": "tyranny"
+    },
+    {
+      "question": "The photograph made her _____ in a way that surprised her: she hadn't thought she missed that period of her life, but seeing their young faces brought something aching back.",
+      "choices": [
+        "Absolve",
+        "Nebulous",
+        "Wistful",
+        "Novice"
+      ],
+      "correctIndex": 2,
+      "definition": "sadly longing; reflective",
+      "word": "wistful",
+      "contextVariant": 2
+    }
+  ]
+}

@@ -2,124 +2,129 @@
   "day": 1,
   "questions": [
     {
-      "question": "Expound most nearly means:",
+      "question": "Admonish most nearly means:",
       "choices": [
-        "To agree",
-        "To explain in detail",
-        "To discourage or prevent from acting",
-        "Ridiculous; contrary to reason"
+        "To waste recklessly",
+        "To warn or scold firmly",
+        "A natural ability or talent",
+        "Narrow in outlook; unsophisticated; relating to a province"
       ],
       "correctIndex": 1,
-      "definition": "to explain in detail",
-      "word": "expound"
+      "definition": "to warn or scold firmly",
+      "word": "admonish"
     },
     {
-      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
+      "question": "She showed an _____ for languages, mastering pronunciation patterns after a single lesson.",
       "choices": [
-        "Expound",
-        "Exotic",
-        "Deter",
-        "Shrewd"
-      ],
-      "correctIndex": 3,
-      "definition": "clever and sharp in judgment",
-      "word": "shrewd"
-    },
-    {
-      "question": "Deter most nearly means:",
-      "choices": [
-        "To discourage or prevent from acting",
-        "Sweet-sounding; pleasing to the ear",
-        "Ridiculous; contrary to reason",
-        "To damage or spoil the surface of"
-      ],
-      "correctIndex": 0,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
-    },
-    {
-      "question": "Absurd most nearly means:",
-      "choices": [
-        "To judge or settle a dispute",
-        "To discourage or prevent from acting",
-        "Ridiculous; contrary to reason",
-        "Sweet-sounding; pleasing to the ear"
+        "Impecunious",
+        "Egotistical",
+        "Aptitude",
+        "Prescience"
       ],
       "correctIndex": 2,
-      "definition": "ridiculous; contrary to reason",
-      "word": "absurd"
+      "definition": "a natural ability or talent",
+      "word": "aptitude",
+      "contextVariant": 1
     },
     {
-      "question": "Mellifluous most nearly means:",
+      "question": "Egotistical most nearly means:",
       "choices": [
-        "To explain in detail",
-        "To discourage or prevent from acting",
-        "Clever and sharp in judgment",
-        "Sweet-sounding; pleasing to the ear"
+        "A person who flatters to gain favor; a yes-man",
+        "Having little or no money; poor",
+        "To warn or scold firmly",
+        "Excessively self-centered; conceited"
       ],
       "correctIndex": 3,
-      "definition": "sweet-sounding; pleasing to the ear",
-      "word": "mellifluous"
+      "definition": "excessively self-centered; conceited",
+      "word": "egotistical"
     },
     {
-      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
+      "question": "As an _____ student, she stretched her meal plan by cooking rice and beans for the week.",
       "choices": [
-        "Ingenuous",
-        "Deface",
-        "Mellifluous",
-        "Exotic"
+        "Impecunious",
+        "Squander",
+        "Admonish",
+        "Incoherent"
       ],
       "correctIndex": 0,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
+      "definition": "having little or no money; poor",
+      "word": "impecunious",
+      "contextVariant": 1
     },
     {
-      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
+      "question": "Incoherent most nearly means:",
       "choices": [
-        "Adjudicate",
-        "Exotic",
-        "Shrewd",
-        "Ingenuous"
-      ],
-      "correctIndex": 0,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
-    },
-    {
-      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
-      "choices": [
-        "Adjudicate",
-        "Exotic",
-        "Deter",
-        "Absurd"
-      ],
-      "correctIndex": 1,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
-    },
-    {
-      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
-      "choices": [
-        "Exotic",
-        "Concur",
-        "Expound",
-        "Deface"
+        "Lazy; avoiding effort",
+        "Excessively self-centered; conceited",
+        "Having little or no money; poor",
+        "Unclear or confusing; not logically connected"
       ],
       "correctIndex": 3,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
+      "definition": "unclear or confusing; not logically connected",
+      "word": "incoherent"
     },
     {
-      "question": "Concur most nearly means:",
+      "question": "His _____ studying\u2014waiting until midnight before the test\u2014left him guessing at half the questions.",
       "choices": [
-        "Foreign; strikingly unusual",
-        "To agree",
-        "To judge or settle a dispute",
-        "To damage or spoil the surface of"
+        "Aptitude",
+        "Sycophant",
+        "Indolent",
+        "Incoherent"
       ],
-      "correctIndex": 1,
-      "definition": "to agree",
-      "word": "concur"
+      "correctIndex": 2,
+      "definition": "lazy; avoiding effort",
+      "word": "indolent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prescience most nearly means:",
+      "choices": [
+        "Narrow in outlook; unsophisticated; relating to a province",
+        "A natural ability or talent",
+        "A person who flatters to gain favor; a yes-man",
+        "Knowledge of events before they happen; foresight"
+      ],
+      "correctIndex": 3,
+      "definition": "knowledge of events before they happen; foresight",
+      "word": "prescience"
+    },
+    {
+      "question": "The journalist worried his coverage was too _____, focused on city politics while ignoring what rural counties needed.",
+      "choices": [
+        "Egotistical",
+        "Indolent",
+        "Provincial",
+        "Squander"
+      ],
+      "correctIndex": 2,
+      "definition": "narrow in outlook; unsophisticated; relating to a province",
+      "word": "provincial",
+      "contextVariant": 1
+    },
+    {
+      "question": "Squander most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "Having little or no money; poor",
+        "Unclear or confusing; not logically connected",
+        "A natural ability or talent"
+      ],
+      "correctIndex": 0,
+      "definition": "to waste recklessly",
+      "word": "squander"
+    },
+    {
+      "question": "The director ignored the _____ who applauded every idea and listened instead to the engineer who raised concerns.",
+      "choices": [
+        "Incoherent",
+        "Egotistical",
+        "Admonish",
+        "Sycophant"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who flatters to gain favor; a yes-man",
+      "word": "sycophant",
+      "contextVariant": 1
     }
   ]
 }

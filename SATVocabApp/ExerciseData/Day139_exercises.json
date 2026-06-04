@@ -1,0 +1,380 @@
+{
+  "day": 139,
+  "questions": [
+    {
+      "question": "Accolade most nearly means:",
+      "choices": [
+        "To yearn to possess something belonging to someone else",
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Very weak or slight; of little substance; barely holding together",
+        "An award or privilege granted as recognition of excellence"
+      ],
+      "correctIndex": 3,
+      "definition": "an award or privilege granted as recognition of excellence",
+      "word": "accolade"
+    },
+    {
+      "question": "He was _____ about his own motivations \u2014 genuinely uncertain whether the choice had been made for the reason he gave or for reasons he preferred not to acknowledge \u2014 in a way that made the honest answer to the question he was being asked unavailable.",
+      "choices": [
+        "Tenuous",
+        "Inapt",
+        "Credo",
+        "Ambiguous"
+      ],
+      "correctIndex": 3,
+      "definition": "open to more than one interpretation; not having one obvious meaning",
+      "word": "ambiguous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Animosity most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "Open to more than one interpretation; not having one obvious meaning"
+      ],
+      "correctIndex": 0,
+      "definition": "strong hostility; active and deep-seated ill will",
+      "word": "animosity"
+    },
+    {
+      "question": "The essay asks whether _____ expertise serves the public or primarily serves itself \u2014 whether the gatekeeping function of specialized knowledge is proportionate to the genuine complexity of the domain or whether the _____ ness is partly maintained to preserve the value of the expertise.",
+      "choices": [
+        "Intrepid",
+        "Temerity",
+        "Arcane",
+        "Inapt"
+      ],
+      "correctIndex": 2,
+      "definition": "known or understood by very few; mysterious and obscure",
+      "word": "arcane",
+      "contextVariant": 6
+    },
+    {
+      "question": "Blasphemous most nearly means:",
+      "choices": [
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Fearless and adventurous; undaunted in the face of danger",
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "Sacrilegious against something held sacred; profanely irreverent"
+      ],
+      "correctIndex": 3,
+      "definition": "sacrilegious against something held sacred; profanely irreverent",
+      "word": "blasphemous"
+    },
+    {
+      "question": "A _____ crowd can feel like solidarity or like danger \u2014 the same physical characteristics of noise, movement, and pressure producing different experiences depending on whether you are part of the crowd or facing it.",
+      "choices": [
+        "Seclude",
+        "Arcane",
+        "Inapt",
+        "Boisterous"
+      ],
+      "correctIndex": 3,
+      "definition": "noisy, energetic, and cheerful; rough and rowdy",
+      "word": "boisterous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Cerebral most nearly means:",
+      "choices": [
+        "Known or understood by very few; mysterious and obscure",
+        "Open to more than one interpretation; not having one obvious meaning",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "Relating to the intellect; intellectual rather than emotional"
+      ],
+      "correctIndex": 3,
+      "definition": "relating to the intellect; intellectual rather than emotional",
+      "word": "cerebral"
+    },
+    {
+      "question": "The essay argues that _____ ing ground in a public debate is experienced as more costly than it is \u2014 that the audience typically respects a genuine concession more than the continued defense of an indefensible position \u2014 and that the calculation keeps people defending positions they have privately abandoned.",
+      "choices": [
+        "Imperious",
+        "Preoccupation",
+        "Concede",
+        "Ornate"
+      ],
+      "correctIndex": 2,
+      "definition": "to admit that something is true or valid after resisting it; to yield or surrender",
+      "word": "concede",
+      "contextVariant": 6
+    },
+    {
+      "question": "Covet most nearly means:",
+      "choices": [
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "To yearn to possess something belonging to someone else",
+        "Unable to be reached or entered; not available or understood by most people",
+        "To keep someone away from other people; to isolate"
+      ],
+      "correctIndex": 1,
+      "definition": "to yearn to possess something belonging to someone else",
+      "word": "covet"
+    },
+    {
+      "question": "The _____ of the movement \u2014 the specific claims about what was wrong and what would be better \u2014 was the thing that held it together during periods when the strategy was contested and the leadership was unstable.",
+      "choices": [
+        "Credo",
+        "Refute",
+        "Enthrall",
+        "Disconsolate"
+      ],
+      "correctIndex": 0,
+      "definition": "a statement of the beliefs or aims that guide a person's actions; a creed",
+      "word": "credo",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disconsolate most nearly means:",
+      "choices": [
+        "Unable to be comforted; deeply unhappy",
+        "Unable to be reached or entered; not available or understood by most people",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "The state of being holy or sacred; ultimate importance and inviolability"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to be comforted; deeply unhappy",
+      "word": "disconsolate"
+    },
+    {
+      "question": "The exhibit _____ ed the children and bored the parents \u2014 a split in audience response that was either evidence that the exhibit was designed for the wrong age group or evidence that attention is a developmental capacity that recedes in specific ways.",
+      "choices": [
+        "Intrepid",
+        "Arcane",
+        "Enthrall",
+        "Ornate"
+      ],
+      "correctIndex": 2,
+      "definition": "to capture the fascinated attention of; to enchant",
+      "word": "enthrall",
+      "contextVariant": 5
+    },
+    {
+      "question": "Foster most nearly means:",
+      "choices": [
+        "To encourage the development of something; to bring up a child not one's own",
+        "Unable to be reached or entered; not available or understood by most people",
+        "Calm and dignified; to administer a sedative drug to",
+        "Not suitable or appropriate; not apt or fitting"
+      ],
+      "correctIndex": 0,
+      "definition": "to encourage the development of something; to bring up a child not one's own",
+      "word": "foster"
+    },
+    {
+      "question": "An _____ argument is one that demands acceptance rather than earning it \u2014 one that substitutes the assertion of authority for the provision of reasons \u2014 and the essay notes that _____ arguments are sometimes persuasive to audiences that respect the authority being claimed.",
+      "choices": [
+        "Inaccessible",
+        "Cerebral",
+        "Imperious",
+        "Pernicious"
+      ],
+      "correctIndex": 2,
+      "definition": "arrogant and domineering; expecting unquestioning obedience",
+      "word": "imperious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Inaccessible most nearly means:",
+      "choices": [
+        "Calm and dignified; to administer a sedative drug to",
+        "To capture the fascinated attention of; to enchant",
+        "A statement of the beliefs or aims that guide a person's actions; a creed",
+        "Unable to be reached or entered; not available or understood by most people"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to be reached or entered; not available or understood by most people",
+      "word": "inaccessible"
+    },
+    {
+      "question": "The _____ tone of the communication \u2014 formal where the situation required warmth, distant where it required presence \u2014 communicated, precisely because of the _____ ness, something about the institutional relationship to the people being communicated with.",
+      "choices": [
+        "Boisterous",
+        "Sedate",
+        "Seclude",
+        "Inapt"
+      ],
+      "correctIndex": 3,
+      "definition": "not suitable or appropriate; not apt or fitting",
+      "word": "inapt",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inhibit most nearly means:",
+      "choices": [
+        "To hinder or restrain an action or process; to make someone feel constrained",
+        "To encourage the development of something; to bring up a child not one's own",
+        "Decomposed and smelling very bad; morally reprehensible",
+        "The state of being absorbed in thought; something that dominates one's mind"
+      ],
+      "correctIndex": 0,
+      "definition": "to hinder or restrain an action or process; to make someone feel constrained",
+      "word": "inhibit"
+    },
+    {
+      "question": "An _____ lands when the audience completes it \u2014 when they perform the interpretive work of moving from what is said to what is meant \u2014 and the power of the device is that the audience's completion makes them, in a sense, the author of the implication.",
+      "choices": [
+        "Sanctity",
+        "Mercenary",
+        "Animosity",
+        "Innuendo"
+      ],
+      "correctIndex": 3,
+      "definition": "an indirect or subtle reference to something discreditable; an insinuation",
+      "word": "innuendo",
+      "contextVariant": 6
+    },
+    {
+      "question": "Intrepid most nearly means:",
+      "choices": [
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "Fearless and adventurous; undaunted in the face of danger",
+        "Strong hostility; active and deep-seated ill will",
+        "Decomposed and smelling very bad; morally reprehensible"
+      ],
+      "correctIndex": 1,
+      "definition": "fearless and adventurous; undaunted in the face of danger",
+      "word": "intrepid"
+    },
+    {
+      "question": "The essay distinguishes _____ from selfish \u2014 the _____ person is motivated by money specifically; the selfish person is motivated by self-interest, of which money is only one form \u2014 noting that the distinction matters for predicting how behavior will change when the financial incentive is removed.",
+      "choices": [
+        "Mercenary",
+        "Cerebral",
+        "Seclude",
+        "Inapt"
+      ],
+      "correctIndex": 0,
+      "definition": "primarily concerned with money; motivated by greed rather than principle",
+      "word": "mercenary",
+      "contextVariant": 6
+    },
+    {
+      "question": "Ornate most nearly means:",
+      "choices": [
+        "Very weak or slight; of little substance; barely holding together",
+        "Elaborately adorned; using many ornaments or intricate design",
+        "Not suitable or appropriate; not apt or fitting",
+        "The state of being absorbed in thought; something that dominates one's mind"
+      ],
+      "correctIndex": 1,
+      "definition": "elaborately adorned; using many ornaments or intricate design",
+      "word": "ornate"
+    },
+    {
+      "question": "The essay argues that the most _____ errors are not the obvious ones \u2014 which are caught and corrected \u2014 but the _____ assumptions embedded in the framework that makes obvious errors detectable, because those assumptions shape what can be seen and what cannot.",
+      "choices": [
+        "Ambiguous",
+        "Inapt",
+        "Pernicious",
+        "Mercenary"
+      ],
+      "correctIndex": 2,
+      "definition": "having a harmful effect, especially in a gradual or subtle way; deadly",
+      "word": "pernicious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Preoccupation most nearly means:",
+      "choices": [
+        "To admit that something is true or valid after resisting it; to yield or surrender",
+        "Having a harmful effect, especially in a gradual or subtle way; deadly",
+        "To capture the fascinated attention of; to enchant",
+        "The state of being absorbed in thought; something that dominates one's mind"
+      ],
+      "correctIndex": 3,
+      "definition": "the state of being absorbed in thought; something that dominates one's mind",
+      "word": "preoccupation"
+    },
+    {
+      "question": "The essay argues that _____ institutions don't fail suddenly \u2014 the _____ ness is the advanced stage of a decay that has been building, and the failure is the moment when the external appearance can no longer be maintained over the internal condition.",
+      "choices": [
+        "Animosity",
+        "Arcane",
+        "Putrid",
+        "Boisterous"
+      ],
+      "correctIndex": 2,
+      "definition": "decomposed and smelling very bad; morally reprehensible",
+      "word": "putrid",
+      "contextVariant": 6
+    },
+    {
+      "question": "Refute most nearly means:",
+      "choices": [
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "Calm and dignified; to administer a sedative drug to",
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "To capture the fascinated attention of; to enchant"
+      ],
+      "correctIndex": 0,
+      "definition": "to prove a statement or person to be wrong; to deny or contradict",
+      "word": "refute"
+    },
+    {
+      "question": "A belief in the _____ of human life is not self-evidently obvious \u2014 the essay argues \u2014 but requires a foundation, and the various available foundations produce different and sometimes incompatible implications for which lives count and which cases are hardest.",
+      "choices": [
+        "Imperious",
+        "Concede",
+        "Animosity",
+        "Sanctity"
+      ],
+      "correctIndex": 3,
+      "definition": "the state of being holy or sacred; ultimate importance and inviolability",
+      "word": "sanctity",
+      "contextVariant": 6
+    },
+    {
+      "question": "Seclude most nearly means:",
+      "choices": [
+        "To keep someone away from other people; to isolate",
+        "To prove a statement or person to be wrong; to deny or contradict",
+        "Primarily concerned with money; motivated by greed rather than principle",
+        "Unable to be comforted; deeply unhappy"
+      ],
+      "correctIndex": 0,
+      "definition": "to keep someone away from other people; to isolate",
+      "word": "seclude"
+    },
+    {
+      "question": "A _____ environment for recovery is not simply a quiet one \u2014 it requires the specific quality of undemandingness, the absence of the signals that require response, which quiet sometimes provides and sometimes doesn't.",
+      "choices": [
+        "Animosity",
+        "Sedate",
+        "Ambiguous",
+        "Accolade"
+      ],
+      "correctIndex": 1,
+      "definition": "calm and dignified; to administer a sedative drug to",
+      "word": "sedate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Temerity most nearly means:",
+      "choices": [
+        "Calm and dignified; to administer a sedative drug to",
+        "Unable to be reached or entered; not available or understood by most people",
+        "Sacrilegious against something held sacred; profanely irreverent",
+        "Excessive confidence or boldness; audacity"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive confidence or boldness; audacity",
+      "word": "temerity"
+    },
+    {
+      "question": "A _____ argument is not necessarily a wrong one \u2014 the conclusion can be correct even when the support is thin \u2014 but it remains vulnerable in ways that a well-supported argument is not, and that vulnerability is what _____ ness names.",
+      "choices": [
+        "Preoccupation",
+        "Accolade",
+        "Tenuous",
+        "Sedate"
+      ],
+      "correctIndex": 2,
+      "definition": "very weak or slight; of little substance; barely holding together",
+      "word": "tenuous",
+      "contextVariant": 6
+    }
+  ]
+}

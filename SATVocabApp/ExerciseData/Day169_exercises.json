@@ -1,0 +1,380 @@
+{
+  "day": 169,
+  "questions": [
+    {
+      "question": "Abate most nearly means:",
+      "choices": [
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "To become less intense or widespread; to reduce or subside",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited",
+        "Coming after something in time or order; following"
+      ],
+      "correctIndex": 1,
+      "definition": "to become less intense or widespread; to reduce or subside",
+      "word": "abate"
+    },
+    {
+      "question": "The essay argues that _____ ing a text is always an interpretive act \u2014 the abridger's choices about what to include and what to omit producing a version of the text that embeds a reading of it \u2014 and that the _____ d version should be evaluated not as a reproduction but as an argument.",
+      "choices": [
+        "Startle",
+        "Rescind",
+        "Bellicose",
+        "Abridge"
+      ],
+      "correctIndex": 3,
+      "definition": "to shorten a book or text without losing the sense; to curtail rights",
+      "word": "abridge",
+      "contextVariant": 6
+    },
+    {
+      "question": "Amplify most nearly means:",
+      "choices": [
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "To increase the volume, size, or effect of; to add detail to",
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "Covering all possibilities; thorough and comprehensive"
+      ],
+      "correctIndex": 1,
+      "definition": "to increase the volume, size, or effect of; to add detail to",
+      "word": "amplify"
+    },
+    {
+      "question": "The essay argues that _____ ness in public discourse is not simply a rhetorical style but a political choice \u2014 that the language of conflict shapes the terms of the disagreement, making resolution harder to achieve and less likely to be recognized when it occurs.",
+      "choices": [
+        "Precipitate",
+        "Abate",
+        "Bellicose",
+        "Tedious"
+      ],
+      "correctIndex": 2,
+      "definition": "demonstrating aggression; inclined or eager to fight",
+      "word": "bellicose",
+      "contextVariant": 6
+    },
+    {
+      "question": "Catastrophic most nearly means:",
+      "choices": [
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "Dangerously high or steep; done suddenly and without care",
+        "Involving or causing sudden great damage or suffering; disastrous"
+      ],
+      "correctIndex": 3,
+      "definition": "involving or causing sudden great damage or suffering; disastrous",
+      "word": "catastrophic"
+    },
+    {
+      "question": "He had built his reputation on _____ ing received wisdom and found, in the middle of his career, that the received wisdom he most wanted to _____ was the received wisdom of his own earlier work.",
+      "choices": [
+        "Exacerbate",
+        "Pensive",
+        "Debunk",
+        "Bellicose"
+      ],
+      "correctIndex": 2,
+      "definition": "to expose the falseness of an idea or belief; to show something is not true",
+      "word": "debunk",
+      "contextVariant": 5
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "Dangerously high or steep; done suddenly and without care",
+        "Obtrusively bright and showy; lurid and gaudy",
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "To make a problem or situation worse; to aggravate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make a problem or situation worse; to aggravate",
+      "word": "exacerbate"
+    },
+    {
+      "question": "The _____ quality of the prior examination \u2014 the thoroughness that made it difficult to claim the question hadn't been considered \u2014 was its primary value: not that it had found the answer but that it had established what the answer would have to account for.",
+      "choices": [
+        "Tenacious",
+        "Exhaustive",
+        "Pensive",
+        "Intrude"
+      ],
+      "correctIndex": 1,
+      "definition": "covering all possibilities; thorough and comprehensive",
+      "word": "exhaustive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Garish most nearly means:",
+      "choices": [
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Too long or slow; boring and monotonous",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 3,
+      "definition": "obtrusively bright and showy; lurid and gaudy",
+      "word": "garish"
+    },
+    {
+      "question": "The _____ ive experience of the exhibit \u2014 the full physical environment rather than the objects in it \u2014 was either the museum's most significant curatorial achievement or a distraction from the objects, depending on whether you thought the context or the content was the point.",
+      "choices": [
+        "Bellicose",
+        "Malevolent",
+        "Immerse",
+        "Tedious"
+      ],
+      "correctIndex": 2,
+      "definition": "to plunge deeply into an activity or interest; to dip in liquid",
+      "word": "immerse",
+      "contextVariant": 5
+    },
+    {
+      "question": "Inimical most nearly means:",
+      "choices": [
+        "Famous for a bad quality or deed; well-known for negative reasons",
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "In a state of inactivity or dormancy; quiet and at rest",
+        "To provoke or challenge with cruel or mocking words; a jeering remark"
+      ],
+      "correctIndex": 1,
+      "definition": "tending to obstruct or harm; hostile and unfriendly",
+      "word": "inimical"
+    },
+    {
+      "question": "The _____ ion of the external evaluation team \u2014 the outside assessment interrupting the internal process \u2014 was either a check on the process or a disruption of it, and the answer depended on whether the internal process was functioning as it should.",
+      "choices": [
+        "Intrude",
+        "Exacerbate",
+        "Abridge",
+        "Subsequent"
+      ],
+      "correctIndex": 0,
+      "definition": "to come in or involve oneself without invitation; to encroach",
+      "word": "intrude",
+      "contextVariant": 5
+    },
+    {
+      "question": "Malevolent most nearly means:",
+      "choices": [
+        "Wishing ill to others; having evil intentions",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited"
+      ],
+      "correctIndex": 0,
+      "definition": "wishing ill to others; having evil intentions",
+      "word": "malevolent"
+    },
+    {
+      "question": "A _____ institution is not simply one that is known \u2014 _____ ness requires a negative coloring, a reputation that is famous for the wrong reason \u2014 which is different from the institution that is well-known for what it is supposed to be known for.",
+      "choices": [
+        "Immerse",
+        "Pensive",
+        "Notorious",
+        "Bellicose"
+      ],
+      "correctIndex": 2,
+      "definition": "famous for a bad quality or deed; well-known for negative reasons",
+      "word": "notorious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Pensive most nearly means:",
+      "choices": [
+        "Coming after something in time or order; following",
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "Engaged in serious thought; thoughtful in a melancholic way",
+        "To revoke, cancel, or repeal a law, order, or agreement"
+      ],
+      "correctIndex": 2,
+      "definition": "engaged in serious thought; thoughtful in a melancholic way",
+      "word": "pensive"
+    },
+    {
+      "question": "A _____ democracy is one in which the conditions for democratic function \u2014 independent institutions, a free press, respect for electoral outcomes \u2014 are present but not secure, dependent on the choices of actors who have the power to undermine them and so far have not.",
+      "choices": [
+        "Abridge",
+        "Bellicose",
+        "Precarious",
+        "Notorious"
+      ],
+      "correctIndex": 2,
+      "definition": "dependent on circumstances beyond one's control; dangerously uncertain",
+      "word": "precarious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Precipitate most nearly means:",
+      "choices": [
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited",
+        "Dangerously high or steep; done suddenly and without care",
+        "To become less intense or widespread; to reduce or subside",
+        "To come in or involve oneself without invitation; to encroach"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause something to happen suddenly or prematurely; hasty; a substance deposited",
+      "word": "precipitate"
+    },
+    {
+      "question": "A _____ decision is not simply a fast one \u2014 the essay argues \u2014 but one made without the consideration that the stakes required, in which the speed of the decision was itself a form of disrespect for the consequences.",
+      "choices": [
+        "Debunk",
+        "Precipitous",
+        "Exacerbate",
+        "Immerse"
+      ],
+      "correctIndex": 1,
+      "definition": "dangerously high or steep; done suddenly and without care",
+      "word": "precipitous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Prominent most nearly means:",
+      "choices": [
+        "Demonstrating aggression; inclined or eager to fight",
+        "To revoke, cancel, or repeal a law, order, or agreement",
+        "Important or well-known; jutting out or projecting; easily noticed",
+        "Dangerously high or steep; done suddenly and without care"
+      ],
+      "correctIndex": 2,
+      "definition": "important or well-known; jutting out or projecting; easily noticed",
+      "word": "prominent"
+    },
+    {
+      "question": "The essay argues that _____ institutions are not inactive ones \u2014 they are preserving something, maintaining something, holding something in place \u2014 and that what they are preserving, maintaining, and holding in place is the first question to ask about them.",
+      "choices": [
+        "Catastrophic",
+        "Tedious",
+        "Pensive",
+        "Quiescent"
+      ],
+      "correctIndex": 3,
+      "definition": "in a state of inactivity or dormancy; quiet and at rest",
+      "word": "quiescent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Rescind most nearly means:",
+      "choices": [
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "Not readily relinquishing a position or opinion; persistent and determined",
+        "To revoke, cancel, or repeal a law, order, or agreement"
+      ],
+      "correctIndex": 3,
+      "definition": "to revoke, cancel, or repeal a law, order, or agreement",
+      "word": "rescind"
+    },
+    {
+      "question": "The essay distinguishes _____ ing from shocking \u2014 the _____ ing event is unexpected; the shocking event is unexpected and, in some way, violates something important \u2014 noting that not every _____ is a shock and not every shock is a _____ .",
+      "choices": [
+        "Notorious",
+        "Trite",
+        "Startle",
+        "Exhaustive"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause to feel sudden shock or alarm; to move or jump suddenly",
+      "word": "startle",
+      "contextVariant": 6
+    },
+    {
+      "question": "Subsequent most nearly means:",
+      "choices": [
+        "Covering all possibilities; thorough and comprehensive",
+        "Coming after something in time or order; following",
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "In a state of inactivity or dormancy; quiet and at rest"
+      ],
+      "correctIndex": 1,
+      "definition": "coming after something in time or order; following",
+      "word": "subsequent"
+    },
+    {
+      "question": "The essay distinguishes _____ ing from challenging \u2014 a challenge respects the person it addresses by treating their response as something that could actually change the situation; a _____ uses the person's response as material, regardless of its content.",
+      "choices": [
+        "Taunt",
+        "Wry",
+        "Trite",
+        "Tedious"
+      ],
+      "correctIndex": 0,
+      "definition": "to provoke or challenge with cruel or mocking words; a jeering remark",
+      "word": "taunt",
+      "contextVariant": 6
+    },
+    {
+      "question": "Tedious most nearly means:",
+      "choices": [
+        "A thing of little value or importance; to treat without seriousness",
+        "To cause something to happen suddenly or prematurely; hasty; a substance deposited",
+        "Too long or slow; boring and monotonous",
+        "Dependent on circumstances beyond one's control; dangerously uncertain"
+      ],
+      "correctIndex": 2,
+      "definition": "too long or slow; boring and monotonous",
+      "word": "tedious"
+    },
+    {
+      "question": "The essay argues that _____ ness is most valuable in exactly the conditions where it is most likely to be perceived as stubbornness \u2014 when the evidence seems to support the opposing view and the principled position requires holding against the evidence \u2014 and that distinguishing the two requires examining the quality of the evidence.",
+      "choices": [
+        "Tenacious",
+        "Catastrophic",
+        "Abate",
+        "Inimical"
+      ],
+      "correctIndex": 0,
+      "definition": "not readily relinquishing a position or opinion; persistent and determined",
+      "word": "tenacious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Trifle most nearly means:",
+      "choices": [
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "Too long or slow; boring and monotonous",
+        "Dangerously high or steep; done suddenly and without care",
+        "A thing of little value or importance; to treat without seriousness"
+      ],
+      "correctIndex": 3,
+      "definition": "a thing of little value or importance; to treat without seriousness",
+      "word": "trifle"
+    },
+    {
+      "question": "His observation was _____ and accurate \u2014 the kind of thing that is true, obvious, and useless because it has been said too many times without producing the change it was supposed to produce.",
+      "choices": [
+        "Trite",
+        "Wry",
+        "Malevolent",
+        "Catastrophic"
+      ],
+      "correctIndex": 0,
+      "definition": "overused and consequently lacking impact; lacking in freshness or originality",
+      "word": "trite",
+      "contextVariant": 5
+    },
+    {
+      "question": "Ubiquitous most nearly means:",
+      "choices": [
+        "To provoke or challenge with cruel or mocking words; a jeering remark",
+        "Present, appearing, or found everywhere; omnipresent",
+        "To make a problem or situation worse; to aggravate",
+        "Covering all possibilities; thorough and comprehensive"
+      ],
+      "correctIndex": 1,
+      "definition": "present, appearing, or found everywhere; omnipresent",
+      "word": "ubiquitous"
+    },
+    {
+      "question": "A _____ observation is not simply a sardonic one \u2014 the essay distinguishes them by their emotional register: sardonic is bitter, _____ is dry and a little sad, the humor coming from the recognition of how things are rather than from contempt for how they've turned out.",
+      "choices": [
+        "Wry",
+        "Catastrophic",
+        "Precipitous",
+        "Debunk"
+      ],
+      "correctIndex": 0,
+      "definition": "using or expressing dry, especially mocking humor; twisted or bent",
+      "word": "wry",
+      "contextVariant": 6
+    }
+  ]
+}

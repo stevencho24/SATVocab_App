@@ -1,0 +1,255 @@
+{
+  "day": 15,
+  "questions": [
+    {
+      "question": "Tepid most nearly means:",
+      "choices": [
+        "To deny someone something essential or desirable",
+        "Stubbornly refusing to change one's attitude or course",
+        "Lukewarm; lacking enthusiasm or intensity",
+        "A person's nature, especially as it affects behavior"
+      ],
+      "correctIndex": 2,
+      "definition": "lukewarm; lacking enthusiasm or intensity",
+      "word": "tepid"
+    },
+    {
+      "question": "Facing a midnight print deadline, metro editors had to ______ the investigative piece to fit the front page, sacrificing two on-the-record interviews to a jump that few commuters would read.",
+      "choices": [
+        "Tepid",
+        "Temperament",
+        "Timorous",
+        "Truncate"
+      ],
+      "correctIndex": 3,
+      "definition": "to shorten by cutting off a part",
+      "word": "truncate",
+      "contextVariant": 1
+    },
+    {
+      "question": "When the off-leash retriever bounded across the muddy dog park, the ______ toddler pressed herself behind her mother's knees, unsure whether the wagging tail meant play or danger.",
+      "choices": [
+        "Tepid",
+        "Timorous",
+        "Denunciation",
+        "Ponderous"
+      ],
+      "correctIndex": 1,
+      "definition": "showing or suffering from nervous fear",
+      "word": "timorous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lucrative most nearly means:",
+      "choices": [
+        "Producing much profit; profitable",
+        "Lenient; allowing excessive freedom or pleasure",
+        "Showing or suffering from nervous fear",
+        "A public condemnation; strong criticism"
+      ],
+      "correctIndex": 0,
+      "definition": "producing much profit; profitable",
+      "word": "lucrative"
+    },
+    {
+      "question": "Obstinate most nearly means:",
+      "choices": [
+        "A public condemnation; strong criticism",
+        "Producing much profit; profitable",
+        "Stubbornly refusing to change one's attitude or course",
+        "To deny someone something essential or desirable"
+      ],
+      "correctIndex": 2,
+      "definition": "stubbornly refusing to change one's attitude or course",
+      "word": "obstinate"
+    },
+    {
+      "question": "Temperament most nearly means:",
+      "choices": [
+        "To shorten by cutting off a part",
+        "A person's nature, especially as it affects behavior",
+        "Producing much profit; profitable",
+        "Lukewarm; lacking enthusiasm or intensity"
+      ],
+      "correctIndex": 1,
+      "definition": "a person's nature, especially as it affects behavior",
+      "word": "temperament"
+    },
+    {
+      "question": "Documentary crews filmed ______ parents who bought every screaming toddler a tablet and toy, then wondered aloud on camera why playdates devolved into grabbing matches.",
+      "choices": [
+        "Truncate",
+        "Timorous",
+        "Tepid",
+        "Indulgent"
+      ],
+      "correctIndex": 3,
+      "definition": "lenient; allowing excessive freedom or pleasure",
+      "word": "indulgent",
+      "contextVariant": 1
+    },
+    {
+      "question": "On C-SPAN, the senator's blistering ______ of the arms treaty drew standing applause from defense hawks who feared inspectors would never access remote launch sites.",
+      "choices": [
+        "Indulgent",
+        "Temperament",
+        "Denunciation",
+        "Ponderous"
+      ],
+      "correctIndex": 2,
+      "definition": "a public condemnation; strong criticism",
+      "word": "denunciation",
+      "contextVariant": 1
+    },
+    {
+      "question": "During the traveling circus strike, the Asian elephant's ______ steps shook dust from the red barn rafters, each footfall a reminder of how much hay debt the owner owed.",
+      "choices": [
+        "Timorous",
+        "Obstinate",
+        "Ponderous",
+        "Deprive"
+      ],
+      "correctIndex": 2,
+      "definition": "slow and clumsy because of great weight; dull or labored",
+      "word": "ponderous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deprive most nearly means:",
+      "choices": [
+        "Producing much profit; profitable",
+        "Stubbornly refusing to change one's attitude or course",
+        "To deny someone something essential or desirable",
+        "A person's nature, especially as it affects behavior"
+      ],
+      "correctIndex": 2,
+      "definition": "to deny someone something essential or desirable",
+      "word": "deprive"
+    },
+    {
+      "question": "Detractor most nearly means:",
+      "choices": [
+        "Showing or suffering from nervous fear",
+        "To shorten by cutting off a part",
+        "Lenient; allowing excessive freedom or pleasure",
+        "One who belittles or disparages"
+      ],
+      "correctIndex": 3,
+      "definition": "one who belittles or disparages",
+      "word": "detractor"
+    },
+    {
+      "question": "Snow already erasing the trail markers, the ______ village elder advised the foreign trekkers to wait out the storm in the stone hut rather than march hungry into the avalanche-prone pass.",
+      "choices": [
+        "Tepid",
+        "Ponderous",
+        "Sagacious",
+        "Truncate"
+      ],
+      "correctIndex": 2,
+      "definition": "wise and discerning; shrewd",
+      "word": "sagacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Exotic most nearly means:",
+      "choices": [
+        "Capable of being touched; real",
+        "Too great or sacred to be expressed in words",
+        "Foreign; strikingly unusual",
+        "Clever and skillful in action"
+      ],
+      "correctIndex": 2,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Barefoot pilgrims described an ______ calm inside the marble shrine, a pressurized hush that guidebooks kept failing to capture with words like 'serene' or 'holy.'",
+      "choices": [
+        "Sagacious",
+        "Exotic",
+        "Ineffable",
+        "Ponderous"
+      ],
+      "correctIndex": 2,
+      "definition": "too great or sacred to be expressed in words",
+      "word": "ineffable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pedestrian most nearly means:",
+      "choices": [
+        "Ordinary; lacking imagination",
+        "Clever and skillful in action",
+        "To deny someone something essential or desirable",
+        "To shorten by cutting off a part"
+      ],
+      "correctIndex": 0,
+      "definition": "ordinary; lacking imagination",
+      "word": "pedestrian"
+    },
+    {
+      "question": "Along the seasonal trade route, nomadic bands maintained practical ______ for a year—fair barter, shared wells—until drought shrank grazing land and old blood feuds reignited.",
+      "choices": [
+        "Concord",
+        "Adroit",
+        "Detractor",
+        "Exotic"
+      ],
+      "correctIndex": 0,
+      "definition": "agreement or harmony between people or things",
+      "word": "concord",
+      "contextVariant": 2
+    },
+    {
+      "question": "Adroit most nearly means:",
+      "choices": [
+        "Clever and skillful in action",
+        "Too great or sacred to be expressed in words",
+        "Producing much profit; profitable",
+        "Lenient; allowing excessive freedom or pleasure"
+      ],
+      "correctIndex": 0,
+      "definition": "clever and skillful in action",
+      "word": "adroit"
+    },
+    {
+      "question": "The scholarship student's cover story—that aliens had tractor-beamed his term paper—was so ______ the AP Lit teacher photocopied it for a unit on unreliable narrators and shifting tone.",
+      "choices": [
+        "Tangible",
+        "Ludicrous",
+        "Concord",
+        "Deprive"
+      ],
+      "correctIndex": 1,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Peer reviewers told the materials lab that after years of computational theory they owed the world some ______ proof—a physical prototype investors could heft in a trade-show booth.",
+      "choices": [
+        "Detractor",
+        "Denunciation",
+        "Exotic",
+        "Tangible"
+      ],
+      "correctIndex": 3,
+      "definition": "capable of being touched; real",
+      "word": "tangible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Flagrant most nearly means:",
+      "choices": [
+        "Obviously offensive; glaring",
+        "A person's nature, especially as it affects behavior",
+        "Stubbornly refusing to change one's attitude or course",
+        "Lukewarm; lacking enthusiasm or intensity"
+      ],
+      "correctIndex": 0,
+      "definition": "obviously offensive; glaring",
+      "word": "flagrant"
+    }
+  ]
+}

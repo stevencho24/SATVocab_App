@@ -43,6 +43,11 @@ struct HomepageView: View {
                     progress: progress,
                     groups: groups
                 ) { index in
+                    // In debug mode: instantly mark all days up to this one as complete
+                    // so the lesson is unlocked, then open it normally.
+                    if progress.debugModeEnabled {
+                        progress.jumpToDay(index)
+                    }
                     selectedLesson = LessonDestination(id: index)
                 }
             }

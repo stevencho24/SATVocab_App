@@ -1,0 +1,380 @@
+{
+  "day": 158,
+  "questions": [
+    {
+      "question": "Affluent most nearly means:",
+      "choices": [
+        "To make someone less angry or hostile; to appease or pacify",
+        "A typical example or pattern; a conceptual framework within which theories are tested",
+        "Having a great deal of money; wealthy; prosperous",
+        "One's family or ethnic descent; the lineage of a person"
+      ],
+      "correctIndex": 2,
+      "definition": "having a great deal of money; wealthy; prosperous",
+      "word": "affluent"
+    },
+    {
+      "question": "The _____ \u2014 the formal rejection of the beliefs she had organized her professional life around \u2014 was not announced but enacted through the work itself, the new position becoming visible through what the work was doing rather than through any declaration.",
+      "choices": [
+        "Sublime",
+        "Lament",
+        "Apostasy",
+        "Bias"
+      ],
+      "correctIndex": 2,
+      "definition": "the abandonment or renunciation of a religious or political belief",
+      "word": "apostasy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Bias most nearly means:",
+      "choices": [
+        "To appease or pacify; to reduce the severity of anger or grief",
+        "Making a show of being morally superior; self-righteously pious",
+        "A disproportionate weight in favor of or against one thing; prejudice",
+        "Treating sexual matters in an indecent way; obscenely titillating"
+      ],
+      "correctIndex": 2,
+      "definition": "a disproportionate weight in favor of or against one thing; prejudice",
+      "word": "bias"
+    },
+    {
+      "question": "The landscape was _____ of the features that make landscapes legible \u2014 no landmarks, no variation in elevation, no distinguishing characteristics \u2014 in a blankness that the essay uses as an image for a particular kind of institutional environment.",
+      "choices": [
+        "Mollify",
+        "Devoid",
+        "Insinuate",
+        "Nefarious"
+      ],
+      "correctIndex": 1,
+      "definition": "entirely lacking or free from something; completely without",
+      "word": "devoid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Euphoria most nearly means:",
+      "choices": [
+        "Having a great deal of money; wealthy; prosperous",
+        "Able to exist or work together without conflict; consistent with",
+        "A feeling or state of intense excitement and happiness",
+        "A typical example or pattern; a conceptual framework within which theories are tested"
+      ],
+      "correctIndex": 2,
+      "definition": "a feeling or state of intense excitement and happiness",
+      "word": "euphoria"
+    },
+    {
+      "question": "The intellectual _____ of the position \u2014 the acknowledgment that the evidence was insufficient for the confidence with which the position was typically held \u2014 was what made it credible to the people who had seen the evidence and not credible to the people who hadn't and were relying on the confidence.",
+      "choices": [
+        "Celestial",
+        "Humility",
+        "Placate",
+        "Paradigm"
+      ],
+      "correctIndex": 1,
+      "definition": "a modest view of one's own importance; freedom from pride or arrogance",
+      "word": "humility",
+      "contextVariant": 1
+    },
+    {
+      "question": "Insinuate most nearly means:",
+      "choices": [
+        "To suggest or hint in an indirect way; to introduce gradually or craftily",
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "Dark or dull in color; having a serious and sad quality",
+        "Not consistent; irregular; unpredictable in behavior or movement"
+      ],
+      "correctIndex": 0,
+      "definition": "to suggest or hint in an indirect way; to introduce gradually or craftily",
+      "word": "insinuate"
+    },
+    {
+      "question": "The _____ value of the activity \u2014 its value independent of what it produced, what it was exchanged for, what others thought of it \u2014 was the concept the essay was examining and finding more complicated than the contrast between _____ and instrumental value suggests.",
+      "choices": [
+        "Intrinsic",
+        "Celestial",
+        "Sublime",
+        "Insinuate"
+      ],
+      "correctIndex": 0,
+      "definition": "belonging naturally; essential to the nature of something; inherent",
+      "word": "intrinsic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Premature most nearly means:",
+      "choices": [
+        "Belonging naturally; essential to the nature of something; inherent",
+        "Occurring or done before the usual or proper time; too early",
+        "To make a problem or bad situation worse; to annoy or exasperate",
+        "Making a certain situation or outcome likely; contributing to a favorable result"
+      ],
+      "correctIndex": 1,
+      "definition": "occurring or done before the usual or proper time; too early",
+      "word": "premature"
+    },
+    {
+      "question": "The _____ detail in the account \u2014 the specific information whose primary function was titillation rather than illumination \u2014 was the essay's example of the question it was examining: when does the inclusion of such detail serve journalism and when does it serve something else.",
+      "choices": [
+        "Sanctimonious",
+        "Insinuate",
+        "Salacious",
+        "Heinous"
+      ],
+      "correctIndex": 2,
+      "definition": "treating sexual matters in an indecent way; obscenely titillating",
+      "word": "salacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aggravate most nearly means:",
+      "choices": [
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Dark or dull in color; having a serious and sad quality",
+        "To make a problem or bad situation worse; to annoy or exasperate",
+        "A feeling of fear or anxiety about something that may happen; apprehension"
+      ],
+      "correctIndex": 2,
+      "definition": "to make a problem or bad situation worse; to annoy or exasperate",
+      "word": "aggravate"
+    },
+    {
+      "question": "The essay examines the politics of _____ \u2014 the question of who gets to claim a heritage and on what basis \u2014 and finds that the question is not about biological facts, which are themselves complicated, but about the social and political arrangements that decide what biological facts mean.",
+      "choices": [
+        "Ancestry",
+        "Sublime",
+        "Trepidation",
+        "Nefarious"
+      ],
+      "correctIndex": 0,
+      "definition": "one's family or ethnic descent; the lineage of a person",
+      "word": "ancestry",
+      "contextVariant": 2
+    },
+    {
+      "question": "Celestial most nearly means:",
+      "choices": [
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Dark or dull in color; having a serious and sad quality",
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "Making a show of being morally superior; self-righteously pious"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to the sky or outer space; heavenly; sublimely beautiful",
+      "word": "celestial"
+    },
+    {
+      "question": "The essay examines _____ values \u2014 those that can coexist without requiring compromise \u2014 and distinguishes them from values that appear _____ at the level of principle and are incompatible at the level of application.",
+      "choices": [
+        "Somber",
+        "Compatible",
+        "Intrinsic",
+        "Ephemeral"
+      ],
+      "correctIndex": 1,
+      "definition": "able to exist or work together without conflict; consistent with",
+      "word": "compatible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conducive most nearly means:",
+      "choices": [
+        "Making a certain situation or outcome likely; contributing to a favorable result",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "Able to exist or work together without conflict; consistent with"
+      ],
+      "correctIndex": 0,
+      "definition": "making a certain situation or outcome likely; contributing to a favorable result",
+      "word": "conducive"
+    },
+    {
+      "question": "She was _____ about her own learning \u2014 tracking what the evidence actually showed about which approaches were working and which weren't \u2014 rather than relying on the intuitions that felt like evidence but weren't.",
+      "choices": [
+        "Empirical",
+        "Apostasy",
+        "Ancestry",
+        "Aggravate"
+      ],
+      "correctIndex": 0,
+      "definition": "based on observation or experience rather than theory; verifiable by experiment",
+      "word": "empirical",
+      "contextVariant": 3
+    },
+    {
+      "question": "Entangle most nearly means:",
+      "choices": [
+        "Utterly odious or wicked; shockingly evil",
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "The abandonment or renunciation of a religious or political belief",
+        "Entirely lacking or free from something; completely without"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause to become twisted together; to involve in complicated circumstances",
+      "word": "entangle"
+    },
+    {
+      "question": "She chose the _____ materials deliberately \u2014 the paper that would yellow, the dyes that would fade \u2014 because permanence would have produced a different object than the one she was making, and the different object would have been the wrong one.",
+      "choices": [
+        "Premature",
+        "Muse",
+        "Nefarious",
+        "Ephemeral"
+      ],
+      "correctIndex": 3,
+      "definition": "lasting for only a short time; transitory",
+      "word": "ephemeral",
+      "contextVariant": 3
+    },
+    {
+      "question": "Erratic most nearly means:",
+      "choices": [
+        "To appease or pacify; to reduce the severity of anger or grief",
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "One's family or ethnic descent; the lineage of a person"
+      ],
+      "correctIndex": 2,
+      "definition": "not consistent; irregular; unpredictable in behavior or movement",
+      "word": "erratic"
+    },
+    {
+      "question": "She had covered _____ crimes for a decade and had found that the standard narrative of inexplicability \u2014 the monster, the aberration \u2014 consistently obscured the specific, analyzable conditions that had produced the act.",
+      "choices": [
+        "Nefarious",
+        "Ephemeral",
+        "Ancestry",
+        "Heinous"
+      ],
+      "correctIndex": 3,
+      "definition": "utterly odious or wicked; shockingly evil",
+      "word": "heinous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Lament most nearly means:",
+      "choices": [
+        "To feel or express sorrow or regret; a passionate expression of grief",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Dark or dull in color; having a serious and sad quality",
+        "A feeling of fear or anxiety about something that may happen; apprehension"
+      ],
+      "correctIndex": 0,
+      "definition": "to feel or express sorrow or regret; a passionate expression of grief",
+      "word": "lament"
+    },
+    {
+      "question": "The essay examines what _____ ies genuine grievances \u2014 what is actually required to reduce anger that is justified \u2014 and finds that it is different from what _____ ies performed grievances, because the former requires addressing the cause and the latter only requires the appearance of doing so.",
+      "choices": [
+        "Premature",
+        "Salacious",
+        "Conducive",
+        "Mollify"
+      ],
+      "correctIndex": 3,
+      "definition": "to appease or pacify; to reduce the severity of anger or grief",
+      "word": "mollify",
+      "contextVariant": 2
+    },
+    {
+      "question": "Muse most nearly means:",
+      "choices": [
+        "To think deeply or at length; a person who is a source of artistic inspiration",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "Wicked or criminal; flagrantly villainous"
+      ],
+      "correctIndex": 0,
+      "definition": "to think deeply or at length; a person who is a source of artistic inspiration",
+      "word": "muse"
+    },
+    {
+      "question": "The _____ reputation of the individual had been established before she encountered him \u2014 the accounts so consistent and so specific that she treated them as reliable \u2014 and the accounts were accurate in a way that her subsequent experience confirmed.",
+      "choices": [
+        "Celestial",
+        "Conducive",
+        "Nefarious",
+        "Mollify"
+      ],
+      "correctIndex": 2,
+      "definition": "wicked or criminal; flagrantly villainous",
+      "word": "nefarious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Paradigm most nearly means:",
+      "choices": [
+        "A typical example or pattern; a conceptual framework within which theories are tested",
+        "A feeling of fear or anxiety about something that may happen; apprehension",
+        "Dark or dull in color; having a serious and sad quality",
+        "A modest view of one's own importance; freedom from pride or arrogance"
+      ],
+      "correctIndex": 0,
+      "definition": "a typical example or pattern; a conceptual framework within which theories are tested",
+      "word": "paradigm"
+    },
+    {
+      "question": "The essay examines the _____ ing response in institutional settings \u2014 the gesture toward accommodation that maintains the existing arrangement \u2014 and asks whether _____ ation is always a bad faith move or whether it is sometimes the appropriate response to a grievance that is real but for which the immediate demand is disproportionate.",
+      "choices": [
+        "Muse",
+        "Placate",
+        "Conducive",
+        "Erratic"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone less angry or hostile; to appease or pacify",
+      "word": "placate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sanctimonious most nearly means:",
+      "choices": [
+        "To cause to become twisted together; to involve in complicated circumstances",
+        "The abandonment or renunciation of a religious or political belief",
+        "Making a show of being morally superior; self-righteously pious",
+        "Lasting for only a short time; transitory"
+      ],
+      "correctIndex": 2,
+      "definition": "making a show of being morally superior; self-righteously pious",
+      "word": "sanctimonious"
+    },
+    {
+      "question": "The essay examines _____ aesthetics \u2014 the work that is dark in color, restrained in affect, organized around what is absent rather than what is present \u2014 and asks what the aesthetic accomplishes that its opposite cannot.",
+      "choices": [
+        "Ancestry",
+        "Somber",
+        "Compatible",
+        "Aggravate"
+      ],
+      "correctIndex": 1,
+      "definition": "dark or dull in color; having a serious and sad quality",
+      "word": "somber",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sublime most nearly means:",
+      "choices": [
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "Treating sexual matters in an indecent way; obscenely titillating",
+        "Of such extreme beauty or excellence as to inspire awe; elevated in nature",
+        "Dark or dull in color; having a serious and sad quality"
+      ],
+      "correctIndex": 2,
+      "definition": "of such extreme beauty or excellence as to inspire awe; elevated in nature",
+      "word": "sublime"
+    },
+    {
+      "question": "He felt _____ before every performance, without exception, and had stopped trying to eliminate it \u2014 the _____ being, in his experience, the energy that made the performance worth attending, made available through a discipline that transformed it rather than suppressed it.",
+      "choices": [
+        "Apostasy",
+        "Trepidation",
+        "Heinous",
+        "Affluent"
+      ],
+      "correctIndex": 1,
+      "definition": "a feeling of fear or anxiety about something that may happen; apprehension",
+      "word": "trepidation",
+      "contextVariant": 3
+    }
+  ]
+}

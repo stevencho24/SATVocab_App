@@ -1,0 +1,255 @@
+{
+  "day": 16,
+  "questions": [
+    {
+      "question": "She sat on the splintered pier at dawn to ______ the gray horizon, weighing whether to accept the overseas posting that would pay student loans but strand her aging father.",
+      "choices": [
+        "Redress",
+        "Epitome",
+        "Camaraderie",
+        "Contemplate"
+      ],
+      "correctIndex": 3,
+      "definition": "to look at thoughtfully; to consider carefully",
+      "word": "contemplate",
+      "contextVariant": 1
+    },
+    {
+      "question": "The coastal chef's international ______ drew food tourists who booked tasting menus six months ahead and photographed every foam before lifting a fork.",
+      "choices": [
+        "Redress",
+        "Renown",
+        "Intolerant",
+        "Epitome"
+      ],
+      "correctIndex": 1,
+      "definition": "the state of being widely known and celebrated",
+      "word": "renown",
+      "contextVariant": 1
+    },
+    {
+      "question": "Discordant most nearly means:",
+      "choices": [
+        "Disagreeing or incongruous; harsh-sounding",
+        "A perfect example; summary of a larger whole",
+        "The state of being widely known and celebrated",
+        "Fat; having a large, heavy body"
+      ],
+      "correctIndex": 0,
+      "definition": "disagreeing or incongruous; harsh-sounding",
+      "word": "discordant"
+    },
+    {
+      "question": "Corpulent most nearly means:",
+      "choices": [
+        "Mutual trust and friendship among people who spend time together",
+        "Fat; having a large, heavy body",
+        "Unwilling to accept views or behavior different from one's own",
+        "To look at thoughtfully; to consider carefully"
+      ],
+      "correctIndex": 1,
+      "definition": "fat; having a large, heavy body",
+      "word": "corpulent"
+    },
+    {
+      "question": "Whenever winter wind hit the cracked molar, the patient felt ______ nerve pain sharp enough to blur vision, even between doses of ibuprofen.",
+      "choices": [
+        "Discordant",
+        "Acute",
+        "Contemplate",
+        "Intolerant"
+      ],
+      "correctIndex": 1,
+      "definition": "sharp or severe; keenly perceptive",
+      "word": "acute",
+      "contextVariant": 1
+    },
+    {
+      "question": "Frank most nearly means:",
+      "choices": [
+        "Sharp or severe; keenly perceptive",
+        "Honest and direct in speech; plain",
+        "A perfect example; summary of a larger whole",
+        "Fat; having a large, heavy body"
+      ],
+      "correctIndex": 1,
+      "definition": "honest and direct in speech; plain",
+      "word": "frank"
+    },
+    {
+      "question": "Redress most nearly means:",
+      "choices": [
+        "Mutual trust and friendship among people who spend time together",
+        "A perfect example; summary of a larger whole",
+        "Disagreeing or incongruous; harsh-sounding",
+        "Remedy or compensation for a wrong"
+      ],
+      "correctIndex": 3,
+      "definition": "remedy or compensation for a wrong",
+      "word": "redress"
+    },
+    {
+      "question": "Epitome most nearly means:",
+      "choices": [
+        "Remedy or compensation for a wrong",
+        "To look at thoughtfully; to consider carefully",
+        "Sharp or severe; keenly perceptive",
+        "A perfect example; summary of a larger whole"
+      ],
+      "correctIndex": 3,
+      "definition": "a perfect example; summary of a larger whole",
+      "word": "epitome"
+    },
+    {
+      "question": "Probationary firefighters describe ______ forged in smoke-choked hallways, not the performative cheer of break-room birthday cakes nobody has time to finish.",
+      "choices": [
+        "Contemplate",
+        "Camaraderie",
+        "Acute",
+        "Frank"
+      ],
+      "correctIndex": 1,
+      "definition": "mutual trust and friendship among people who spend time together",
+      "word": "camaraderie",
+      "contextVariant": 1
+    },
+    {
+      "question": "The junta's ______ regime jailed investigative journalists who questioned official casualty counts after the stadium massacre, then revoked their papers' licenses.",
+      "choices": [
+        "Intolerant",
+        "Frank",
+        "Discordant",
+        "Redress"
+      ],
+      "correctIndex": 0,
+      "definition": "unwilling to accept views or behavior different from one's own",
+      "word": "intolerant",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lucrative most nearly means:",
+      "choices": [
+        "The state of being widely known and celebrated",
+        "Producing much profit; profitable",
+        "Slow and clumsy because of great weight; dull or labored",
+        "Lukewarm; lacking enthusiasm or intensity"
+      ],
+      "correctIndex": 1,
+      "definition": "producing much profit; profitable",
+      "word": "lucrative"
+    },
+    {
+      "question": "Posted to the company wiki, his resignation letter read like a ______ of the entire streaming industry, naming executives by title and alleging metrics fraud line by line.",
+      "choices": [
+        "Denunciation",
+        "Indulgent",
+        "Obstinate",
+        "Frank"
+      ],
+      "correctIndex": 0,
+      "definition": "a public condemnation; strong criticism",
+      "word": "denunciation",
+      "contextVariant": 2
+    },
+    {
+      "question": "Temperament most nearly means:",
+      "choices": [
+        "A perfect example; summary of a larger whole",
+        "A person's nature, especially as it affects behavior",
+        "Remedy or compensation for a wrong",
+        "Showing or suffering from nervous fear"
+      ],
+      "correctIndex": 1,
+      "definition": "a person's nature, especially as it affects behavior",
+      "word": "temperament"
+    },
+    {
+      "question": "Obstinate most nearly means:",
+      "choices": [
+        "Stubbornly refusing to change one's attitude or course",
+        "Fat; having a large, heavy body",
+        "A person's nature, especially as it affects behavior",
+        "Unwilling to accept views or behavior different from one's own"
+      ],
+      "correctIndex": 0,
+      "definition": "stubbornly refusing to change one's attitude or course",
+      "word": "obstinate"
+    },
+    {
+      "question": "Reviewers admitted his debut novel's ______ prose slogged through three hundred pages without a single image vivid enough to dog-ear.",
+      "choices": [
+        "Renown",
+        "Lucrative",
+        "Ponderous",
+        "Camaraderie"
+      ],
+      "correctIndex": 2,
+      "definition": "slow and clumsy because of great weight; dull or labored",
+      "word": "ponderous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deprive most nearly means:",
+      "choices": [
+        "Lenient; allowing excessive freedom or pleasure",
+        "To deny someone something essential or desirable",
+        "To look at thoughtfully; to consider carefully",
+        "Unwilling to accept views or behavior different from one's own"
+      ],
+      "correctIndex": 1,
+      "definition": "to deny someone something essential or desirable",
+      "word": "deprive"
+    },
+    {
+      "question": "Tepid most nearly means:",
+      "choices": [
+        "Lukewarm; lacking enthusiasm or intensity",
+        "Disagreeing or incongruous; harsh-sounding",
+        "The state of being widely known and celebrated",
+        "Mutual trust and friendship among people who spend time together"
+      ],
+      "correctIndex": 0,
+      "definition": "lukewarm; lacking enthusiasm or intensity",
+      "word": "tepid"
+    },
+    {
+      "question": "Midway through the mayor's storm-preparedness speech, a transformer explosion ______ the PA and stage lights, leaving thousands on the plaza confused in humid dark.",
+      "choices": [
+        "Epitome",
+        "Truncate",
+        "Intolerant",
+        "Ponderous"
+      ],
+      "correctIndex": 1,
+      "definition": "to shorten by cutting off a part",
+      "word": "truncate",
+      "contextVariant": 2
+    },
+    {
+      "question": "A visibly ______ witness hesitated on the stand, swallowing hard, until the judge promised sealed transcripts and federal protection from gang retaliation if she finished her testimony.",
+      "choices": [
+        "Lucrative",
+        "Temperament",
+        "Timorous",
+        "Acute"
+      ],
+      "correctIndex": 2,
+      "definition": "showing or suffering from nervous fear",
+      "word": "timorous",
+      "contextVariant": 2
+    },
+    {
+      "question": "The veteran judge remained surprisingly ______ with first-time offenders who stole groceries, ordering restitution work at food banks instead of short jail terms.",
+      "choices": [
+        "Truncate",
+        "Timorous",
+        "Indulgent",
+        "Temperament"
+      ],
+      "correctIndex": 2,
+      "definition": "lenient; allowing excessive freedom or pleasure",
+      "word": "indulgent",
+      "contextVariant": 2
+    }
+  ]
+}

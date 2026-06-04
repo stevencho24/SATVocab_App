@@ -1,0 +1,255 @@
+{
+  "day": 114,
+  "questions": [
+    {
+      "question": "Abstract most nearly means:",
+      "choices": [
+        "Formal and severe disapproval; to express severe criticism officially",
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "Easily influenced; having a character that is readily molded",
+        "A person who donates money and resources to promote human welfare"
+      ],
+      "correctIndex": 1,
+      "definition": "existing in thought but not having physical existence; to extract or summarize",
+      "word": "abstract"
+    },
+    {
+      "question": "To her _____, the solution she had spent two weeks developing had already been published \u2014 not in a way that invalidated her work, but in a way that changed its contribution from independent discovery to confirmation, which is a different thing.",
+      "choices": [
+        "Invigorate",
+        "Plebeian",
+        "Congenial",
+        "Chagrin"
+      ],
+      "correctIndex": 3,
+      "definition": "embarrassment and annoyance because of failure or humiliation",
+      "word": "chagrin",
+      "contextVariant": 1
+    },
+    {
+      "question": "Congenial most nearly means:",
+      "choices": [
+        "Pleasant because suited to one's taste; friendly and agreeable",
+        "Embarrassment and annoyance because of failure or humiliation",
+        "Extremely severe or harmful; bitterly hostile",
+        "Loyal, reliable, and hardworking; a staunch and committed person"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasant because suited to one's taste; friendly and agreeable",
+      "word": "congenial"
+    },
+    {
+      "question": "The _____ between the two variables was strong, statistically significant, and the subject of six explanatory theories \u2014 none of which could be confirmed because the research design that had identified the _____ was not one that could establish causation.",
+      "choices": [
+        "Correlation",
+        "Serendipity",
+        "Impressionable",
+        "Invigorate"
+      ],
+      "correctIndex": 0,
+      "definition": "a mutual relationship between two or more things; the degree to which they are related",
+      "word": "correlation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impressionable most nearly means:",
+      "choices": [
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "Easily influenced; having a character that is readily molded",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Embarrassment and annoyance because of failure or humiliation"
+      ],
+      "correctIndex": 1,
+      "definition": "easily influenced; having a character that is readily molded",
+      "word": "impressionable"
+    },
+    {
+      "question": "The _____ 's gift came with conditions \u2014 the naming, the advisory role, the specification of use \u2014 that were standard in the field and that transformed the gift from a donation into a transaction in ways that the recipient had not fully calculated before accepting.",
+      "choices": [
+        "Impressionable",
+        "Congenial",
+        "Abash",
+        "Philanthropist"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who donates money and resources to promote human welfare",
+      "word": "philanthropist",
+      "contextVariant": 1
+    },
+    {
+      "question": "Plebeian most nearly means:",
+      "choices": [
+        "Of or belonging to the common people; lacking refinement; ordinary",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Deep respect and reverence; treating someone or something with great honor",
+        "Existing in thought but not having physical existence; to extract or summarize"
+      ],
+      "correctIndex": 0,
+      "definition": "of or belonging to the common people; lacking refinement; ordinary",
+      "word": "plebeian"
+    },
+    {
+      "question": "The medication had been _____ d for an off-label use \u2014 the condition the patient had being similar but not identical to the conditions for which the medication had been tested \u2014 a practice that was legal, common, and less studied than the on-label use.",
+      "choices": [
+        "Correlation",
+        "Heterogeneous",
+        "Prescribe",
+        "Stalwart"
+      ],
+      "correctIndex": 2,
+      "definition": "to issue a medical prescription; to recommend or authoritatively set down as a rule",
+      "word": "prescribe",
+      "contextVariant": 1
+    },
+    {
+      "question": "Serendipity most nearly means:",
+      "choices": [
+        "Additional to what is required; lean and plain; to use sparingly",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Loyal, reliable, and hardworking; a staunch and committed person",
+        "To cause someone to feel embarrassed or ashamed; to disconcert"
+      ],
+      "correctIndex": 1,
+      "definition": "the occurrence of events by chance in a happy or beneficial way",
+      "word": "serendipity"
+    },
+    {
+      "question": "The _____ of the founding document \u2014 the specific reverence with which it was treated, the prohibition against practical interpretation \u2014 made it more a sacred object than a governing text, and the essay argues that the two functions are in tension.",
+      "choices": [
+        "Veneration",
+        "Stalwart",
+        "Censure",
+        "Correlation"
+      ],
+      "correctIndex": 0,
+      "definition": "deep respect and reverence; treating someone or something with great honor",
+      "word": "veneration",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abash most nearly means:",
+      "choices": [
+        "In low spirits from loss of hope or courage; very disheartened",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "To make someone feel more lively and energetic; to animate",
+        "Of or belonging to the common people; lacking refinement; ordinary"
+      ],
+      "correctIndex": 1,
+      "definition": "to cause someone to feel embarrassed or ashamed; to disconcert",
+      "word": "abash"
+    },
+    {
+      "question": "The essay examines _____ as a social mechanism \u2014 the collective expression of moral condemnation through specific formal or informal channels \u2014 and asks what conditions make it effective as a corrective and what conditions make it a performance that substitutes for correction.",
+      "choices": [
+        "Heterogeneous",
+        "Censure",
+        "Spare",
+        "Abash"
+      ],
+      "correctIndex": 1,
+      "definition": "formal and severe disapproval; to express severe criticism officially",
+      "word": "censure",
+      "contextVariant": 2
+    },
+    {
+      "question": "Despondent most nearly means:",
+      "choices": [
+        "Additional to what is required; lean and plain; to use sparingly",
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "A mutual relationship between two or more things; the degree to which they are related",
+        "In low spirits from loss of hope or courage; very disheartened"
+      ],
+      "correctIndex": 3,
+      "definition": "in low spirits from loss of hope or courage; very disheartened",
+      "word": "despondent"
+    },
+    {
+      "question": "The essay distinguishes between _____ ism \u2014 the tendency to choose what works rather than what is right \u2014 and pragmatism, which is the tendency to evaluate what works within a framework of what is right, treating the framework as non-negotiable.",
+      "choices": [
+        "Impressionable",
+        "Expedient",
+        "Abash",
+        "Veneration"
+      ],
+      "correctIndex": 1,
+      "definition": "useful for a particular purpose; convenient but possibly improper",
+      "word": "expedient",
+      "contextVariant": 2
+    },
+    {
+      "question": "Heterogeneous most nearly means:",
+      "choices": [
+        "To issue a medical prescription; to recommend or authoritatively set down as a rule",
+        "Diverse in character or content; made up of dissimilar elements",
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "The occurrence of events by chance in a happy or beneficial way"
+      ],
+      "correctIndex": 1,
+      "definition": "diverse in character or content; made up of dissimilar elements",
+      "word": "heterogeneous"
+    },
+    {
+      "question": "The essay examines _____ consequences of well-designed policies \u2014 the outcomes that the policy was not aimed at and did not anticipate, that the policy's structure nonetheless produces \u2014 as a category of policy failure distinct from design flaws.",
+      "choices": [
+        "Serendipity",
+        "Censure",
+        "Abstract",
+        "Inadvertent"
+      ],
+      "correctIndex": 3,
+      "definition": "not resulting from deliberate planning; accidental or unintentional",
+      "word": "inadvertent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Invigorate most nearly means:",
+      "choices": [
+        "Existing in thought but not having physical existence; to extract or summarize",
+        "Diverse in character or content; made up of dissimilar elements",
+        "The occurrence of events by chance in a happy or beneficial way",
+        "To make someone feel more lively and energetic; to animate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone feel more lively and energetic; to animate",
+      "word": "invigorate"
+    },
+    {
+      "question": "The essay examines the _____ aesthetic in design \u2014 the conviction that the removal of unnecessary elements produces beauty rather than deprivation \u2014 and asks whether the aesthetic is a genuine response to a property of objects or a preference that has acquired a philosophical justification.",
+      "choices": [
+        "Expedient",
+        "Congenial",
+        "Abash",
+        "Spare"
+      ],
+      "correctIndex": 3,
+      "definition": "additional to what is required; lean and plain; to use sparingly",
+      "word": "spare",
+      "contextVariant": 2
+    },
+    {
+      "question": "Stalwart most nearly means:",
+      "choices": [
+        "The occurrence of events by chance in a happy or beneficial way",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "Extremely severe or harmful; bitterly hostile",
+        "Loyal, reliable, and hardworking; a staunch and committed person"
+      ],
+      "correctIndex": 3,
+      "definition": "loyal, reliable, and hardworking; a staunch and committed person",
+      "word": "stalwart"
+    },
+    {
+      "question": "The essay examines _____ online discourse \u2014 the specific quality of hostility that digital contexts can amplify \u2014 and asks whether the _____ ness is a feature of the medium or of the conditions that bring people to the medium, concluding it is both.",
+      "choices": [
+        "Spare",
+        "Virulent",
+        "Veneration",
+        "Abstract"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely severe or harmful; bitterly hostile",
+      "word": "virulent",
+      "contextVariant": 2
+    }
+  ]
+}

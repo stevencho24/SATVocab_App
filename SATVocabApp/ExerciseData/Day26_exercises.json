@@ -1,0 +1,380 @@
+{
+  "day": 26,
+  "questions": [
+    {
+      "question": "Illegible most nearly means:",
+      "choices": [
+        "Impossible or nearly impossible to read",
+        "A deep, persistent sadness; gloomy",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To claim without proof; assert"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible or nearly impossible to read",
+      "word": "illegible"
+    },
+    {
+      "question": "She chose to ______ social media, reading books on the commute instead.",
+      "choices": [
+        "Eschew",
+        "Illegible",
+        "Circumscribe",
+        "Concur"
+      ],
+      "correctIndex": 0,
+      "definition": "to deliberately avoid; abstain from",
+      "word": "eschew",
+      "contextVariant": 1
+    },
+    {
+      "question": "Penitent most nearly means:",
+      "choices": [
+        "To agree; happen together",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To deliberately avoid; abstain from",
+        "Angry and bitter"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling or showing sorrow and regret for wrongdoing",
+      "word": "penitent"
+    },
+    {
+      "question": "Effect most nearly means:",
+      "choices": [
+        "To limit narrowly; to draw a line around",
+        "A result or consequence; (verb) to bring about",
+        "To deliberately avoid; abstain from",
+        "Angry and bitter"
+      ],
+      "correctIndex": 1,
+      "definition": "a result or consequence; (verb) to bring about",
+      "word": "effect"
+    },
+    {
+      "question": "Circumscribe most nearly means:",
+      "choices": [
+        "To claim without proof; assert",
+        "A deep, persistent sadness; gloomy",
+        "Impossible or nearly impossible to read",
+        "To limit narrowly; to draw a line around"
+      ],
+      "correctIndex": 3,
+      "definition": "to limit narrowly; to draw a line around",
+      "word": "circumscribe"
+    },
+    {
+      "question": "The meeting devolved into ______ chatter about fonts on the slide deck.",
+      "choices": [
+        "Illegible",
+        "Inane",
+        "Eschew",
+        "Acrimonious"
+      ],
+      "correctIndex": 1,
+      "definition": "silly; lacking sense",
+      "word": "inane",
+      "contextVariant": 1
+    },
+    {
+      "question": "The divorce grew ______; even pet custody required armed bailiffs.",
+      "choices": [
+        "Acrimonious",
+        "Allege",
+        "Inane",
+        "Concur"
+      ],
+      "correctIndex": 0,
+      "definition": "angry and bitter",
+      "word": "acrimonious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Concur most nearly means:",
+      "choices": [
+        "To agree; happen together",
+        "To limit narrowly; to draw a line around",
+        "Impossible or nearly impossible to read",
+        "Angry and bitter"
+      ],
+      "correctIndex": 0,
+      "definition": "to agree; happen together",
+      "word": "concur"
+    },
+    {
+      "question": "Prosecutors ______ fraud, but the trial would test whether evidence followed.",
+      "choices": [
+        "Allege",
+        "Effect",
+        "Melancholy",
+        "Penitent"
+      ],
+      "correctIndex": 0,
+      "definition": "to claim without proof; assert",
+      "word": "allege",
+      "contextVariant": 1
+    },
+    {
+      "question": "Autumn rain brought a pleasant ______ that suited her reflective mood.",
+      "choices": [
+        "Allege",
+        "Concur",
+        "Circumscribe",
+        "Melancholy"
+      ],
+      "correctIndex": 3,
+      "definition": "a deep, persistent sadness; gloomy",
+      "word": "melancholy",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exploit most nearly means:",
+      "choices": [
+        "Clever trickery; skillful contrivance",
+        "To use selfishly or unethically; a bold or heroic act",
+        "Mental calmness and composure, especially in difficult situations",
+        "To deliberately avoid; abstain from"
+      ],
+      "correctIndex": 1,
+      "definition": "to use selfishly or unethically; a bold or heroic act",
+      "word": "exploit"
+    },
+    {
+      "question": "For the chef, flavor remained ______ even when influencers demanded neon color.",
+      "choices": [
+        "Allege",
+        "Veracious",
+        "Paramount",
+        "Circumscribe"
+      ],
+      "correctIndex": 2,
+      "definition": "more important than anything else; supreme",
+      "word": "paramount",
+      "contextVariant": 3
+    },
+    {
+      "question": "Makeup and lighting hid the weariness, but close friends saw through the ______.",
+      "choices": [
+        "Ebullient",
+        "Artifice",
+        "Allege",
+        "Eminent"
+      ],
+      "correctIndex": 1,
+      "definition": "clever trickery; skillful contrivance",
+      "word": "artifice",
+      "contextVariant": 3
+    },
+    {
+      "question": "She feared being labeled a ______ if she published poems without a degree.",
+      "choices": [
+        "Dilettante",
+        "Allege",
+        "Sporadic",
+        "Penitent"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who cultivates an area of interest superficially; amateur",
+      "word": "dilettante",
+      "contextVariant": 2
+    },
+    {
+      "question": "Manifest most nearly means:",
+      "choices": [
+        "A deep, persistent sadness; gloomy",
+        "Feeling or showing sorrow and regret for wrongdoing",
+        "To use selfishly or unethically; a bold or heroic act",
+        "To display or show plainly; clear; a shipping list"
+      ],
+      "correctIndex": 3,
+      "definition": "to display or show plainly; clear; a shipping list",
+      "word": "manifest"
+    },
+    {
+      "question": "Bureaucratic loops ______ applicants until many gave up on benefits.",
+      "choices": [
+        "Dilettante",
+        "Veracious",
+        "Allege",
+        "Exasperate"
+      ],
+      "correctIndex": 3,
+      "definition": "to irritate intensely; frustrate",
+      "word": "exasperate",
+      "contextVariant": 3
+    },
+    {
+      "question": "They shared an ______ glance across the conference table, knowing the merger was doomed.",
+      "choices": [
+        "Concur",
+        "Eschew",
+        "Illicit",
+        "Effect"
+      ],
+      "correctIndex": 2,
+      "definition": "forbidden by law, rules, or custom",
+      "word": "illicit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Meditation did not grant instant ______; it trained him to notice panic earlier.",
+      "choices": [
+        "Circumscribe",
+        "Disputatious",
+        "Artifice",
+        "Equanimity"
+      ],
+      "correctIndex": 3,
+      "definition": "mental calmness and composure, especially in difficult situations",
+      "word": "equanimity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Itinerant most nearly means:",
+      "choices": [
+        "Angry and bitter",
+        "A result or consequence; (verb) to bring about",
+        "A person who cultivates an area of interest superficially; amateur",
+        "Traveling from place to place; wandering"
+      ],
+      "correctIndex": 3,
+      "definition": "traveling from place to place; wandering",
+      "word": "itinerant"
+    },
+    {
+      "question": "Sporadic most nearly means:",
+      "choices": [
+        "A story told about past experiences; the act of remembering",
+        "Angry and bitter",
+        "Not able to be predicted; uncertain",
+        "Occurring irregularly; scattered"
+      ],
+      "correctIndex": 3,
+      "definition": "occurring irregularly; scattered",
+      "word": "sporadic"
+    },
+    {
+      "question": "Bittersweet ______ colored their reunion, laughter edged with grief.",
+      "choices": [
+        "Caress",
+        "Penitent",
+        "Artifice",
+        "Reminiscence"
+      ],
+      "correctIndex": 3,
+      "definition": "a story told about past experiences; the act of remembering",
+      "word": "reminiscence",
+      "contextVariant": 3
+    },
+    {
+      "question": "Disputatious most nearly means:",
+      "choices": [
+        "To display or show plainly; clear; a shipping list",
+        "Fond of arguing; inclined to dispute",
+        "More important than anything else; supreme",
+        "A gap or violation; to break through"
+      ],
+      "correctIndex": 1,
+      "definition": "fond of arguing; inclined to dispute",
+      "word": "disputatious"
+    },
+    {
+      "question": "Eminent most nearly means:",
+      "choices": [
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "Famous and respected within a profession",
+        "Clever trickery; skillful contrivance",
+        "Feeling or showing sorrow and regret for wrongdoing"
+      ],
+      "correctIndex": 1,
+      "definition": "famous and respected within a profession",
+      "word": "eminent"
+    },
+    {
+      "question": "Veracious most nearly means:",
+      "choices": [
+        "Truthful; honest",
+        "To touch gently and lovingly",
+        "To deliberately avoid; abstain from",
+        "Angry and bitter"
+      ],
+      "correctIndex": 0,
+      "definition": "truthful; honest",
+      "word": "veracious"
+    },
+    {
+      "question": "Unpredictable most nearly means:",
+      "choices": [
+        "Fond of arguing; inclined to dispute",
+        "Not able to be predicted; uncertain",
+        "Mental calmness and composure, especially in difficult situations",
+        "Feeling or showing sorrow and regret for wrongdoing"
+      ],
+      "correctIndex": 1,
+      "definition": "not able to be predicted; uncertain",
+      "word": "unpredictable"
+    },
+    {
+      "question": "He did not ______ power; he seized it bluntly the moment rivals hesitated.",
+      "choices": [
+        "Reminiscence",
+        "Effect",
+        "Melancholy",
+        "Caress"
+      ],
+      "correctIndex": 3,
+      "definition": "to touch gently and lovingly",
+      "word": "caress",
+      "contextVariant": 3
+    },
+    {
+      "question": "His ______ insistence on handwritten thank-you notes charmed some, annoyed others.",
+      "choices": [
+        "Equanimity",
+        "Allege",
+        "Archaic",
+        "Concur"
+      ],
+      "correctIndex": 2,
+      "definition": "very old or old-fashioned",
+      "word": "archaic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ebullient most nearly means:",
+      "choices": [
+        "To use selfishly or unethically; a bold or heroic act",
+        "Cheerful and full of energy; bubbling with enthusiasm",
+        "A story told about past experiences; the act of remembering",
+        "Truthful; honest"
+      ],
+      "correctIndex": 1,
+      "definition": "cheerful and full of energy; bubbling with enthusiasm",
+      "word": "ebullient"
+    },
+    {
+      "question": "Red roofs were the most ______ feature in the aerial photo of the village.",
+      "choices": [
+        "Effect",
+        "Exasperate",
+        "Salient",
+        "Disputatious"
+      ],
+      "correctIndex": 2,
+      "definition": "most noticeable or important; projecting",
+      "word": "salient",
+      "contextVariant": 2
+    },
+    {
+      "question": "Breach most nearly means:",
+      "choices": [
+        "Fond of arguing; inclined to dispute",
+        "A result or consequence; (verb) to bring about",
+        "To touch gently and lovingly",
+        "A gap or violation; to break through"
+      ],
+      "correctIndex": 3,
+      "definition": "a gap or violation; to break through",
+      "word": "breach"
+    }
+  ]
+}

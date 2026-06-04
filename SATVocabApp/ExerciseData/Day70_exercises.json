@@ -1,0 +1,255 @@
+{
+  "day": 70,
+  "questions": [
+    {
+      "question": "Afflict most nearly means:",
+      "choices": [
+        "Written or spoken communication on a topic; to speak or write at length",
+        "To give a false impression of; to contradict",
+        "To cause pain, suffering, or distress to",
+        "Dull and offering nothing stimulating; insipid"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause pain, suffering, or distress to",
+      "word": "afflict"
+    },
+    {
+      "question": "The report _____ d feedback from three hundred sources into a single document, which required editorial decisions about weighting that were significant and not disclosed \u2014 which is why the _____ obscured as much as it revealed.",
+      "choices": [
+        "Arbitrary",
+        "Discourse",
+        "Aggregate",
+        "Afflict"
+      ],
+      "correctIndex": 2,
+      "definition": "a whole formed by combining several elements; to collect into a whole",
+      "word": "aggregate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Arbitrary most nearly means:",
+      "choices": [
+        "Written or spoken communication on a topic; to speak or write at length",
+        "To persuade someone by using flattery or gentle coaxing",
+        "Based on random choice or personal whim rather than reason",
+        "A person who gives financial or other support to a person or cause"
+      ],
+      "correctIndex": 2,
+      "definition": "based on random choice or personal whim rather than reason",
+      "word": "arbitrary"
+    },
+    {
+      "question": "Social connections _____ during isolation in measurable ways, the networks thinning as maintenance lapses and the shared context that keeps relationships alive stops accumulating.",
+      "choices": [
+        "Afflict",
+        "Cajole",
+        "Atrophy",
+        "Solicitous"
+      ],
+      "correctIndex": 2,
+      "definition": "to waste away or decline through disuse or lack of nourishment",
+      "word": "atrophy",
+      "contextVariant": 4
+    },
+    {
+      "question": "Belie most nearly means:",
+      "choices": [
+        "To waste away or decline through disuse or lack of nourishment",
+        "Written or spoken communication on a topic; to speak or write at length",
+        "An act that goes against a rule, law, or moral standard",
+        "To give a false impression of; to contradict"
+      ],
+      "correctIndex": 3,
+      "definition": "to give a false impression of; to contradict",
+      "word": "belie"
+    },
+    {
+      "question": "The institution's founding _____ had attached conditions to the gift that were reasonable in 1887 and were producing, a hundred and thirty years later, governance constraints that served no one and could not easily be undone.",
+      "choices": [
+        "Aggregate",
+        "Versatile",
+        "Benefactor",
+        "Discourse"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who gives financial or other support to a person or cause",
+      "word": "benefactor",
+      "contextVariant": 4
+    },
+    {
+      "question": "Cajole most nearly means:",
+      "choices": [
+        "Able to adapt or be adapted to many different functions or activities",
+        "To persuade someone by using flattery or gentle coaxing",
+        "To waste away or decline through disuse or lack of nourishment",
+        "To give a false impression of; to contradict"
+      ],
+      "correctIndex": 1,
+      "definition": "to persuade someone by using flattery or gentle coaxing",
+      "word": "cajole"
+    },
+    {
+      "question": "The essay examines how movements find their _____ s \u2014 the people with access, credibility, and risk tolerance to carry a cause into spaces that the cause's primary advocates cannot reach.",
+      "choices": [
+        "Atrophy",
+        "Frail",
+        "Champion",
+        "Transgression"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who vigorously supports a cause; to support or defend actively",
+      "word": "champion",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deface most nearly means:",
+      "choices": [
+        "A person who gives financial or other support to a person or cause",
+        "A person who vigorously supports a cause; to support or defend actively",
+        "Great respect and admiration; to respect and admire highly",
+        "To spoil or mar the surface of something; to vandalize"
+      ],
+      "correctIndex": 3,
+      "definition": "to spoil or mar the surface of something; to vandalize",
+      "word": "deface"
+    },
+    {
+      "question": "The essay traces how the _____ around the policy shifted over twenty years \u2014 not because the evidence changed but because the language changed, and the new language made some arguments available that the old language had foreclosed.",
+      "choices": [
+        "Afflict",
+        "Equivalent",
+        "Discourse",
+        "Cajole"
+      ],
+      "correctIndex": 2,
+      "definition": "written or spoken communication on a topic; to speak or write at length",
+      "word": "discourse",
+      "contextVariant": 4
+    },
+    {
+      "question": "Dispense most nearly means:",
+      "choices": [
+        "To persuade someone by using flattery or gentle coaxing",
+        "Never stopping; continuing without pause",
+        "To distribute or supply; to do away with something",
+        "Dull and offering nothing stimulating; insipid"
+      ],
+      "correctIndex": 2,
+      "definition": "to distribute or supply; to do away with something",
+      "word": "dispense"
+    },
+    {
+      "question": "The nutritional _____ of the processed food and the whole food was close enough to satisfy regulatory labeling requirements and far enough apart to produce measurably different health outcomes at scale.",
+      "choices": [
+        "Equivalent",
+        "Vapid",
+        "Benefactor",
+        "Esteem"
+      ],
+      "correctIndex": 0,
+      "definition": "equal in value, meaning, or effect",
+      "word": "equivalent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Esteem most nearly means:",
+      "choices": [
+        "Dull and offering nothing stimulating; insipid",
+        "Great respect and admiration; to respect and admire highly",
+        "Certain to happen; impossible to avoid",
+        "To spoil or mar the surface of something; to vandalize"
+      ],
+      "correctIndex": 1,
+      "definition": "great respect and admiration; to respect and admire highly",
+      "word": "esteem"
+    },
+    {
+      "question": "The truce was _____, held together by external pressure rather than genuine reconciliation, and everyone involved knew that the first real test would reveal whether it could bear any weight.",
+      "choices": [
+        "Transgression",
+        "Incessant",
+        "Dispense",
+        "Frail"
+      ],
+      "correctIndex": 3,
+      "definition": "weak and delicate; easily damaged or broken",
+      "word": "frail",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incessant most nearly means:",
+      "choices": [
+        "Weak and delicate; easily damaged or broken",
+        "To distribute or supply; to do away with something",
+        "Eager to show concern and care; anxiously attentive",
+        "Never stopping; continuing without pause"
+      ],
+      "correctIndex": 3,
+      "definition": "never stopping; continuing without pause",
+      "word": "incessant"
+    },
+    {
+      "question": "She had accepted the loss as _____ not because it was certain but because the alternative \u2014 sustained hope \u2014 was more painful than the preparation for grief that acceptance made possible.",
+      "choices": [
+        "Esteem",
+        "Vapid",
+        "Inevitable",
+        "Afflict"
+      ],
+      "correctIndex": 2,
+      "definition": "certain to happen; impossible to avoid",
+      "word": "inevitable",
+      "contextVariant": 4
+    },
+    {
+      "question": "Solicitous most nearly means:",
+      "choices": [
+        "A person who vigorously supports a cause; to support or defend actively",
+        "Eager to show concern and care; anxiously attentive",
+        "Never stopping; continuing without pause",
+        "To cause pain, suffering, or distress to"
+      ],
+      "correctIndex": 1,
+      "definition": "eager to show concern and care; anxiously attentive",
+      "word": "solicitous"
+    },
+    {
+      "question": "The community had clear shared norms, and the _____ of those norms \u2014 even by someone with good intentions \u2014 produced consequences that were calibrated to signal where the boundary was and that it was real.",
+      "choices": [
+        "Transgression",
+        "Solicitous",
+        "Belie",
+        "Arbitrary"
+      ],
+      "correctIndex": 0,
+      "definition": "an act that goes against a rule, law, or moral standard",
+      "word": "transgression",
+      "contextVariant": 4
+    },
+    {
+      "question": "Vapid most nearly means:",
+      "choices": [
+        "An act that goes against a rule, law, or moral standard",
+        "Dull and offering nothing stimulating; insipid",
+        "Equal in value, meaning, or effect",
+        "Written or spoken communication on a topic; to speak or write at length"
+      ],
+      "correctIndex": 1,
+      "definition": "dull and offering nothing stimulating; insipid",
+      "word": "vapid"
+    },
+    {
+      "question": "A _____ ingredient in cooking is one that takes on the flavor of whatever surrounds it while contributing a texture or structure that the dish couldn't achieve without it.",
+      "choices": [
+        "Frail",
+        "Benefactor",
+        "Versatile",
+        "Esteem"
+      ],
+      "correctIndex": 2,
+      "definition": "able to adapt or be adapted to many different functions or activities",
+      "word": "versatile",
+      "contextVariant": 4
+    }
+  ]
+}

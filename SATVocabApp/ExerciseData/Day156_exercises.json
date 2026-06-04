@@ -1,0 +1,255 @@
+{
+  "day": 156,
+  "questions": [
+    {
+      "question": "Apparatus most nearly means:",
+      "choices": [
+        "Making a show of being morally superior; self-righteously pious",
+        "The technical equipment needed for a purpose; the structure of an organization",
+        "Utterly odious or wicked; shockingly evil",
+        "To provide evidence of; to bear witness to; to affirm as true"
+      ],
+      "correctIndex": 1,
+      "definition": "the technical equipment needed for a purpose; the structure of an organization",
+      "word": "apparatus"
+    },
+    {
+      "question": "The documents _____ ed to a version of events that the other documents contradicted \u2014 not that either was wrong, but that they had been produced from different vantage points and recorded different aspects of the same situation.",
+      "choices": [
+        "Heinous",
+        "Attest",
+        "Sparse",
+        "Erratic"
+      ],
+      "correctIndex": 1,
+      "definition": "to provide evidence of; to bear witness to; to affirm as true",
+      "word": "attest",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conundrum most nearly means:",
+      "choices": [
+        "Lasting for only a short time; transitory",
+        "A confusing and difficult problem; a riddle with a pun in the answer",
+        "Showing strong feeling; forceful; passionate and intense",
+        "A feeling of fear or anxiety about something that may happen; apprehension"
+      ],
+      "correctIndex": 1,
+      "definition": "a confusing and difficult problem; a riddle with a pun in the answer",
+      "word": "conundrum"
+    },
+    {
+      "question": "The _____ observation \u2014 the account produced by someone who was present but not involved \u2014 was what the essay was after: the specific angle of vision that proximity provides and investment distorts.",
+      "choices": [
+        "Conducive",
+        "Empirical",
+        "Trepidation",
+        "Detached"
+      ],
+      "correctIndex": 3,
+      "definition": "separate; not connected; emotionally aloof or objective",
+      "word": "detached",
+      "contextVariant": 1
+    },
+    {
+      "question": "Ostensible most nearly means:",
+      "choices": [
+        "Thinly dispersed or scattered; not dense; meager",
+        "Appearing to be one thing while actually being another; professed",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Lasting for only a short time; transitory"
+      ],
+      "correctIndex": 1,
+      "definition": "appearing to be one thing while actually being another; professed",
+      "word": "ostensible"
+    },
+    {
+      "question": "The _____ had the specific gift of the story that seemed to go somewhere other than where it actually went \u2014 the destination arriving as a surprise that was, in retrospect, the only possible destination \u2014 and the gift was in the management of the distance between the two.",
+      "choices": [
+        "Ostensible",
+        "Sanctimonious",
+        "Sparse",
+        "Raconteur"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who tells anecdotes in a skillful and amusing way",
+      "word": "raconteur",
+      "contextVariant": 1
+    },
+    {
+      "question": "Slipshod most nearly means:",
+      "choices": [
+        "Characterized by lack of care or attention; slovenly and carelessly done",
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "Appearing to be one thing while actually being another; professed",
+        "Utterly odious or wicked; shockingly evil"
+      ],
+      "correctIndex": 0,
+      "definition": "characterized by lack of care or attention; slovenly and carelessly done",
+      "word": "slipshod"
+    },
+    {
+      "question": "The _____ evidence \u2014 three examples where thirty would have been persuasive \u2014 was the essay's honest accounting of what the available record contained, and the essay's argument was built around what could be said on the basis of that much rather than pretending the record was fuller.",
+      "choices": [
+        "Trepidation",
+        "Nefarious",
+        "Sparse",
+        "Celestial"
+      ],
+      "correctIndex": 2,
+      "definition": "thinly dispersed or scattered; not dense; meager",
+      "word": "sparse",
+      "contextVariant": 1
+    },
+    {
+      "question": "Tractable most nearly means:",
+      "choices": [
+        "Easy to control or deal with; willing to comply; manageable",
+        "Appearing to be one thing while actually being another; professed",
+        "Separate; not connected; emotionally aloof or objective",
+        "The technical equipment needed for a purpose; the structure of an organization"
+      ],
+      "correctIndex": 0,
+      "definition": "easy to control or deal with; willing to comply; manageable",
+      "word": "tractable"
+    },
+    {
+      "question": "The _____ objection \u2014 the force of it surprising the room, including the person raising it \u2014 was either evidence that the point mattered deeply or evidence that the objection was doing work beyond the point it was making.",
+      "choices": [
+        "Empirical",
+        "Tractable",
+        "Ostensible",
+        "Vehement"
+      ],
+      "correctIndex": 3,
+      "definition": "showing strong feeling; forceful; passionate and intense",
+      "word": "vehement",
+      "contextVariant": 1
+    },
+    {
+      "question": "Celestial most nearly means:",
+      "choices": [
+        "Relating to the sky or outer space; heavenly; sublimely beautiful",
+        "A person who tells anecdotes in a skillful and amusing way",
+        "Appearing to be one thing while actually being another; professed",
+        "Easy to control or deal with; willing to comply; manageable"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to the sky or outer space; heavenly; sublimely beautiful",
+      "word": "celestial"
+    },
+    {
+      "question": "The essay examines what institutional conditions are _____ to innovation \u2014 what specific features of the environment make the departure from established practice possible and probable \u2014 and finds that most innovation-supporting conditions are the opposite of efficiency-supporting conditions.",
+      "choices": [
+        "Conducive",
+        "Celestial",
+        "Sparse",
+        "Vehement"
+      ],
+      "correctIndex": 0,
+      "definition": "making a certain situation or outcome likely; contributing to a favorable result",
+      "word": "conducive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Empirical most nearly means:",
+      "choices": [
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "Separate; not connected; emotionally aloof or objective",
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "A feeling of fear or anxiety about something that may happen; apprehension"
+      ],
+      "correctIndex": 0,
+      "definition": "based on observation or experience rather than theory; verifiable by experiment",
+      "word": "empirical"
+    },
+    {
+      "question": "The essay examines _____ trends \u2014 the things that are everywhere and then are nowhere \u2014 and asks whether _____ ness is a property of the thing itself or a property of the attention that it receives, finding that the answer usually involves both.",
+      "choices": [
+        "Ostensible",
+        "Ephemeral",
+        "Vehement",
+        "Raconteur"
+      ],
+      "correctIndex": 1,
+      "definition": "lasting for only a short time; transitory",
+      "word": "ephemeral",
+      "contextVariant": 2
+    },
+    {
+      "question": "Erratic most nearly means:",
+      "choices": [
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "A feeling of fear or anxiety about something that may happen; apprehension",
+        "Easy to control or deal with; willing to comply; manageable",
+        "Appearing to be one thing while actually being another; professed"
+      ],
+      "correctIndex": 0,
+      "definition": "not consistent; irregular; unpredictable in behavior or movement",
+      "word": "erratic"
+    },
+    {
+      "question": "The essay examines the category of the _____ \u2014 the actions that are considered so far beyond normal wrongdoing that they require a different moral vocabulary \u2014 and asks whether the category is defined by the action or by the community's response to it.",
+      "choices": [
+        "Conducive",
+        "Ostensible",
+        "Vehement",
+        "Heinous"
+      ],
+      "correctIndex": 3,
+      "definition": "utterly odious or wicked; shockingly evil",
+      "word": "heinous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Nefarious most nearly means:",
+      "choices": [
+        "Wicked or criminal; flagrantly villainous",
+        "Based on observation or experience rather than theory; verifiable by experiment",
+        "A typical example or pattern; a conceptual framework within which theories are tested",
+        "Making a show of being morally superior; self-righteously pious"
+      ],
+      "correctIndex": 0,
+      "definition": "wicked or criminal; flagrantly villainous",
+      "word": "nefarious"
+    },
+    {
+      "question": "The essay examines the _____ as an analytical concept \u2014 Kuhn's argument that science proceeds not through continuous accumulation but through periodic revolutionary replacements of one set of assumptions with another \u2014 and asks what the concept gains and loses when applied outside the history of science.",
+      "choices": [
+        "Celestial",
+        "Empirical",
+        "Paradigm",
+        "Sparse"
+      ],
+      "correctIndex": 2,
+      "definition": "a typical example or pattern; a conceptual framework within which theories are tested",
+      "word": "paradigm",
+      "contextVariant": 2
+    },
+    {
+      "question": "Sanctimonious most nearly means:",
+      "choices": [
+        "Utterly odious or wicked; shockingly evil",
+        "Not consistent; irregular; unpredictable in behavior or movement",
+        "Appearing to be one thing while actually being another; professed",
+        "Making a show of being morally superior; self-righteously pious"
+      ],
+      "correctIndex": 3,
+      "definition": "making a show of being morally superior; self-righteously pious",
+      "word": "sanctimonious"
+    },
+    {
+      "question": "The essay examines _____ as a form of knowledge \u2014 the body's registration of risk before the mind has completed its analysis \u2014 and argues that dismissing it as irrationality loses information that the full evaluation requires.",
+      "choices": [
+        "Detached",
+        "Trepidation",
+        "Raconteur",
+        "Vehement"
+      ],
+      "correctIndex": 1,
+      "definition": "a feeling of fear or anxiety about something that may happen; apprehension",
+      "word": "trepidation",
+      "contextVariant": 2
+    }
+  ]
+}

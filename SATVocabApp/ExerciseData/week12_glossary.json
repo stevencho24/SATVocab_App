@@ -1,0 +1,457 @@
+{
+  "description": "Definitions and numbered context sentences (1–6) for Week 12 words (Day 78–82 batches from word_timestamps.json). Slot 1 is first exposure; slots 2–6 rotate for review batches in generated exercises. Meaning questions use other words' definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "eccentric": "unconventional in behavior; deviating from accepted norms",
+    "equivocal": "ambiguous; open to multiple interpretations; deliberately unclear",
+    "strenuous": "requiring or using great effort and energy",
+    "enigma": "a person or thing that is mysterious and difficult to understand",
+    "inundate": "to overwhelm with a large volume; to flood",
+    "delectable": "highly enjoyable, especially to the taste; delicious",
+    "partisan": "a strong, often prejudiced supporter of a party, cause, or person",
+    "deference": "respectful submission to another's judgment or authority",
+    "pundit": "an expert who comments publicly on a subject",
+    "tentative": "not certain or fixed; done without confidence; provisional",
+    "infamous": "notorious for a bad quality or deed; having a very bad reputation",
+    "accustom": "to make familiar with something through repeated exposure",
+    "inimitable": "so distinctive as to be impossible to copy",
+    "assiduous": "showing great care, persistence, and effort; diligent",
+    "desultory": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+    "hamper": "to hinder or obstruct the movement or progress of",
+    "compelling": "evoking strong interest or conviction; impossible to resist or ignore",
+    "perpetuate": "to make something continue indefinitely",
+    "decrepit": "worn out or ruined because of age or neglect",
+    "disavow": "to deny any knowledge of or responsibility for; to repudiate",
+    "venal": "open to bribery; motivated by personal gain at the expense of integrity",
+    "catalyst": "something that causes or accelerates change without being permanently affected",
+    "explosive": "liable to sudden, violent increase or release; tending to cause strong reactions",
+    "inherent": "existing as a natural and permanent part of something",
+    "chronicle": "a factual written account of events in order of occurrence",
+    "plethora": "an excess or overabundance of something",
+    "rapacious": "aggressively greedy; excessively grasping",
+    "remunerative": "financially rewarding; producing profit or payment",
+    "provoke": "to stimulate a reaction; to deliberately anger or irritate",
+    "preternatural": "beyond what is normal or natural; extraordinary",
+    "deter": "to discourage from doing something through fear or doubt",
+    "articulate": "able to express ideas clearly and effectively; to express or explain clearly",
+    "tantamount": "equivalent in seriousness or effect to; virtually the same as",
+    "gaudy": "extravagantly bright or showy in a tasteless way",
+    "nadir": "the lowest point; the worst moment of a particular situation",
+    "abstemious": "not self-indulgent; restrained, especially in eating and drinking",
+    "impartial": "treating all competitors equally; not favoring any side; fair",
+    "wanton": "deliberate and unprovoked; merciless; sexually unrestrained",
+    "sedulous": "showing dedication and careful, persistent work",
+    "fortify": "to strengthen against attack or weakness; to reinforce",
+    "peevish": "easily irritated; childishly sulky",
+    "incense": "to make someone extremely angry; also a fragrant substance burned for its scent",
+    "decorous": "conforming to accepted standards of good taste and proper behavior",
+    "disseminate": "to spread information or ideas widely",
+    "circumspect": "careful to consider all circumstances and possible consequences before acting",
+    "intrigue": "to arouse curiosity or fascination; also a secret plot or scheme",
+    "exigency": "an urgent need or demand requiring immediate action",
+    "impudent": "not showing due respect; boldly rude or disrespectful",
+    "adulation": "excessive and often flattering admiration",
+    "furtive": "attempting to avoid notice; secretive and sly"
+  },
+  "contextSentences": {
+    "eccentric": {
+      "1": "The professor's _____ habits — lecturing while walking backwards, answering questions with questions, grading on criteria he declined to disclose in advance — produced either excellent work or complete paralysis, depending on the student.",
+      "2": "The essay distinguishes between _____ behavior that emerges from a genuinely different internal logic and _____ behavior performed for effect — noting that one is involuntary and the other is a social strategy.",
+      "3": "Her _____ investment strategy — avoiding entire industries on grounds she considered philosophical rather than financial — had somehow outperformed conventional approaches for fifteen years, which made the grounds difficult to dismiss.",
+      "4": "The _____ genius narrative — the idea that unconventionality and exceptional ability are naturally paired — is appealing enough to survive repeated evidence that most genuinely _____ people are simply unconventional, nothing more.",
+      "5": "He had become _____ in ways he didn't notice — the routines, the specific requirements, the things he refused without examination — and the people closest to him had stopped mentioning them because the mention was no longer producing change.",
+      "6": "The city had built its cultural identity around its _____ residents — the artists, the activists, the refuse to conform — but the same economic pressures that drove out the eccentric also, over time, drove out the identity they had built."
+    },
+    "equivocal": {
+      "1": "The statement was _____ by design — phrased to be read as support by supporters and as neutrality by the uncommitted, a precision that required care and produced, for the author, the worst of both readings.",
+      "2": "The test results were _____ — positive enough to require follow-up, inconclusive enough to justify hope — in a liminal space that the patient found harder to navigate than a definitive answer in either direction would have been.",
+      "3": "The essay argues that _____ language in legal contracts is not always a failure of drafting — sometimes it represents a deliberate agreement to disagree on specifics, leaving interpretation to future circumstances.",
+      "4": "Her _____ response to the question was noted by everyone who had hoped for a clear answer and by everyone who had feared one — which, in context, was itself a kind of answer about where her priorities lay.",
+      "5": "The evidence was _____ enough that reasonable scientists disagreed about what it implied — not because any of them were careless but because the data genuinely supported more than one interpretation of the underlying mechanism.",
+      "6": "He gave _____ directions that could be followed in two ways, knowing that the interpretation his assistant chose would reveal which of two things she was optimizing for — a diagnostic disguised as an instruction."
+    },
+    "strenuous": {
+      "1": "The _____ objection from the legal team delayed the implementation by six months — not by winning the argument but by requiring the other side to document their reasoning so thoroughly that several assumptions didn't survive the documentation.",
+      "2": "The essay argues that _____ intellectual effort — the kind that leaves you genuinely tired — is different in kind from sustained productivity, and that confusing the two produces burnout while mistaking rest for failure.",
+      "3": "The climb was _____ enough that the group stopped talking about anything except the immediate task — a natural silence that descends when effort is consuming enough to exclude anything that isn't required for the next step.",
+      "4": "She maintained a _____ exercise routine not for its physical effects alone but for the specific quality of attention it produced afterward — the two hours following the effort were the most productive of her day.",
+      "5": "The negotiation was _____ in ways that formal accounts of diplomacy tend to omit — the hours in small rooms, the careful listening, the discipline of not responding to provocation, all of it exhausting in ways that the outcome didn't visibly record.",
+      "6": "A _____ defense of an unpopular position requires something beyond the intellectual resources to make the argument — it requires the social resilience to make it repeatedly, in hostile audiences, without modification for comfort."
+    },
+    "enigma": {
+      "1": "The market's behavior remained an _____ to analysts who had reliable models for every other variable — the model worked until it didn't, and the reason it stopped working was the one thing nobody had thought to account for.",
+      "2": "The essay describes the author as 'a biographical _____' — someone who produced meticulous documentation of others' lives while systematically obscuring her own, leaving the people who tried to write about her only the same tools she had made unavailable to others.",
+      "3": "The _____ of her motivation — why she had done what she did, what she had expected, what she had understood at the time — was not resolved by the documents that came to light later; it only acquired more dimensions.",
+      "4": "He remained an _____ to people who had worked with him closely for years — consistently competent, consistently pleasant, consistently revealing nothing that would allow anyone to answer the question of what he actually wanted.",
+      "5": "The political situation was an _____ because the usual variables — economic conditions, approval ratings, policy positions — failed to predict the behavior of an electorate that appeared to be responding to something the surveys weren't measuring.",
+      "6": "A text becomes an _____ not because it is deliberately obscure but because it is sufficiently layered that each reading produces a different emphasis — the meaning real, the access to it permanently incomplete."
+    },
+    "inundate": {
+      "1": "The inbox had been _____ d with messages since the announcement — not hostile, mostly, but requiring responses that each individually deserved care and that collectively had overwhelmed the time available to give them.",
+      "2": "The essay examines what happens when voters are _____ d with information — not manipulated by false information but overwhelmed by genuine information in volumes that exceed the capacity to evaluate it — and argues this is its own form of manipulation.",
+      "3": "The phone lines were _____ d immediately after the broadcast — every available channel engaged at once — in a way that made it impossible to distinguish which contacts were urgent from those that could wait.",
+      "4": "The market was _____ d with competing products when the patent expired — seventy-two new entrants in three years — in a way that benefited consumers and eliminated the margin that had funded the original research.",
+      "5": "She was _____ d with requests in the weeks after the profile was published, from people who had found her name and assumed the profile meant she had both time and interest in hearing from them.",
+      "6": "The levees failed and the lower districts were _____ d in a matter of hours — water moving through streets designed for cars and into buildings designed for people — in a progression that followed the map of elevation with the indifference of physics."
+    },
+    "delectable": {
+      "1": "The essay finds the paradox _____ rather than troubling — the contradiction at the center is precisely what makes the subject interesting, which is why the essay was written rather than simply resolved.",
+      "2": "The meal was _____ in a way that stalled conversation — the food was so specifically good that eating it seemed to require more attention than talking, and the table went quiet in a way that the host took as the highest available compliment.",
+      "3": "The view from the ridge was _____ in a landscape sense — the light at that hour, the color range, the scale — in a way that made people stop and say nothing useful because the experience didn't have a verbal equivalent.",
+      "4": "The prospect of the weekend was _____ — nothing required, nowhere to be, the particular pleasure of unstructured time in conditions that made it feel like abundance rather than emptiness.",
+      "5": "The gossip, she admitted, was _____ — she knew she shouldn't enjoy it and enjoyed it anyway — with the specific quality of a pleasure that is heightened by the mild guilt accompanying it.",
+      "6": "The essay's prose is _____ enough that readers finish it wanting more — not because it fails to say enough but because the experience of reading it generates an appetite for itself that it cannot fully satisfy."
+    },
+    "partisan": {
+      "1": "The _____ composition of the commission — evenly divided, required to reach unanimous conclusions — produced either genuine compromise or deadlock, with little room for the measured deliberation the format was designed to encourage.",
+      "2": "The essay argues that _____ scholarship — research conducted to support a predetermined conclusion — is not merely bad scholarship but a category error: it is advocacy in the form of scholarship and should be evaluated as such.",
+      "3": "She was _____ about the question in ways she found difficult to separate from her analysis of it — the prior commitment and the subsequent reasoning so entangled that she couldn't be certain which was doing the work.",
+      "4": "The judge's ruling was criticized by both sides — an outcome that did not prove impartiality, since it is possible to rule wrongly in ways that produce equal dissatisfaction, but that was at least inconsistent with _____ motivation.",
+      "5": "The _____ press had always existed, but the current version differed from its predecessors in having lost the convention that partisanship should be disclosed — which had previously allowed readers to adjust their reading accordingly.",
+      "6": "In its original sense, a _____ fighter was a member of an armed resistance — someone whose commitment to a cause was not rhetorical but physical, willing to lose more than a debate — a history that the political use of the word has largely forgotten."
+    },
+    "deference": {
+      "1": "She showed _____ to the older scholar not by avoiding disagreement but by stating her disagreement in terms that acknowledged the depth of the knowledge she was arguing against — a form of respect that the disagreement itself demonstrated.",
+      "2": "The essay argues that _____ to authority is appropriate when the authority has actually been established and inappropriate when it is merely claimed — and that the ability to make that distinction is the practical definition of critical thinking.",
+      "3": "The committee deferred to the technical staff's judgment on the implementation question, understanding that _____ in domains of genuine expertise is not weakness but the appropriate response to a real epistemic difference.",
+      "4": "He showed _____ to local custom not because he was convinced it was correct but because he was a guest, and the obligation of a guest in an unfamiliar context is to observe before concluding.",
+      "5": "The culture of _____ in the organization — the refusal to question senior leadership even when evidence clearly supported questioning — was identified in the post-mortem as the proximate cause of the failure that an earlier challenge would have prevented.",
+      "6": "Her _____ was conditional — she gave it where it was warranted and withheld it where it was not, a distinction that the people who expected unconditional deference found offensive and that the people who had earned it found appropriate."
+    },
+    "pundit": {
+      "1": "The _____ who had been confidently wrong in every major prediction of the previous decade was invited to discuss what the new year would bring — a pattern of accountability that would have been puzzling in any other domain.",
+      "2": "The essay argues that the _____ 's incentive structure is not accuracy but engagement — being interestingly wrong produces more attention than being correctly cautious, which systematically favors overconfidence.",
+      "3": "She became a _____ in her field not by self-promotion but by being consistently the person journalists called for comment, an accumulation of small appearances that eventually constituted a public presence she had not exactly sought.",
+      "4": "The economic _____ 's prediction failed in the specific and interesting way — right about the direction, wrong about the magnitude, wrong about the timing — that made it difficult to evaluate as simply correct or incorrect.",
+      "5": "The essay distinguishes between the _____ and the expert: the expert has deep knowledge of a narrow domain; the _____ has the willingness to opine publicly about questions that exceed that domain, and audiences tend to reward rather than penalize the excess.",
+      "6": "Every political crisis produces a new class of _____s — people whose specific knowledge of the immediate situation grants them a platform that outlasts the crisis they were brought in to explain."
+    },
+    "tentative": {
+      "1": "The _____ agreement reached at the end of the session was not binding — it was a signal about where the parties' interests overlapped enough to make a formal agreement worth pursuing — and it performed that function accurately.",
+      "2": "She made _____ steps back into the social world after the long withdrawal — one evening, then nothing for two weeks, then two evenings close together — in a pattern that was its own form of progress even if it didn't look like it from outside.",
+      "3": "The _____ hypothesis that the two phenomena were related was treated as a working assumption while the team looked for evidence that would either confirm or force them to abandon it, which is what hypotheses are for.",
+      "4": "His _____ tone in the presentation communicated uncertainty about the conclusions rather than about the data, and the committee read it as they should have — as intellectual honesty about what the evidence established and what it didn't.",
+      "5": "The diagnosis was _____ enough that the treatment options remained open — the clinical picture fit more than one condition, and committing too early to one interpretation risked missing the alternative that better fit the complete picture.",
+      "6": "A _____ offer in a negotiation is a probe — something put into the space to observe how it lands before committing to it — and reading it as commitment rather than invitation is a common error that narrows the possibilities before the conversation begins."
+    },
+    "infamous": {
+      "1": "The decision became _____ not because it was the worst the institution had made but because it was made publicly, with documentation, in circumstances where it could not be quietly revised — and it became the reference point for everything that followed.",
+      "2": "The essay examines _____ villains of history not to rehabilitate them but to understand how they maintained support — the answer, invariably, involving a consistency between their stated values and their observable actions that their critics could not always match.",
+      "3": "She had acquired an _____ reputation in the industry not through any single act but through a pattern — the pattern of promises not kept, of credit not given, of relationships treated as instrumental — that had accumulated into a durable characterization.",
+      "4": "The _____ clause in the contract — the one that had produced three lawsuits and one regulatory investigation — was still in the standard template, an institutional failure of institutional memory that made the legal team's existence difficult to justify.",
+      "5": "He was _____ in his department for a specific quality: the ability to take credit in terms that were technically accurate and effectively dishonest, a skill that people who were angry about it couldn't quite describe clearly enough to challenge.",
+      "6": "The intersection was _____ among commuters not because accidents were frequent there but because the one accident that had happened there had been so spectacular and so thoroughly documented that it had become shorthand for a kind of danger the street actually rarely produced."
+    },
+    "accustom": {
+      "1": "She had _____ ed herself to the discomfort of public speaking not by eliminating the anxiety but by performing in spite of it often enough that the anxiety became familiar — a recognizable presence rather than an emergency.",
+      "2": "The essay argues that people _____ ed to comfort make worse decisions under pressure than those who have regularly practiced discomfort — not because suffering builds character but because familiarity with difficulty changes how it is processed.",
+      "3": "He had _____ ed himself to the routine until it required no decision — the sequence was so established that the choice of whether to do it had been made once and didn't need to be made again each morning.",
+      "4": "The new environment required _____ ing to conditions she had never encountered — altitude, language, social conventions that meant the opposite of what she had learned to expect — a process that took longer than she had planned.",
+      "5": "They had _____ ed the system to expect clean data, which meant that when corrupted data entered the pipeline, the system had no defenses — the assumption of quality had been built in so deeply that the absence of quality wasn't treated as a signal.",
+      "6": "A population _____ ed to a particular level of service experiences the withdrawal of that service as a loss rather than a return to what it had before — the standard having shifted until it became the baseline from which reduction is measured."
+    },
+    "inimitable": {
+      "1": "The style was _____ in the literal sense — multiple people had tried to write like her, and the attempts were identifiable as attempts precisely by the gap between the surface features, which could be copied, and the underlying judgment, which could not.",
+      "2": "The essay praises the chef's _____ approach to texture — the specific combination of technique and instinct that produced results the technique alone couldn't explain and the instinct alone couldn't reproduce.",
+      "3": "His _____ manner of introducing himself — the specific combination of formality and warmth, the eye contact, the small pause before speaking — was one of the first things students noticed and one of the last they could describe accurately.",
+      "4": "The original performance was _____ in the specific sense that subsequent productions acknowledged freely: they could do what it did differently, but they couldn't do it as well, and they knew it.",
+      "5": "A brand becomes _____ when its most distinctive features are so deeply embedded in the product's actual quality that separating them from the imitation is what distinguishes the authentic version from the copy.",
+      "6": "The essay argues that truly _____ work is not always the most technically demanding — some of the most easily imitable work is also technically complex — but the work that is the unique expression of a specific sensibility that cannot be transferred."
+    },
+    "assiduous": {
+      "1": "Her _____ documentation of every decision — the reasoning, the alternatives considered, the information available at the time — made her the most useful person in the room when the decision needed to be revisited and everyone else had forgotten why it had been made.",
+      "2": "The essay praises _____ scholarship as the foundation of reliable knowledge — the tedious checking, the careful sourcing, the refusal to publish until the claim can withstand the scrutiny it will receive — a practice less celebrated than the conclusions it produces.",
+      "3": "He was _____ about the small things not because they mattered individually but because he had learned that the discipline of attending carefully to unimportant details was what produced the capacity to attend carefully to important ones.",
+      "4": "The _____ gardener had transformed the neglected lot over seven years — not through a dramatic intervention but through daily attention, small corrections, and a consistency of care that had no individual dramatic moment but had produced a collective visible effect.",
+      "5": "The _____ competitor studied her opponents' tendencies — not just their recent form but the patterns that held across conditions, years, and contexts — until she could anticipate responses that they themselves hadn't consciously formulated.",
+      "6": "A _____ editor is not one who works quickly but one who works thoroughly — the hours spent on a single paragraph, the willingness to question what has been accepted, the refusal to let convenience substitute for precision."
+    },
+    "desultory": {
+      "1": "The conversation had been _____ for an hour — moving from one topic to another without developing any of them, filling time with words that didn't accumulate into anything — in a way that was comfortable for the people who were doing it and frustrating for the one who had arrived with a question.",
+      "2": "The essay describes the _____ quality of the archive's arrangement — documents grouped by acquisition rather than subject, dates mixed, categories overlapping — in a way that was a genuine obstacle for any researcher trying to reconstruct a narrative.",
+      "3": "His preparation for the exam had been _____ — a chapter here, a practice problem there, nothing sustained long enough to actually build a framework — and the score reflected the preparation more accurately than he had hoped.",
+      "4": "The committee's work had become _____ in the months since the original urgency had passed — meetings where the agenda was long and the decisions were few, effort without direction, motion without momentum.",
+      "5": "A _____ search is one that covers ground without a plan — useful for discovery, since you might find things you weren't looking for, and ineffective for retrieval, since the absence of a framework means you can't be sure you haven't missed what you needed.",
+      "6": "The _____ attention the policy received in the press — occasional pieces that didn't cite each other, coverage that appeared and disappeared without building — was one reason the problem it addressed persisted without generating the political pressure for change."
+    },
+    "hamper": {
+      "1": "The bureaucratic requirements _____ ed the relief effort — not by preventing it but by consuming the time and attention of people whose effort was urgently needed elsewhere and who had to redirect it to documentation.",
+      "2": "The essay examines how overspecification _____ s innovation — the tendency to define the solution before the problem is fully understood constrains the search space in ways that make genuinely new answers harder to find.",
+      "3": "The injury _____ ed her performance for the remainder of the season — not enough to keep her out of competition but enough to alter her movement in ways that her opponents could identify and her coaches couldn't fully correct.",
+      "4": "The _____ of the backpack was full of what he had brought on the trip and everything he had acquired during it, in a ratio that suggested the acquiring had been more enthusiastic than the planning for its accommodation.",
+      "5": "The noise _____ ed concentration in ways that the employees had stopped noticing — adaptation to the condition having occurred at the cost of the ability to notice how much the condition was costing them.",
+      "6": "The new regulations _____ ed entry into the market in ways that benefited incumbents — every barrier to new competition being, from the perspective of the established players, a form of protection they had not needed to fund themselves."
+    },
+    "compelling": {
+      "1": "The argument was _____ in the specific sense that it changed the position of someone who had come in with the opposite view — not by being loud or dramatic but by being impossible to answer without abandoning the position it was challenging.",
+      "2": "The evidence was _____ enough that the researcher changed her hypothesis mid-project — an unusual move and the right one, because the data was not going to reorganize itself to accommodate the original framework.",
+      "3": "The essay describes the _____ quality of the narrative as its greatest virtue and its greatest risk: the story is so coherent, so satisfying, that the reader is not easily moved to question whether the evidence requires it.",
+      "4": "She found the opposing view _____ not because it agreed with her — it didn't — but because it engaged with exactly the consideration she had found most difficult to resolve and offered an answer that she couldn't immediately refute.",
+      "5": "The visual was _____ in the way that images are sometimes _____ when arguments are not — bypassing the evaluation that a sentence would provoke and producing a conviction that couldn't easily be subjected to the same scrutiny.",
+      "6": "A _____ need is not one that makes a good case — it is one that makes it impossible to look away, that demands response before the response is thought through, which is why the most urgent situations are sometimes handled least well."
+    },
+    "perpetuate": {
+      "1": "The essay argues that charitable institutions can _____ the conditions they were created to address — by making the condition livable rather than solvable, by building organizations whose survival depends on the problem's continuation.",
+      "2": "The hiring practice _____ d a homogeneous culture not through any explicit policy but through the accumulation of individual preferences — each person hiring who they were comfortable with, each comfort preference aligned enough to produce a systemic pattern.",
+      "3": "Myths _____ themselves through the specific mechanism of being passed on in the form that makes them easiest to pass on — simplified, vivid, emotionally satisfying — which means the most durable versions of a myth are the least accurate.",
+      "4": "The review system _____ d its own criteria — since the people who had succeeded under the existing criteria formed the committee that selected the next generation — in a closed loop that guaranteed the criteria would never be challenged from inside.",
+      "5": "She refused to _____ the story she had been told about her family's history once she had evidence that the story was false — even though the false version was more flattering and had been told for so long that correcting it required a significant reorientation.",
+      "6": "The educational practice _____d inequality not by design but by differential application — applied rigorously in well-resourced schools and nominally in under-resourced ones, the identical policy produced opposite outcomes."
+    },
+    "decrepit": {
+      "1": "The building was _____ in ways that a casual inspection missed and a structural assessment revealed — the surfaces maintained, the bones compromised, the gap between appearance and condition exactly the kind of problem that buildings have when the incentive to show well exceeds the incentive to be safe.",
+      "2": "The essay examines the _____ state of the regulatory framework — not recently weakened but never updated, written for conditions that no longer existed and generating requirements that either didn't apply or applied to the wrong things.",
+      "3": "The machine was _____ enough that spare parts had to be fabricated rather than ordered — the manufacturer having stopped supporting it a decade before the operator had stopped needing it — in a dependency that required its own specialized expertise to maintain.",
+      "4": "He was _____ in the way of very old things that have been very fine — the quality was still visible in the structure, in the precision of the original making, in ways that made the deterioration look more like context than erasure.",
+      "5": "The _____ neighborhood was not poor in the contemporary sense — the houses were owned, the community was stable — but the physical infrastructure had been neglected for so long that the accumulated deferral had become its own form of damage.",
+      "6": "The essay uses the _____ institution as a case study — an organization that had been significant, had served its purpose, and now existed primarily to justify the continuation of the staff who administered it."
+    },
+    "disavow": {
+      "1": "He _____ d the statement he had made on air — not by claiming he had been misquoted, since the recording was available, but by claiming the context had been misunderstood, in a way that satisfied neither those who had agreed with him nor those who had not.",
+      "2": "The essay argues that the ability to _____ one's earlier positions is not intellectual weakness but intellectual health — the person who cannot change their mind when evidence requires it is not principled, they are rigid.",
+      "3": "The organization _____ d any connection to the affiliated group the moment the affiliation became a liability, in a speed of distancing that was itself evidence of how carefully the connection had been maintained while it was still useful.",
+      "4": "She _____ d responsibility for the decision by pointing to the process — the committee had approved it, the protocol had been followed, the documentation was in order — in a way that was procedurally accurate and substantively evasive.",
+      "5": "The scientific community _____ d the findings after replication attempts failed — not by questioning the original researchers' honesty but by following the standard process by which a finding that cannot be reproduced is removed from the body of established knowledge.",
+      "6": "To _____ an idea after holding it publicly requires not only changing one's position but explaining the change — which is more costly than simply moving on, but more honest, and ultimately more useful to anyone trying to evaluate the quality of the reasoning."
+    },
+    "venal": {
+      "1": "The official was _____ in a way that was thoroughly documented and never prosecuted — the gifts, the favorable decisions, the carefully maintained relationship between payments and outcomes — because the documentation existed in a form that required a political will that didn't exist.",
+      "2": "The essay argues that _____ institutions don't produce _____ individuals — they select for them, by making the environment one in which people who are not _____ leave for environments that are less uncomfortable.",
+      "3": "The accusation of _____ behavior was serious enough to require a response and vague enough that the response could be general — a combination the accusers had chosen deliberately and that the accused had recognized with professional frustration.",
+      "4": "He was not _____ in any simple sense — no single payment had purchased any single decision — but the accumulation of small accommodations, each individually defensible, had produced an alignment of interest that a court might have found difficult to characterize as coincidence.",
+      "5": "The _____ press criticized the government it was paid to support and praised the opposition it was paid to undermine — not always, which would have been too obvious, but often enough that the pattern was identifiable to anyone who was counting.",
+      "6": "A _____ judge is not merely corrupt — corruption can exist without money, through ideology or kinship — but specifically purchasable, the decision available to whoever makes the right offer in the right currency."
+    },
+    "catalyst": {
+      "1": "The book functioned as a _____ for the movement — not creating the conditions that produced it but appearing at the moment when those conditions made people ready to organize, and giving them a vocabulary for what they had been feeling.",
+      "2": "The essay examines the _____ role of individual relationships in institutional change — the specific connection between the right person with the right information and the right decision-maker that changes what the institution does, irreversibly.",
+      "3": "The ingredient was added in small quantities specifically because it was a _____: it was not consumed in the reaction but enabled the reaction to proceed at a rate that would otherwise have required temperatures the equipment couldn't sustain.",
+      "4": "The crisis served as a _____ for reforms that had been proposed for a decade — the proposals were ready, the resistance had been the obstacle, and the crisis changed the political cost of maintaining the resistance.",
+      "5": "She functioned as a _____ in the team without being the person who made the decisions — her questions, her reframings, her ability to make the thing each person was thinking speakable — changing what the team produced without being the producer.",
+      "6": "The essay asks whether every significant social change has a _____ or whether what appears to be a single triggering event is always the visible expression of a threshold that the underlying conditions had already reached."
+    },
+    "explosive": {
+      "1": "The combination of grievances — accumulated, unaddressed, suddenly named — produced _____ political energy: the kind that reorganizes a field entirely and leaves the institutions that had not taken it seriously struggling to catch up.",
+      "2": "The essay argues that _____ growth in any system — a market, a city, an organization — produces the specific problems of success: infrastructure inadequate to the scale, culture unable to transmit itself, quality unable to be maintained.",
+      "3": "The testimony was _____ not because it contained new facts — the facts were known — but because it contained them in the specific form that made them available to a different audience, at a different moment, in conditions that made them actionable.",
+      "4": "The mixture was _____ under conditions that the storage protocol hadn't anticipated — the temperature combination, the humidity, the specific combination with the adjacent material — in a gap between what the safety guidelines covered and what the facility actually contained.",
+      "5": "The reaction in the comments was _____ — within four hours the post had generated more engagement than anything the account had published before — in a way that had not been predicted by any previous signal and could not be reproduced deliberately afterward.",
+      "6": "Her temper was _____ in the sense that the explosion was brief and total — a few minutes of complete, direct, unmanaged expression — followed by complete calm, as if the energy had been fully discharged and nothing remained to sustain the state."
+    },
+    "inherent": {
+      "1": "The essay argues that the tension between individual freedom and social order is _____ to political life — not a problem that has been introduced by particular bad actors and could be eliminated by their removal, but a structural feature of living together.",
+      "2": "The risk was _____ to the design — any approach that produced the desired performance characteristic also produced the specific vulnerability, and the two could not be separated without eliminating both.",
+      "3": "She saw the _____ contradiction in the policy — it required two things that could not both be fully achieved, and the debate about implementation was really a debate about which one to sacrifice, conducted in language that denied the trade-off existed.",
+      "4": "The _____ dignity the philosophy grants to every person regardless of achievement or circumstance is not something that can be given or taken away by institutions — it is prior to institutions, which are evaluated by how well they reflect it.",
+      "5": "The process had _____ inefficiencies that optimization could reduce but not eliminate — because the inefficiencies were consequences of the constraints that made the process do what it needed to do.",
+      "6": "Her confidence was _____ in the sense of arising from a settled sense of her own capacity — not dependent on feedback, not threatened by challenge — a quality that was as visible in how she listened as in how she spoke."
+    },
+    "chronicle": {
+      "1": "The _____ of the expedition documented not just its route and findings but the internal disagreements, the failures, the moments when the enterprise nearly ended — producing a record more useful to subsequent expeditions than a triumphalist account would have been.",
+      "2": "The essay proposes _____ ling the ordinary — the specific texture of daily life in a particular time and place — as historically as valuable as chronicling the exceptional, since the exceptional is only intelligible against a background of the ordinary.",
+      "3": "She _____ d the neighborhood's transformation over three decades — the businesses, the buildings, the faces — in a project that was archival in purpose and elegiac in tone, documenting what was leaving before it had fully gone.",
+      "4": "The _____ of the illness — kept at her doctor's suggestion — became the tool by which they identified the pattern she couldn't see from inside: the specific conditions that preceded the episodes, the intervals, the recovery trajectories.",
+      "5": "The book functions as both _____ and argument: it documents the sequence of events and simultaneously builds a case about what those events demonstrate, trusting that the documentation will carry the argument.",
+      "6": "The institutional _____ — the official account of the organization's founding, decisions, and development — was discovered to omit the most important internal conflict of its first decade, which explained several features of its subsequent development that the official account couldn't account for."
+    },
+    "plethora": {
+      "1": "The _____ of options paralyzed rather than liberated — each one requiring evaluation, each evaluation requiring information, and the information about any one option being insufficient to evaluate it in comparison to all the others.",
+      "2": "The essay argues that a _____ of evidence can function as an obstacle to understanding — overwhelming the analyst's capacity to integrate it into a coherent picture, in a way that sometimes produces less understanding than a smaller, better-curated set would.",
+      "3": "There was a _____ of explanations for why the project had failed and a striking absence of any explanation that accounted for all the evidence — which suggested the explanations were being generated by people who had an interest in the question of where blame landed.",
+      "4": "The _____ of new entrants in the market in the years following deregulation did not produce the expected price competition — the options multiplied without differentiating in ways that consumers could evaluate, and the average price remained unchanged.",
+      "5": "She had a _____ of ideas for the first chapter and nothing usable for any subsequent one — a distribution of creative energy that experience had taught her to manage rather than follow, since beginnings are generative in ways that middles and endings are not.",
+      "6": "The _____ of regulations in the sector had not produced greater compliance — it had produced a legal industry whose function was to identify which regulations could be technically satisfied while their purpose was not."
+    },
+    "rapacious": {
+      "1": "The acquisition strategy was _____ in ways that were legal and that the company's shareholders valued and that the communities in which the acquired organizations operated experienced as extraction without reinvestment.",
+      "2": "The essay examines _____ resource extraction not as an economic choice but as a set of assumptions about the relationship between the extracting party and the territory being extracted from — assumptions that are prior to the economics.",
+      "3": "Her appetite for information on the subject was _____ — she consumed every source she could find, followed every footnote, interviewed every available person, with an intensity that her colleagues found admirable and slightly alarming.",
+      "4": "The _____ lending practices targeted specifically the populations with the least access to alternatives — not accidentally, but as a market strategy, since the combination of need and limited options produced the conditions for maximum extraction.",
+      "5": "The predator's _____ hunger — the ability to consume proportionally enormous quantities relative to its size — was what made it so effective as a population regulator, and so dangerous when introduced into environments where it had no natural constraint.",
+      "6": "The essay uses _____ ness as an analytical lens for the historical period — asking who was consuming what, at what rate, with what accountability — and finds that the question of appetite organizes the period more coherently than the question of ideology."
+    },
+    "remunerative": {
+      "1": "The position was not _____ relative to what her skill set could command elsewhere, and the reasons she stayed — the work, the colleagues, the proximity to a specific kind of influence — were reasons that had a limit, and she was testing where the limit was.",
+      "2": "The essay examines the relationship between _____ work and meaningful work, resisting the comfortable assumption that they are naturally aligned and asking what structures would need to change for the alignment to be more common.",
+      "3": "The most _____ profession in the region was one that required seven years of training, produced practitioners who were underemployed within a decade of graduation, and continued to attract applicants because the first cohort's salaries had been published before the market had adjusted.",
+      "4": "She took the less _____ offer because the other variables — the work itself, the people she would work with, the scope for development — were so much better that treating income as the primary variable would have been an error.",
+      "5": "The transition to a less _____ field was made possible by ten years of savings at a rate that required sustained discipline — a discipline that had been the point, executed specifically so that the transition would be possible when the opportunity to make it appeared.",
+      "6": "A _____ skill set is not permanently _____ — the market for specific skills changes, and the skills that commanded premium compensation at one moment can be in surplus a decade later, which is a reason to develop both breadth and depth."
+    },
+    "provoke": {
+      "1": "The question was designed to _____ rather than to elicit information — framed to produce a defensive response rather than a candid one — and the person who recognized it as such gave an answer that addressed what the question had been trying to produce rather than what it had asked.",
+      "2": "The essay argues that genuinely _____ ative art is not art that shocks — shock is easy and its effect temporary — but art that produces a sustained discomfort that forces reconsideration of something the audience had previously treated as settled.",
+      "3": "The policy _____ d the resistance it was designed to overcome — the manner of its introduction generating opposition that its content alone would not have produced — a failure of implementation that the designers had been warned about and had discounted.",
+      "4": "She was careful not to _____ the situation unnecessarily — not because she was afraid of confrontation but because she had learned to distinguish between confrontation that produces resolution and confrontation that produces escalation.",
+      "5": "The discovery _____ d decades of subsequent research — not because it answered the central question but because it made the central question so much more interesting that the community redirected its collective effort toward it.",
+      "6": "A remark that _____s is not necessarily provocative in a hostile sense — the etymology is simply 'to call forth' — and the most useful interlocutors are those whose questions call forth thinking you did not know you were capable of."
+    },
+    "preternatural": {
+      "1": "The child's _____ memory for faces and names — recalling the names of people she had met once, years before, in completely different contexts — produced in adults a discomfort that was adjacent to uncanniness.",
+      "2": "The essay uses 'preternatural' precisely — meaning beyond the natural without being supernatural, in the zone of the exceptional — to describe a quality of intelligence that exceeds typical variation without requiring a miraculous explanation.",
+      "3": "His _____ calm in situations that produced panic in everyone around him was not indifference — he reported feeling the same fear — but a trained ability to keep the fear from disrupting the judgment that the situation required.",
+      "4": "The patient's _____ recovery — faster and more complete than the evidence for her condition's typical progression would have predicted — was documented carefully and without explanation, the documentation being the honest response to something the available framework couldn't account for.",
+      "5": "The _____ quiet of the building after everyone had left — a quiet that felt denser than ordinary quiet, that had a quality the absence of sound doesn't usually produce — is a stock observation of this kind of fiction and still an accurate one.",
+      "6": "The _____ accuracy of his intuitions about people — the specific predictions that turned out to be right more often than chance could account for — made him valuable in contexts where reading a person quickly mattered and difficult to work with in contexts where evidence was expected."
+    },
+    "deter": {
+      "1": "The penalty was calibrated to _____ rather than punish — set at a level that changed the economic calculation without being so severe that its application would generate political resistance to using it.",
+      "2": "The essay argues that incarceration _____s crime primarily for the specific individual being incarcerated during the incarceration — and that the general deterrent effect on others is much weaker than the policy assumes.",
+      "3": "Nothing _____ red her — not the initial rejection, not the second, not the third — in a persistence that was either principled or delusional and turned out, when she succeeded on the fourth attempt, to have been principled.",
+      "4": "The warning label was designed to _____ casual misuse but not to prevent determined misuse — the assumption being that the casual misuser was the addressable audience, and that someone determined enough would find a way regardless of the label.",
+      "5": "The essay asks whether reputational damage _____s misconduct more effectively than legal sanction, concluding that it depends on whether the relevant community is one in which reputation and legal accountability overlap — and noting that they often don't.",
+      "6": "Her calm, direct refusal _____ d further requests without requiring hostility — the absence of an apology communicating that the position was firm in a way that an apologetic refusal would not have conveyed."
+    },
+    "articulate": {
+      "1": "He was _____ about what he wanted in a way that made negotiating with him straightforward — the clarity of his stated preferences made it possible to work toward them rather than trying to deduce them from behavior.",
+      "2": "The essay argues that the ability to _____ one's own assumptions is the most important intellectual skill — not because articulation produces insight by itself but because it submits the assumption to the scrutiny that the unarticulated assumption avoids.",
+      "3": "She was _____ in the specific way of someone who has thought about a subject for a long time and has learned, through trial and error, which formulation of the idea reaches most people — the precision is experiential, not just intellectual.",
+      "4": "The design _____ s the building's structural logic in a way that makes the engineering visible from the street — the beams, the loads, the forces — in a transparency that is both an aesthetic choice and an argument about honesty.",
+      "5": "The most _____ critics of the position were the ones who had held it — they could name exactly where the reasoning failed because they had followed it themselves and discovered the failure from inside.",
+      "6": "An _____ grief is one that can be named and given form — which is both harder and more useful than grief that remains undifferentiated — and the literature on loss has primarily been produced by people who had the capacity and the compulsion to do the naming."
+    },
+    "tantamount": {
+      "1": "The refusal to release the documents was _____ to a confirmation of what the documents contained — the silence speaking as clearly as any statement would have, in a context where the documents' existence was already known.",
+      "2": "The essay argues that the rhetoric of inevitability is _____ to advocacy — asserting that an outcome must occur is an argument for allowing it to occur, dressed in the language of description rather than prescription.",
+      "3": "Agreeing to the timeline was _____ to committing to deliverables she couldn't produce — the deadline implied the work, the work implied the resources, and the resources didn't exist — but the agreement was made anyway.",
+      "4": "The editorial decision to omit the context was _____ to a misrepresentation — accurate in every particular, false in its implication, a product of the selection that is sometimes more dishonest than fabrication.",
+      "5": "The essay argues that in some institutional contexts, inaction is _____ to a decision — the decision to maintain what exists — and should be evaluated with the same scrutiny as any active choice.",
+      "6": "The departure of the three most senior researchers was _____ to an announcement that the program was ending — they were the program, in the sense that the knowledge and relationships that made it function were theirs and not the institution's."
+    },
+    "gaudy": {
+      "1": "The lobby had been renovated in a style that was _____ in a way the owners mistook for opulent — the materials expensive, the effect overwhelming, the distance between cost and taste visible to everyone who hadn't been involved in choosing it.",
+      "2": "The essay uses the _____ aesthetics of the political advertisement as a text — the colors, the fonts, the visual grammar — arguing that the aesthetic choices encode assumptions about the intelligence and taste of the intended audience.",
+      "3": "The tropical bird's _____ plumage — the specific combination of reds and blues and yellows that seemed to defy camouflage instinct — turned out to be a honest signal of genetic fitness, visible precisely because it was not subtle.",
+      "4": "She had grown up with _____ celebrations — the volume, the color, the excess — and found the restrained aesthetics of her new professional environment either elegant or affectless, depending on her mood.",
+      "5": "The _____ gesture — the public display, the announcement where a quiet action would have served — revealed something about whose approval the person was seeking, and revealed it in a way that the gesture itself was designed to obscure.",
+      "6": "The _____ exterior of the building had been added in the eighties by owners who had different taste from the original architect, and the renovation was primarily an effort to discover what was underneath and make it visible again."
+    },
+    "nadir": {
+      "1": "The _____ of the organization's public standing came not from any single failure but from the accumulation of smaller ones — each individually survivable, collectively producing a deficit of trust that the next crisis would find had already consumed the margin.",
+      "2": "The essay identifies the _____ of the philosophical tradition as the moment it turned away from questions it couldn't answer and began producing answers to questions that weren't worth asking — a reorientation that took decades to identify and longer to correct.",
+      "3": "The _____ of the relationship — the specific conversation that both parties would later identify as the point from which recovery was possible — was, at the time, unrecognizable as a turning point, because turning points rarely are.",
+      "4": "Her confidence had reached its _____ during the second year — the gap between what she had expected to be and what she was becoming visible enough to produce real doubt — and the subsequent recovery was built on a more accurate understanding of her actual starting point.",
+      "5": "The team was at the _____ of its performance at exactly the moment when the season required something different, and the coaches faced the question of whether the low point was a transition or a destination.",
+      "6": "The _____ of the building's structural condition was discovered during renovation — the problems had been accumulating for decades in walls that no inspection had opened — and the question shifted from how to restore it to whether the restoration was worth the cost."
+    },
+    "abstemious": {
+      "1": "She was _____ at the dinner not from dislike of food or drink but from a longstanding practice of remaining sharp in professional social settings — the restraint a decision made once and maintained as a matter of policy rather than repeated as a choice.",
+      "2": "The essay connects _____ living to clarity — not as ascetic practice but as management of the variables that affect the quality of attention — and notes that what looks like self-denial from outside often functions, from inside, as a form of self-protection.",
+      "3": "He was _____ about sleep in ways that colleagues found extreme — never fewer than eight hours, no exceptions for social events or travel — having decided that the sleep was what made everything else possible and that the exceptions weren't worth their cost.",
+      "4": "The _____ lifestyle she had adopted in her forties — fewer things, fewer commitments, fewer inputs — was less an aesthetic position than an operational one: she had found that reduction improved the quality of what remained.",
+      "5": "The philosopher's _____ habits — the sparse diet, the minimal possessions, the early hours — were neither performances of virtue nor forms of self-punishment but the settled arrangements of someone who had identified what conditions produced the work she was trying to do.",
+      "6": "An _____ approach to media consumption — selective, deliberate, with specific criteria for what receives attention — is one response to the environment of abundance where the scarcity is no longer information but the attention to evaluate it."
+    },
+    "impartial": {
+      "1": "The mediator worked hard to appear _____ and was not — her training had given her an effective performance of neutrality and a set of prior commitments that shaped which agreements she steered the parties toward.",
+      "2": "The essay argues that _____ adjudication is not the absence of perspective but the disciplined management of perspective — the commitment to evaluate the evidence against a standard that doesn't shift based on who the evidence favors.",
+      "3": "An _____ review of the organization's practices required bringing in people who had no prior relationship with it — not because insiders lacked integrity but because the framework for evaluation had been shaped by the institution in ways that insiders couldn't fully see.",
+      "4": "She had tried to give _____ advice and found that the attempt produced advice that neither party found useful — the refusal to take a position was read as a failure to engage, and what was intended as neutrality was received as indifference.",
+      "5": "The historical record is not _____ — it is curated by people with interests, organized by frameworks that reflect assumptions, and preserved selectively — which is a reason for humility about the conclusions drawn from it rather than a reason to dismiss it.",
+      "6": "An _____ audience is not one without aesthetic preferences but one whose preferences don't determine their evaluation before they have heard the evidence — a distinction that matters more in a courtroom than at a concert but is relevant in both."
+    },
+    "wanton": {
+      "1": "The _____ destruction of the archive — not the result of neglect or accident but a deliberate decision to eliminate records that the decision-maker found inconvenient — was the act that defined how the institution would subsequently be characterized.",
+      "2": "The essay argues that _____ cruelty — gratuitous, unprovoked, beyond any instrumental purpose — represents a category of harm distinct from calculated harm, because it signals something about disposition rather than circumstance.",
+      "3": "The logging practices were _____ in the sense of being beyond what any economic calculation justified — the extraction rate exceeding any sustainable yield by a factor that suggested the operation was not premised on continuation.",
+      "4": "She found the characterization of her spending as _____ both inaccurate and revealing — the amounts had been large by her previous standards and calibrated, not impulsive, by her current ones — and the judgment embedded in the word told her something about the judge.",
+      "5": "The _____ disregard for safety protocol was documented thoroughly enough that the investigation didn't need to establish whether violations had occurred — only who had authorized them and whether the authorization had been explicit or implied.",
+      "6": "The essay traces the word from its original sense — 'undisciplined,' rooted in the image of something that has been allowed to grow without constraint — through its subsequent associations, which have tracked the moral concerns of each era that used it."
+    },
+    "sedulous": {
+      "1": "The _____ researcher spent three years on a question others had dismissed as already answered, checking the prior work carefully enough to find the specific error that had produced the consensus, then rebuilding the answer from the foundation that had been skipped.",
+      "2": "The essay praises _____ attention to primary sources as the discipline that separates scholarship from commentary — the sustained engagement with original material rather than the inherited summary of what the material is supposed to say.",
+      "3": "She was _____ in her correspondence — replying promptly, specifically, to what each letter actually contained rather than to a generalized version of it — a practice that required significant time and produced relationships that less attentive correspondence would not have built.",
+      "4": "The _____ cultivation of the relationship — the remembered details, the timely check-ins, the specific acknowledgments of what the other person cared about — was the work that underlay what others described as natural warmth, which it was not.",
+      "5": "His _____ attention to the technical requirements of the form — the specific rules for meter, for rhyme, for the disposition of the argument across the sonnet's structure — was what allowed him to bend the rules in ways that enhanced rather than violated the form.",
+      "6": "A _____ opponent is one who does the work — who has read your argument, knows your counterarguments, and has prepared for the specific versions of your position that are hardest to defeat — as opposed to the opponent who has prepared for the version of your position that is easiest."
+    },
+    "fortify": {
+      "1": "The training was designed to _____ resilience specifically — to put participants under controlled pressure in conditions that built the capacity to manage pressure rather than simply familiarizing them with its existence.",
+      "2": "The essay argues that reading widely _____ s judgment by exposing it to more cases — the range of examples expanding the pattern-recognition that specific expertise provides but that specific expertise, applied only within its domain, cannot develop.",
+      "3": "The city had _____ d its coastal defenses after the previous storm not because the engineers were certain the new defenses would be sufficient but because the previous ones had been insufficient and the evidence was now available to design better ones.",
+      "4": "She _____ d herself for the difficult conversation — the rehearsed version, the anticipated objections, the commitment to say the true thing rather than the version of it that would generate the least resistance — and delivered it as close to the rehearsed version as the actual conversation allowed.",
+      "5": "The relationship was _____ d by the shared difficulty — the period of sustained pressure having produced a kind of knowledge about each other that easier circumstances wouldn't have generated and that the relationship could rely on.",
+      "6": "The essay argues that institutions _____ their legitimacy not through assertion but through performance — the repeated, visible alignment of stated values and operational decisions being the only thing that actually builds the kind of trust that withstands the pressure of crisis."
+    },
+    "peevish": {
+      "1": "The _____ response to a minor scheduling change — the email, the follow-up email, the comment in the meeting — revealed something about the ratio of stress to capacity that the person had been managing and had run out of room to hide.",
+      "2": "She was _____ when tired in a way she knew about herself and managed by not scheduling important conversations for late in the day, when the management was most likely to fail.",
+      "3": "The essay distinguishes between _____ criticism — irritable, dismissive, not aimed at improvement — and rigorous criticism, which is demanding for a reason and whose demands are connected to the possibility of the thing being criticized.",
+      "4": "The _____ quality of the review suggested that the reviewer had expected something the book hadn't been trying to do and was annoyed that it hadn't done it — a fair basis for disappointment, perhaps, and not for the characterization of the book.",
+      "5": "The child was _____ in the specific way of someone who is hungry and doesn't know it yet — the irritability a somatic signal rather than a response to anything in the environment that had actually produced an appropriate reaction.",
+      "6": "He grew _____ when his authority was questioned, even by people who had relevant expertise and were correct — a pattern that the people who worked for him had learned to navigate around and that none of them felt able to name directly."
+    },
+    "incense": {
+      "1": "The patronizing tone of the response _____ d her in a way that the content did not — she could engage with the substance, would have preferred to, but the form in which it had been delivered made the kind of engagement she had in mind impossible.",
+      "2": "The essay examines what _____ s people in moral discourse — what violations produce genuine outrage as opposed to tactical outrage — and argues that the distinction matters because genuine outrage motivates sustained action in ways that tactical outrage does not.",
+      "3": "The temple was heavy with _____ — the smoke layered across the space, the smell thick and sweet — in a way that was either oppressive or transcendent depending on whether the person experiencing it had chosen to be there.",
+      "4": "The decision to omit her name from the acknowledgments _____ d her colleagues on her behalf more than it incensed her — she had expected it, and the expectation had removed the possibility of surprise that is necessary for genuine outrage.",
+      "5": "What _____ d the community was not the outcome — they had anticipated the outcome — but the official's tone in announcing it: the implication that the community's concerns had been unreasonable, delivered at the moment of confirming that the concerns had been justified.",
+      "6": "The _____ quality of the smoke rising from the small burner — cloves, probably, or something adjacent — was part of the specific sensory texture of that office, inseparable from memories of the conversations that had happened in it."
+    },
+    "decorous": {
+      "1": "The _____ restraint of the ceremony — the speeches brief, the emotion expressed within established forms, the departure from protocol kept to the level of the personal — was exactly what the occasion required and was not something the organizers had found easy to achieve.",
+      "2": "The essay argues that _____ public behavior is not the same as honest public behavior — the form of decorum often requires not saying the true thing in the way that would accurately convey it, and the compromise between honesty and decorum is where most public speech lives.",
+      "3": "The _____ handling of the disagreement — the specific phrasing, the acknowledgment of the other party's position, the avoidance of anything that would require a response in kind — was a skill she had developed out of necessity and had come to regard as a virtue.",
+      "4": "He maintained _____ composure through the interrogation — answering the questions he chose to answer, deflecting the others with a politeness that the questioner found more frustrating than hostility would have been.",
+      "5": "The design was _____ in a way that expressed the function of the space — the courthouse, the library, the administrative building — communicating through its visual language a relationship to formality and permanence appropriate to the institution it housed.",
+      "6": "A _____ environment for grief — one that provides appropriate forms for expressing what cannot be contained — is something that some cultures provide and others don't, and the absence of such forms produces private suffering in public silence."
+    },
+    "disseminate": {
+      "1": "The research was published specifically to _____ the findings to practitioners who would not read the academic journal — the translation into accessible language being its own form of work, requiring different skills than producing the findings had.",
+      "2": "The essay examines how misinformation _____ s — the specific mechanisms of sharing, the platform incentives, the cognitive patterns — and argues that understanding the mechanism is necessary for any intervention that aims to address it rather than its effects.",
+      "3": "The organization was designed to _____ evidence-based practice into contexts where practitioners had access to neither the evidence nor the training to evaluate it — the intermediary function being as important as the research it was translating.",
+      "4": "The virus _____ d through the school before the first case was identified — the transmission happening in conditions that the protocols had not anticipated and the detection lag meaning that containment was no longer possible by the time containment was attempted.",
+      "5": "She had been _____ ing the same incorrect data point for years, citing a source that had itself cited a source that had made an error in transcription — a chain of trusted reproduction that had moved the error past any reasonable encounter with the original.",
+      "6": "The pamphlet was designed to _____ an argument to people who had not engaged with the academic debate and would not — the goal being influence on practice rather than contribution to scholarship, and the form calibrated to that goal."
+    },
+    "circumspect": {
+      "1": "She was _____ about sharing her analysis before she had run it past the people most likely to find its errors — a deliberate delay that slowed the contribution and improved it, in a ratio she had calculated was worth it.",
+      "2": "The essay praises _____ decision-making not as caution but as completeness — the attempt to see all the relevant consequences before committing, which is different from the attempt to see no consequences before committing and calling the speed courage.",
+      "3": "He was _____ in the interview in ways that disappointed the reporter expecting candor — giving accurate information in forms that could not be used as headlines, which was its own form of skill.",
+      "4": "The _____ approach to the negotiation — mapping the other party's interests before revealing her own — produced an agreement better for both parties than the one she would have accepted if she had opened with her position rather than her questions.",
+      "5": "A _____ investor considers scenarios that do not match their current forecast — what if the forecast is wrong, and in which directions is it most likely to be wrong — rather than optimizing for the single most likely outcome.",
+      "6": "She had become _____ about her health in a way she hadn't been before — reading labels, tracking symptoms, asking follow-up questions at appointments — a shift that required attention she had previously allocated elsewhere and that she now thought was not optional."
+    },
+    "intrigue": {
+      "1": "The question _____ d her in the specific way of a problem that looks simple until you begin working on it, at which point it reveals a depth that the surface didn't signal and that makes abandoning it feel impossible.",
+      "2": "The essay examines the court's _____ s not as entertainment but as a political mechanism — the alliances, the betrayals, the carefully managed information — as the operational layer beneath the formal structure of power.",
+      "3": "The _____ of the subplot was what gave the novel its second reading — on a first encounter the main narrative was compelling enough to absorb attention; on a second, the subplot's architecture became visible and completely reframed what had seemed peripheral.",
+      "4": "She _____ d against the policy not by opposing it openly but by creating conditions in which the people who needed to support it didn't, in a strategy that was effective precisely because it was invisible.",
+      "5": "The archeological site _____ d researchers for a decade before the interpretive framework that made sense of the evidence was proposed — the evidence had been there from the beginning, but the question that organized it hadn't.",
+      "6": "The political _____ — the meetings held outside official channels, the communications routed to avoid documentation, the commitments made in terms that could be plausibly denied — unraveled when one participant decided that their own exposure had become the greater risk."
+    },
+    "exigency": {
+      "1": "The _____ of the situation suspended the usual protocol — the normal review process, the documentation requirement, the multi-level approval — in favor of a decision made by two people in a room in forty minutes that turned out to be the right decision.",
+      "2": "The essay examines how _____ is claimed — how the emergency framing is deployed to justify the suspension of ordinary procedures — and asks what accountability exists for the declaration itself, noting that the answer is often: very little.",
+      "3": "The _____ of the deadline forced a clarity that the open-ended process had not produced — the remaining time insufficient to resolve every question, so the questions that were not resolved were the questions that didn't need to be.",
+      "4": "She was skilled at the _____ of the consultation room — the moment when the information available was insufficient, the time for further information was unavailable, and a decision was required anyway — a form of professional courage that training can prepare but not produce.",
+      "5": "The essay argues that permanent _____ — the state of sustained crisis that some institutions maintain — is a management strategy as much as a response to circumstances, since sustained urgency suppresses the evaluation that stable conditions would allow.",
+      "6": "The _____ of the supply shortage required sourcing from vendors who had not been vetted — a decision that introduced risks the organization would not have accepted in normal conditions, made because the alternative was a failure that was itself a risk."
+    },
+    "impudent": {
+      "1": "The _____ response to the senior researcher's query — short, dismissive, without the acknowledgment that the question had deserved — would have been career-ending in a more hierarchical environment and was merely noticed in the one where it occurred.",
+      "2": "The essay argues that _____ truth-telling — saying the uncomfortable true thing to someone who has the power to punish the saying — is a form of courage that requires distinguishing between what one owes a superior and what one owes the truth.",
+      "3": "The child's _____ challenge to the authority's reasoning — 'But why?' asked for the fourth time, with the same genuine puzzlement — was either a lesson in the limits of the authority's knowledge or a lesson in the purpose of authority, depending on how it was answered.",
+      "4": "The _____ letter to the editor — not rude, not aggressive, but declining to treat the newspaper's earlier coverage with the respect that the newspaper had expected — produced exactly the response the writer had anticipated and had prepared for.",
+      "5": "She called the bluff in a way that read as _____ to the people who had expected deference and as professional precision to the people who were watching to see if she was actually as capable as her reputation suggested.",
+      "6": "The essay traces the line between _____ and confidence — both involve a refusal to defer that the authority finds uncomfortable — and argues that the line is not about manner but about whether the non-deference is earned by actual competence or assumed in its absence."
+    },
+    "adulation": {
+      "1": "The _____ that followed the performance was genuine but also, the essay argues, slightly misdirected — it had been aimed at the virtuosity, which was real, and away from the interpretation, which was what had made the virtuosity meaningful.",
+      "2": "She had received enough _____ by her thirties to have developed a functional relationship with it — neither dismissing it entirely nor mistaking it for useful information about the work, since the people who gave it most freely were not the people best positioned to evaluate it.",
+      "3": "The essay examines the _____ directed at the leader in the years before the crisis — the uncritical praise, the amplified confidence, the removal of the friction that would have caught the errors — as both cause and symptom of the institutional failure that followed.",
+      "4": "The _____ of the early reviews had given him a false picture of the novel's actual reception — the reviewers who had praised it most loudly were the ones with the smallest audiences, and the readers who had put it down were the ones nobody had asked.",
+      "5": "He handled _____ with a visible awkwardness that his fans interpreted as humility and his colleagues interpreted as something more specific to the person — an inability to tolerate a form of attention that he found both desirable and, for reasons he couldn't fully explain, threatening.",
+      "6": "The _____ surrounding the technology in its early years — the uncritical enthusiasm, the failure to ask what problems it was solving and what problems it was creating — was followed by a backlash whose intensity was proportional to the prior enthusiasm."
+    },
+    "furtive": {
+      "1": "The _____ check of the phone during the meeting — the specific angle of the screen, the thumb moving before the eyes had fully confirmed nobody was looking — was visible to everyone who wasn't supposed to see it, as _____ behavior usually is.",
+      "2": "The essay examines _____ ness in bureaucratic culture — the behavior that happens in the gaps between official processes, in conversations not documented, in decisions technically made by the formal process and actually made before it — as a feature rather than a deviation.",
+      "3": "Her _____ manner in the archives — moving quickly past the volumes she was actually consulting, slowing at the ones she wasn't — suggested that she had identified what she was looking for and had reasons not to advertise the identification.",
+      "4": "The _____ exchange at the edge of the event — the envelope passed, the brief conversation that both parties ended before completing — was visible to several people in the room and was documented by one of them with the specific intention of having a record.",
+      "5": "There was nothing actually secret in what he was doing, but the _____ quality of his manner — the unnecessary caution, the deliberate avoidance of eye contact, the positioning relative to other people in the room — produced a suspicion that he had not calculated and that turned out to matter.",
+      "6": "The _____ amendment added to the bill in committee — inserted without debate, without announcement, discovered only when the enrolled bill was compared to the last public draft — was the kind of legislative action that requires specific attention to catch and general inattention to succeed."
+    }
+  }
+}

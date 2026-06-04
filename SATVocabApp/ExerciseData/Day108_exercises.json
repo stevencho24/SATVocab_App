@@ -1,0 +1,255 @@
+{
+  "day": 108,
+  "questions": [
+    {
+      "question": "Benevolent most nearly means:",
+      "choices": [
+        "Tired and bored from overexposure to something; cynically weary",
+        "Not having enough of a required quality; lacking something essential",
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "Well-meaning and kindly; intending to do good"
+      ],
+      "correctIndex": 3,
+      "definition": "well-meaning and kindly; intending to do good",
+      "word": "benevolent"
+    },
+    {
+      "question": "The _____ of the policy's stated goal \u2014 the consequence that followed directly from achieving it \u2014 was something the policy's designers had not discussed, possibly because discussing it would have made the goal less attractive.",
+      "choices": [
+        "Corollary",
+        "Serene",
+        "Lugubrious",
+        "Ungainly"
+      ],
+      "correctIndex": 0,
+      "definition": "a direct or natural consequence or result; a proposition that follows with little proof from one already proved",
+      "word": "corollary",
+      "contextVariant": 1
+    },
+    {
+      "question": "Fallacious most nearly means:",
+      "choices": [
+        "Awkward and clumsy in movement or shape",
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "To have an effect on; to touch the feelings of; also: an emotional state",
+        "Based on a mistaken belief; misleadingly false"
+      ],
+      "correctIndex": 3,
+      "definition": "based on a mistaken belief; misleadingly false",
+      "word": "fallacious"
+    },
+    {
+      "question": "The exhibit _____ d the archival photograph with the contemporary one \u2014 same street corner, seventy years apart \u2014 and allowed the visitor to do the interpretive work of understanding what the comparison contained.",
+      "choices": [
+        "Lugubrious",
+        "Rudimentary",
+        "Juxtapose",
+        "Conciliatory"
+      ],
+      "correctIndex": 2,
+      "definition": "to place or deal with two things close together for contrasting effect",
+      "word": "juxtapose",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lassitude most nearly means:",
+      "choices": [
+        "To rescue from loss or destruction; to retrieve what can be saved",
+        "Physical or mental weariness; lack of energy",
+        "Calm, peaceful, and untroubled; tranquil",
+        "To place or deal with two things close together for contrasting effect"
+      ],
+      "correctIndex": 1,
+      "definition": "physical or mental weariness; lack of energy",
+      "word": "lassitude"
+    },
+    {
+      "question": "The _____ expression he maintained regardless of context \u2014 at celebrations, at professional successes, in photographs \u2014 had become so associated with him that people who had never seen him unhappy assumed the expression was accurate.",
+      "choices": [
+        "Prolific",
+        "Jaded",
+        "Corollary",
+        "Lugubrious"
+      ],
+      "correctIndex": 3,
+      "definition": "looking or sounding sad and dismal; excessively mournful",
+      "word": "lugubrious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Magnanimous most nearly means:",
+      "choices": [
+        "Generous or forgiving, especially toward a rival or less powerful person",
+        "Calm, peaceful, and untroubled; tranquil",
+        "Well-meaning and kindly; intending to do good",
+        "Awkward and clumsy in movement or shape"
+      ],
+      "correctIndex": 0,
+      "definition": "generous or forgiving, especially toward a rival or less powerful person",
+      "word": "magnanimous"
+    },
+    {
+      "question": "The speech consisted primarily of _____ s \u2014 sentences that sounded meaningful because they were familiar and that communicated nothing because they were too general to be checked against reality.",
+      "choices": [
+        "Platitude",
+        "Lugubrious",
+        "Prolific",
+        "Mundane"
+      ],
+      "correctIndex": 0,
+      "definition": "a remark that has been used so often it has become meaningless; a clich\u00e9",
+      "word": "platitude",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prolific most nearly means:",
+      "choices": [
+        "Generous or forgiving, especially toward a rival or less powerful person",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+        "Intended to make less angry or more friendly; seeking peace or agreement",
+        "Producing much or many; present in large numbers"
+      ],
+      "correctIndex": 3,
+      "definition": "producing much or many; present in large numbers",
+      "word": "prolific"
+    },
+    {
+      "question": "The _____ operation recovered what could be recovered from the failed project \u2014 the relationships, the data, the technical components that had succeeded even as the overall enterprise had not \u2014 and used them as the foundation for the revised approach.",
+      "choices": [
+        "Salvage",
+        "Serene",
+        "Lassitude",
+        "Prolific"
+      ],
+      "correctIndex": 0,
+      "definition": "to rescue from loss or destruction; to retrieve what can be saved",
+      "word": "salvage",
+      "contextVariant": 1
+    },
+    {
+      "question": "Affect most nearly means:",
+      "choices": [
+        "To rescue from loss or destruction; to retrieve what can be saved",
+        "To fill or pervade with a quality; to steep in liquid to extract properties",
+        "Involving or limited to basic principles; undeveloped or primitive",
+        "To have an effect on; to touch the feelings of; also: an emotional state"
+      ],
+      "correctIndex": 3,
+      "definition": "to have an effect on; to touch the feelings of; also: an emotional state",
+      "word": "affect"
+    },
+    {
+      "question": "The essay examines _____ ness about medical procedures \u2014 the specific fear, not of the outcome but of the process \u2014 and argues that addressing this kind of _____ ness is a clinical skill with measurable effects on patient outcomes.",
+      "choices": [
+        "Ungainly",
+        "Mundane",
+        "Platitude",
+        "Apprehensive"
+      ],
+      "correctIndex": 3,
+      "definition": "anxious or fearful that something bad will happen",
+      "word": "apprehensive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Conciliatory most nearly means:",
+      "choices": [
+        "Not having enough of a required quality; lacking something essential",
+        "Based on a mistaken belief; misleadingly false",
+        "Intended to make less angry or more friendly; seeking peace or agreement",
+        "A remark that has been used so often it has become meaningless; a clich\u00e9"
+      ],
+      "correctIndex": 2,
+      "definition": "intended to make less angry or more friendly; seeking peace or agreement",
+      "word": "conciliatory"
+    },
+    {
+      "question": "The essay examines what makes an institutional response _____ \u2014 not whether it was well-intentioned, not whether it followed procedure, but whether it was adequate to what the situation required \u2014 and applies the standard consistently across cases where the inadequacy had different consequences.",
+      "choices": [
+        "Deficient",
+        "Apprehensive",
+        "Lassitude",
+        "Platitude"
+      ],
+      "correctIndex": 0,
+      "definition": "not having enough of a required quality; lacking something essential",
+      "word": "deficient",
+      "contextVariant": 2
+    },
+    {
+      "question": "Infuse most nearly means:",
+      "choices": [
+        "Physical or mental weariness; lack of energy",
+        "Looking or sounding sad and dismal; excessively mournful",
+        "Based on a mistaken belief; misleadingly false",
+        "To fill or pervade with a quality; to steep in liquid to extract properties"
+      ],
+      "correctIndex": 3,
+      "definition": "to fill or pervade with a quality; to steep in liquid to extract properties",
+      "word": "infuse"
+    },
+    {
+      "question": "The essay argues that _____ ness is an occupational hazard for anyone whose profession requires sustained engagement with a domain \u2014 the very knowledge that makes one expert also making the domain more predictable and, eventually, less surprising.",
+      "choices": [
+        "Jaded",
+        "Infuse",
+        "Prolific",
+        "Rudimentary"
+      ],
+      "correctIndex": 0,
+      "definition": "tired and bored from overexposure to something; cynically weary",
+      "word": "jaded",
+      "contextVariant": 2
+    },
+    {
+      "question": "Mundane most nearly means:",
+      "choices": [
+        "Not having enough of a required quality; lacking something essential",
+        "Producing much or many; present in large numbers",
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+        "A direct or natural consequence or result; a proposition that follows with little proof from one already proved"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+      "word": "mundane"
+    },
+    {
+      "question": "The essay examines _____ forms of governance \u2014 the informal arrangements, the unwritten rules, the social mechanisms that produce order before formal institutions exist \u2014 and asks what they can tell us about the formal institutions that eventually replace them.",
+      "choices": [
+        "Rudimentary",
+        "Juxtapose",
+        "Conciliatory",
+        "Corollary"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or limited to basic principles; undeveloped or primitive",
+      "word": "rudimentary",
+      "contextVariant": 2
+    },
+    {
+      "question": "Serene most nearly means:",
+      "choices": [
+        "Lacking interest or excitement; concerned with ordinary affairs rather than significant ones",
+        "Intended to make less angry or more friendly; seeking peace or agreement",
+        "Physical or mental weariness; lack of energy",
+        "Calm, peaceful, and untroubled; tranquil"
+      ],
+      "correctIndex": 3,
+      "definition": "calm, peaceful, and untroubled; tranquil",
+      "word": "serene"
+    },
+    {
+      "question": "The essay examines the _____ transition from one organizational structure to another \u2014 the period during which the old procedures still exist alongside the new ones, each undermining the other \u2014 as the predictable cost of changes that would have been disruptive in any form.",
+      "choices": [
+        "Ungainly",
+        "Conciliatory",
+        "Serene",
+        "Salvage"
+      ],
+      "correctIndex": 0,
+      "definition": "awkward and clumsy in movement or shape",
+      "word": "ungainly",
+      "contextVariant": 2
+    }
+  ]
+}

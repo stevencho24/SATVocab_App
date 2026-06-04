@@ -1,0 +1,380 @@
+{
+  "day": 123,
+  "questions": [
+    {
+      "question": "Accountable most nearly means:",
+      "choices": [
+        "Seemingly reasonable or probable; appearing valid or acceptable",
+        "Required to explain or justify one's actions; responsible to others",
+        "Deserving praise; worthy of approval or admiration",
+        "To direct one's hopes and ambitions toward achieving something"
+      ],
+      "correctIndex": 1,
+      "definition": "required to explain or justify one's actions; responsible to others",
+      "word": "accountable"
+    },
+    {
+      "question": "The _____ dismissal \u2014 the quick response that didn't engage with the substance \u2014 told the room more about the responder's relationship to the challenge than about the challenge itself, and several people in the room noticed.",
+      "choices": [
+        "Repudiate",
+        "Naive",
+        "Postulate",
+        "Contemptuous"
+      ],
+      "correctIndex": 3,
+      "definition": "showing contempt; scornful and disrespectful",
+      "word": "contemptuous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Converge most nearly means:",
+      "choices": [
+        "Not identified by name; lacking distinctive character",
+        "To tend to meet at a point; to come together from different directions",
+        "The ability to understand something instinctively without conscious reasoning",
+        "Evoking a keen sense of sadness or regret; deeply moving"
+      ],
+      "correctIndex": 1,
+      "definition": "to tend to meet at a point; to come together from different directions",
+      "word": "converge"
+    },
+    {
+      "question": "The _____ reading of the announcement \u2014 that the stated reasons concealed the actual reasons \u2014 turned out to be more accurate than the charitable reading, but the essay argues that the _____ reading was not justified by the evidence available at the time, only by what was known afterward.",
+      "choices": [
+        "Culpable",
+        "Anonymous",
+        "Opulent",
+        "Cynical"
+      ],
+      "correctIndex": 3,
+      "definition": "distrustful of human sincerity or goodness; skeptical of motives",
+      "word": "cynical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Edifice most nearly means:",
+      "choices": [
+        "A large impressive building; a complex system or organization",
+        "Required to explain or justify one's actions; responsible to others",
+        "Lively and vigorous; full of energy and enthusiasm",
+        "Having sharp powers of judgment; astute and clever"
+      ],
+      "correctIndex": 0,
+      "definition": "a large impressive building; a complex system or organization",
+      "word": "edifice"
+    },
+    {
+      "question": "Her _____ about the candidate \u2014 the specific discomfort she felt before any of the references had been checked \u2014 turned out to be tracking something real, though she couldn't name what, and she spent the subsequent month trying to understand what her _____ had been responding to.",
+      "choices": [
+        "Empathize",
+        "Anonymous",
+        "Intuition",
+        "Cynical"
+      ],
+      "correctIndex": 2,
+      "definition": "the ability to understand something instinctively without conscious reasoning",
+      "word": "intuition",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lofty most nearly means:",
+      "choices": [
+        "Of imposing height; aloof; noble in character or ambition",
+        "Deserving praise; worthy of approval or admiration",
+        "Having sharp powers of judgment; astute and clever",
+        "Not identified by name; lacking distinctive character"
+      ],
+      "correctIndex": 0,
+      "definition": "of imposing height; aloof; noble in character or ambition",
+      "word": "lofty"
+    },
+    {
+      "question": "The theory _____ d a mechanism that had not been observed directly \u2014 could not be observed directly, given current technology \u2014 but whose existence was implied by the observable phenomena in a way that other mechanisms were not.",
+      "choices": [
+        "Poignant",
+        "Docile",
+        "Slight",
+        "Postulate"
+      ],
+      "correctIndex": 3,
+      "definition": "to assume as a basis for reasoning; a fundamental premise",
+      "word": "postulate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Repudiate most nearly means:",
+      "choices": [
+        "To refuse to accept or be associated with; to reject as wrong",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Required to explain or justify one's actions; responsible to others"
+      ],
+      "correctIndex": 0,
+      "definition": "to refuse to accept or be associated with; to reject as wrong",
+      "word": "repudiate"
+    },
+    {
+      "question": "Her _____ manner in the crisis communicated that the situation was manageable \u2014 not by denying the difficulty but by demonstrating, in her own comportment, that the difficulty didn't require panic \u2014 and the team's response organized itself around that signal.",
+      "choices": [
+        "Repudiate",
+        "Fawn",
+        "Animated",
+        "Unflappable"
+      ],
+      "correctIndex": 3,
+      "definition": "remaining calm in difficult situations; not easily upset",
+      "word": "unflappable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abhor most nearly means:",
+      "choices": [
+        "To regard with disgust and hatred; to detest",
+        "Of imposing height; aloof; noble in character or ambition",
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "To tend to meet at a point; to come together from different directions"
+      ],
+      "correctIndex": 0,
+      "definition": "to regard with disgust and hatred; to detest",
+      "word": "abhor"
+    },
+    {
+      "question": "The essay examines _____ ence in political identity \u2014 the person who holds competing loyalties that align on some questions and conflict on others \u2014 and argues that _____ ence is more accurate than consistency in most political domains, and that the pressure to resolve it into consistency is itself a distortion.",
+      "choices": [
+        "Postulate",
+        "Fawn",
+        "Ambivalent",
+        "Abhor"
+      ],
+      "correctIndex": 2,
+      "definition": "having mixed or contradictory feelings about something",
+      "word": "ambivalent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Animated most nearly means:",
+      "choices": [
+        "Lively and vigorous; full of energy and enthusiasm",
+        "Required to explain or justify one's actions; responsible to others",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "A large impressive building; a complex system or organization"
+      ],
+      "correctIndex": 0,
+      "definition": "lively and vigorous; full of energy and enthusiasm",
+      "word": "animated"
+    },
+    {
+      "question": "The essay examines _____ speech online and asks whether anonymity is a condition for honest expression or a condition for irresponsible expression \u2014 finding that the answer depends on what the anonymous speaker is at risk of and who holds that risk.",
+      "choices": [
+        "Torpor",
+        "Animated",
+        "Anonymous",
+        "Accountable"
+      ],
+      "correctIndex": 2,
+      "definition": "not identified by name; lacking distinctive character",
+      "word": "anonymous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Aspire most nearly means:",
+      "choices": [
+        "Of imposing height; aloof; noble in character or ambition",
+        "To direct one's hopes and ambitions toward achieving something",
+        "To assume as a basis for reasoning; a fundamental premise",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 1,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire"
+    },
+    {
+      "question": "The _____ restraint with which he handled the provocation was noted by everyone in the room and was the product of a decision made before he entered the room that he would not respond to the specific kind of provocation that he anticipated.",
+      "choices": [
+        "Intuition",
+        "Impede",
+        "Shrewd",
+        "Commendable"
+      ],
+      "correctIndex": 3,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Culpable most nearly means:",
+      "choices": [
+        "Having mixed or contradictory feelings about something",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "To regard with disgust and hatred; to detest",
+        "Deserving blame or censure; responsible for a fault or wrong"
+      ],
+      "correctIndex": 3,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable"
+    },
+    {
+      "question": "The essay examines _____ ness in institutions and argues that the _____ institution is not a functional one \u2014 the absence of internal friction that looks like efficiency is often the absence of the self-correction that functional institutions require.",
+      "choices": [
+        "Opulent",
+        "Docile",
+        "Commendable",
+        "Shrewd"
+      ],
+      "correctIndex": 1,
+      "definition": "ready to accept control or instruction; submissive and obedient",
+      "word": "docile",
+      "contextVariant": 2
+    },
+    {
+      "question": "Empathize most nearly means:",
+      "choices": [
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "To understand and share the feelings of another; to identify with someone else's situation"
+      ],
+      "correctIndex": 3,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize"
+    },
+    {
+      "question": "She refused to _____ over the donor \u2014 the thank-you was genuine, specific, and proportionate to the gift \u2014 in a relationship she had decided should be conducted at the level of mutual respect rather than of deference.",
+      "choices": [
+        "Naive",
+        "Postulate",
+        "Commendable",
+        "Fawn"
+      ],
+      "correctIndex": 3,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn",
+      "contextVariant": 3
+    },
+    {
+      "question": "Frugal most nearly means:",
+      "choices": [
+        "Sparing and economical in the use of money or resources; thrifty",
+        "To treat without proper respect; small in degree or amount; an insult",
+        "Having sharp powers of judgment; astute and clever",
+        "Lacking experience, wisdom, or judgment; unsophisticated"
+      ],
+      "correctIndex": 0,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal"
+    },
+    {
+      "question": "Nothing _____ d her more than incomplete information at decision time \u2014 the awareness that better data existed and wasn't available, the forced choice between waiting and deciding on insufficient grounds.",
+      "choices": [
+        "Postulate",
+        "Animated",
+        "Impede",
+        "Commendable"
+      ],
+      "correctIndex": 2,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede",
+      "contextVariant": 3
+    },
+    {
+      "question": "Naive most nearly means:",
+      "choices": [
+        "Lacking experience, wisdom, or judgment; unsophisticated",
+        "To regard with disgust and hatred; to detest",
+        "A large impressive building; a complex system or organization",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking experience, wisdom, or judgment; unsophisticated",
+      "word": "naive"
+    },
+    {
+      "question": "The _____ feast was the host's primary language \u2014 the abundance of food, the quality of the preparation, the attention to the preferences of each guest \u2014 and the guests understood it as a vocabulary even if they wouldn't have used that word.",
+      "choices": [
+        "Opulent",
+        "Contemptuous",
+        "Lofty",
+        "Anonymous"
+      ],
+      "correctIndex": 0,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Persistent most nearly means:",
+      "choices": [
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "To assume as a basis for reasoning; a fundamental premise",
+        "Ready to accept control or instruction; submissive and obedient",
+        "Deserving praise; worthy of approval or admiration"
+      ],
+      "correctIndex": 0,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent"
+    },
+    {
+      "question": "The essay examines what makes a narrative _____ \u2014 not its truth, which may be unknowable, but its coherence with prior beliefs, its conformity to the established pattern, its fit with the psychological needs of the audience.",
+      "choices": [
+        "Shrewd",
+        "Plausible",
+        "Frugal",
+        "Accountable"
+      ],
+      "correctIndex": 1,
+      "definition": "seemingly reasonable or probable; appearing valid or acceptable",
+      "word": "plausible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Poignant most nearly means:",
+      "choices": [
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Evoking a keen sense of sadness or regret; deeply moving",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "Having sharp powers of judgment; astute and clever"
+      ],
+      "correctIndex": 1,
+      "definition": "evoking a keen sense of sadness or regret; deeply moving",
+      "word": "poignant"
+    },
+    {
+      "question": "The essay examines _____ political observation \u2014 the capacity to read power accurately, to anticipate moves, to identify the actual interests beneath the stated positions \u2014 and asks whether it is a learnable skill or a natural capacity.",
+      "choices": [
+        "Shrewd",
+        "Torpor",
+        "Culpable",
+        "Anonymous"
+      ],
+      "correctIndex": 0,
+      "definition": "having sharp powers of judgment; astute and clever",
+      "word": "shrewd",
+      "contextVariant": 2
+    },
+    {
+      "question": "Slight most nearly means:",
+      "choices": [
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "Having mixed or contradictory feelings about something",
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "To treat without proper respect; small in degree or amount; an insult"
+      ],
+      "correctIndex": 3,
+      "definition": "to treat without proper respect; small in degree or amount; an insult",
+      "word": "slight"
+    },
+    {
+      "question": "The treatment _____ \u2014 the side effect nobody had warned her about \u2014 was the cost of the improved symptom management, and the calculation of whether the trade was worth it required a kind of accounting that standard outcome measures weren't designed to support.",
+      "choices": [
+        "Shrewd",
+        "Torpor",
+        "Naive",
+        "Cynical"
+      ],
+      "correctIndex": 1,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor",
+      "contextVariant": 3
+    }
+  ]
+}

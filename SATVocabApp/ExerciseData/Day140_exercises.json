@@ -1,0 +1,255 @@
+{
+  "day": 140,
+  "questions": [
+    {
+      "question": "Abandon most nearly means:",
+      "choices": [
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "Originating or occurring naturally in a particular place; native",
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Dirty and unpleasant; showing a lack of moral standards"
+      ],
+      "correctIndex": 2,
+      "definition": "to give up completely; to leave a place or person; unrestrained freedom",
+      "word": "abandon"
+    },
+    {
+      "question": "She found the meeting _____ in retrospect \u2014 the specific combination of who was there, what was raised, and what was left open having produced the conditions for everything that followed \u2014 but had not recognized it as _____ at the time.",
+      "choices": [
+        "Esoteric",
+        "Recalcitrant",
+        "Auspicious",
+        "Respite"
+      ],
+      "correctIndex": 2,
+      "definition": "conducive to success; giving or suggesting a favorable start",
+      "word": "auspicious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Cavalier most nearly means:",
+      "choices": [
+        "Kept secret, especially because it would not be approved of",
+        "Showing a lack of proper concern; treating serious matters without care",
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "Sullen and ill-tempered; gloomy and unsociable"
+      ],
+      "correctIndex": 1,
+      "definition": "showing a lack of proper concern; treating serious matters without care",
+      "word": "cavalier"
+    },
+    {
+      "question": "The _____ relationship between the two officials was not romantic \u2014 it was a back-channel for the communication that the formal relationship between their institutions made publicly impossible \u2014 and when it became known, the revelation changed the interpretation of every decision both had made in the period during which it had existed.",
+      "choices": [
+        "Indigenous",
+        "Prudent",
+        "Marginal",
+        "Clandestine"
+      ],
+      "correctIndex": 3,
+      "definition": "kept secret, especially because it would not be approved of",
+      "word": "clandestine",
+      "contextVariant": 4
+    },
+    {
+      "question": "Digress most nearly means:",
+      "choices": [
+        "Conducive to success; giving or suggesting a favorable start",
+        "Kept secret, especially because it would not be approved of",
+        "Of secondary or minor importance; at the edge or boundary",
+        "To leave the main subject temporarily in speech or writing"
+      ],
+      "correctIndex": 3,
+      "definition": "to leave the main subject temporarily in speech or writing",
+      "word": "digress"
+    },
+    {
+      "question": "The warning was designed to _____ without commanding \u2014 to change the calculation without requiring compliance \u2014 which is either respectful of autonomy or ineffective depending on whether the behavior it is trying to _____ from is, in fact, responsive to calculation.",
+      "choices": [
+        "Prudent",
+        "Innate",
+        "Recalcitrant",
+        "Dissuade"
+      ],
+      "correctIndex": 3,
+      "definition": "to persuade someone not to take a course of action",
+      "word": "dissuade",
+      "contextVariant": 4
+    },
+    {
+      "question": "Esoteric most nearly means:",
+      "choices": [
+        "Acting with or showing care and thought for the future",
+        "Dirty and unpleasant; showing a lack of moral standards",
+        "Intended for or understood by only a small group; abstruse",
+        "The available facts indicating whether something is true; information used to establish facts"
+      ],
+      "correctIndex": 2,
+      "definition": "intended for or understood by only a small group; abstruse",
+      "word": "esoteric"
+    },
+    {
+      "question": "The _____ was circumstantial \u2014 not impossible to explain without the conclusion, but requiring more elaborate alternatives to explain away than the conclusion itself \u2014 in the zone between proof and suggestion where most historical knowledge lives.",
+      "choices": [
+        "Evidence",
+        "Digress",
+        "Indigenous",
+        "Incorrigible"
+      ],
+      "correctIndex": 0,
+      "definition": "the available facts indicating whether something is true; information used to establish facts",
+      "word": "evidence",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incorrigible most nearly means:",
+      "choices": [
+        "To leave the main subject temporarily in speech or writing",
+        "Inborn; existing from birth; natural, not acquired",
+        "Kept secret, especially because it would not be approved of",
+        "Not able to be corrected or reformed; having bad habits that cannot be changed"
+      ],
+      "correctIndex": 3,
+      "definition": "not able to be corrected or reformed; having bad habits that cannot be changed",
+      "word": "incorrigible"
+    },
+    {
+      "question": "The _____ language \u2014 spoken by fewer than a thousand people, not written, maintained entirely through spoken transmission \u2014 was the repository of concepts, distinctions, and ways of organizing experience that had no equivalent in the surrounding language.",
+      "choices": [
+        "Indigenous",
+        "Squalid",
+        "Cavalier",
+        "Incorrigible"
+      ],
+      "correctIndex": 0,
+      "definition": "originating or occurring naturally in a particular place; native",
+      "word": "indigenous",
+      "contextVariant": 4
+    },
+    {
+      "question": "Innate most nearly means:",
+      "choices": [
+        "Inborn; existing from birth; natural, not acquired",
+        "The available facts indicating whether something is true; information used to establish facts",
+        "Kept secret, especially because it would not be approved of",
+        "Originating or occurring naturally in a particular place; native"
+      ],
+      "correctIndex": 0,
+      "definition": "inborn; existing from birth; natural, not acquired",
+      "word": "innate"
+    },
+    {
+      "question": "He was operating at the _____ of his competence \u2014 not beyond it, but at the edge, where the work required more than the comfortable exercise of developed capacity \u2014 and the discomfort was the sign that the work was the right level of difficult.",
+      "choices": [
+        "Zealous",
+        "Marginal",
+        "Auspicious",
+        "Respite"
+      ],
+      "correctIndex": 1,
+      "definition": "of secondary or minor importance; at the edge or boundary",
+      "word": "marginal",
+      "contextVariant": 4
+    },
+    {
+      "question": "Morose most nearly means:",
+      "choices": [
+        "Showing a lack of proper concern; treating serious matters without care",
+        "Making or constituting a disturbingly harsh or loud noise",
+        "Of secondary or minor importance; at the edge or boundary",
+        "Sullen and ill-tempered; gloomy and unsociable"
+      ],
+      "correctIndex": 3,
+      "definition": "sullen and ill-tempered; gloomy and unsociable",
+      "word": "morose"
+    },
+    {
+      "question": "The _____ disclosure \u2014 more than what was legally required, less than complete transparency \u2014 was either appropriate management of information whose full release would have been counterproductive or incomplete accountability dressed in the language of responsibility.",
+      "choices": [
+        "Respite",
+        "Prudent",
+        "Squalid",
+        "Dissuade"
+      ],
+      "correctIndex": 1,
+      "definition": "acting with or showing care and thought for the future",
+      "word": "prudent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Raucous most nearly means:",
+      "choices": [
+        "Showing a lack of proper concern; treating serious matters without care",
+        "Of secondary or minor importance; at the edge or boundary",
+        "Making or constituting a disturbingly harsh or loud noise",
+        "Not able to be corrected or reformed; having bad habits that cannot be changed"
+      ],
+      "correctIndex": 2,
+      "definition": "making or constituting a disturbingly harsh or loud noise",
+      "word": "raucous"
+    },
+    {
+      "question": "She dealt with the _____ vendor by changing the structure of the relationship \u2014 making the vendor's continued participation contingent on the cooperation that direct request had not produced \u2014 which worked and told her something about what direct request had been missing.",
+      "choices": [
+        "Morose",
+        "Recalcitrant",
+        "Esoteric",
+        "Incorrigible"
+      ],
+      "correctIndex": 1,
+      "definition": "having an obstinately uncooperative attitude; stubbornly resistant",
+      "word": "recalcitrant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Respite most nearly means:",
+      "choices": [
+        "Acting with or showing care and thought for the future",
+        "To persuade someone not to take a course of action",
+        "Not able to be corrected or reformed; having bad habits that cannot be changed",
+        "A short period of rest from something difficult; a temporary delay"
+      ],
+      "correctIndex": 3,
+      "definition": "a short period of rest from something difficult; a temporary delay",
+      "word": "respite"
+    },
+    {
+      "question": "She had grown up in _____ conditions that she declined to describe as formative \u2014 the standard narrative of difficulty as character-building being, in her experience, a story that the people who told it most confidently had the least experience of the difficulty.",
+      "choices": [
+        "Auspicious",
+        "Raucous",
+        "Squalid",
+        "Clandestine"
+      ],
+      "correctIndex": 2,
+      "definition": "dirty and unpleasant; showing a lack of moral standards",
+      "word": "squalid",
+      "contextVariant": 4
+    },
+    {
+      "question": "Vacillate most nearly means:",
+      "choices": [
+        "Making or constituting a disturbingly harsh or loud noise",
+        "To waver between different opinions or actions; to fluctuate",
+        "Having an obstinately uncooperative attitude; stubbornly resistant",
+        "Showing a lack of proper concern; treating serious matters without care"
+      ],
+      "correctIndex": 1,
+      "definition": "to waver between different opinions or actions; to fluctuate",
+      "word": "vacillate"
+    },
+    {
+      "question": "The _____ prosecution of the case \u2014 the thoroughness of the investigation, the willingness to pursue every lead \u2014 produced evidence that a more efficient investigation would not have produced, and the efficiency of the defense had not anticipated.",
+      "choices": [
+        "Recalcitrant",
+        "Respite",
+        "Squalid",
+        "Zealous"
+      ],
+      "correctIndex": 3,
+      "definition": "having or showing great energy or enthusiasm in pursuit of a cause",
+      "word": "zealous",
+      "contextVariant": 4
+    }
+  ]
+}

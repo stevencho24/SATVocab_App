@@ -1,0 +1,380 @@
+{
+  "day": 131,
+  "questions": [
+    {
+      "question": "Auspicious most nearly means:",
+      "choices": [
+        "Intended for or understood by only a small group; abstruse",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "Inborn; existing from birth; natural, not acquired",
+        "Conducive to success; giving or suggesting a favorable start"
+      ],
+      "correctIndex": 3,
+      "definition": "conducive to success; giving or suggesting a favorable start",
+      "word": "auspicious"
+    },
+    {
+      "question": "The _____ network \u2014 the informal channels through which information and support moved outside official structures \u2014 was what had kept the opposition alive during the years when official structures made open organization impossible.",
+      "choices": [
+        "Animosity",
+        "Clandestine",
+        "Auspicious",
+        "Marginal"
+      ],
+      "correctIndex": 1,
+      "definition": "kept secret, especially because it would not be approved of",
+      "word": "clandestine",
+      "contextVariant": 1
+    },
+    {
+      "question": "Digress most nearly means:",
+      "choices": [
+        "To leave the main subject temporarily in speech or writing",
+        "Intended for or understood by only a small group; abstruse",
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Elaborately adorned; using many ornaments or intricate design"
+      ],
+      "correctIndex": 0,
+      "definition": "to leave the main subject temporarily in speech or writing",
+      "word": "digress"
+    },
+    {
+      "question": "The _____ optimist \u2014 the person whose positive expectation survived every disappointment intact \u2014 was either immune to evidence or in possession of a theory of how the world worked that the disappointments, properly understood, didn't actually challenge.",
+      "choices": [
+        "Innuendo",
+        "Digress",
+        "Incorrigible",
+        "Inaccessible"
+      ],
+      "correctIndex": 2,
+      "definition": "not able to be corrected or reformed; having bad habits that cannot be changed",
+      "word": "incorrigible",
+      "contextVariant": 1
+    },
+    {
+      "question": "Indigenous most nearly means:",
+      "choices": [
+        "Originating or occurring naturally in a particular place; native",
+        "Kept secret, especially because it would not be approved of",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "Having or showing great energy or enthusiasm in pursuit of a cause"
+      ],
+      "correctIndex": 0,
+      "definition": "originating or occurring naturally in a particular place; native",
+      "word": "indigenous"
+    },
+    {
+      "question": "The _____ quality of the report \u2014 the flat affect in the language, the absence of the qualifying sentences that would have softened the bad news \u2014 communicated something about the author's state that the content alone didn't.",
+      "choices": [
+        "Squalid",
+        "Abandon",
+        "Morose",
+        "Incorrigible"
+      ],
+      "correctIndex": 2,
+      "definition": "sullen and ill-tempered; gloomy and unsociable",
+      "word": "morose",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prudent most nearly means:",
+      "choices": [
+        "Originating or occurring naturally in a particular place; native",
+        "Acting with or showing care and thought for the future",
+        "Noisy, energetic, and cheerful; rough and rowdy",
+        "Dirty and unpleasant; showing a lack of moral standards"
+      ],
+      "correctIndex": 1,
+      "definition": "acting with or showing care and thought for the future",
+      "word": "prudent"
+    },
+    {
+      "question": "The _____ celebration was audible three blocks away \u2014 the noise itself a form of communication about what had happened, reaching people who hadn't heard the news through the specific volume and quality of the sound.",
+      "choices": [
+        "Innuendo",
+        "Clandestine",
+        "Raucous",
+        "Dissuade"
+      ],
+      "correctIndex": 2,
+      "definition": "making or constituting a disturbingly harsh or loud noise",
+      "word": "raucous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Squalid most nearly means:",
+      "choices": [
+        "Dirty and unpleasant; showing a lack of moral standards",
+        "Inborn; existing from birth; natural, not acquired",
+        "Strong hostility; active and deep-seated ill will",
+        "Having an obstinately uncooperative attitude; stubbornly resistant"
+      ],
+      "correctIndex": 0,
+      "definition": "dirty and unpleasant; showing a lack of moral standards",
+      "word": "squalid"
+    },
+    {
+      "question": "The _____ compliance officer had found violations that the previous officers had missed \u2014 not through better tools or more authority but through a more intense conviction that the rules existed for reasons that deserved to be taken seriously.",
+      "choices": [
+        "Auspicious",
+        "Vacillate",
+        "Incorrigible",
+        "Zealous"
+      ],
+      "correctIndex": 3,
+      "definition": "having or showing great energy or enthusiasm in pursuit of a cause",
+      "word": "zealous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abandon most nearly means:",
+      "choices": [
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Intended for or understood by only a small group; abstruse",
+        "Inborn; existing from birth; natural, not acquired",
+        "Arrogant and domineering; expecting unquestioning obedience"
+      ],
+      "correctIndex": 0,
+      "definition": "to give up completely; to leave a place or person; unrestrained freedom",
+      "word": "abandon"
+    },
+    {
+      "question": "She bore no personal _____ toward the people on the other side \u2014 she disagreed with them, thought they were wrong, was committed to defeating them on the specific question \u2014 but the disagreement was about the question and not about them.",
+      "choices": [
+        "Dissuade",
+        "Animosity",
+        "Ornate",
+        "Blasphemous"
+      ],
+      "correctIndex": 1,
+      "definition": "strong hostility; active and deep-seated ill will",
+      "word": "animosity",
+      "contextVariant": 3
+    },
+    {
+      "question": "Arcane most nearly means:",
+      "choices": [
+        "Known or understood by very few; mysterious and obscure",
+        "Intended for or understood by only a small group; abstruse",
+        "Making or constituting a disturbingly harsh or loud noise",
+        "Not able to be corrected or reformed; having bad habits that cannot be changed"
+      ],
+      "correctIndex": 0,
+      "definition": "known or understood by very few; mysterious and obscure",
+      "word": "arcane"
+    },
+    {
+      "question": "She was called _____ for suggesting that the founding document should be amended \u2014 the accusation revealing that the document had acquired a sacred status that made examination of it feel like desecration.",
+      "choices": [
+        "Innate",
+        "Blasphemous",
+        "Morose",
+        "Auspicious"
+      ],
+      "correctIndex": 1,
+      "definition": "sacrilegious against something held sacred; profanely irreverent",
+      "word": "blasphemous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Boisterous most nearly means:",
+      "choices": [
+        "Making or constituting a disturbingly harsh or loud noise",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "The available facts indicating whether something is true; information used to establish facts",
+        "Noisy, energetic, and cheerful; rough and rowdy"
+      ],
+      "correctIndex": 3,
+      "definition": "noisy, energetic, and cheerful; rough and rowdy",
+      "word": "boisterous"
+    },
+    {
+      "question": "The essay examines _____ ness about risk and asks whether it reflects accurate assessment (the risk is genuinely small) or motivated assessment (acknowledging the risk would require changes that the assessor prefers not to make) \u2014 finding the second more common than the first.",
+      "choices": [
+        "Incorrigible",
+        "Cavalier",
+        "Innuendo",
+        "Esoteric"
+      ],
+      "correctIndex": 1,
+      "definition": "showing a lack of proper concern; treating serious matters without care",
+      "word": "cavalier",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dissuade most nearly means:",
+      "choices": [
+        "Making or constituting a disturbingly harsh or loud noise",
+        "Acting with or showing care and thought for the future",
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "To persuade someone not to take a course of action"
+      ],
+      "correctIndex": 3,
+      "definition": "to persuade someone not to take a course of action",
+      "word": "dissuade"
+    },
+    {
+      "question": "The essay examines _____ communities of practice \u2014 groups whose shared knowledge creates both internal coherence and external illegibility \u2014 and asks whether the _____ ness is a feature that the community values or a cost that it hasn't tried to reduce.",
+      "choices": [
+        "Animosity",
+        "Innuendo",
+        "Esoteric",
+        "Innate"
+      ],
+      "correctIndex": 2,
+      "definition": "intended for or understood by only a small group; abstruse",
+      "word": "esoteric",
+      "contextVariant": 2
+    },
+    {
+      "question": "Evidence most nearly means:",
+      "choices": [
+        "Sullen and ill-tempered; gloomy and unsociable",
+        "The available facts indicating whether something is true; information used to establish facts",
+        "Unable to be reached or entered; not available or understood by most people",
+        "An indirect or subtle reference to something discreditable; an insinuation"
+      ],
+      "correctIndex": 1,
+      "definition": "the available facts indicating whether something is true; information used to establish facts",
+      "word": "evidence"
+    },
+    {
+      "question": "She was _____ with people over whom she had formal authority and remarkably different with people over whom she did not \u2014 the contrast suggesting that the _____ ness was a response to the structural permission to be _____ rather than a character trait.",
+      "choices": [
+        "Morose",
+        "Imperious",
+        "Boisterous",
+        "Innuendo"
+      ],
+      "correctIndex": 1,
+      "definition": "arrogant and domineering; expecting unquestioning obedience",
+      "word": "imperious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Inaccessible most nearly means:",
+      "choices": [
+        "Strong hostility; active and deep-seated ill will",
+        "To give up completely; to leave a place or person; unrestrained freedom",
+        "Unable to be reached or entered; not available or understood by most people",
+        "The state of being absorbed in thought; something that dominates one's mind"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be reached or entered; not available or understood by most people",
+      "word": "inaccessible"
+    },
+    {
+      "question": "The essay examines the _____ versus acquired distinction and argues that it is less clear than it appears \u2014 that most capacities that look _____ are expressed only in the right developmental environment, and that most capacities that look acquired have _____ precursors.",
+      "choices": [
+        "Esoteric",
+        "Respite",
+        "Innate",
+        "Intrepid"
+      ],
+      "correctIndex": 2,
+      "definition": "inborn; existing from birth; natural, not acquired",
+      "word": "innate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Innuendo most nearly means:",
+      "choices": [
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "An indirect or subtle reference to something discreditable; an insinuation",
+        "Known or understood by very few; mysterious and obscure",
+        "To persuade someone not to take a course of action"
+      ],
+      "correctIndex": 1,
+      "definition": "an indirect or subtle reference to something discreditable; an insinuation",
+      "word": "innuendo"
+    },
+    {
+      "question": "She was _____ in her professional advocacy \u2014 filing the complaints, attending the hearings, persisting through the administrative processes that were designed to exhaust rather than resolve \u2014 in a way that less _____ people would have abandoned.",
+      "choices": [
+        "Intrepid",
+        "Boisterous",
+        "Cavalier",
+        "Ornate"
+      ],
+      "correctIndex": 0,
+      "definition": "fearless and adventurous; undaunted in the face of danger",
+      "word": "intrepid",
+      "contextVariant": 3
+    },
+    {
+      "question": "Marginal most nearly means:",
+      "choices": [
+        "Not able to be corrected or reformed; having bad habits that cannot be changed",
+        "Sullen and ill-tempered; gloomy and unsociable",
+        "Originating or occurring naturally in a particular place; native",
+        "Of secondary or minor importance; at the edge or boundary"
+      ],
+      "correctIndex": 3,
+      "definition": "of secondary or minor importance; at the edge or boundary",
+      "word": "marginal"
+    },
+    {
+      "question": "The _____ ceremony \u2014 the specific sequence of gestures, costumes, objects, and words \u2014 was either the form through which the underlying meaning was transmitted or the empty shell of a meaning that had once been present and was no longer accessible to most participants.",
+      "choices": [
+        "Auspicious",
+        "Prudent",
+        "Zealous",
+        "Ornate"
+      ],
+      "correctIndex": 3,
+      "definition": "elaborately adorned; using many ornaments or intricate design",
+      "word": "ornate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Preoccupation most nearly means:",
+      "choices": [
+        "The state of being absorbed in thought; something that dominates one's mind",
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "The available facts indicating whether something is true; information used to establish facts",
+        "Unable to be reached or entered; not available or understood by most people"
+      ],
+      "correctIndex": 0,
+      "definition": "the state of being absorbed in thought; something that dominates one's mind",
+      "word": "preoccupation"
+    },
+    {
+      "question": "The essay examines _____ institutions \u2014 those that resist change despite clear evidence that change is needed \u2014 and asks whether the resistance is principled (the change is worse than it appears) or structural (the change threatens interests that the institution is organized to protect).",
+      "choices": [
+        "Indigenous",
+        "Cavalier",
+        "Recalcitrant",
+        "Ornate"
+      ],
+      "correctIndex": 2,
+      "definition": "having an obstinately uncooperative attitude; stubbornly resistant",
+      "word": "recalcitrant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Respite most nearly means:",
+      "choices": [
+        "Having or showing great energy or enthusiasm in pursuit of a cause",
+        "To persuade someone not to take a course of action",
+        "A short period of rest from something difficult; a temporary delay",
+        "Intended for or understood by only a small group; abstruse"
+      ],
+      "correctIndex": 2,
+      "definition": "a short period of rest from something difficult; a temporary delay",
+      "word": "respite"
+    },
+    {
+      "question": "The essay examines _____ ing leadership and asks whether the _____ ion reflects changing information (rational) or changing pressure (capitulation) \u2014 noting that the two can be distinguished by whether the direction changes in response to evidence or in response to whoever most recently expressed a strong view.",
+      "choices": [
+        "Zealous",
+        "Squalid",
+        "Incorrigible",
+        "Vacillate"
+      ],
+      "correctIndex": 3,
+      "definition": "to waver between different opinions or actions; to fluctuate",
+      "word": "vacillate",
+      "contextVariant": 2
+    }
+  ]
+}

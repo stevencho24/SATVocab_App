@@ -1,0 +1,255 @@
+{
+  "day": 51,
+  "questions": [
+    {
+      "question": "Affinity most nearly means:",
+      "choices": [
+        "Showing deep understanding",
+        "To stick to; to follow closely",
+        "A natural liking; a close connection",
+        "To put at risk; to endanger"
+      ],
+      "correctIndex": 2,
+      "definition": "a natural liking; a close connection",
+      "word": "affinity"
+    },
+    {
+      "question": "They rented a _____ cabin where the loudest sound at night was wind in the trees.",
+      "choices": [
+        "Bucolic",
+        "Modicum",
+        "Exquisite",
+        "Jeopardize"
+      ],
+      "correctIndex": 0,
+      "definition": "pleasantly rural; pastoral",
+      "word": "bucolic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Eulogy most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "Extremely beautiful or delicate; excellent",
+        "A speech or writing praising someone, often after death",
+        "A natural tendency; inclination"
+      ],
+      "correctIndex": 2,
+      "definition": "a speech or writing praising someone, often after death",
+      "word": "eulogy"
+    },
+    {
+      "question": "In the film, the _____ moves to the city believing everyone is kind, and the plot follows her first hard lessons.",
+      "choices": [
+        "Delude",
+        "Ingenue",
+        "Jeopardize",
+        "Affinity"
+      ],
+      "correctIndex": 1,
+      "definition": "an innocent or naive young woman; a na\u00efve person",
+      "word": "ingenue",
+      "contextVariant": 1
+    },
+    {
+      "question": "Insightful most nearly means:",
+      "choices": [
+        "Showing deep understanding",
+        "Enormous; gigantic",
+        "To put at risk; to endanger",
+        "An innocent or naive young woman; a na\u00efve person"
+      ],
+      "correctIndex": 0,
+      "definition": "showing deep understanding",
+      "word": "insightful"
+    },
+    {
+      "question": "He sounded _____ on the phone, changing his mind about the plan every few minutes.",
+      "choices": [
+        "Exquisite",
+        "Perspicacious",
+        "Placid",
+        "Irresolute"
+      ],
+      "correctIndex": 3,
+      "definition": "uncertain; indecisive",
+      "word": "irresolute",
+      "contextVariant": 1
+    },
+    {
+      "question": "Modicum most nearly means:",
+      "choices": [
+        "To stick to; to follow closely",
+        "A small amount",
+        "Keenly perceptive; sharp in understanding",
+        "To list one by one; to count"
+      ],
+      "correctIndex": 1,
+      "definition": "a small amount",
+      "word": "modicum"
+    },
+    {
+      "question": "The journalist was _____, noticing the contradiction in the official statement before anyone else did.",
+      "choices": [
+        "Perspicacious",
+        "Affinity",
+        "Apathy",
+        "Ingenue"
+      ],
+      "correctIndex": 0,
+      "definition": "keenly perceptive; sharp in understanding",
+      "word": "perspicacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Satirical most nearly means:",
+      "choices": [
+        "Using humor or irony to criticize",
+        "A small amount",
+        "To stick to; to follow closely",
+        "To speed up; to make faster"
+      ],
+      "correctIndex": 0,
+      "definition": "using humor or irony to criticize",
+      "word": "satirical"
+    },
+    {
+      "question": "The speaker\u2019s monotone was so _____ that half the audience yawned before the first slide ended.",
+      "choices": [
+        "Enumerate",
+        "Soporific",
+        "Affinity",
+        "Expedite"
+      ],
+      "correctIndex": 1,
+      "definition": "causing sleep; drowsy",
+      "word": "soporific",
+      "contextVariant": 1
+    },
+    {
+      "question": "Adhere most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "To mislead; to trick into believing something false",
+        "To put at risk; to endanger",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 3,
+      "definition": "to stick to; to follow closely",
+      "word": "adhere"
+    },
+    {
+      "question": "Voter _____ can rise when people believe outcomes won\u2019t change no matter what they do.",
+      "choices": [
+        "Apathy",
+        "Insightful",
+        "Perspicacious",
+        "Expedite"
+      ],
+      "correctIndex": 0,
+      "definition": "lack of interest or concern; indifference",
+      "word": "apathy",
+      "contextVariant": 2
+    },
+    {
+      "question": "Delude most nearly means:",
+      "choices": [
+        "Pleasantly rural; pastoral",
+        "Causing sleep; drowsy",
+        "An innocent or naive young woman; a na\u00efve person",
+        "To mislead; to trick into believing something false"
+      ],
+      "correctIndex": 3,
+      "definition": "to mislead; to trick into believing something false",
+      "word": "delude"
+    },
+    {
+      "question": "The detective tried to _____ every person who had access to the file that went missing.",
+      "choices": [
+        "Ingenue",
+        "Enumerate",
+        "Satirical",
+        "Soporific"
+      ],
+      "correctIndex": 1,
+      "definition": "to list one by one; to count",
+      "word": "enumerate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Expedite most nearly means:",
+      "choices": [
+        "A speech or writing praising someone, often after death",
+        "To speed up; to make faster",
+        "A natural tendency; inclination",
+        "To stick to; to follow closely"
+      ],
+      "correctIndex": 1,
+      "definition": "to speed up; to make faster",
+      "word": "expedite"
+    },
+    {
+      "question": "Her essay had _____ clarity, with every example supporting the thesis exactly.",
+      "choices": [
+        "Perspicacious",
+        "Exquisite",
+        "Eulogy",
+        "Gargantuan"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely beautiful or delicate; excellent",
+      "word": "exquisite",
+      "contextVariant": 2
+    },
+    {
+      "question": "Gargantuan most nearly means:",
+      "choices": [
+        "To speed up; to make faster",
+        "To mislead; to trick into believing something false",
+        "An innocent or naive young woman; a na\u00efve person",
+        "Enormous; gigantic"
+      ],
+      "correctIndex": 3,
+      "definition": "enormous; gigantic",
+      "word": "gargantuan"
+    },
+    {
+      "question": "One careless post can _____ a scholarship application if it violates the code of conduct.",
+      "choices": [
+        "Perspicacious",
+        "Soporific",
+        "Bucolic",
+        "Jeopardize"
+      ],
+      "correctIndex": 3,
+      "definition": "to put at risk; to endanger",
+      "word": "jeopardize",
+      "contextVariant": 2
+    },
+    {
+      "question": "Placid most nearly means:",
+      "choices": [
+        "Calm and peaceful; not easily upset",
+        "Showing deep understanding",
+        "Lack of interest or concern; indifference",
+        "Enormous; gigantic"
+      ],
+      "correctIndex": 0,
+      "definition": "calm and peaceful; not easily upset",
+      "word": "placid"
+    },
+    {
+      "question": "The study found a _____ for risk-taking in teens, especially when friends were watching.",
+      "choices": [
+        "Delude",
+        "Modicum",
+        "Perspicacious",
+        "Propensity"
+      ],
+      "correctIndex": 3,
+      "definition": "a natural tendency; inclination",
+      "word": "propensity",
+      "contextVariant": 2
+    }
+  ]
+}

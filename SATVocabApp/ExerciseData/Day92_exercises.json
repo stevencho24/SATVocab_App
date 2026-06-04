@@ -1,0 +1,255 @@
+{
+  "day": 92,
+  "questions": [
+    {
+      "question": "Aggrandize most nearly means:",
+      "choices": [
+        "To damage or ruin; a harmful condition",
+        "Excessively greedy, especially in eating and drinking",
+        "To increase the power or status of; to make appear greater than is the case",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 2,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize"
+    },
+    {
+      "question": "The speech was _____ in the specific way that signals low confidence \u2014 the overloaded sentences, the grandiose claims, the language that draws attention to itself \u2014 a register that audiences often mistake for authority and that usually indicates its absence.",
+      "choices": [
+        "Bombastic",
+        "Recrimination",
+        "Ossify",
+        "Duplicitous"
+      ],
+      "correctIndex": 0,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deficit most nearly means:",
+      "choices": [
+        "An amount by which something falls short; a shortfall",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+        "To become rigid or fixed; to harden"
+      ],
+      "correctIndex": 0,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit"
+    },
+    {
+      "question": "The extended negotiation had _____ d her patience in a way that made the final session genuinely difficult \u2014 the resource that made careful, measured response possible had been consumed by the previous twelve hours.",
+      "choices": [
+        "Deplete",
+        "Adversary",
+        "Bombastic",
+        "Ossify"
+      ],
+      "correctIndex": 0,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete",
+      "contextVariant": 1
+    },
+    {
+      "question": "Duplicitous most nearly means:",
+      "choices": [
+        "Deceitful and two-faced; saying one thing while intending another",
+        "To increase the power or status of; to make appear greater than is the case",
+        "To damage or ruin; a harmful condition",
+        "A countercharge or accusation made in response to being accused"
+      ],
+      "correctIndex": 0,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous"
+    },
+    {
+      "question": "The _____ credentials had passed three screenings because each screening assumed the previous one had done the verification, and none of them had \u2014 a gap in the process that the credential was designed to exploit.",
+      "choices": [
+        "Ossify",
+        "Fraudulent",
+        "Blight",
+        "Affirm"
+      ],
+      "correctIndex": 1,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Gluttonous most nearly means:",
+      "choices": [
+        "Dull; without energy",
+        "Excessively greedy, especially in eating and drinking",
+        "An amount by which something falls short; a shortfall",
+        "High-sounding language with little meaning; inflated and pretentious"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous"
+    },
+    {
+      "question": "The company's _____ culture \u2014 filing suit at the first sign of disagreement, treating the courts as a negotiating tool rather than a last resort \u2014 had made its legal department its largest and its relationships with partners its shortest.",
+      "choices": [
+        "Gluttonous",
+        "Discord",
+        "Aggrandize",
+        "Litigious"
+      ],
+      "correctIndex": 3,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Qualification most nearly means:",
+      "choices": [
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Dull; without energy",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "Excessively greedy, especially in eating and drinking"
+      ],
+      "correctIndex": 0,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification"
+    },
+    {
+      "question": "The meeting dissolved into _____ after the project failed \u2014 each team pointing to the decisions made by the others, each defense a new accusation, until the question of what had gone wrong was buried under the question of who was responsible.",
+      "choices": [
+        "Recrimination",
+        "Adversary",
+        "Deplete",
+        "Qualification"
+      ],
+      "correctIndex": 0,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination",
+      "contextVariant": 1
+    },
+    {
+      "question": "Adversary most nearly means:",
+      "choices": [
+        "Deceitful and two-faced; saying one thing while intending another",
+        "To damage or ruin; a harmful condition",
+        "Not serious; trivial",
+        "An opponent; an enemy"
+      ],
+      "correctIndex": 3,
+      "definition": "an opponent; an enemy",
+      "word": "adversary"
+    },
+    {
+      "question": "He nodded slowly to _____ that he understood what was being asked, then took a breath before answering, choosing his words with unusual care.",
+      "choices": [
+        "Adversary",
+        "Turbulent",
+        "Lackluster",
+        "Affirm"
+      ],
+      "correctIndex": 3,
+      "definition": "to state firmly; to confirm",
+      "word": "affirm",
+      "contextVariant": 4
+    },
+    {
+      "question": "Blight most nearly means:",
+      "choices": [
+        "High-sounding language with little meaning; inflated and pretentious",
+        "To damage or ruin; a harmful condition",
+        "Dull; without energy",
+        "To state firmly; to confirm"
+      ],
+      "correctIndex": 1,
+      "definition": "to damage or ruin; a harmful condition",
+      "word": "blight"
+    },
+    {
+      "question": "A lack of _____ is eventually self-defeating in leadership \u2014 when people learn they can't trust what they're told, they stop bringing problems forward and the leader loses access to reality.",
+      "choices": [
+        "Frivolous",
+        "Recrimination",
+        "Candor",
+        "Deficit"
+      ],
+      "correctIndex": 2,
+      "definition": "honesty; openness",
+      "word": "candor",
+      "contextVariant": 4
+    },
+    {
+      "question": "Canine most nearly means:",
+      "choices": [
+        "Deceitful and two-faced; saying one thing while intending another",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Relating to dogs",
+        "A condition that must be met; a statement that limits or modifies a claim"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to dogs",
+      "word": "canine"
+    },
+    {
+      "question": "The choir's _____ was obvious from the very first chord \u2014 half the group had been rehearsing one arrangement while the other half had been sent a revised version by email.",
+      "choices": [
+        "Adversary",
+        "Fraudulent",
+        "Affirm",
+        "Discord"
+      ],
+      "correctIndex": 3,
+      "definition": "conflict; lack of harmony",
+      "word": "discord",
+      "contextVariant": 4
+    },
+    {
+      "question": "Frivolous most nearly means:",
+      "choices": [
+        "Not serious; trivial",
+        "Honesty; openness",
+        "An opponent; an enemy",
+        "To damage or ruin; a harmful condition"
+      ],
+      "correctIndex": 0,
+      "definition": "not serious; trivial",
+      "word": "frivolous"
+    },
+    {
+      "question": "His first draft was _____ not because the ideas were bad but because every sentence was doing the minimum required work \u2014 no specificity, no evidence, nothing to make a claim stick.",
+      "choices": [
+        "Fraudulent",
+        "Duplicitous",
+        "Lackluster",
+        "Qualification"
+      ],
+      "correctIndex": 2,
+      "definition": "dull; without energy",
+      "word": "lackluster",
+      "contextVariant": 4
+    },
+    {
+      "question": "Ossify most nearly means:",
+      "choices": [
+        "Relating to dogs",
+        "To become rigid or fixed; to harden",
+        "Honesty; openness",
+        "A condition that must be met; a statement that limits or modifies a claim"
+      ],
+      "correctIndex": 1,
+      "definition": "to become rigid or fixed; to harden",
+      "word": "ossify"
+    },
+    {
+      "question": "Their relationship became _____ after the first serious breach of trust \u2014 not hostile exactly, but unstable, full of sudden arguments and reconciliations that both people were exhausted by.",
+      "choices": [
+        "Deplete",
+        "Discord",
+        "Turbulent",
+        "Bombastic"
+      ],
+      "correctIndex": 2,
+      "definition": "stormy; chaotic; unstable",
+      "word": "turbulent",
+      "contextVariant": 4
+    }
+  ]
+}

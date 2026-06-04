@@ -1,0 +1,505 @@
+{
+  "day": 76,
+  "questions": [
+    {
+      "question": "Augment most nearly means:",
+      "choices": [
+        "To explain in detail; to elaborate on",
+        "Peculiar to the individual; distinctive and unusual",
+        "To make larger or more; to increase",
+        "Strongly reminiscent or suggestive of; having a strong smell"
+      ],
+      "correctIndex": 2,
+      "definition": "to make larger or more; to increase",
+      "word": "augment"
+    },
+    {
+      "question": "The company _____d to the regulatory demands after resisting for three years, having finally calculated that compliance was cheaper than continued litigation \u2014 a decision that, had they made it three years earlier, would have saved them considerably.",
+      "choices": [
+        "Capitulate",
+        "Salubrious",
+        "Ingenious",
+        "Sanguine"
+      ],
+      "correctIndex": 0,
+      "definition": "to stop resisting; to give in to demands",
+      "word": "capitulate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Capricious most nearly means:",
+      "choices": [
+        "To explain in detail; to elaborate on",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Optimistic, especially in difficult situations",
+        "To fail completely; to fill with water and sink"
+      ],
+      "correctIndex": 1,
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "word": "capricious"
+    },
+    {
+      "question": "He was _____ about his own past work in a way that was more useful than modesty \u2014 he named the specific failures clearly enough that people coming after him could avoid them.",
+      "choices": [
+        "Augment",
+        "Espouse",
+        "Founder",
+        "Caustic"
+      ],
+      "correctIndex": 3,
+      "definition": "corrosively critical; sharp and biting in tone",
+      "word": "caustic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Coerce most nearly means:",
+      "choices": [
+        "Corrosively critical; sharp and biting in tone",
+        "To compel by force or threat; to persuade with pressure",
+        "Impossible to subdue or defeat; very stubborn",
+        "To stop resisting; to give in to demands"
+      ],
+      "correctIndex": 1,
+      "definition": "to compel by force or threat; to persuade with pressure",
+      "word": "coerce"
+    },
+    {
+      "question": "The organization's _____ had been idealistic in ways that became problems in execution, because the assumptions built into the original design had not accounted for the conditions the organization would actually face.",
+      "choices": [
+        "Opportune",
+        "Treacle",
+        "Imperturbable",
+        "Conception"
+      ],
+      "correctIndex": 3,
+      "definition": "the forming of an idea or plan; the beginning of something",
+      "word": "conception",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conspicuous most nearly means:",
+      "choices": [
+        "Peculiar to the individual; distinctive and unusual",
+        "Corrosively critical; sharp and biting in tone",
+        "Clearly visible; attracting attention; standing out",
+        "Not harmful; unlikely to offend or provoke"
+      ],
+      "correctIndex": 2,
+      "definition": "clearly visible; attracting attention; standing out",
+      "word": "conspicuous"
+    },
+    {
+      "question": "He had a habit of _____ ing what he didn't understand \u2014 calling difficult ideas obscurantist, difficult art pretentious \u2014 a way of preempting the vulnerability of admitting incomprehension.",
+      "choices": [
+        "Supple",
+        "Vindicate",
+        "Spurious",
+        "Denigrate"
+      ],
+      "correctIndex": 3,
+      "definition": "to criticize unfairly; to belittle or disparage",
+      "word": "denigrate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Diverse most nearly means:",
+      "choices": [
+        "Relating to ships, sailors, or navigation",
+        "Clearly visible; attracting attention; standing out",
+        "Widespread; commonly occurring or existing",
+        "Showing great variety; made up of many different elements"
+      ],
+      "correctIndex": 3,
+      "definition": "showing great variety; made up of many different elements",
+      "word": "diverse"
+    },
+    {
+      "question": "The essay praises _____ verification as the foundation of credible journalism: not the dramatic investigation but the unglamorous work of checking every fact, following every lead, and refusing to publish on assumption.",
+      "choices": [
+        "Dogged",
+        "Precede",
+        "Caustic",
+        "Indomitable"
+      ],
+      "correctIndex": 0,
+      "definition": "persistently determined; not giving up easily",
+      "word": "dogged",
+      "contextVariant": 2
+    },
+    {
+      "question": "Economical most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Peculiar to the individual; distinctive and unusual",
+        "To come before in time or order",
+        "Avoiding waste; using resources efficiently"
+      ],
+      "correctIndex": 3,
+      "definition": "avoiding waste; using resources efficiently",
+      "word": "economical"
+    },
+    {
+      "question": "He _____ d free-market principles in his professional writing and made exceptions for his industry in his lobbying, a gap between stated position and operational preference that was noted and never explained.",
+      "choices": [
+        "Ingenious",
+        "Espouse",
+        "Supple",
+        "Redolent"
+      ],
+      "correctIndex": 1,
+      "definition": "to adopt or support a belief or cause",
+      "word": "espouse",
+      "contextVariant": 3
+    },
+    {
+      "question": "Expound most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "To explain in detail; to elaborate on",
+        "To clear from blame or suspicion; to justify",
+        "Persistently determined; not giving up easily"
+      ],
+      "correctIndex": 1,
+      "definition": "to explain in detail; to elaborate on",
+      "word": "expound"
+    },
+    {
+      "question": "The essay traces how democracies _____ \u2014 not in a single dramatic moment but through a sequence of erosions, each individually survivable, collectively fatal, each one making the next more likely.",
+      "choices": [
+        "Lithe",
+        "Intermittent",
+        "Founder",
+        "Precede"
+      ],
+      "correctIndex": 2,
+      "definition": "to fail completely; to fill with water and sink",
+      "word": "founder",
+      "contextVariant": 2
+    },
+    {
+      "question": "Garrulous most nearly means:",
+      "choices": [
+        "To criticize unfairly; to belittle or disparage",
+        "Excessively talkative; rambling in speech",
+        "Not harmful; unlikely to offend or provoke",
+        "Given to sudden changes of mood or behavior; unpredictable"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively talkative; rambling in speech",
+      "word": "garrulous"
+    },
+    {
+      "question": "The speech was competent and entirely _____, offering every expected sentiment in every expected order, landing with the smooth unmemorable quality of something that had been done too many times.",
+      "choices": [
+        "Supple",
+        "Treacle",
+        "Hackneyed",
+        "Espouse"
+      ],
+      "correctIndex": 2,
+      "definition": "overused to the point of losing impact; trite",
+      "word": "hackneyed",
+      "contextVariant": 4
+    },
+    {
+      "question": "Idiosyncratic most nearly means:",
+      "choices": [
+        "To criticize unfairly; to belittle or disparage",
+        "Peculiar to the individual; distinctive and unusual",
+        "Planned before it is done; calculated in advance",
+        "To make larger or more; to increase"
+      ],
+      "correctIndex": 1,
+      "definition": "peculiar to the individual; distinctive and unusual",
+      "word": "idiosyncratic"
+    },
+    {
+      "question": "The essay argues that _____ leaders are not those who feel nothing but those who have developed sufficient internal resources that external pressure doesn't displace their judgment.",
+      "choices": [
+        "Innocuous",
+        "Conception",
+        "Imperturbable",
+        "Garrulous"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be upset or excited; calm at all times",
+      "word": "imperturbable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inception most nearly means:",
+      "choices": [
+        "To make someone feel annoyed or frustrated",
+        "To explain in detail; to elaborate on",
+        "Not harmful; unlikely to offend or provoke",
+        "The beginning or establishment of something"
+      ],
+      "correctIndex": 3,
+      "definition": "the beginning or establishment of something",
+      "word": "inception"
+    },
+    {
+      "question": "The _____ response from the committee \u2014 visible in the expressions of people who had not yet learned to conceal their reactions \u2014 told the presenter that the claim had not been what anyone expected.",
+      "choices": [
+        "Incredulous",
+        "Prevalent",
+        "Lackadaisical",
+        "Indomitable"
+      ],
+      "correctIndex": 0,
+      "definition": "unwilling or unable to believe; showing disbelief",
+      "word": "incredulous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Indomitable most nearly means:",
+      "choices": [
+        "Impossible to subdue or defeat; very stubborn",
+        "The beginning or establishment of something",
+        "Promoting health; beneficial to well-being",
+        "To come before in time or order"
+      ],
+      "correctIndex": 0,
+      "definition": "impossible to subdue or defeat; very stubborn",
+      "word": "indomitable"
+    },
+    {
+      "question": "She found an _____ workaround for the regulatory restriction \u2014 technically compliant, practically equivalent to what the restriction was meant to prevent, and legally airtight in ways that the drafters had not anticipated.",
+      "choices": [
+        "Capitulate",
+        "Prevalent",
+        "Ingenious",
+        "Economical"
+      ],
+      "correctIndex": 2,
+      "definition": "clever and inventive; showing originality and skill",
+      "word": "ingenious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Innocuous most nearly means:",
+      "choices": [
+        "Flexible; bending and moving easily without stiffness",
+        "To stop resisting; to give in to demands",
+        "Lacking effort or determination; carelessly lazy",
+        "Not harmful; unlikely to offend or provoke"
+      ],
+      "correctIndex": 3,
+      "definition": "not harmful; unlikely to offend or provoke",
+      "word": "innocuous"
+    },
+    {
+      "question": "Her attendance had been _____ for months \u2014 present three days, absent two, back for one, gone again \u2014 in a pattern that colleagues struggled to plan around and that she would later describe as the visible symptom of a crisis she was not yet naming.",
+      "choices": [
+        "Denigrate",
+        "Capitulate",
+        "Intermittent",
+        "Capricious"
+      ],
+      "correctIndex": 2,
+      "definition": "not continuous; occurring at irregular intervals",
+      "word": "intermittent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Lackadaisical most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "The beginning or establishment of something",
+        "Lacking effort or determination; carelessly lazy",
+        "Persistently determined; not giving up easily"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking effort or determination; carelessly lazy",
+      "word": "lackadaisical"
+    },
+    {
+      "question": "She had been _____ at twenty in the way young athletes are, and had maintained it into her fifties through a discipline that was visible in how she moved through a room.",
+      "choices": [
+        "Lithe",
+        "Founder",
+        "Nautical",
+        "Denigrate"
+      ],
+      "correctIndex": 0,
+      "definition": "thin, supple, and graceful; bending easily",
+      "word": "lithe",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nautical most nearly means:",
+      "choices": [
+        "Widespread; commonly occurring or existing",
+        "Promoting health; beneficial to well-being",
+        "Relating to ships, sailors, or navigation",
+        "To explain in detail; to elaborate on"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to ships, sailors, or navigation",
+      "word": "nautical"
+    },
+    {
+      "question": "She had learned to recognize _____ moments in a negotiation \u2014 the slight softening in the other party's position, the specific question that signaled genuine curiosity rather than tactical probing \u2014 and to act before the moment closed.",
+      "choices": [
+        "Garrulous",
+        "Hackneyed",
+        "Opportune",
+        "Intermittent"
+      ],
+      "correctIndex": 2,
+      "definition": "well-chosen or well-timed; occurring at a favorable moment",
+      "word": "opportune",
+      "contextVariant": 2
+    },
+    {
+      "question": "Precede most nearly means:",
+      "choices": [
+        "Unable to be upset or excited; calm at all times",
+        "Overused to the point of losing impact; trite",
+        "Persistently determined; not giving up easily",
+        "To come before in time or order"
+      ],
+      "correctIndex": 3,
+      "definition": "to come before in time or order",
+      "word": "precede"
+    },
+    {
+      "question": "The legal distinction between _____ and spontaneous acts has significant consequences for sentencing \u2014 the same physical outcome is treated very differently depending on whether it was planned.",
+      "choices": [
+        "Imperturbable",
+        "Premeditated",
+        "Expound",
+        "Incredulous"
+      ],
+      "correctIndex": 1,
+      "definition": "planned before it is done; calculated in advance",
+      "word": "premeditated",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prevalent most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Excessive and unpleasant sentimentality",
+        "Planned before it is done; calculated in advance",
+        "Widespread; commonly occurring or existing"
+      ],
+      "correctIndex": 3,
+      "definition": "widespread; commonly occurring or existing",
+      "word": "prevalent"
+    },
+    {
+      "question": "He tried to _____ the warmth she extended but found himself incapable of producing it in the right register \u2014 the intention was there, the execution felt mechanical, and the gap between them was visible to both.",
+      "choices": [
+        "Vex",
+        "Economical",
+        "Reciprocate",
+        "Conspicuous"
+      ],
+      "correctIndex": 2,
+      "definition": "to respond in kind; to return a gesture or feeling",
+      "word": "reciprocate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Redolent most nearly means:",
+      "choices": [
+        "To compel by force or threat; to persuade with pressure",
+        "Avoiding waste; using resources efficiently",
+        "Not harmful; unlikely to offend or provoke",
+        "Strongly reminiscent or suggestive of; having a strong smell"
+      ],
+      "correctIndex": 3,
+      "definition": "strongly reminiscent or suggestive of; having a strong smell",
+      "word": "redolent"
+    },
+    {
+      "question": "She left the _____ routines she had developed during recovery \u2014 the walks, the early sleep, the mornings without a phone \u2014 in place long after the recovery was complete, because they worked.",
+      "choices": [
+        "Incredulous",
+        "Spurious",
+        "Diverse",
+        "Salubrious"
+      ],
+      "correctIndex": 3,
+      "definition": "promoting health; beneficial to well-being",
+      "word": "salubrious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Sanguine most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "Not harmful; unlikely to offend or provoke",
+        "Relating to ships, sailors, or navigation",
+        "To explain in detail; to elaborate on"
+      ],
+      "correctIndex": 0,
+      "definition": "optimistic, especially in difficult situations",
+      "word": "sanguine"
+    },
+    {
+      "question": "The essay identifies the _____ syllogism at the center of the argument: the premises were both true, the conclusion did not follow from them, and the appearance of validity depended on not examining the logical step in between.",
+      "choices": [
+        "Opportune",
+        "Spurious",
+        "Incredulous",
+        "Hackneyed"
+      ],
+      "correctIndex": 1,
+      "definition": "not genuine; false or fake",
+      "word": "spurious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Supple most nearly means:",
+      "choices": [
+        "To stop resisting; to give in to demands",
+        "Not harmful; unlikely to offend or provoke",
+        "Flexible; bending and moving easily without stiffness",
+        "Relating to ships, sailors, or navigation"
+      ],
+      "correctIndex": 2,
+      "definition": "flexible; bending and moving easily without stiffness",
+      "word": "supple"
+    },
+    {
+      "question": "The essay identifies the _____ in the political advertisement \u2014 the soft music, the family footage, the narrator's catch in the voice \u2014 as a deliberate technique for producing feeling in the absence of argument.",
+      "choices": [
+        "Treacle",
+        "Ingenious",
+        "Vindicate",
+        "Conspicuous"
+      ],
+      "correctIndex": 0,
+      "definition": "excessive and unpleasant sentimentality",
+      "word": "treacle",
+      "contextVariant": 2
+    },
+    {
+      "question": "Vex most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "Promoting health; beneficial to well-being",
+        "To make someone feel annoyed or frustrated",
+        "Well-chosen or well-timed; occurring at a favorable moment"
+      ],
+      "correctIndex": 2,
+      "definition": "to make someone feel annoyed or frustrated",
+      "word": "vex"
+    },
+    {
+      "question": "The essay argues that being eventually _____ d does not compensate for the cost of having been wrong about \u2014 the years lost, the damage done, the people who suffered while the record was being corrected.",
+      "choices": [
+        "Dogged",
+        "Precede",
+        "Conspicuous",
+        "Vindicate"
+      ],
+      "correctIndex": 3,
+      "definition": "to clear from blame or suspicion; to justify",
+      "word": "vindicate",
+      "contextVariant": 4
+    }
+  ]
+}

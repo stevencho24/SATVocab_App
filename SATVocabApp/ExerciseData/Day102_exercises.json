@@ -1,0 +1,380 @@
+{
+  "day": 102,
+  "questions": [
+    {
+      "question": "Absolve most nearly means:",
+      "choices": [
+        "To gather; to obtain",
+        "To accuse; to charge with wrongdoing",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 3,
+      "definition": "to free from blame or responsibility; to forgive",
+      "word": "absolve"
+    },
+    {
+      "question": "He handled _____ with a visible awkwardness that his fans interpreted as humility and his colleagues interpreted as something more specific to the person \u2014 an inability to tolerate a form of attention that he found both desirable and, for reasons he couldn't fully explain, threatening.",
+      "choices": [
+        "Divulge",
+        "Adulation",
+        "Compunction",
+        "Belittle"
+      ],
+      "correctIndex": 1,
+      "definition": "excessive and often flattering admiration",
+      "word": "adulation",
+      "contextVariant": 5
+    },
+    {
+      "question": "Affable most nearly means:",
+      "choices": [
+        "Conforming to accepted standards of good taste and proper behavior",
+        "Only loosely related; off-topic",
+        "An urgent need or demand requiring immediate action",
+        "Friendly and easy to talk to"
+      ],
+      "correctIndex": 3,
+      "definition": "friendly and easy to talk to",
+      "word": "affable"
+    },
+    {
+      "question": "She paused after reading the difficult passage, giving herself time to _____ the argument before moving forward, because rushing past complexity usually meant rereading it anyway.",
+      "choices": [
+        "Decorous",
+        "Impeach",
+        "Assimilate",
+        "Furtive"
+      ],
+      "correctIndex": 2,
+      "definition": "to absorb and incorporate; to take in",
+      "word": "assimilate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Autonomy most nearly means:",
+      "choices": [
+        "To enjoy greatly; enjoyment",
+        "Self-rule; independence",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "To free from blame or responsibility; to forgive"
+      ],
+      "correctIndex": 1,
+      "definition": "self-rule; independence",
+      "word": "autonomy"
+    },
+    {
+      "question": "They refused to _____ the achievement by calling it 'lucky,' instead listing the specific hours of practice, the failed attempts, and the methodical improvements that led there.",
+      "choices": [
+        "Relish",
+        "Absolve",
+        "Belittle",
+        "Elude"
+      ],
+      "correctIndex": 2,
+      "definition": "to make seem unimportant; to put down",
+      "word": "belittle",
+      "contextVariant": 6
+    },
+    {
+      "question": "Circumspect most nearly means:",
+      "choices": [
+        "To absorb and incorporate; to take in",
+        "Excessive and often flattering admiration",
+        "Careful to consider all circumstances and possible consequences before acting",
+        "A beginner; someone new to a skill"
+      ],
+      "correctIndex": 2,
+      "definition": "careful to consider all circumstances and possible consequences before acting",
+      "word": "circumspect"
+    },
+    {
+      "question": "A single flash of _____ made him confess before anyone accused him, because he couldn't carry the weight of knowing what he'd done while watching others take the blame.",
+      "choices": [
+        "Decorous",
+        "Pallor",
+        "Affable",
+        "Compunction"
+      ],
+      "correctIndex": 3,
+      "definition": "a feeling of guilt or unease about wrongdoing",
+      "word": "compunction",
+      "contextVariant": 6
+    },
+    {
+      "question": "Constrain most nearly means:",
+      "choices": [
+        "To restrict; to limit; to force",
+        "Easily irritated; childishly sulky",
+        "Only loosely related; off-topic",
+        "To infer beyond the known data"
+      ],
+      "correctIndex": 0,
+      "definition": "to restrict; to limit; to force",
+      "word": "constrain"
+    },
+    {
+      "question": "The design was _____ in a way that expressed the function of the space \u2014 the courthouse, the library, the administrative building \u2014 communicating through its visual language a relationship to formality and permanence appropriate to the institution it housed.",
+      "choices": [
+        "Garner",
+        "Disseminate",
+        "Impeach",
+        "Decorous"
+      ],
+      "correctIndex": 3,
+      "definition": "conforming to accepted standards of good taste and proper behavior",
+      "word": "decorous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Disclose most nearly means:",
+      "choices": [
+        "To accuse; to charge with wrongdoing",
+        "To spread information or ideas widely",
+        "To enjoy greatly; enjoyment",
+        "To reveal; to make known"
+      ],
+      "correctIndex": 3,
+      "definition": "to reveal; to make known",
+      "word": "disclose"
+    },
+    {
+      "question": "She had been _____ ing the same incorrect data point for years, citing a source that had itself cited a source that had made an error in transcription \u2014 a chain of trusted reproduction that had moved the error past any reasonable encounter with the original.",
+      "choices": [
+        "Disseminate",
+        "Extrapolate",
+        "Constrain",
+        "Elude"
+      ],
+      "correctIndex": 0,
+      "definition": "to spread information or ideas widely",
+      "word": "disseminate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Divulge most nearly means:",
+      "choices": [
+        "To make seem unimportant; to put down",
+        "To reveal (often a secret)",
+        "Conforming to accepted standards of good taste and proper behavior",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 1,
+      "definition": "to reveal (often a secret)",
+      "word": "divulge"
+    },
+    {
+      "question": "Success had _____d him not because he lacked talent, but because he kept changing direction before any single effort had time to develop into something real.",
+      "choices": [
+        "Relish",
+        "Elude",
+        "Constrain",
+        "Monotonous"
+      ],
+      "correctIndex": 1,
+      "definition": "to escape; to avoid capture or understanding",
+      "word": "elude",
+      "contextVariant": 6
+    },
+    {
+      "question": "Exacting most nearly means:",
+      "choices": [
+        "Friendly and easy to talk to",
+        "To infer beyond the known data",
+        "Challenging established beliefs; attacking traditions",
+        "Demanding; requiring great effort or precision"
+      ],
+      "correctIndex": 3,
+      "definition": "demanding; requiring great effort or precision",
+      "word": "exacting"
+    },
+    {
+      "question": "The essay argues that permanent _____ \u2014 the state of sustained crisis that some institutions maintain \u2014 is a management strategy as much as a response to circumstances, since sustained urgency suppresses the evaluation that stable conditions would allow.",
+      "choices": [
+        "Incense",
+        "Monotonous",
+        "Garner",
+        "Exigency"
+      ],
+      "correctIndex": 3,
+      "definition": "an urgent need or demand requiring immediate action",
+      "word": "exigency",
+      "contextVariant": 5
+    },
+    {
+      "question": "Extrapolate most nearly means:",
+      "choices": [
+        "Easily irritated; childishly sulky",
+        "Attempting to avoid notice; secretive and sly",
+        "To infer beyond the known data",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 2,
+      "definition": "to infer beyond the known data",
+      "word": "extrapolate"
+    },
+    {
+      "question": "There was nothing actually secret in what he was doing, but the _____ quality of his manner \u2014 the unnecessary caution, the deliberate avoidance of eye contact, the positioning relative to other people in the room \u2014 produced a suspicion that he had not calculated and that turned out to matter.",
+      "choices": [
+        "Furtive",
+        "Novice",
+        "Absolve",
+        "Intrigue"
+      ],
+      "correctIndex": 0,
+      "definition": "attempting to avoid notice; secretive and sly",
+      "word": "furtive",
+      "contextVariant": 5
+    },
+    {
+      "question": "Garner most nearly means:",
+      "choices": [
+        "Careful to consider all circumstances and possible consequences before acting",
+        "Demanding; requiring great effort or precision",
+        "To gather; to obtain",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 2,
+      "definition": "to gather; to obtain",
+      "word": "garner"
+    },
+    {
+      "question": "The movement began with a handful of _____ voices publishing pamphlets nobody read, then grew into a force that changed the law within a decade.",
+      "choices": [
+        "Disclose",
+        "Disseminate",
+        "Decorous",
+        "Iconoclastic"
+      ],
+      "correctIndex": 3,
+      "definition": "challenging established beliefs; attacking traditions",
+      "word": "iconoclastic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Impeach most nearly means:",
+      "choices": [
+        "To accuse; to charge with wrongdoing",
+        "Not showing due respect; boldly rude or disrespectful",
+        "Attempting to avoid notice; secretive and sly",
+        "Demanding; requiring great effort or precision"
+      ],
+      "correctIndex": 0,
+      "definition": "to accuse; to charge with wrongdoing",
+      "word": "impeach"
+    },
+    {
+      "question": "She called the bluff in a way that read as _____ to the people who had expected deference and as professional precision to the people who were watching to see if she was actually as capable as her reputation suggested.",
+      "choices": [
+        "Impeach",
+        "Exigency",
+        "Elude",
+        "Impudent"
+      ],
+      "correctIndex": 3,
+      "definition": "not showing due respect; boldly rude or disrespectful",
+      "word": "impudent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Incense most nearly means:",
+      "choices": [
+        "To gather; to obtain",
+        "To make someone extremely angry; also a fragrant substance burned for its scent",
+        "Not showing due respect; boldly rude or disrespectful",
+        "Self-rule; independence"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone extremely angry; also a fragrant substance burned for its scent",
+      "word": "incense"
+    },
+    {
+      "question": "The archeological site _____ d researchers for a decade before the interpretive framework that made sense of the evidence was proposed \u2014 the evidence had been there from the beginning, but the question that organized it hadn't.",
+      "choices": [
+        "Garner",
+        "Monotonous",
+        "Elude",
+        "Intrigue"
+      ],
+      "correctIndex": 3,
+      "definition": "to arouse curiosity or fascination; also a secret plot or scheme",
+      "word": "intrigue",
+      "contextVariant": 5
+    },
+    {
+      "question": "Monotonous most nearly means:",
+      "choices": [
+        "To enjoy greatly; enjoyment",
+        "Dull and repetitive; unvarying",
+        "Only loosely related; off-topic",
+        "To restrict; to limit; to force"
+      ],
+      "correctIndex": 1,
+      "definition": "dull and repetitive; unvarying",
+      "word": "monotonous"
+    },
+    {
+      "question": "She felt like a _____ surrounded by veterans \u2014 everyone else in the workshop already had two published novels, while she was still revising her first chapter.",
+      "choices": [
+        "Autonomy",
+        "Peevish",
+        "Novice",
+        "Furtive"
+      ],
+      "correctIndex": 2,
+      "definition": "a beginner; someone new to a skill",
+      "word": "novice",
+      "contextVariant": 6
+    },
+    {
+      "question": "Pallor most nearly means:",
+      "choices": [
+        "An unhealthy paleness",
+        "To enjoy greatly; enjoyment",
+        "To reveal (often a secret)",
+        "To arouse curiosity or fascination; also a secret plot or scheme"
+      ],
+      "correctIndex": 0,
+      "definition": "an unhealthy paleness",
+      "word": "pallor"
+    },
+    {
+      "question": "The child was _____ in the specific way of someone who is hungry and doesn't know it yet \u2014 the irritability a somatic signal rather than a response to anything in the environment that had actually produced an appropriate reaction.",
+      "choices": [
+        "Peevish",
+        "Extrapolate",
+        "Exigency",
+        "Iconoclastic"
+      ],
+      "correctIndex": 0,
+      "definition": "easily irritated; childishly sulky",
+      "word": "peevish",
+      "contextVariant": 5
+    },
+    {
+      "question": "Relish most nearly means:",
+      "choices": [
+        "Excessive and often flattering admiration",
+        "To accuse; to charge with wrongdoing",
+        "To enjoy greatly; enjoyment",
+        "To restrict; to limit; to force"
+      ],
+      "correctIndex": 2,
+      "definition": "to enjoy greatly; enjoyment",
+      "word": "relish"
+    },
+    {
+      "question": "His footnotes were so _____ that the professor joked it would be faster to just read a different book \u2014 every note led somewhere completely unrelated to the chapter.",
+      "choices": [
+        "Tangential",
+        "Adulation",
+        "Furtive",
+        "Exigency"
+      ],
+      "correctIndex": 0,
+      "definition": "only loosely related; off-topic",
+      "word": "tangential",
+      "contextVariant": 6
+    }
+  ]
+}

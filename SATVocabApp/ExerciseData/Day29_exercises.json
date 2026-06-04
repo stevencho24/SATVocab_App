@@ -1,0 +1,380 @@
+{
+  "day": 29,
+  "questions": [
+    {
+      "question": "Admonish most nearly means:",
+      "choices": [
+        "A spoken spell; a set of words used like magic",
+        "To warn or scold firmly",
+        "Eager willingness; cheerful readiness",
+        "Narrow in outlook; unsophisticated; relating to a province"
+      ],
+      "correctIndex": 1,
+      "definition": "to warn or scold firmly",
+      "word": "admonish"
+    },
+    {
+      "question": "The essay praises the nurse\u2019s _____ in a crisis, acting quickly without panic.",
+      "choices": [
+        "Sycophant",
+        "Alacrity",
+        "Cloying",
+        "Pontificate"
+      ],
+      "correctIndex": 1,
+      "definition": "eager willingness; cheerful readiness",
+      "word": "alacrity",
+      "contextVariant": 6
+    },
+    {
+      "question": "Aptitude most nearly means:",
+      "choices": [
+        "A natural ability or talent",
+        "To include; to surround",
+        "An independent thinker who resists norms",
+        "Excessively self-centered; conceited"
+      ],
+      "correctIndex": 0,
+      "definition": "a natural ability or talent",
+      "word": "aptitude"
+    },
+    {
+      "question": "He preferred honest support to _____ reassurance that ignored what was actually wrong.",
+      "choices": [
+        "Cloying",
+        "Aptitude",
+        "Admonish",
+        "Pontificate"
+      ],
+      "correctIndex": 0,
+      "definition": "overly sweet or sentimental to the point of disgust",
+      "word": "cloying",
+      "contextVariant": 6
+    },
+    {
+      "question": "Divine most nearly means:",
+      "choices": [
+        "Overly sweet or sentimental to the point of disgust",
+        "To discover by intuition; to predict",
+        "Knowledge of events before they happen; foresight",
+        "Done with great care and effort"
+      ],
+      "correctIndex": 1,
+      "definition": "to discover by intuition; to predict",
+      "word": "divine"
+    },
+    {
+      "question": "The author\u2019s _____ style makes the essay feel conversational rather than formal.",
+      "choices": [
+        "Sycophant",
+        "Effervescent",
+        "Divine",
+        "Provincial"
+      ],
+      "correctIndex": 1,
+      "definition": "bubbly and lively; sparkling",
+      "word": "effervescent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Egotistical most nearly means:",
+      "choices": [
+        "An independent thinker who resists norms",
+        "To spread or multiply",
+        "To light up; to make clear",
+        "Excessively self-centered; conceited"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively self-centered; conceited",
+      "word": "egotistical"
+    },
+    {
+      "question": "He wanted the rule to _____ exceptions, but the committee demanded clear boundaries.",
+      "choices": [
+        "Encompass",
+        "Squander",
+        "Egotistical",
+        "Feign"
+      ],
+      "correctIndex": 0,
+      "definition": "to include; to surround",
+      "word": "encompass",
+      "contextVariant": 5
+    },
+    {
+      "question": "Feign most nearly means:",
+      "choices": [
+        "Small in quantity; lacking; insufficient",
+        "To warn or scold firmly",
+        "To spread or multiply",
+        "To pretend; to fake"
+      ],
+      "correctIndex": 3,
+      "definition": "to pretend; to fake",
+      "word": "feign"
+    },
+    {
+      "question": "The training was criticized as _____, offering little that matched real workplace problems.",
+      "choices": [
+        "Generic",
+        "Squander",
+        "Cloying",
+        "Incantation"
+      ],
+      "correctIndex": 0,
+      "definition": "common; not specific; lacking distinctive features",
+      "word": "generic",
+      "contextVariant": 5
+    },
+    {
+      "question": "Histrionic most nearly means:",
+      "choices": [
+        "Quickly changing moods; unpredictable",
+        "To warn or scold firmly",
+        "Overly dramatic; theatrical",
+        "Extremely intense or fanatical"
+      ],
+      "correctIndex": 2,
+      "definition": "overly dramatic; theatrical",
+      "word": "histrionic"
+    },
+    {
+      "question": "A single example can _____ a concept faster than a page of definitions.",
+      "choices": [
+        "Painstaking",
+        "Encompass",
+        "Illuminate",
+        "Mercurial"
+      ],
+      "correctIndex": 2,
+      "definition": "to light up; to make clear",
+      "word": "illuminate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Impecunious most nearly means:",
+      "choices": [
+        "A natural ability or talent",
+        "Isolated; narrow-minded; uninterested in outsiders",
+        "Having little or no money; poor",
+        "Narrow in outlook; unsophisticated; relating to a province"
+      ],
+      "correctIndex": 2,
+      "definition": "having little or no money; poor",
+      "word": "impecunious"
+    },
+    {
+      "question": "The poem reads like an _____, with repeated sounds that create a spell-like rhythm.",
+      "choices": [
+        "Egotistical",
+        "Incantation",
+        "Admonish",
+        "Divine"
+      ],
+      "correctIndex": 1,
+      "definition": "a spoken spell; a set of words used like magic",
+      "word": "incantation",
+      "contextVariant": 6
+    },
+    {
+      "question": "Incoherent most nearly means:",
+      "choices": [
+        "Extremely intense or fanatical",
+        "Unclear or confusing; not logically connected",
+        "Isolated; narrow-minded; uninterested in outsiders",
+        "Renewal; restoration to a better state; regrowth"
+      ],
+      "correctIndex": 1,
+      "definition": "unclear or confusing; not logically connected",
+      "word": "incoherent"
+    },
+    {
+      "question": "The coach benched the player for being _____ in practice, not for lacking talent.",
+      "choices": [
+        "Rabid",
+        "Indolent",
+        "Prescience",
+        "Egotistical"
+      ],
+      "correctIndex": 1,
+      "definition": "lazy; avoiding effort",
+      "word": "indolent",
+      "contextVariant": 6
+    },
+    {
+      "question": "Insular most nearly means:",
+      "choices": [
+        "Done with great care and effort",
+        "Lazy; avoiding effort",
+        "Renewal; restoration to a better state; regrowth",
+        "Isolated; narrow-minded; uninterested in outsiders"
+      ],
+      "correctIndex": 3,
+      "definition": "isolated; narrow-minded; uninterested in outsiders",
+      "word": "insular"
+    },
+    {
+      "question": "The coach valued his _____ player who tried creative strategies instead of copying others.",
+      "choices": [
+        "Admonish",
+        "Provincial",
+        "Maverick",
+        "Propagate"
+      ],
+      "correctIndex": 2,
+      "definition": "an independent thinker who resists norms",
+      "word": "maverick",
+      "contextVariant": 5
+    },
+    {
+      "question": "Meager most nearly means:",
+      "choices": [
+        "Isolated; narrow-minded; uninterested in outsiders",
+        "Small in quantity; lacking; insufficient",
+        "To pretend; to fake",
+        "Bubbly and lively; sparkling"
+      ],
+      "correctIndex": 1,
+      "definition": "small in quantity; lacking; insufficient",
+      "word": "meager"
+    },
+    {
+      "question": "She seemed _____ during the interview, laughing and then suddenly going silent.",
+      "choices": [
+        "Mercurial",
+        "Maverick",
+        "Squander",
+        "Propagate"
+      ],
+      "correctIndex": 0,
+      "definition": "quickly changing moods; unpredictable",
+      "word": "mercurial",
+      "contextVariant": 5
+    },
+    {
+      "question": "Painstaking most nearly means:",
+      "choices": [
+        "Eager willingness; cheerful readiness",
+        "Done with great care and effort",
+        "Overly sweet or sentimental to the point of disgust",
+        "Unclear or confusing; not logically connected"
+      ],
+      "correctIndex": 1,
+      "definition": "done with great care and effort",
+      "word": "painstaking"
+    },
+    {
+      "question": "He learned that listening is better than trying to _____ every time someone disagrees.",
+      "choices": [
+        "Pontificate",
+        "Regeneration",
+        "Meager",
+        "Prodigious"
+      ],
+      "correctIndex": 0,
+      "definition": "to speak in a pompous, preachy way",
+      "word": "pontificate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Prescience most nearly means:",
+      "choices": [
+        "Isolated; narrow-minded; uninterested in outsiders",
+        "To waste recklessly",
+        "To include; to surround",
+        "Knowledge of events before they happen; foresight"
+      ],
+      "correctIndex": 3,
+      "definition": "knowledge of events before they happen; foresight",
+      "word": "prescience"
+    },
+    {
+      "question": "The biography describes his _____ ambition, which never seemed satisfied with success.",
+      "choices": [
+        "Histrionic",
+        "Pontificate",
+        "Prodigious",
+        "Aptitude"
+      ],
+      "correctIndex": 2,
+      "definition": "very great in size or amount; remarkable",
+      "word": "prodigious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Propagate most nearly means:",
+      "choices": [
+        "Having little or no money; poor",
+        "Eager willingness; cheerful readiness",
+        "To spread or multiply",
+        "Isolated; narrow-minded; uninterested in outsiders"
+      ],
+      "correctIndex": 2,
+      "definition": "to spread or multiply",
+      "word": "propagate"
+    },
+    {
+      "question": "The essay argues that a _____ mindset mistakes unfamiliar customs for inferior ones.",
+      "choices": [
+        "Meager",
+        "Rabid",
+        "Provincial",
+        "Pontificate"
+      ],
+      "correctIndex": 2,
+      "definition": "narrow in outlook; unsophisticated; relating to a province",
+      "word": "provincial",
+      "contextVariant": 6
+    },
+    {
+      "question": "Rabid most nearly means:",
+      "choices": [
+        "Done with great care and effort",
+        "An independent thinker who resists norms",
+        "Extremely intense or fanatical",
+        "To include; to surround"
+      ],
+      "correctIndex": 2,
+      "definition": "extremely intense or fanatical",
+      "word": "rabid"
+    },
+    {
+      "question": "The report argues that true _____ requires years of investment in schools, housing, and health.",
+      "choices": [
+        "Regeneration",
+        "Painstaking",
+        "Histrionic",
+        "Insular"
+      ],
+      "correctIndex": 0,
+      "definition": "renewal; restoration to a better state; regrowth",
+      "word": "regeneration",
+      "contextVariant": 6
+    },
+    {
+      "question": "Squander most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "Lazy; avoiding effort",
+        "To discover by intuition; to predict",
+        "Renewal; restoration to a better state; regrowth"
+      ],
+      "correctIndex": 0,
+      "definition": "to waste recklessly",
+      "word": "squander"
+    },
+    {
+      "question": "She suspected he was a _____ because his compliments changed depending on who had power in the room.",
+      "choices": [
+        "Mercurial",
+        "Indolent",
+        "Insular",
+        "Sycophant"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who flatters to gain favor; a yes-man",
+      "word": "sycophant",
+      "contextVariant": 6
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "day": 74,
+  "questions": [
+    {
+      "question": "Amiable most nearly means:",
+      "choices": [
+        "Relating to ships, sailors, or navigation",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Friendly and pleasant; good-natured",
+        "Peculiar to the individual; distinctive and unusual"
+      ],
+      "correctIndex": 2,
+      "definition": "friendly and pleasant; good-natured",
+      "word": "amiable"
+    },
+    {
+      "question": "The _____ reviewer returned every manuscript with complaints so comprehensive and contradictory that editors eventually stopped sending him work \u2014 not because he was wrong but because his corrections were impossible to act on.",
+      "choices": [
+        "Cantankerous",
+        "Caustic",
+        "Conceit",
+        "Amiable"
+      ],
+      "correctIndex": 0,
+      "definition": "bad-tempered and argumentative; difficult to deal with",
+      "word": "cantankerous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Conceit most nearly means:",
+      "choices": [
+        "Peculiar to the individual; distinctive and unusual",
+        "Showing great variety; made up of many different elements",
+        "Producing a good effect; beneficial",
+        "Excessive pride; a fanciful or elaborate metaphor"
+      ],
+      "correctIndex": 3,
+      "definition": "excessive pride; a fanciful or elaborate metaphor",
+      "word": "conceit"
+    },
+    {
+      "question": "The outbreak _____ d the population of oysters in the bay within two seasons, collapsing an ecosystem that had taken decades to establish and that the broader food web had not yet learned to function without.",
+      "choices": [
+        "Decimate",
+        "Precede",
+        "Amiable",
+        "Inexorable"
+      ],
+      "correctIndex": 0,
+      "definition": "to destroy a large proportion of; to severely damage",
+      "word": "decimate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Eloquent most nearly means:",
+      "choices": [
+        "Stubbornly persistent in a course of action",
+        "Fluent and persuasive in speaking or writing",
+        "Not continuous; occurring at irregular intervals",
+        "Clever and inventive; showing originality and skill"
+      ],
+      "correctIndex": 1,
+      "definition": "fluent and persuasive in speaking or writing",
+      "word": "eloquent"
+    },
+    {
+      "question": "The _____ logic of the situation left no real choice \u2014 each step that had been taken had constrained the next, until the outcome that had seemed like a decision was really just the end of a sequence.",
+      "choices": [
+        "Precede",
+        "Expound",
+        "Pertinacious",
+        "Inexorable"
+      ],
+      "correctIndex": 3,
+      "definition": "impossible to stop or prevent; relentlessly continuing",
+      "word": "inexorable",
+      "contextVariant": 1
+    },
+    {
+      "question": "Malleable most nearly means:",
+      "choices": [
+        "To come before in time or order",
+        "Easily influenced or changed; able to be shaped",
+        "Stubbornly persistent in a course of action",
+        "Peculiar to the individual; distinctive and unusual"
+      ],
+      "correctIndex": 1,
+      "definition": "easily influenced or changed; able to be shaped",
+      "word": "malleable"
+    },
+    {
+      "question": "She was _____ about the discrepancy in a way that colleagues found excessive until the audit revealed it was connected to a systematic problem that her persistence was the only reason anyone had investigated.",
+      "choices": [
+        "Spartan",
+        "Pertinacious",
+        "Espouse",
+        "Expound"
+      ],
+      "correctIndex": 1,
+      "definition": "stubbornly persistent in a course of action",
+      "word": "pertinacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Salutary most nearly means:",
+      "choices": [
+        "Corrosively critical; sharp and biting in tone",
+        "Producing a good effect; beneficial",
+        "The beginning or establishment of something",
+        "To make someone feel annoyed or frustrated"
+      ],
+      "correctIndex": 1,
+      "definition": "producing a good effect; beneficial",
+      "word": "salutary"
+    },
+    {
+      "question": "The apartment was _____ by design \u2014 a bed, a desk, a single chair \u2014 because she had learned that her best thinking happened in environments that gave distraction nowhere to attach.",
+      "choices": [
+        "Spartan",
+        "Conceit",
+        "Ingenious",
+        "Reciprocate"
+      ],
+      "correctIndex": 0,
+      "definition": "showing austerity; lacking luxury and comfort",
+      "word": "spartan",
+      "contextVariant": 1
+    },
+    {
+      "question": "Caustic most nearly means:",
+      "choices": [
+        "Friendly and pleasant; good-natured",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Corrosively critical; sharp and biting in tone",
+        "Clearly visible; attracting attention; standing out"
+      ],
+      "correctIndex": 2,
+      "definition": "corrosively critical; sharp and biting in tone",
+      "word": "caustic"
+    },
+    {
+      "question": "The essay argues that _____ wealth display is not merely tasteless but communicative \u2014 it is intended to produce a specific effect in observers, and analyzing that intended effect reveals something about the values it embeds.",
+      "choices": [
+        "Caustic",
+        "Conspicuous",
+        "Reciprocate",
+        "Supple"
+      ],
+      "correctIndex": 1,
+      "definition": "clearly visible; attracting attention; standing out",
+      "word": "conspicuous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Diverse most nearly means:",
+      "choices": [
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Peculiar to the individual; distinctive and unusual",
+        "To adopt or support a belief or cause",
+        "Showing great variety; made up of many different elements"
+      ],
+      "correctIndex": 3,
+      "definition": "showing great variety; made up of many different elements",
+      "word": "diverse"
+    },
+    {
+      "question": "The _____ use of language in the poem \u2014 fourteen words doing the work of a paragraph \u2014 is what makes it memorable: precision enforcing the reader to carry the weight the words don't.",
+      "choices": [
+        "Eloquent",
+        "Economical",
+        "Vindicate",
+        "Lithe"
+      ],
+      "correctIndex": 1,
+      "definition": "avoiding waste; using resources efficiently",
+      "word": "economical",
+      "contextVariant": 3
+    },
+    {
+      "question": "Espouse most nearly means:",
+      "choices": [
+        "To clear from blame or suspicion; to justify",
+        "Bad-tempered and argumentative; difficult to deal with",
+        "To destroy a large proportion of; to severely damage",
+        "To adopt or support a belief or cause"
+      ],
+      "correctIndex": 3,
+      "definition": "to adopt or support a belief or cause",
+      "word": "espouse"
+    },
+    {
+      "question": "He was reluctant to _____ his views in that room \u2014 the audience was hostile, the questions would be loaded, and the format gave him two minutes to address objections that deserved twenty.",
+      "choices": [
+        "Expound",
+        "Decimate",
+        "Lithe",
+        "Salubrious"
+      ],
+      "correctIndex": 0,
+      "definition": "to explain in detail; to elaborate on",
+      "word": "expound",
+      "contextVariant": 3
+    },
+    {
+      "question": "Idiosyncratic most nearly means:",
+      "choices": [
+        "Promoting health; beneficial to well-being",
+        "Peculiar to the individual; distinctive and unusual",
+        "Showing austerity; lacking luxury and comfort",
+        "Not harmful; unlikely to offend or provoke"
+      ],
+      "correctIndex": 1,
+      "definition": "peculiar to the individual; distinctive and unusual",
+      "word": "idiosyncratic"
+    },
+    {
+      "question": "The essay traces the _____ of the legal doctrine to a single dissenting opinion that was initially ignored and gradually became the position that subsequent majorities adopted.",
+      "choices": [
+        "Inception",
+        "Eloquent",
+        "Conspicuous",
+        "Vindicate"
+      ],
+      "correctIndex": 0,
+      "definition": "the beginning or establishment of something",
+      "word": "inception",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ingenious most nearly means:",
+      "choices": [
+        "Thin, supple, and graceful; bending easily",
+        "Stubbornly persistent in a course of action",
+        "Clever and inventive; showing originality and skill",
+        "Producing a good effect; beneficial"
+      ],
+      "correctIndex": 2,
+      "definition": "clever and inventive; showing originality and skill",
+      "word": "ingenious"
+    },
+    {
+      "question": "The essay argues that the most _____ -seeming cultural practices often encode the assumptions that produce the most significant outcomes \u2014 that the trivial is where the consequential hides.",
+      "choices": [
+        "Supple",
+        "Innocuous",
+        "Salubrious",
+        "Intermittent"
+      ],
+      "correctIndex": 1,
+      "definition": "not harmful; unlikely to offend or provoke",
+      "word": "innocuous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Intermittent most nearly means:",
+      "choices": [
+        "Promoting health; beneficial to well-being",
+        "Not continuous; occurring at irregular intervals",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Producing a good effect; beneficial"
+      ],
+      "correctIndex": 1,
+      "definition": "not continuous; occurring at irregular intervals",
+      "word": "intermittent"
+    },
+    {
+      "question": "The essay uses the _____ quality of the prose \u2014 its ability to shift register, accelerate, slow, and change direction without breaking \u2014 as a metaphor for a particular kind of intellectual flexibility.",
+      "choices": [
+        "Cantankerous",
+        "Salutary",
+        "Lithe",
+        "Spartan"
+      ],
+      "correctIndex": 2,
+      "definition": "thin, supple, and graceful; bending easily",
+      "word": "lithe",
+      "contextVariant": 3
+    },
+    {
+      "question": "Nautical most nearly means:",
+      "choices": [
+        "Relating to ships, sailors, or navigation",
+        "Clearly visible; attracting attention; standing out",
+        "To come before in time or order",
+        "Showing great variety; made up of many different elements"
+      ],
+      "correctIndex": 0,
+      "definition": "relating to ships, sailors, or navigation",
+      "word": "nautical"
+    },
+    {
+      "question": "The essay argues that trust must _____ disclosure \u2014 that people share information truthfully only in environments where they believe the information will be used in ways that don't harm them.",
+      "choices": [
+        "Salubrious",
+        "Vex",
+        "Malleable",
+        "Precede"
+      ],
+      "correctIndex": 3,
+      "definition": "to come before in time or order",
+      "word": "precede",
+      "contextVariant": 2
+    },
+    {
+      "question": "Reciprocate most nearly means:",
+      "choices": [
+        "Fluent and persuasive in speaking or writing",
+        "Not harmful; unlikely to offend or provoke",
+        "The beginning or establishment of something",
+        "To respond in kind; to return a gesture or feeling"
+      ],
+      "correctIndex": 3,
+      "definition": "to respond in kind; to return a gesture or feeling",
+      "word": "reciprocate"
+    },
+    {
+      "question": "The essay is _____ of a particular tradition of social criticism \u2014 the tone, the targets, the implicit model of how culture functions \u2014 in ways that locate it precisely in a moment even the author might not have recognized.",
+      "choices": [
+        "Spartan",
+        "Lithe",
+        "Redolent",
+        "Cantankerous"
+      ],
+      "correctIndex": 2,
+      "definition": "strongly reminiscent or suggestive of; having a strong smell",
+      "word": "redolent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Salubrious most nearly means:",
+      "choices": [
+        "Promoting health; beneficial to well-being",
+        "Friendly and pleasant; good-natured",
+        "Clearly visible; attracting attention; standing out",
+        "Showing great variety; made up of many different elements"
+      ],
+      "correctIndex": 0,
+      "definition": "promoting health; beneficial to well-being",
+      "word": "salubrious"
+    },
+    {
+      "question": "The essay praises _____ institutions as rare and valuable \u2014 organizations that maintain their core purpose while adapting their methods, rather than hardening into forms that outlast their usefulness.",
+      "choices": [
+        "Pertinacious",
+        "Supple",
+        "Conceit",
+        "Conspicuous"
+      ],
+      "correctIndex": 1,
+      "definition": "flexible; bending and moving easily without stiffness",
+      "word": "supple",
+      "contextVariant": 3
+    },
+    {
+      "question": "Vex most nearly means:",
+      "choices": [
+        "Clearly visible; attracting attention; standing out",
+        "To make someone feel annoyed or frustrated",
+        "To explain in detail; to elaborate on",
+        "The beginning or establishment of something"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone feel annoyed or frustrated",
+      "word": "vex"
+    },
+    {
+      "question": "He felt _____ d not by the award but by the specific language of the citation, which named the thing he had been trying to do and confirmed that the committee had understood it.",
+      "choices": [
+        "Inception",
+        "Precede",
+        "Vex",
+        "Vindicate"
+      ],
+      "correctIndex": 3,
+      "definition": "to clear from blame or suspicion; to justify",
+      "word": "vindicate",
+      "contextVariant": 3
+    }
+  ]
+}

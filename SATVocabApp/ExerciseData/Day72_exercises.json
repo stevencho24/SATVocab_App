@@ -1,0 +1,255 @@
+{
+  "day": 72,
+  "questions": [
+    {
+      "question": "Augment most nearly means:",
+      "choices": [
+        "Thin, supple, and graceful; bending easily",
+        "Widespread; commonly occurring or existing",
+        "To make larger or more; to increase",
+        "Given to sudden changes of mood or behavior; unpredictable"
+      ],
+      "correctIndex": 2,
+      "definition": "to make larger or more; to increase",
+      "word": "augment"
+    },
+    {
+      "question": "She refused to _____ to the pressure, understanding that a concession now would be interpreted as a signal that further pressure would produce further concessions \u2014 and she was right about that dynamic.",
+      "choices": [
+        "Vindicate",
+        "Capitulate",
+        "Diverse",
+        "Lithe"
+      ],
+      "correctIndex": 1,
+      "definition": "to stop resisting; to give in to demands",
+      "word": "capitulate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Capricious most nearly means:",
+      "choices": [
+        "Avoiding waste; using resources efficiently",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Peculiar to the individual; distinctive and unusual",
+        "Lacking effort or determination; carelessly lazy"
+      ],
+      "correctIndex": 1,
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "word": "capricious"
+    },
+    {
+      "question": "The _____ of the project had been simple \u2014 a database, a user interface, a publication cycle \u2014 and the execution had become so complex that the original sketch was unrecognizable in the finished product.",
+      "choices": [
+        "Economical",
+        "Lackadaisical",
+        "Garrulous",
+        "Conception"
+      ],
+      "correctIndex": 3,
+      "definition": "the forming of an idea or plan; the beginning of something",
+      "word": "conception",
+      "contextVariant": 1
+    },
+    {
+      "question": "Denigrate most nearly means:",
+      "choices": [
+        "Lacking effort or determination; carelessly lazy",
+        "To criticize unfairly; to belittle or disparage",
+        "The forming of an idea or plan; the beginning of something",
+        "Thin, supple, and graceful; bending easily"
+      ],
+      "correctIndex": 1,
+      "definition": "to criticize unfairly; to belittle or disparage",
+      "word": "denigrate"
+    },
+    {
+      "question": "The _____ witness gave the court far more than any question asked for \u2014 twelve-sentence answers to yes-or-no questions, tangential stories attached to every fact, and a timeline buried under anecdote.",
+      "choices": [
+        "Diverse",
+        "Capricious",
+        "Lackadaisical",
+        "Garrulous"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively talkative; rambling in speech",
+      "word": "garrulous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Hackneyed most nearly means:",
+      "choices": [
+        "Overused to the point of losing impact; trite",
+        "Showing great variety; made up of many different elements",
+        "Flexible; bending and moving easily without stiffness",
+        "The forming of an idea or plan; the beginning of something"
+      ],
+      "correctIndex": 0,
+      "definition": "overused to the point of losing impact; trite",
+      "word": "hackneyed"
+    },
+    {
+      "question": "The _____ preparation for the presentation was visible in every slide \u2014 misaligned text, inconsistent formatting, an agenda that hadn't been updated from the previous meeting \u2014 a visible transcript of how much care had been taken.",
+      "choices": [
+        "Garrulous",
+        "Lackadaisical",
+        "Vindicate",
+        "Capitulate"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking effort or determination; carelessly lazy",
+      "word": "lackadaisical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prevalent most nearly means:",
+      "choices": [
+        "Showing great variety; made up of many different elements",
+        "Widespread; commonly occurring or existing",
+        "Lacking effort or determination; carelessly lazy",
+        "Optimistic, especially in difficult situations"
+      ],
+      "correctIndex": 1,
+      "definition": "widespread; commonly occurring or existing",
+      "word": "prevalent"
+    },
+    {
+      "question": "She remained _____ about the project's chances despite the setbacks, not because she was naive but because she had been through enough similar situations to distinguish between the kind of difficulty that precedes failure and the kind that precedes success.",
+      "choices": [
+        "Augment",
+        "Sanguine",
+        "Idiosyncratic",
+        "Lithe"
+      ],
+      "correctIndex": 1,
+      "definition": "optimistic, especially in difficult situations",
+      "word": "sanguine",
+      "contextVariant": 1
+    },
+    {
+      "question": "Caustic most nearly means:",
+      "choices": [
+        "Corrosively critical; sharp and biting in tone",
+        "Widespread; commonly occurring or existing",
+        "To stop resisting; to give in to demands",
+        "To explain in detail; to elaborate on"
+      ],
+      "correctIndex": 0,
+      "definition": "corrosively critical; sharp and biting in tone",
+      "word": "caustic"
+    },
+    {
+      "question": "The error was _____ once you knew to look for it, but the document had passed three reviews without anyone noticing \u2014 which raised uncomfortable questions about the quality of the reviews.",
+      "choices": [
+        "Garrulous",
+        "Prevalent",
+        "Conspicuous",
+        "Denigrate"
+      ],
+      "correctIndex": 2,
+      "definition": "clearly visible; attracting attention; standing out",
+      "word": "conspicuous",
+      "contextVariant": 2
+    },
+    {
+      "question": "Diverse most nearly means:",
+      "choices": [
+        "Showing great variety; made up of many different elements",
+        "To stop resisting; to give in to demands",
+        "To clear from blame or suspicion; to justify",
+        "Optimistic, especially in difficult situations"
+      ],
+      "correctIndex": 0,
+      "definition": "showing great variety; made up of many different elements",
+      "word": "diverse"
+    },
+    {
+      "question": "She was _____ with her attention in meetings, contributing when her contribution would change something and staying quiet when it wouldn't \u2014 a discipline that made people listen more carefully when she spoke.",
+      "choices": [
+        "Economical",
+        "Idiosyncratic",
+        "Caustic",
+        "Supple"
+      ],
+      "correctIndex": 0,
+      "definition": "avoiding waste; using resources efficiently",
+      "word": "economical",
+      "contextVariant": 2
+    },
+    {
+      "question": "Expound most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "Flexible; bending and moving easily without stiffness",
+        "To explain in detail; to elaborate on",
+        "Clearly visible; attracting attention; standing out"
+      ],
+      "correctIndex": 2,
+      "definition": "to explain in detail; to elaborate on",
+      "word": "expound"
+    },
+    {
+      "question": "The essay examines _____ thinking styles \u2014 the specific cognitive signatures that make one researcher's approach to a problem immediately recognizable \u2014 and asks whether these are developed or discovered.",
+      "choices": [
+        "Lithe",
+        "Salubrious",
+        "Idiosyncratic",
+        "Conspicuous"
+      ],
+      "correctIndex": 2,
+      "definition": "peculiar to the individual; distinctive and unusual",
+      "word": "idiosyncratic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Lithe most nearly means:",
+      "choices": [
+        "Peculiar to the individual; distinctive and unusual",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Thin, supple, and graceful; bending easily",
+        "To criticize unfairly; to belittle or disparage"
+      ],
+      "correctIndex": 2,
+      "definition": "thin, supple, and graceful; bending easily",
+      "word": "lithe"
+    },
+    {
+      "question": "The essay argues that green urban spaces serve a _____ function beyond aesthetics \u2014 the air quality, the noise reduction, and the invitation to walk produce measurable health benefits.",
+      "choices": [
+        "Prevalent",
+        "Salubrious",
+        "Conception",
+        "Idiosyncratic"
+      ],
+      "correctIndex": 1,
+      "definition": "promoting health; beneficial to well-being",
+      "word": "salubrious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Supple most nearly means:",
+      "choices": [
+        "Flexible; bending and moving easily without stiffness",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Thin, supple, and graceful; bending easily",
+        "To explain in detail; to elaborate on"
+      ],
+      "correctIndex": 0,
+      "definition": "flexible; bending and moving easily without stiffness",
+      "word": "supple"
+    },
+    {
+      "question": "The follow-up study appeared to _____ the original hypothesis that had been dismissed when first published \u2014 the new methodology addressed every objection that had been raised and reached the same conclusion.",
+      "choices": [
+        "Sanguine",
+        "Vindicate",
+        "Denigrate",
+        "Lackadaisical"
+      ],
+      "correctIndex": 1,
+      "definition": "to clear from blame or suspicion; to justify",
+      "word": "vindicate",
+      "contextVariant": 2
+    }
+  ]
+}

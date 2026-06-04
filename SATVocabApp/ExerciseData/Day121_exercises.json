@@ -1,0 +1,255 @@
+{
+  "day": 121,
+  "questions": [
+    {
+      "question": "Boorish most nearly means:",
+      "choices": [
+        "Rough and bad-mannered; lacking refinement or sensitivity",
+        "To obstruct or hinder progress; to delay or prevent",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "To seek approval through flattery or excessive eagerness to please"
+      ],
+      "correctIndex": 0,
+      "definition": "rough and bad-mannered; lacking refinement or sensitivity",
+      "word": "boorish"
+    },
+    {
+      "question": "The organization had become a _____ of independently acquired units \u2014 each with its own culture, its own systems, its own leadership \u2014 that shared a parent company and little else, including a coherent strategy.",
+      "choices": [
+        "Panacea",
+        "Conglomeration",
+        "Prolong",
+        "Impede"
+      ],
+      "correctIndex": 1,
+      "definition": "a mass or mixture of various things collected or grouped together",
+      "word": "conglomeration",
+      "contextVariant": 1
+    },
+    {
+      "question": "Corroborate most nearly means:",
+      "choices": [
+        "To seek approval through flattery or excessive eagerness to please",
+        "To confirm or give support to a statement or finding",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 1,
+      "definition": "to confirm or give support to a statement or finding",
+      "word": "corroborate"
+    },
+    {
+      "question": "The trial documented the _____ of the scheme in a way that was difficult to read and necessary to read \u2014 the accounting of what had been done providing the specificity that prevented the vague claim of wrongdoing from being dismissed as exaggeration.",
+      "choices": [
+        "Depravity",
+        "Opulent",
+        "Impede",
+        "Corroborate"
+      ],
+      "correctIndex": 0,
+      "definition": "moral corruption; wickedness or extreme immorality",
+      "word": "depravity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Induce most nearly means:",
+      "choices": [
+        "To succeed in persuading someone; to bring about or give rise to",
+        "To confirm or give support to a statement or finding",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Ostentatiously rich and luxurious; wealthy and lavish"
+      ],
+      "correctIndex": 0,
+      "definition": "to succeed in persuading someone; to bring about or give rise to",
+      "word": "induce"
+    },
+    {
+      "question": "The _____ energy of the room \u2014 the movement, the side conversations, the rapid transitions \u2014 was either productive engagement or collective avoidance, and the difference was visible only in whether the movement was converging on anything.",
+      "choices": [
+        "Persistent",
+        "Fawn",
+        "Panacea",
+        "Kinetic"
+      ],
+      "correctIndex": 3,
+      "definition": "of or relating to motion; characterized by movement and activity",
+      "word": "kinetic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lambast most nearly means:",
+      "choices": [
+        "To criticize harshly; to reprimand severely",
+        "Deserving praise; worthy of approval or admiration",
+        "Continuing firmly despite difficulty or opposition; not giving up",
+        "Having high status; respected and admired for quality or achievement"
+      ],
+      "correctIndex": 0,
+      "definition": "to criticize harshly; to reprimand severely",
+      "word": "lambast"
+    },
+    {
+      "question": "The technology was promoted as a _____ for the educational system's problems and turned out to be a useful tool for some of those problems and irrelevant to most of them \u2014 the gap between the marketing claim and the actual capability being the standard gap between _____ s and solutions.",
+      "choices": [
+        "Prolong",
+        "Culpable",
+        "Panacea",
+        "Aspire"
+      ],
+      "correctIndex": 2,
+      "definition": "a solution or remedy for all difficulties; a cure-all",
+      "word": "panacea",
+      "contextVariant": 1
+    },
+    {
+      "question": "Prestigious most nearly means:",
+      "choices": [
+        "Having high status; respected and admired for quality or achievement",
+        "To criticize harshly; to reprimand severely",
+        "To direct one's hopes and ambitions toward achieving something",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 0,
+      "definition": "having high status; respected and admired for quality or achievement",
+      "word": "prestigious"
+    },
+    {
+      "question": "The meeting had been _____ ed beyond its natural endpoint by the inability to reach the decision that would have ended it \u2014 each attempt to close producing a new objection that required a new discussion, in a loop that the agenda couldn't contain.",
+      "choices": [
+        "Opulent",
+        "Lambast",
+        "Depravity",
+        "Prolong"
+      ],
+      "correctIndex": 3,
+      "definition": "to extend the duration of something; to lengthen in time",
+      "word": "prolong",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aspire most nearly means:",
+      "choices": [
+        "Deserving praise; worthy of approval or admiration",
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To direct one's hopes and ambitions toward achieving something",
+        "Of or relating to motion; characterized by movement and activity"
+      ],
+      "correctIndex": 2,
+      "definition": "to direct one's hopes and ambitions toward achieving something",
+      "word": "aspire"
+    },
+    {
+      "question": "The essay argues that _____ behavior that goes unrewarded is either eventually extinguished or elevated to principle \u2014 people either stop doing it or make it part of their identity in a way that doesn't depend on the reward.",
+      "choices": [
+        "Boorish",
+        "Kinetic",
+        "Commendable",
+        "Induce"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving praise; worthy of approval or admiration",
+      "word": "commendable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Culpable most nearly means:",
+      "choices": [
+        "Deserving blame or censure; responsible for a fault or wrong",
+        "Sparing and economical in the use of money or resources; thrifty",
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 0,
+      "definition": "deserving blame or censure; responsible for a fault or wrong",
+      "word": "culpable"
+    },
+    {
+      "question": "The essay argues that the ability to _____ is not just a social virtue but a cognitive one \u2014 the capacity to construct an accurate model of another person's experience being a form of intelligence that standard assessments don't capture.",
+      "choices": [
+        "Lambast",
+        "Empathize",
+        "Culpable",
+        "Commendable"
+      ],
+      "correctIndex": 1,
+      "definition": "to understand and share the feelings of another; to identify with someone else's situation",
+      "word": "empathize",
+      "contextVariant": 2
+    },
+    {
+      "question": "Fawn most nearly means:",
+      "choices": [
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To seek approval through flattery or excessive eagerness to please",
+        "To succeed in persuading someone; to bring about or give rise to",
+        "To direct one's hopes and ambitions toward achieving something"
+      ],
+      "correctIndex": 1,
+      "definition": "to seek approval through flattery or excessive eagerness to please",
+      "word": "fawn"
+    },
+    {
+      "question": "The essay distinguishes _____ from miserly \u2014 the _____ person avoids waste because resources are finite and their use has consequences; the miserly person avoids expenditure regardless of consequence, as an end in itself.",
+      "choices": [
+        "Corroborate",
+        "Depravity",
+        "Opulent",
+        "Frugal"
+      ],
+      "correctIndex": 3,
+      "definition": "sparing and economical in the use of money or resources; thrifty",
+      "word": "frugal",
+      "contextVariant": 2
+    },
+    {
+      "question": "Impede most nearly means:",
+      "choices": [
+        "Ostentatiously rich and luxurious; wealthy and lavish",
+        "To direct one's hopes and ambitions toward achieving something",
+        "To understand and share the feelings of another; to identify with someone else's situation",
+        "To obstruct or hinder progress; to delay or prevent"
+      ],
+      "correctIndex": 3,
+      "definition": "to obstruct or hinder progress; to delay or prevent",
+      "word": "impede"
+    },
+    {
+      "question": "The essay examines _____ display not as excess but as signal \u2014 the function of visible luxury being to communicate status in ways that are legible to the intended audience and deliberately illegible to others.",
+      "choices": [
+        "Torpor",
+        "Opulent",
+        "Empathize",
+        "Lambast"
+      ],
+      "correctIndex": 1,
+      "definition": "ostentatiously rich and luxurious; wealthy and lavish",
+      "word": "opulent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Persistent most nearly means:",
+      "choices": [
+        "A state of physical or mental inactivity; lethargy or sluggishness",
+        "A mass or mixture of various things collected or grouped together",
+        "Moral corruption; wickedness or extreme immorality",
+        "Continuing firmly despite difficulty or opposition; not giving up"
+      ],
+      "correctIndex": 3,
+      "definition": "continuing firmly despite difficulty or opposition; not giving up",
+      "word": "persistent"
+    },
+    {
+      "question": "The essay examines institutional _____ \u2014 the specific quality of organizations in which people are present and not engaged \u2014 as a condition more damaging than active dysfunction, because active dysfunction is at least legible.",
+      "choices": [
+        "Empathize",
+        "Commendable",
+        "Torpor",
+        "Impede"
+      ],
+      "correctIndex": 2,
+      "definition": "a state of physical or mental inactivity; lethargy or sluggishness",
+      "word": "torpor",
+      "contextVariant": 2
+    }
+  ]
+}

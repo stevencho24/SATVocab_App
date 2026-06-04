@@ -41,6 +41,10 @@ final class UserProgress: ObservableObject {
     /// Consecutive days the user completed a lesson (0–7); resets if a day is missed.
     @Published var streakCount: Int
 
+    /// Session-only debug flag. When true, all lesson circles are tappable and tapping
+    /// a circle marks all days up to it as complete. Resets to false when the app is killed.
+    @Published var debugModeEnabled: Bool = false
+
     /// Last calendar day (start of day) when a lesson was completed; used for consecutive-day streak.
     private var lastLessonCompletionDate: Date?
 
@@ -86,6 +90,13 @@ final class UserProgress: ObservableObject {
         }
         let ids = UserDefaults.standard.array(forKey: kAudioCompletedIds) as? [Int] ?? []
         self.audioCompletedLessonIds = Set(ids)
+    }
+
+    /// Debug only: instantly mark all days up to and including `index` as complete.
+    /// Does not modify streak or last-completion date.
+    func jumpToDay(_ index: Int) {
+        circlesCompleted = index + 1
+        save()
     }
 
     func completeLesson() {

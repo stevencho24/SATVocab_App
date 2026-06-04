@@ -1,0 +1,380 @@
+{
+  "day": 12,
+  "questions": [
+    {
+      "question": "Adroit most nearly means:",
+      "choices": [
+        "Wise and discerning; shrewd",
+        "Foreign; strikingly unusual",
+        "Too great or sacred to be expressed in words",
+        "Clever and skillful in action"
+      ],
+      "correctIndex": 3,
+      "definition": "clever and skillful in action",
+      "word": "adroit"
+    },
+    {
+      "question": "Standing on the South Rim at dawn, she tried to describe an almost ______ beauty—layered reds breathing through mist—that her phone's panorama kept flattening into postcard noise.",
+      "choices": [
+        "Ineffable",
+        "Sagacious",
+        "Exotic",
+        "Detractor"
+      ],
+      "correctIndex": 0,
+      "definition": "too great or sacred to be expressed in words",
+      "word": "ineffable",
+      "contextVariant": 1
+    },
+    {
+      "question": "After months of zoning fights and grant writing, the mutual-aid group finally produced ______ results: a signed pantry lease, industrial shelving, and freezers humming with donated produce.",
+      "choices": [
+        "Pedestrian",
+        "Ineffable",
+        "Adroit",
+        "Tangible"
+      ],
+      "correctIndex": 3,
+      "definition": "capable of being touched; real",
+      "word": "tangible",
+      "contextVariant": 1
+    },
+    {
+      "question": "Signed on neutral ground, the river treaty established fragile ______ between the former rivals, who pledged to resolve border skirmishes through arbitration instead of artillery duels.",
+      "choices": [
+        "Sagacious",
+        "Ineffable",
+        "Concord",
+        "Exotic"
+      ],
+      "correctIndex": 2,
+      "definition": "agreement or harmony between people or things",
+      "word": "concord",
+      "contextVariant": 1
+    },
+    {
+      "question": "Exotic most nearly means:",
+      "choices": [
+        "Foreign; strikingly unusual",
+        "One who belittles or disparages",
+        "Absurd; ridiculous",
+        "Agreement or harmony between people or things"
+      ],
+      "correctIndex": 0,
+      "definition": "foreign; strikingly unusual",
+      "word": "exotic"
+    },
+    {
+      "question": "Pedestrian most nearly means:",
+      "choices": [
+        "Too great or sacred to be expressed in words",
+        "Foreign; strikingly unusual",
+        "Wise and discerning; shrewd",
+        "Ordinary; lacking imagination"
+      ],
+      "correctIndex": 3,
+      "definition": "ordinary; lacking imagination",
+      "word": "pedestrian"
+    },
+    {
+      "question": "Facing a stack of zeroes, the eighth grader insisted his homework had vanished into another parallel dimension, a claim so ______ that even the stern teacher snorted before assigning detention.",
+      "choices": [
+        "Sagacious",
+        "Ludicrous",
+        "Flagrant",
+        "Detractor"
+      ],
+      "correctIndex": 1,
+      "definition": "absurd; ridiculous",
+      "word": "ludicrous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Flagrant most nearly means:",
+      "choices": [
+        "Absurd; ridiculous",
+        "Wise and discerning; shrewd",
+        "Obviously offensive; glaring",
+        "One who belittles or disparages"
+      ],
+      "correctIndex": 2,
+      "definition": "obviously offensive; glaring",
+      "word": "flagrant"
+    },
+    {
+      "question": "On the first day of trial, the ______ federal judge saw through the defendant's alibi and asked one quiet timeline question that made the lie unravel without her raising her voice.",
+      "choices": [
+        "Sagacious",
+        "Concord",
+        "Ineffable",
+        "Adroit"
+      ],
+      "correctIndex": 0,
+      "definition": "wise and discerning; shrewd",
+      "word": "sagacious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Detractor most nearly means:",
+      "choices": [
+        "Clever and skillful in action",
+        "Agreement or harmony between people or things",
+        "One who belittles or disparages",
+        "Obviously offensive; glaring"
+      ],
+      "correctIndex": 2,
+      "definition": "one who belittles or disparages",
+      "word": "detractor"
+    },
+    {
+      "question": "High school coaches who let ace pitchers skip warm-ups ignore how ______ that habit can be: the cumulative strain often surfaces as ligament tears before midsummer travel ball.",
+      "choices": [
+        "Churlish",
+        "Euphemism",
+        "Detrimental",
+        "Ludicrous"
+      ],
+      "correctIndex": 2,
+      "definition": "harmful; causing damage",
+      "word": "detrimental",
+      "contextVariant": 3
+    },
+    {
+      "question": "Broadcast live, the CEO's apology felt calculated to ______ the junior intern publicly, forcing her to accept blame for a forecasting error her director had quietly approved.",
+      "choices": [
+        "Abase",
+        "Acquiesce",
+        "Despot",
+        "Morbid"
+      ],
+      "correctIndex": 0,
+      "definition": "to lower in rank, prestige, or self-respect",
+      "word": "abase",
+      "contextVariant": 3
+    },
+    {
+      "question": "Rancorous most nearly means:",
+      "choices": [
+        "Unhealthily fixated on death or unpleasant topics",
+        "Characterized by bitter resentment",
+        "Serious and dignified; formal",
+        "Unable to exist or work together"
+      ],
+      "correctIndex": 1,
+      "definition": "characterized by bitter resentment",
+      "word": "rancorous"
+    },
+    {
+      "question": "Emulate most nearly means:",
+      "choices": [
+        "A ruler with absolute, often cruel power",
+        "To grasp mentally; understand fully",
+        "Self-satisfied to a fault; smug",
+        "To imitate with effort to equal or surpass"
+      ],
+      "correctIndex": 3,
+      "definition": "to imitate with effort to equal or surpass",
+      "word": "emulate"
+    },
+    {
+      "question": "After the accident, he gave the widow a ______ promise to finish her husband's community garden project, treating the small favor like a binding oath rather than weekend charity.",
+      "choices": [
+        "Euphemism",
+        "Solemn",
+        "Abase",
+        "Acquiesce"
+      ],
+      "correctIndex": 1,
+      "definition": "serious and dignified; formal",
+      "word": "solemn",
+      "contextVariant": 3
+    },
+    {
+      "question": "Waiting on a frayed mooring line, off-duty sailors swapped ______ sea stories on the pier, laughing loudly enough to startle sleeping gulls and scandalize tourists buying postcards.",
+      "choices": [
+        "Despot",
+        "Detrimental",
+        "Emulate",
+        "Ribald"
+      ],
+      "correctIndex": 3,
+      "definition": "humorously coarse or irreverent",
+      "word": "ribald",
+      "contextVariant": 2
+    },
+    {
+      "question": "Jubilation most nearly means:",
+      "choices": [
+        "Self-satisfied to a fault; smug",
+        "Great joy and celebration",
+        "Wise and discerning; shrewd",
+        "Unable to exist or work together"
+      ],
+      "correctIndex": 1,
+      "definition": "great joy and celebration",
+      "word": "jubilation"
+    },
+    {
+      "question": "After whispered rumors of a palace coup, the aging ______ ordered mass arrests of officers and students alike, trusting terror to keep barracks loyal when paychecks arrived late.",
+      "choices": [
+        "Despot",
+        "Solemn",
+        "Tangible",
+        "Divergent"
+      ],
+      "correctIndex": 0,
+      "definition": "a ruler with absolute, often cruel power",
+      "word": "despot",
+      "contextVariant": 2
+    },
+    {
+      "question": "Subsidize most nearly means:",
+      "choices": [
+        "To support financially, often by a government",
+        "Self-satisfied to a fault; smug",
+        "Serious and dignified; formal",
+        "Clever and skillful in action"
+      ],
+      "correctIndex": 0,
+      "definition": "to support financially, often by a government",
+      "word": "subsidize"
+    },
+    {
+      "question": "Facing pressure from the campaign manager, she would not ______ to a demand that she apologize for reporting accurate—if politically painful—turnout numbers verified by county clerks.",
+      "choices": [
+        "Complacent",
+        "Acquiesce",
+        "Churlish",
+        "Detrimental"
+      ],
+      "correctIndex": 1,
+      "definition": "to accept or agree without protest",
+      "word": "acquiesce",
+      "contextVariant": 2
+    },
+    {
+      "question": "On RateMyProfessor, undergraduates complained that the logician's dad jokes were as ______ as his lectures on modal logic, leaving the class laughing nervously without understanding the punchlines.",
+      "choices": [
+        "Abstruse",
+        "Pedestrian",
+        "Flagrant",
+        "Rancorous"
+      ],
+      "correctIndex": 0,
+      "definition": "hard to understand; obscure",
+      "word": "abstruse",
+      "contextVariant": 3
+    },
+    {
+      "question": "Divergent most nearly means:",
+      "choices": [
+        "Moving apart; differing from a standard",
+        "Ordinary; lacking imagination",
+        "Agreement or harmony between people or things",
+        "Great joy and celebration"
+      ],
+      "correctIndex": 0,
+      "definition": "moving apart; differing from a standard",
+      "word": "divergent"
+    },
+    {
+      "question": "Churlish most nearly means:",
+      "choices": [
+        "Rude; mean-spirited",
+        "Capable of being touched; real",
+        "Great joy and celebration",
+        "Self-satisfied to a fault; smug"
+      ],
+      "correctIndex": 0,
+      "definition": "rude; mean-spirited",
+      "word": "churlish"
+    },
+    {
+      "question": "In the obituary drafted for the morning paper, the hospital chaplain supplied the gentle ______ 'passed peacefully,' though the family privately acknowledged the ICU death had been anything but tranquil.",
+      "choices": [
+        "Euphemism",
+        "Emulate",
+        "Sagacious",
+        "Subsidize"
+      ],
+      "correctIndex": 0,
+      "definition": "a mild or indirect word substituted for a harsh one",
+      "word": "euphemism",
+      "contextVariant": 3
+    },
+    {
+      "question": "The rushed district-wide OS update proved ______ with aging label printers, bricking devices in school nurses' offices the same week immunization records were due to the state.",
+      "choices": [
+        "Incompatible",
+        "Pedestrian",
+        "Abstruse",
+        "Despot"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to exist or work together",
+      "word": "incompatible",
+      "contextVariant": 2
+    },
+    {
+      "question": "Morbid most nearly means:",
+      "choices": [
+        "Clever and skillful in action",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Ordinary; lacking imagination",
+        "Capable of being touched; real"
+      ],
+      "correctIndex": 1,
+      "definition": "unhealthily fixated on death or unpleasant topics",
+      "word": "morbid"
+    },
+    {
+      "question": "Complacent most nearly means:",
+      "choices": [
+        "Serious and dignified; formal",
+        "Rapid increase in number or spread",
+        "Self-satisfied to a fault; smug",
+        "Rude; mean-spirited"
+      ],
+      "correctIndex": 2,
+      "definition": "self-satisfied to a fault; smug",
+      "word": "complacent"
+    },
+    {
+      "question": "After several YouTube stunts buzzed passenger jets, the ______ of hobby drones near hub airports forced regulators to redraw no-fly corridors and mandate remote ID transponders.",
+      "choices": [
+        "Proliferation",
+        "Exotic",
+        "Tangible",
+        "Rancorous"
+      ],
+      "correctIndex": 0,
+      "definition": "rapid increase in number or spread",
+      "word": "proliferation",
+      "contextVariant": 2
+    },
+    {
+      "question": "Comprehend most nearly means:",
+      "choices": [
+        "Great joy and celebration",
+        "Capable of being touched; real",
+        "Wise and discerning; shrewd",
+        "To grasp mentally; understand fully"
+      ],
+      "correctIndex": 3,
+      "definition": "to grasp mentally; understand fully",
+      "word": "comprehend"
+    },
+    {
+      "question": "Ingenuous most nearly means:",
+      "choices": [
+        "To support financially, often by a government",
+        "To lower in rank, prestige, or self-respect",
+        "Obviously offensive; glaring",
+        "Innocent or naive; frank"
+      ],
+      "correctIndex": 3,
+      "definition": "innocent or naive; frank",
+      "word": "ingenuous"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 8,
+  "questions": [
+    {
+      "question": "Connoisseur most nearly means:",
+      "choices": [
+        "Very attentive to detail; hard to please",
+        "Requiring much effort; painstaking",
+        "Great depth of meaning or insight",
+        "An expert judge in matters of taste"
+      ],
+      "correctIndex": 3,
+      "definition": "an expert judge in matters of taste",
+      "word": "connoisseur"
+    },
+    {
+      "question": "Fastidious most nearly means:",
+      "choices": [
+        "Enthusiastic public praise",
+        "Very attentive to detail; hard to please",
+        "Great depth of meaning or insight",
+        "Requiring much effort; painstaking"
+      ],
+      "correctIndex": 1,
+      "definition": "very attentive to detail; hard to please",
+      "word": "fastidious"
+    },
+    {
+      "question": "During the audit crunch, Medicaid data entry became a ______ task that required ten-hour shifts of careful typing, because a single transposed digit could delay a patient's coverage for weeks.",
+      "choices": [
+        "Cohesive",
+        "Fluid",
+        "Laconic",
+        "Laborious"
+      ],
+      "correctIndex": 3,
+      "definition": "requiring much effort; painstaking",
+      "word": "laborious",
+      "contextVariant": 1
+    },
+    {
+      "question": "After two failed prototypes and a public demo disaster, the engineering team remained surprisingly ______, sticking together long enough to present a single, united recovery plan to a skeptical board.",
+      "choices": [
+        "Undermine",
+        "Cohesive",
+        "Fastidious",
+        "Laborious"
+      ],
+      "correctIndex": 1,
+      "definition": "forming a united whole; sticking together",
+      "word": "cohesive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Acclaim most nearly means:",
+      "choices": [
+        "To weaken gradually or secretly",
+        "Using very few words",
+        "Excessively eager to please or obey",
+        "Enthusiastic public praise"
+      ],
+      "correctIndex": 3,
+      "definition": "enthusiastic public praise",
+      "word": "acclaim"
+    },
+    {
+      "question": "Weeks before the first debate, constant rumors on social feeds began to ______ the candidate's support, chipping away at trust among suburban swing voters who had once been enthusiastic.",
+      "choices": [
+        "Undermine",
+        "Fastidious",
+        "Obsequious",
+        "Laborious"
+      ],
+      "correctIndex": 0,
+      "definition": "to weaken gradually or secretly",
+      "word": "undermine",
+      "contextVariant": 1
+    },
+    {
+      "question": "Obsequious most nearly means:",
+      "choices": [
+        "Smooth and flowing; able to change readily",
+        "Forming a united whole; sticking together",
+        "Great depth of meaning or insight",
+        "Excessively eager to please or obey"
+      ],
+      "correctIndex": 3,
+      "definition": "excessively eager to please or obey",
+      "word": "obsequious"
+    },
+    {
+      "question": "At the tense press conference, when reporters asked why he had resigned, the commissioner gave a ______ answer—just two flat words—and walked offstage without elaborating.",
+      "choices": [
+        "Laconic",
+        "Profundity",
+        "Acclaim",
+        "Obsequious"
+      ],
+      "correctIndex": 0,
+      "definition": "using very few words",
+      "word": "laconic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Fluid most nearly means:",
+      "choices": [
+        "Using very few words",
+        "Smooth and flowing; able to change readily",
+        "Very attentive to detail; hard to please",
+        "Excessively eager to please or obey"
+      ],
+      "correctIndex": 1,
+      "definition": "smooth and flowing; able to change readily",
+      "word": "fluid"
+    },
+    {
+      "question": "In literary circles, readers admired the quiet ______ of her quarterly essays, which explored abortion law, elder care, and military service with moral depth rare in short-form journalism.",
+      "choices": [
+        "Laborious",
+        "Profundity",
+        "Connoisseur",
+        "Laconic"
+      ],
+      "correctIndex": 1,
+      "definition": "great depth of meaning or insight",
+      "word": "profundity",
+      "contextVariant": 1
+    },
+    {
+      "question": "Altercation most nearly means:",
+      "choices": [
+        "A noisy quarrel or fight",
+        "To weaken gradually or secretly",
+        "An expert judge in matters of taste",
+        "Deception by trickery; dishonest maneuvering"
+      ],
+      "correctIndex": 0,
+      "definition": "a noisy quarrel or fight",
+      "word": "altercation"
+    },
+    {
+      "question": "Critics panned the horror sequel as ______; the same jump scares appeared in every scene.",
+      "choices": [
+        "Defame",
+        "Hinder",
+        "Laborious",
+        "Banal"
+      ],
+      "correctIndex": 3,
+      "definition": "dull and unoriginal; commonplace",
+      "word": "banal",
+      "contextVariant": 2
+    },
+    {
+      "question": "Propitiate most nearly means:",
+      "choices": [
+        "To grow together or unite into one body or group",
+        "Deception by trickery; dishonest maneuvering",
+        "Dull and unoriginal; commonplace",
+        "To win someone's favor; appease"
+      ],
+      "correctIndex": 3,
+      "definition": "to win someone's favor; appease",
+      "word": "propitiate"
+    },
+    {
+      "question": "Hinder most nearly means:",
+      "choices": [
+        "Smooth and flowing; able to change readily",
+        "Dull and unoriginal; commonplace",
+        "To slow down or obstruct",
+        "To attack the reputation of; slander"
+      ],
+      "correctIndex": 2,
+      "definition": "to slow down or obstruct",
+      "word": "hinder"
+    },
+    {
+      "question": "Chicanery most nearly means:",
+      "choices": [
+        "Deception by trickery; dishonest maneuvering",
+        "Smooth and flowing; able to change readily",
+        "To win someone's favor; appease",
+        "Using very few words"
+      ],
+      "correctIndex": 0,
+      "definition": "deception by trickery; dishonest maneuvering",
+      "word": "chicanery"
+    },
+    {
+      "question": "Precursor most nearly means:",
+      "choices": [
+        "Dull and unoriginal; commonplace",
+        "Something that comes before and signals what follows",
+        "Smooth and flowing; able to change readily",
+        "Very attentive to detail; hard to please"
+      ],
+      "correctIndex": 1,
+      "definition": "something that comes before and signals what follows",
+      "word": "precursor"
+    },
+    {
+      "question": "Her ______ feedback stung, but it fixed the flaw investors would have noticed anyway.",
+      "choices": [
+        "Defame",
+        "Candid",
+        "Coalesce",
+        "Obsequious"
+      ],
+      "correctIndex": 1,
+      "definition": "frank; straightforward",
+      "word": "candid",
+      "contextVariant": 2
+    },
+    {
+      "question": "He sued the blogger who tried to ______ him with anonymous accusations about his business deals.",
+      "choices": [
+        "Altercation",
+        "Fastidious",
+        "Cohesive",
+        "Defame"
+      ],
+      "correctIndex": 3,
+      "definition": "to attack the reputation of; slander",
+      "word": "defame",
+      "contextVariant": 2
+    },
+    {
+      "question": "His ______ quest to ban all cars downtown won applause online but few council votes.",
+      "choices": [
+        "Coalesce",
+        "Cohesive",
+        "Quixotic",
+        "Propitiate"
+      ],
+      "correctIndex": 2,
+      "definition": "exceedingly idealistic; impractical",
+      "word": "quixotic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Droplets on the window would ______ into streaks whenever the bus turned into the rain.",
+      "choices": [
+        "Cohesive",
+        "Fastidious",
+        "Undermine",
+        "Coalesce"
+      ],
+      "correctIndex": 3,
+      "definition": "to grow together or unite into one body or group",
+      "word": "coalesce",
+      "contextVariant": 2
+    }
+  ]
+}

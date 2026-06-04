@@ -1,0 +1,630 @@
+{
+  "day": 98,
+  "questions": [
+    {
+      "question": "Abolish most nearly means:",
+      "choices": [
+        "Of great importance or significance, especially regarding a decision or event",
+        "To prosper and flourish; to grow vigorously",
+        "To formally put an end to a system, practice, or institution",
+        "To express contempt for; to ridicule or mock"
+      ],
+      "correctIndex": 2,
+      "definition": "to formally put an end to a system, practice, or institution",
+      "word": "abolish"
+    },
+    {
+      "question": "She had spent her career _____ izing the field's achievements rather than her own, which had produced an institution with a strong reputation and a founder who was not the person the institution reminded people of.",
+      "choices": [
+        "Aggrandize",
+        "Trenchant",
+        "Antipathy",
+        "Demolish"
+      ],
+      "correctIndex": 0,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize",
+      "contextVariant": 5
+    },
+    {
+      "question": "Alleviate most nearly means:",
+      "choices": [
+        "An extensive and destructive fire; a large-scale conflict",
+        "To make a problem or suffering less severe; to relieve",
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "Able to be heard; loud enough to be perceived"
+      ],
+      "correctIndex": 1,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate"
+    },
+    {
+      "question": "Her _____ to the process \u2014 the specific discomfort with the required steps, not with the outcome they were intended to produce \u2014 was a useful signal that she was solving the wrong problem and should reframe what she was trying to achieve.",
+      "choices": [
+        "Irreverent",
+        "Integrate",
+        "Dilapidated",
+        "Antipathy"
+      ],
+      "correctIndex": 3,
+      "definition": "a deep-seated feeling of aversion or dislike",
+      "word": "antipathy",
+      "contextVariant": 3
+    },
+    {
+      "question": "Attenuate most nearly means:",
+      "choices": [
+        "Active at night; occurring during the night",
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "Relevant or applicable to a particular matter",
+        "To reduce in strength, force, or value; to weaken"
+      ],
+      "correctIndex": 3,
+      "definition": "to reduce in strength, force, or value; to weaken",
+      "word": "attenuate"
+    },
+    {
+      "question": "She made her dissatisfaction _____ by the specific sounds she made that were not words \u2014 the intake of breath, the slight sharpness of the exhalation \u2014 in a register that the room could not acknowledge because nobody had said anything.",
+      "choices": [
+        "Eradicate",
+        "Momentous",
+        "Audible",
+        "Indifferent"
+      ],
+      "correctIndex": 2,
+      "definition": "able to be heard; loud enough to be perceived",
+      "word": "audible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Austere most nearly means:",
+      "choices": [
+        "Having no particular interest or sympathy; not concerned",
+        "Severe in manner; plain and simple without adornment",
+        "Of great importance or significance, especially regarding a decision or event",
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action"
+      ],
+      "correctIndex": 1,
+      "definition": "severe in manner; plain and simple without adornment",
+      "word": "austere"
+    },
+    {
+      "question": "The _____ nation's demands exceeded what any reasonable negotiation could produce, which was either a negotiating position or a signal that the demands weren't intended to be negotiated \u2014 and the distinction mattered enormously for how the other side should respond.",
+      "choices": [
+        "Pertinent",
+        "Dilapidated",
+        "Belligerent",
+        "Antipathy"
+      ],
+      "correctIndex": 2,
+      "definition": "hostile and aggressive; engaged in a state of war or conflict",
+      "word": "belligerent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Bombastic most nearly means:",
+      "choices": [
+        "To combine parts into a whole; to bring groups into equal membership in society",
+        "High-sounding language with little meaning; inflated and pretentious",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "To fill something up again; to restore a supply"
+      ],
+      "correctIndex": 1,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic"
+    },
+    {
+      "question": "She communicated with _____ in writing and at length in person, a combination that made her emails unusually efficient and her meetings unusually informative \u2014 each medium calibrated to what it was actually good for.",
+      "choices": [
+        "Repercussion",
+        "Efficacious",
+        "Brevity",
+        "Replenish"
+      ],
+      "correctIndex": 2,
+      "definition": "conciseness and exactness of expression; shortness of time",
+      "word": "brevity",
+      "contextVariant": 4
+    },
+    {
+      "question": "Concession most nearly means:",
+      "choices": [
+        "Relevant or applicable to a particular matter",
+        "Obtained or done by deception; deliberately misleading",
+        "A thing granted or yielded; an admission that something is true",
+        "Lacking flavor or vigor; dull and uninteresting"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession"
+    },
+    {
+      "question": "She arrived to find a _____ \u2014 not the meeting she had scheduled but a crisis that had developed since she had left, involving people she had not expected and a situation that required immediate decisions she had not prepared.",
+      "choices": [
+        "Pertinent",
+        "Eradicate",
+        "Mendacious",
+        "Conflagration"
+      ],
+      "correctIndex": 3,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration",
+      "contextVariant": 5
+    },
+    {
+      "question": "Deficit most nearly means:",
+      "choices": [
+        "Successful in producing the desired result; effective",
+        "An amount by which something falls short; a shortfall",
+        "To use up or exhaust a supply or resource",
+        "Deceitful and two-faced; saying one thing while intending another"
+      ],
+      "correctIndex": 1,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit"
+    },
+    {
+      "question": "The interviewer _____ ed the prepared narrative in the first ten minutes \u2014 not aggressively, just by asking specific questions the narrative had not provided for \u2014 and the interview became something other than what either party had expected.",
+      "choices": [
+        "Spate",
+        "Demolish",
+        "Audible",
+        "Pertinent"
+      ],
+      "correctIndex": 1,
+      "definition": "to pull or knock down a building; to overwhelmingly defeat",
+      "word": "demolish",
+      "contextVariant": 4
+    },
+    {
+      "question": "Deplete most nearly means:",
+      "choices": [
+        "To fill something up again; to restore a supply",
+        "To use up or exhaust a supply or resource",
+        "Conciseness and exactness of expression; shortness of time",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 1,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete"
+    },
+    {
+      "question": "The critics who _____ d the artist's early work were not wrong about the work \u2014 it was, in fact, derivative \u2014 but they were wrong about the artist, who had used the early work as preparation for work the critics would subsequently celebrate.",
+      "choices": [
+        "Predilection",
+        "Repercussion",
+        "Deride",
+        "Litigious"
+      ],
+      "correctIndex": 2,
+      "definition": "to express contempt for; to ridicule or mock",
+      "word": "deride",
+      "contextVariant": 4
+    },
+    {
+      "question": "Desiccate most nearly means:",
+      "choices": [
+        "To increase the power or status of; to make appear greater than is the case",
+        "To remove moisture from; to make completely dry",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "A preference or special liking for something"
+      ],
+      "correctIndex": 1,
+      "definition": "to remove moisture from; to make completely dry",
+      "word": "desiccate"
+    },
+    {
+      "question": "She found the _____ apartment charming in the specific way that people find _____ things charming when they are not responsible for the _____ ness \u2014 the peeling paint and the sagging floor were her aesthetic experience and someone else's maintenance problem.",
+      "choices": [
+        "Dilapidated",
+        "Recrimination",
+        "Listless",
+        "Irreverent"
+      ],
+      "correctIndex": 0,
+      "definition": "in a state of disrepair or ruin through neglect",
+      "word": "dilapidated",
+      "contextVariant": 4
+    },
+    {
+      "question": "Diminutive most nearly means:",
+      "choices": [
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "Active at night; occurring during the night",
+        "To use up or exhaust a supply or resource"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely or unusually small; denoting a word implying smallness",
+      "word": "diminutive"
+    },
+    {
+      "question": "He found the _____ quality of the press release striking \u2014 it disclosed the minimum required by regulation, described the problem in language calibrated to minimize alarm, and placed the responsibility in locations the reader would struggle to identify.",
+      "choices": [
+        "Insipid",
+        "Attenuate",
+        "Duplicitous",
+        "Repeal"
+      ],
+      "correctIndex": 2,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Efficacious most nearly means:",
+      "choices": [
+        "Able to be heard; loud enough to be perceived",
+        "Successful in producing the desired result; effective",
+        "A deep-seated feeling of aversion or dislike",
+        "Excessively greedy, especially in eating and drinking"
+      ],
+      "correctIndex": 1,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious"
+    },
+    {
+      "question": "The analogy was used to _____ the abstract principle for an audience that hadn't encountered it before \u2014 the concrete case making visible the structure that the abstract version described without making accessible.",
+      "choices": [
+        "Indifferent",
+        "Mendacious",
+        "Elucidate",
+        "Predilection"
+      ],
+      "correctIndex": 2,
+      "definition": "to make something clear; to explain or clarify",
+      "word": "elucidate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Eradicate most nearly means:",
+      "choices": [
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "To destroy completely; to put an end to",
+        "In a state of disrepair or ruin through neglect"
+      ],
+      "correctIndex": 2,
+      "definition": "to destroy completely; to put an end to",
+      "word": "eradicate"
+    },
+    {
+      "question": "The _____ account of the events was assembled from facts \u2014 each incident accurately described \u2014 arranged in a sequence that implied a cause-and-effect relationship that the actual sequence didn't support.",
+      "choices": [
+        "Fraudulent",
+        "Variegated",
+        "Qualification",
+        "Brevity"
+      ],
+      "correctIndex": 0,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Gluttonous most nearly means:",
+      "choices": [
+        "A deep-seated feeling of aversion or dislike",
+        "Excessively greedy, especially in eating and drinking",
+        "Of great importance or significance, especially regarding a decision or event",
+        "Not telling the truth; lying"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous"
+    },
+    {
+      "question": "She was _____ to the controversy \u2014 not strategically uninvested, actually genuinely uninterested \u2014 in a way that confused people who assumed the controversy must matter to everyone it touched.",
+      "choices": [
+        "Thrive",
+        "Indifferent",
+        "Fraudulent",
+        "Proximity"
+      ],
+      "correctIndex": 1,
+      "definition": "having no particular interest or sympathy; not concerned",
+      "word": "indifferent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Insipid most nearly means:",
+      "choices": [
+        "Suave, courteous, and refined in manner",
+        "Extremely or unusually small; denoting a word implying smallness",
+        "An amount by which something falls short; a shortfall",
+        "Lacking flavor or vigor; dull and uninteresting"
+      ],
+      "correctIndex": 3,
+      "definition": "lacking flavor or vigor; dull and uninteresting",
+      "word": "insipid"
+    },
+    {
+      "question": "The recommendation was to _____ the two systems rather than run them in parallel \u2014 the maintenance cost of the parallel systems exceeding the transition cost of the _____ ation, a calculation the stakeholders in each system disputed.",
+      "choices": [
+        "Integrate",
+        "Misanthrope",
+        "Recrimination",
+        "Desiccate"
+      ],
+      "correctIndex": 0,
+      "definition": "to combine parts into a whole; to bring groups into equal membership in society",
+      "word": "integrate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Irreverent most nearly means:",
+      "choices": [
+        "An extensive and destructive fire; a large-scale conflict",
+        "Having no particular interest or sympathy; not concerned",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "Showing a lack of respect for people or things normally treated with deference"
+      ],
+      "correctIndex": 3,
+      "definition": "showing a lack of respect for people or things normally treated with deference",
+      "word": "irreverent"
+    },
+    {
+      "question": "The student was not disruptive \u2014 not resistant, not hostile \u2014 just _____ in a way that the teacher found harder to address than active disengagement, because there was nothing to respond to.",
+      "choices": [
+        "Proximity",
+        "Listless",
+        "Elucidate",
+        "Litigious"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless",
+      "contextVariant": 5
+    },
+    {
+      "question": "Litigious most nearly means:",
+      "choices": [
+        "Prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "A person who dislikes and distrusts other people generally",
+        "Marked with irregular patches of different colors; showing variety or diversity"
+      ],
+      "correctIndex": 0,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious"
+    },
+    {
+      "question": "He was _____ about small things in a pattern that made his accounts of large things unreliable \u2014 not because the large things were necessarily false but because the small lies had removed the ability to take any unverified claim at face value.",
+      "choices": [
+        "Oblige",
+        "Mendacious",
+        "Gluttonous",
+        "Repercussion"
+      ],
+      "correctIndex": 1,
+      "definition": "not telling the truth; lying",
+      "word": "mendacious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Misanthrope most nearly means:",
+      "choices": [
+        "Successful in producing the desired result; effective",
+        "Severe in manner; plain and simple without adornment",
+        "A person who dislikes and distrusts other people generally",
+        "An amount by which something falls short; a shortfall"
+      ],
+      "correctIndex": 2,
+      "definition": "a person who dislikes and distrusts other people generally",
+      "word": "misanthrope"
+    },
+    {
+      "question": "The _____ quality of the occasion was communicated by the people present before it was communicated by the speakers \u2014 the specific quality of attention, the silence with a texture, the awareness that what was happening would be referenced for a long time.",
+      "choices": [
+        "Tranquil",
+        "Indifferent",
+        "Momentous",
+        "Bombastic"
+      ],
+      "correctIndex": 2,
+      "definition": "of great importance or significance, especially regarding a decision or event",
+      "word": "momentous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Nocturnal most nearly means:",
+      "choices": [
+        "In a state of disrepair or ruin through neglect",
+        "To remove moisture from; to make completely dry",
+        "Active at night; occurring during the night",
+        "Deceitful and two-faced; saying one thing while intending another"
+      ],
+      "correctIndex": 2,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal"
+    },
+    {
+      "question": "The law _____ d disclosure even when disclosure was damaging \u2014 the requirement designed precisely for the cases where the incentive to withhold was strongest, which was also where the public interest in disclosure was greatest.",
+      "choices": [
+        "Deficit",
+        "Oblige",
+        "Abolish",
+        "Desiccate"
+      ],
+      "correctIndex": 1,
+      "definition": "to make someone legally or morally bound to do something; to do a service for",
+      "word": "oblige",
+      "contextVariant": 3
+    },
+    {
+      "question": "Pertinent most nearly means:",
+      "choices": [
+        "To make something clear; to explain or clarify",
+        "Relevant or applicable to a particular matter",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort"
+      ],
+      "correctIndex": 1,
+      "definition": "relevant or applicable to a particular matter",
+      "word": "pertinent"
+    },
+    {
+      "question": "His _____ for precision in language made him a useful editor and a difficult conversationalist \u2014 the same attention that improved written work making spoken exchange feel like an exercise in error correction.",
+      "choices": [
+        "Oblige",
+        "Predilection",
+        "Belligerent",
+        "Diminutive"
+      ],
+      "correctIndex": 1,
+      "definition": "a preference or special liking for something",
+      "word": "predilection",
+      "contextVariant": 3
+    },
+    {
+      "question": "Proximity most nearly means:",
+      "choices": [
+        "To make someone legally or morally bound to do something; to do a service for",
+        "Nearness in space, time, or relationship",
+        "Not telling the truth; lying",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 1,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity"
+    },
+    {
+      "question": "The _____ in the contract \u2014 the three subclauses that limited the primary obligation \u2014 were the provisions that mattered in practice and the ones that had received the least attention during negotiation.",
+      "choices": [
+        "Integrate",
+        "Misanthrope",
+        "Qualification",
+        "Litigious"
+      ],
+      "correctIndex": 2,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification",
+      "contextVariant": 5
+    },
+    {
+      "question": "Recrimination most nearly means:",
+      "choices": [
+        "A countercharge or accusation made in response to being accused",
+        "Able to be heard; loud enough to be perceived",
+        "Nearness in space, time, or relationship",
+        "A preference or special liking for something"
+      ],
+      "correctIndex": 0,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination"
+    },
+    {
+      "question": "The _____ of the amendment was the organization's central legislative priority for three years \u2014 consuming lobbying resources, political capital, and staff attention in a campaign that ultimately failed on procedural grounds rather than on the merits.",
+      "choices": [
+        "Spate",
+        "Repeal",
+        "Belligerent",
+        "Urbane"
+      ],
+      "correctIndex": 1,
+      "definition": "to revoke or annul an official law or agreement",
+      "word": "repeal",
+      "contextVariant": 4
+    },
+    {
+      "question": "Repercussion most nearly means:",
+      "choices": [
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "Free from disturbance; calm and peaceful",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "To express contempt for; to ridicule or mock"
+      ],
+      "correctIndex": 0,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion"
+    },
+    {
+      "question": "The aquifer would _____ naturally at a rate that made its current extraction rate unsustainable \u2014 the gap between input and output widening every year, the deficit becoming the baseline for what the next year would begin from.",
+      "choices": [
+        "Replenish",
+        "Deplete",
+        "Deficit",
+        "Tranquil"
+      ],
+      "correctIndex": 0,
+      "definition": "to fill something up again; to restore a supply",
+      "word": "replenish",
+      "contextVariant": 3
+    },
+    {
+      "question": "Spate most nearly means:",
+      "choices": [
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "Lacking flavor or vigor; dull and uninteresting",
+        "Suave, courteous, and refined in manner",
+        "Of great importance or significance, especially regarding a decision or event"
+      ],
+      "correctIndex": 0,
+      "definition": "a large number of similar things coming in quick succession; a sudden flood",
+      "word": "spate"
+    },
+    {
+      "question": "The community had _____ d for three decades and began to decline not when conditions changed externally but when the internal social fabric \u2014 the institutions, the relationships, the shared expectations \u2014 began to unravel.",
+      "choices": [
+        "Variegated",
+        "Alleviate",
+        "Urbane",
+        "Thrive"
+      ],
+      "correctIndex": 3,
+      "definition": "to prosper and flourish; to grow vigorously",
+      "word": "thrive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Tranquil most nearly means:",
+      "choices": [
+        "Able to be heard; loud enough to be perceived",
+        "Deceitful and two-faced; saying one thing while intending another",
+        "Free from disturbance; calm and peaceful",
+        "To express contempt for; to ridicule or mock"
+      ],
+      "correctIndex": 2,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil"
+    },
+    {
+      "question": "His _____ wit had made him the most entertaining person at the conference and the person whose invitations declined after a certain point \u2014 the same quality that made him memorable making him expensive to be near.",
+      "choices": [
+        "Urbane",
+        "Austere",
+        "Brevity",
+        "Trenchant"
+      ],
+      "correctIndex": 3,
+      "definition": "vigorous and incisive in expression; penetratingly sharp",
+      "word": "trenchant",
+      "contextVariant": 4
+    },
+    {
+      "question": "Urbane most nearly means:",
+      "choices": [
+        "Suave, courteous, and refined in manner",
+        "A large number of similar things coming in quick succession; a sudden flood",
+        "To formally put an end to a system, practice, or institution",
+        "Marked with irregular patches of different colors; showing variety or diversity"
+      ],
+      "correctIndex": 0,
+      "definition": "suave, courteous, and refined in manner",
+      "word": "urbane"
+    },
+    {
+      "question": "The _____ responses from the focus group \u2014 ranging from enthusiasm to genuine hostility, with everything in between \u2014 told the team that the product was not yet understood in a consistent way, which was either a problem or an opportunity.",
+      "choices": [
+        "Attenuate",
+        "Variegated",
+        "Gluttonous",
+        "Duplicitous"
+      ],
+      "correctIndex": 1,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 5
+    }
+  ]
+}

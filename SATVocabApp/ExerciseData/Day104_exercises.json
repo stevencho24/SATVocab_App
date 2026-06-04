@@ -1,0 +1,380 @@
+{
+  "day": 104,
+  "questions": [
+    {
+      "question": "Aggrandize most nearly means:",
+      "choices": [
+        "Free from disturbance; calm and peaceful",
+        "To increase the power or status of; to make appear greater than is the case",
+        "A countercharge or accusation made in response to being accused",
+        "To revoke or annul an official law or agreement"
+      ],
+      "correctIndex": 1,
+      "definition": "to increase the power or status of; to make appear greater than is the case",
+      "word": "aggrandize"
+    },
+    {
+      "question": "The essay argues that some suffering cannot be _____ d \u2014 only witnessed \u2014 and that the attempt to _____ what should be witnessed is itself a form of abandonment disguised as assistance.",
+      "choices": [
+        "Alleviate",
+        "Listless",
+        "Qualification",
+        "Gluttonous"
+      ],
+      "correctIndex": 0,
+      "definition": "to make a problem or suffering less severe; to relieve",
+      "word": "alleviate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Audible most nearly means:",
+      "choices": [
+        "Able to be heard; loud enough to be perceived",
+        "To make a problem or suffering less severe; to relieve",
+        "Conciseness and exactness of expression; shortness of time",
+        "In a state of disrepair or ruin through neglect"
+      ],
+      "correctIndex": 0,
+      "definition": "able to be heard; loud enough to be perceived",
+      "word": "audible"
+    },
+    {
+      "question": "The _____ regimen of the training camp \u2014 the specific diet, the specific sleep requirement, the specific restrictions \u2014 had been developed over decades of performance data and was defended on evidence rather than tradition, which made it easier to accept.",
+      "choices": [
+        "Nocturnal",
+        "Repeal",
+        "Austere",
+        "Duplicitous"
+      ],
+      "correctIndex": 2,
+      "definition": "severe in manner; plain and simple without adornment",
+      "word": "austere",
+      "contextVariant": 5
+    },
+    {
+      "question": "Belligerent most nearly means:",
+      "choices": [
+        "Vigorous and incisive in expression; penetratingly sharp",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "Conciseness and exactness of expression; shortness of time"
+      ],
+      "correctIndex": 2,
+      "definition": "hostile and aggressive; engaged in a state of war or conflict",
+      "word": "belligerent"
+    },
+    {
+      "question": "A _____ style in academic writing signals the same thing it signals in political speech: the language is doing work that the argument can't, covering gaps in the substance with volume and register.",
+      "choices": [
+        "Bombastic",
+        "Aggrandize",
+        "Repeal",
+        "Trenchant"
+      ],
+      "correctIndex": 0,
+      "definition": "high-sounding language with little meaning; inflated and pretentious",
+      "word": "bombastic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Brevity most nearly means:",
+      "choices": [
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "Able to be heard; loud enough to be perceived",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Conciseness and exactness of expression; shortness of time"
+      ],
+      "correctIndex": 3,
+      "definition": "conciseness and exactness of expression; shortness of time",
+      "word": "brevity"
+    },
+    {
+      "question": "A _____ in argument is not a defeat \u2014 it is a recalibration of what needs to be defended, which is a sign of intellectual honesty rather than intellectual weakness, and audiences that can tell the difference reward it.",
+      "choices": [
+        "Deficit",
+        "Tranquil",
+        "Deride",
+        "Concession"
+      ],
+      "correctIndex": 3,
+      "definition": "a thing granted or yielded; an admission that something is true",
+      "word": "concession",
+      "contextVariant": 6
+    },
+    {
+      "question": "Conflagration most nearly means:",
+      "choices": [
+        "Successful in producing the desired result; effective",
+        "An extensive and destructive fire; a large-scale conflict",
+        "To use up or exhaust a supply or resource",
+        "To prosper and flourish; to grow vigorously"
+      ],
+      "correctIndex": 1,
+      "definition": "an extensive and destructive fire; a large-scale conflict",
+      "word": "conflagration"
+    },
+    {
+      "question": "A _____ in empathy is not always visible as cruelty \u2014 it is more often visible as a failure to consider how a situation looks from a position other than one's own, which produces decisions that are not malicious and are nonetheless harmful.",
+      "choices": [
+        "Duplicitous",
+        "Variegated",
+        "Deficit",
+        "Deride"
+      ],
+      "correctIndex": 2,
+      "definition": "an amount by which something falls short; a shortfall",
+      "word": "deficit",
+      "contextVariant": 6
+    },
+    {
+      "question": "Demolish most nearly means:",
+      "choices": [
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "An extensive and destructive fire; a large-scale conflict",
+        "A countercharge or accusation made in response to being accused",
+        "An unintended consequence of an action, typically negative and far-reaching"
+      ],
+      "correctIndex": 0,
+      "definition": "to pull or knock down a building; to overwhelmingly defeat",
+      "word": "demolish"
+    },
+    {
+      "question": "A _____ ed immune system doesn't fail dramatically \u2014 it fails gradually, the small infections that a healthy system resolves without intervention now requiring treatment, the margin between function and failure narrowed until there isn't one.",
+      "choices": [
+        "Deplete",
+        "Listless",
+        "Nocturnal",
+        "Belligerent"
+      ],
+      "correctIndex": 0,
+      "definition": "to use up or exhaust a supply or resource",
+      "word": "deplete",
+      "contextVariant": 6
+    },
+    {
+      "question": "Deride most nearly means:",
+      "choices": [
+        "To increase the power or status of; to make appear greater than is the case",
+        "To express contempt for; to ridicule or mock",
+        "Severe in manner; plain and simple without adornment",
+        "Obtained or done by deception; deliberately misleading"
+      ],
+      "correctIndex": 1,
+      "definition": "to express contempt for; to ridicule or mock",
+      "word": "deride"
+    },
+    {
+      "question": "The _____ institution \u2014 not a physical building but a set of relationships, norms, and practices that had been allowed to deteriorate \u2014 required the same combination of resources and will to repair as any physical structure, and received them just as rarely.",
+      "choices": [
+        "Dilapidated",
+        "Repercussion",
+        "Aggrandize",
+        "Duplicitous"
+      ],
+      "correctIndex": 0,
+      "definition": "in a state of disrepair or ruin through neglect",
+      "word": "dilapidated",
+      "contextVariant": 5
+    },
+    {
+      "question": "Duplicitous most nearly means:",
+      "choices": [
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "Nearness in space, time, or relationship",
+        "To pull or knock down a building; to overwhelmingly defeat",
+        "Deceitful and two-faced; saying one thing while intending another"
+      ],
+      "correctIndex": 3,
+      "definition": "deceitful and two-faced; saying one thing while intending another",
+      "word": "duplicitous"
+    },
+    {
+      "question": "An _____ argument is not necessarily a sound one \u2014 it can produce belief in a conclusion that doesn't follow from the premises \u2014 which is why rhetorical effectiveness and logical validity need to be evaluated separately.",
+      "choices": [
+        "Proximity",
+        "Nocturnal",
+        "Efficacious",
+        "Trenchant"
+      ],
+      "correctIndex": 2,
+      "definition": "successful in producing the desired result; effective",
+      "word": "efficacious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Fraudulent most nearly means:",
+      "choices": [
+        "Hostile and aggressive; engaged in a state of war or conflict",
+        "Able to be heard; loud enough to be perceived",
+        "Obtained or done by deception; deliberately misleading",
+        "To revoke or annul an official law or agreement"
+      ],
+      "correctIndex": 2,
+      "definition": "obtained or done by deception; deliberately misleading",
+      "word": "fraudulent"
+    },
+    {
+      "question": "The media environment rewarded _____ attention \u2014 more articles, more takes, more content \u2014 in ways that made the question of what was worth consuming structurally unavailable, since the format produced everything at the same priority.",
+      "choices": [
+        "Alleviate",
+        "Bombastic",
+        "Gluttonous",
+        "Austere"
+      ],
+      "correctIndex": 2,
+      "definition": "excessively greedy, especially in eating and drinking",
+      "word": "gluttonous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Listless most nearly means:",
+      "choices": [
+        "A thing granted or yielded; an admission that something is true",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "A condition that must be met; a statement that limits or modifies a claim",
+        "An extensive and destructive fire; a large-scale conflict"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking energy or enthusiasm; too tired or unwell to make an effort",
+      "word": "listless"
+    },
+    {
+      "question": "The essay distinguishes between a _____ instinct \u2014 reaching for legal remedy as a first response \u2014 and strategic litigation, which identifies the cases where legal action is the most effective available instrument and uses it precisely.",
+      "choices": [
+        "Deficit",
+        "Litigious",
+        "Proximity",
+        "Austere"
+      ],
+      "correctIndex": 1,
+      "definition": "prone to engaging in or initiating lawsuits; excessively inclined to use legal action",
+      "word": "litigious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Nocturnal most nearly means:",
+      "choices": [
+        "To use up or exhaust a supply or resource",
+        "To increase the power or status of; to make appear greater than is the case",
+        "Active at night; occurring during the night",
+        "Conciseness and exactness of expression; shortness of time"
+      ],
+      "correctIndex": 2,
+      "definition": "active at night; occurring during the night",
+      "word": "nocturnal"
+    },
+    {
+      "question": "The essay argues that _____ produces sympathy not by providing information but by making the other person's experience difficult to abstract \u2014 the closeness makes the experience real in a way that distance, even when compensated by information, does not.",
+      "choices": [
+        "Concession",
+        "Proximity",
+        "Qualification",
+        "Demolish"
+      ],
+      "correctIndex": 1,
+      "definition": "nearness in space, time, or relationship",
+      "word": "proximity",
+      "contextVariant": 6
+    },
+    {
+      "question": "Qualification most nearly means:",
+      "choices": [
+        "Severe in manner; plain and simple without adornment",
+        "An extensive and destructive fire; a large-scale conflict",
+        "To increase the power or status of; to make appear greater than is the case",
+        "A condition that must be met; a statement that limits or modifies a claim"
+      ],
+      "correctIndex": 3,
+      "definition": "a condition that must be met; a statement that limits or modifies a claim",
+      "word": "qualification"
+    },
+    {
+      "question": "The essay notes that _____ is a natural human response to accusation that is also almost always strategically counterproductive \u2014 the countercharge distracts from the original charge without refuting it, and the escalation serves the interests of neither party.",
+      "choices": [
+        "Repercussion",
+        "Recrimination",
+        "Fraudulent",
+        "Nocturnal"
+      ],
+      "correctIndex": 1,
+      "definition": "a countercharge or accusation made in response to being accused",
+      "word": "recrimination",
+      "contextVariant": 6
+    },
+    {
+      "question": "Repeal most nearly means:",
+      "choices": [
+        "An unintended consequence of an action, typically negative and far-reaching",
+        "To revoke or annul an official law or agreement",
+        "Active at night; occurring during the night",
+        "An extensive and destructive fire; a large-scale conflict"
+      ],
+      "correctIndex": 1,
+      "definition": "to revoke or annul an official law or agreement",
+      "word": "repeal"
+    },
+    {
+      "question": "A statement made in anger has _____ s that the statement made in calm does not \u2014 not because the content differs but because the context of utterance shapes how the content is received and retained.",
+      "choices": [
+        "Repercussion",
+        "Trenchant",
+        "Audible",
+        "Efficacious"
+      ],
+      "correctIndex": 0,
+      "definition": "an unintended consequence of an action, typically negative and far-reaching",
+      "word": "repercussion",
+      "contextVariant": 6
+    },
+    {
+      "question": "Thrive most nearly means:",
+      "choices": [
+        "To prosper and flourish; to grow vigorously",
+        "Marked with irregular patches of different colors; showing variety or diversity",
+        "Successful in producing the desired result; effective",
+        "To revoke or annul an official law or agreement"
+      ],
+      "correctIndex": 0,
+      "definition": "to prosper and flourish; to grow vigorously",
+      "word": "thrive"
+    },
+    {
+      "question": "She found the practice _____ not in the sense of eliminating stress but in the sense of providing a reliable space that stress did not reach \u2014 a reliable daily interruption of the conditions she spent the rest of her time in.",
+      "choices": [
+        "Trenchant",
+        "Tranquil",
+        "Variegated",
+        "Duplicitous"
+      ],
+      "correctIndex": 1,
+      "definition": "free from disturbance; calm and peaceful",
+      "word": "tranquil",
+      "contextVariant": 6
+    },
+    {
+      "question": "Trenchant most nearly means:",
+      "choices": [
+        "A thing granted or yielded; an admission that something is true",
+        "Obtained or done by deception; deliberately misleading",
+        "Lacking energy or enthusiasm; too tired or unwell to make an effort",
+        "Vigorous and incisive in expression; penetratingly sharp"
+      ],
+      "correctIndex": 3,
+      "definition": "vigorous and incisive in expression; penetratingly sharp",
+      "word": "trenchant"
+    },
+    {
+      "question": "The _____ architecture of the neighborhood \u2014 the Victorian next to the brutalist block next to the new glass building \u2014 was either incoherent or a legible record of successive economic moments, depending on whether you were looking for design consistency or historical information.",
+      "choices": [
+        "Duplicitous",
+        "Repercussion",
+        "Efficacious",
+        "Variegated"
+      ],
+      "correctIndex": 3,
+      "definition": "marked with irregular patches of different colors; showing variety or diversity",
+      "word": "variegated",
+      "contextVariant": 6
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 9,
+  "questions": [
+    {
+      "question": "Pulling successive all-nighters to finish her portfolio proved deeply ______ to her spring grades: her focus frayed in seminar, and standardized test scores fell far below practice runs.",
+      "choices": [
+        "Abstruse",
+        "Comprehend",
+        "Detrimental",
+        "Emulate"
+      ],
+      "correctIndex": 2,
+      "definition": "harmful; causing damage",
+      "word": "detrimental",
+      "contextVariant": 1
+    },
+    {
+      "question": "On the earnings call, executives insisted on calling the layoffs a 'workforce adjustment,' a bloodless ______ meant to soften harsh news for shareholders scanning footnotes for severance costs.",
+      "choices": [
+        "Abstruse",
+        "Morbid",
+        "Divergent",
+        "Euphemism"
+      ],
+      "correctIndex": 3,
+      "definition": "a mild or indirect word substituted for a harsh one",
+      "word": "euphemism",
+      "contextVariant": 1
+    },
+    {
+      "question": "At the veterans' plaza, the rain-soaked ceremony felt intensely ______: no one spoke above a whisper as the honor guard's boots clicked past rows of folded umbrellas.",
+      "choices": [
+        "Euphemism",
+        "Abase",
+        "Morbid",
+        "Solemn"
+      ],
+      "correctIndex": 3,
+      "definition": "serious and dignified; formal",
+      "word": "solemn",
+      "contextVariant": 1
+    },
+    {
+      "question": "In the graduate seminar, the visiting philosopher's argument was so densely ______ that only two specialists in the front row could track each inferential step without losing the thread.",
+      "choices": [
+        "Detrimental",
+        "Abstruse",
+        "Abase",
+        "Euphemism"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to understand; obscure",
+      "word": "abstruse",
+      "contextVariant": 1
+    },
+    {
+      "question": "Emulate most nearly means:",
+      "choices": [
+        "Harmful; causing damage",
+        "Unhealthily fixated on death or unpleasant topics",
+        "To imitate with effort to equal or surpass",
+        "Hard to understand; obscure"
+      ],
+      "correctIndex": 2,
+      "definition": "to imitate with effort to equal or surpass",
+      "word": "emulate"
+    },
+    {
+      "question": "After two polite rejections from the same hiring manager, he refused to ______ himself a third time by camping in the lobby with coffee and begging for another interview slot.",
+      "choices": [
+        "Comprehend",
+        "Detrimental",
+        "Divergent",
+        "Abase"
+      ],
+      "correctIndex": 3,
+      "definition": "to lower in rank, prestige, or self-respect",
+      "word": "abase",
+      "contextVariant": 1
+    },
+    {
+      "question": "Comprehend most nearly means:",
+      "choices": [
+        "Unhealthily fixated on death or unpleasant topics",
+        "Hard to understand; obscure",
+        "To grasp mentally; understand fully",
+        "To imitate with effort to equal or surpass"
+      ],
+      "correctIndex": 2,
+      "definition": "to grasp mentally; understand fully",
+      "word": "comprehend"
+    },
+    {
+      "question": "Jubilation most nearly means:",
+      "choices": [
+        "A mild or indirect word substituted for a harsh one",
+        "Great joy and celebration",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 1,
+      "definition": "great joy and celebration",
+      "word": "jubilation"
+    },
+    {
+      "question": "Divergent most nearly means:",
+      "choices": [
+        "Hard to understand; obscure",
+        "Unhealthily fixated on death or unpleasant topics",
+        "To lower in rank, prestige, or self-respect",
+        "Moving apart; differing from a standard"
+      ],
+      "correctIndex": 3,
+      "definition": "moving apart; differing from a standard",
+      "word": "divergent"
+    },
+    {
+      "question": "Morbid most nearly means:",
+      "choices": [
+        "Unhealthily fixated on death or unpleasant topics",
+        "Hard to understand; obscure",
+        "Harmful; causing damage",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 0,
+      "definition": "unhealthily fixated on death or unpleasant topics",
+      "word": "morbid"
+    },
+    {
+      "question": "Commissioned by a diaspora archive, translating the crumbling manuscript proved a ______ process: every page demanded cross-checks across three regional dialect dictionaries and fading marginal glosses.",
+      "choices": [
+        "Fluid",
+        "Solemn",
+        "Euphemism",
+        "Laborious"
+      ],
+      "correctIndex": 3,
+      "definition": "requiring much effort; painstaking",
+      "word": "laborious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Fastidious most nearly means:",
+      "choices": [
+        "To lower in rank, prestige, or self-respect",
+        "Serious and dignified; formal",
+        "Very attentive to detail; hard to please",
+        "Using very few words"
+      ],
+      "correctIndex": 2,
+      "definition": "very attentive to detail; hard to please",
+      "word": "fastidious"
+    },
+    {
+      "question": "Buyers who had loved her early nonfiction expected real ______ from the marketed essay collection but found, between glossy covers, mostly recycled slogans dressed up as continental philosophy.",
+      "choices": [
+        "Profundity",
+        "Undermine",
+        "Acclaim",
+        "Laborious"
+      ],
+      "correctIndex": 0,
+      "definition": "great depth of meaning or insight",
+      "word": "profundity",
+      "contextVariant": 2
+    },
+    {
+      "question": "Across three quarterly cycles, leaked memos and whispered leaks slowly ______ the CEO's authority until even board members who had backed her rewrite began to question her judgment in public.",
+      "choices": [
+        "Abase",
+        "Acclaim",
+        "Undermine",
+        "Cohesive"
+      ],
+      "correctIndex": 2,
+      "definition": "to weaken gradually or secretly",
+      "word": "undermine",
+      "contextVariant": 2
+    },
+    {
+      "question": "Connoisseur most nearly means:",
+      "choices": [
+        "Great depth of meaning or insight",
+        "An expert judge in matters of taste",
+        "To grasp mentally; understand fully",
+        "Great joy and celebration"
+      ],
+      "correctIndex": 1,
+      "definition": "an expert judge in matters of taste",
+      "word": "connoisseur"
+    },
+    {
+      "question": "During the flood season, the volunteer corps discovered that without a ______ sandbagging plan—clear roles, mapped sectors, and shared radios—crews duplicated effort upstream while dangerous gaps opened near the hospital.",
+      "choices": [
+        "Laconic",
+        "Undermine",
+        "Detrimental",
+        "Cohesive"
+      ],
+      "correctIndex": 3,
+      "definition": "forming a united whole; sticking together",
+      "word": "cohesive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Fluid most nearly means:",
+      "choices": [
+        "To imitate with effort to equal or surpass",
+        "To grasp mentally; understand fully",
+        "Moving apart; differing from a standard",
+        "Smooth and flowing; able to change readily"
+      ],
+      "correctIndex": 3,
+      "definition": "smooth and flowing; able to change readily",
+      "word": "fluid"
+    },
+    {
+      "question": "Acclaim most nearly means:",
+      "choices": [
+        "To grasp mentally; understand fully",
+        "A mild or indirect word substituted for a harsh one",
+        "Enthusiastic public praise",
+        "Serious and dignified; formal"
+      ],
+      "correctIndex": 2,
+      "definition": "enthusiastic public praise",
+      "word": "acclaim"
+    },
+    {
+      "question": "Above the timberline, the exhausted ranger's ______ warning—'Ice. Go back.'—saved the day-hikers from a corniced ridge without wasting a second on reassuring small talk.",
+      "choices": [
+        "Solemn",
+        "Morbid",
+        "Euphemism",
+        "Laconic"
+      ],
+      "correctIndex": 3,
+      "definition": "using very few words",
+      "word": "laconic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obsequious most nearly means:",
+      "choices": [
+        "Unhealthily fixated on death or unpleasant topics",
+        "Excessively eager to please or obey",
+        "Using very few words",
+        "Very attentive to detail; hard to please"
+      ],
+      "correctIndex": 1,
+      "definition": "excessively eager to please or obey",
+      "word": "obsequious"
+    }
+  ]
+}

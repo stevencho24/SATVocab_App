@@ -1,0 +1,505 @@
+{
+  "day": 62,
+  "questions": [
+    {
+      "question": "Acerbic most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "Preferring to live in isolation, avoiding other people",
+        "Sharp and harsh in tone; biting and acid in speech",
+        "Brilliantly dazzling in appearance; splendid"
+      ],
+      "correctIndex": 2,
+      "definition": "sharp and harsh in tone; biting and acid in speech",
+      "word": "acerbic"
+    },
+    {
+      "question": "He _____d for the quieter colleague in the meeting by naming her contribution explicitly \u2014 'that was the point Elena made five minutes ago' \u2014 in a room where the contribution had been heard but not credited.",
+      "choices": [
+        "Advocate",
+        "Inevitable",
+        "Temperate",
+        "Scanty"
+      ],
+      "correctIndex": 0,
+      "definition": "a person who publicly supports a cause; to publicly recommend",
+      "word": "advocate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Afflict most nearly means:",
+      "choices": [
+        "Harsh and uncompromising; bare and desolate",
+        "Open contempt; to treat with contempt or disdain",
+        "Based on random choice or personal whim rather than reason",
+        "To cause pain, suffering, or distress to"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause pain, suffering, or distress to",
+      "word": "afflict"
+    },
+    {
+      "question": "She had grown _____ after the incident \u2014 not hostile, not unkind, but maintaining a studied distance from everyone she worked with that made genuine collaboration difficult.",
+      "choices": [
+        "Aloof",
+        "Forthright",
+        "Acerbic",
+        "Impose"
+      ],
+      "correctIndex": 0,
+      "definition": "cool and distant; not friendly or forthcoming",
+      "word": "aloof",
+      "contextVariant": 4
+    },
+    {
+      "question": "Arbitrary most nearly means:",
+      "choices": [
+        "Based on random choice or personal whim rather than reason",
+        "Extremely poor; lacking the basic necessities of life",
+        "Harsh and uncompromising; bare and desolate",
+        "To distribute or supply; to do away with something"
+      ],
+      "correctIndex": 0,
+      "definition": "based on random choice or personal whim rather than reason",
+      "word": "arbitrary"
+    },
+    {
+      "question": "He had heard the _____ a hundred times in recordings but nothing prepared him for hearing it live \u2014 the physical presence of the voice in the room was something the microphone simply could not reproduce.",
+      "choices": [
+        "Reclusive",
+        "Aria",
+        "Destitute",
+        "Peripheral"
+      ],
+      "correctIndex": 1,
+      "definition": "an elaborate solo vocal piece in an opera",
+      "word": "aria",
+      "contextVariant": 4
+    },
+    {
+      "question": "Bestow most nearly means:",
+      "choices": [
+        "To present or give as a gift or honor",
+        "Barely sufficient; meager and less than needed",
+        "Brilliantly dazzling in appearance; splendid",
+        "Based on random choice or personal whim rather than reason"
+      ],
+      "correctIndex": 0,
+      "definition": "to present or give as a gift or honor",
+      "word": "bestow"
+    },
+    {
+      "question": "The essay examines how infrastructure can _____ the people it is meant to serve \u2014 how systems designed to help are engineered in ways that make them inaccessible to those most in need of them.",
+      "choices": [
+        "Timid",
+        "Outlandish",
+        "Betray",
+        "Forthright"
+      ],
+      "correctIndex": 2,
+      "definition": "to be disloyal to; to reveal secret information harmfully",
+      "word": "betray",
+      "contextVariant": 3
+    },
+    {
+      "question": "Cajole most nearly means:",
+      "choices": [
+        "To persuade someone by using flattery or gentle coaxing",
+        "Barely sufficient; meager and less than needed",
+        "Having great knowledge from study; scholarly and learned",
+        "Brilliantly dazzling in appearance; splendid"
+      ],
+      "correctIndex": 0,
+      "definition": "to persuade someone by using flattery or gentle coaxing",
+      "word": "cajole"
+    },
+    {
+      "question": "She refused to _____ to her audience by writing below their actual capability \u2014 she trusted that readers who picked up the book wanted to be met where the material required, not where she imagined their limitations to be.",
+      "choices": [
+        "Incessant",
+        "Condescend",
+        "Aria",
+        "Inevitable"
+      ],
+      "correctIndex": 1,
+      "definition": "to act as if superior to others; to patronize",
+      "word": "condescend",
+      "contextVariant": 3
+    },
+    {
+      "question": "Convivial most nearly means:",
+      "choices": [
+        "To be disloyal to; to reveal secret information harmfully",
+        "Friendly and lively; fond of good company and festivity",
+        "Moderate in behavior or climate; not extreme",
+        "To praise enthusiastically and highly"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly and lively; fond of good company and festivity",
+      "word": "convivial"
+    },
+    {
+      "question": "The essay examines what it means to _____ a monument \u2014 whether altering a public object constitutes destruction of heritage or legitimate reclamation of public space by a community that did not consent to the original.",
+      "choices": [
+        "Aria",
+        "Deface",
+        "Betray",
+        "Afflict"
+      ],
+      "correctIndex": 1,
+      "definition": "to spoil or mar the surface of something; to vandalize",
+      "word": "deface",
+      "contextVariant": 2
+    },
+    {
+      "question": "Defer most nearly means:",
+      "choices": [
+        "To cause pain, suffering, or distress to",
+        "To put off to a later time; to yield to another's judgment or authority",
+        "Open contempt; to treat with contempt or disdain",
+        "New and original; not previously known"
+      ],
+      "correctIndex": 1,
+      "definition": "to put off to a later time; to yield to another's judgment or authority",
+      "word": "defer"
+    },
+    {
+      "question": "He arrived _____ in the new city \u2014 no contacts, no savings, no language, no housing \u2014 and built a life over fifteen years that the people who met him later found difficult to reconcile with the starting point he described.",
+      "choices": [
+        "Revelation",
+        "Destitute",
+        "Pious",
+        "Steadfast"
+      ],
+      "correctIndex": 1,
+      "definition": "extremely poor; lacking the basic necessities of life",
+      "word": "destitute",
+      "contextVariant": 3
+    },
+    {
+      "question": "Dispense most nearly means:",
+      "choices": [
+        "To cause pain, suffering, or distress to",
+        "Friendly and lively; fond of good company and festivity",
+        "Certain to happen; impossible to avoid",
+        "To distribute or supply; to do away with something"
+      ],
+      "correctIndex": 3,
+      "definition": "to distribute or supply; to do away with something",
+      "word": "dispense"
+    },
+    {
+      "question": "The essay asks whether the digital _____ of a physical experience \u2014 a virtual museum tour, a recorded concert \u2014 is genuinely _____ or simply an accessible substitute that lacks something the original had but cannot name.",
+      "choices": [
+        "Resplendent",
+        "Equivalent",
+        "Bestow",
+        "Temperate"
+      ],
+      "correctIndex": 1,
+      "definition": "equal in value, meaning, or effect",
+      "word": "equivalent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Erudite most nearly means:",
+      "choices": [
+        "Having great knowledge from study; scholarly and learned",
+        "Extremely poor; lacking the basic necessities of life",
+        "Based on random choice or personal whim rather than reason",
+        "Open contempt; to treat with contempt or disdain"
+      ],
+      "correctIndex": 0,
+      "definition": "having great knowledge from study; scholarly and learned",
+      "word": "erudite"
+    },
+    {
+      "question": "She _____ led the mentor who had changed the direction of her career, naming specifically the two conversations that had shifted her thinking, which made the acknowledgment feel earned rather than formulaic.",
+      "choices": [
+        "Inevitable",
+        "Timid",
+        "Extol",
+        "Outlandish"
+      ],
+      "correctIndex": 2,
+      "definition": "to praise enthusiastically and highly",
+      "word": "extol",
+      "contextVariant": 4
+    },
+    {
+      "question": "Forthright most nearly means:",
+      "choices": [
+        "Direct and outspoken; frank without being rude",
+        "Mentally or physically inactive; sluggish",
+        "Lacking courage; easily frightened; shy",
+        "Open contempt; to treat with contempt or disdain"
+      ],
+      "correctIndex": 0,
+      "definition": "direct and outspoken; frank without being rude",
+      "word": "forthright"
+    },
+    {
+      "question": "The franchise _____ d aesthetic requirements so specific \u2014 exact colors, exact fonts, exact arrangement \u2014 that every location in fourteen countries looked identical in a way that felt less like branding and more like erasure.",
+      "choices": [
+        "Destitute",
+        "Condescend",
+        "Bestow",
+        "Impose"
+      ],
+      "correctIndex": 3,
+      "definition": "to force something unwelcome on someone; to take unfair advantage",
+      "word": "impose",
+      "contextVariant": 4
+    },
+    {
+      "question": "Incessant most nearly means:",
+      "choices": [
+        "Extremely poor; lacking the basic necessities of life",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "Never stopping; continuing without pause",
+        "To praise enthusiastically and highly"
+      ],
+      "correctIndex": 2,
+      "definition": "never stopping; continuing without pause",
+      "word": "incessant"
+    },
+    {
+      "question": "The essay challenges the narrative of historical _____ ness \u2014 the sense that what happened had to happen \u2014 arguing that this framing conceals the contingency of events and removes the agency of the people who shaped them.",
+      "choices": [
+        "Aloof",
+        "Extol",
+        "Inevitable",
+        "Scorn"
+      ],
+      "correctIndex": 2,
+      "definition": "certain to happen; impossible to avoid",
+      "word": "inevitable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Novel most nearly means:",
+      "choices": [
+        "Equal in value, meaning, or effect",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "To persuade someone by using flattery or gentle coaxing",
+        "New and original; not previously known"
+      ],
+      "correctIndex": 3,
+      "definition": "new and original; not previously known",
+      "word": "novel"
+    },
+    {
+      "question": "His _____ fashion choices made him immediately recognizable at conferences \u2014 the colors, the patterns, the apparent indifference to whatever everyone else was wearing \u2014 and people remembered his name because of it.",
+      "choices": [
+        "Outlandish",
+        "Forthright",
+        "Condescend",
+        "Afflict"
+      ],
+      "correctIndex": 0,
+      "definition": "bizarre and strange; strikingly unusual",
+      "word": "outlandish",
+      "contextVariant": 4
+    },
+    {
+      "question": "Peripheral most nearly means:",
+      "choices": [
+        "To present or give as a gift or honor",
+        "Relating to the edge; not central to the main point",
+        "Eager to show concern and care; anxiously attentive",
+        "Mentally or physically inactive; sluggish"
+      ],
+      "correctIndex": 1,
+      "definition": "relating to the edge; not central to the main point",
+      "word": "peripheral"
+    },
+    {
+      "question": "The _____ framing of the donation \u2014 announced at a press conference, credited in the building's name \u2014 raised questions about whether the motivation was generosity or reputation management.",
+      "choices": [
+        "Pious",
+        "Outlandish",
+        "Sole",
+        "Impose"
+      ],
+      "correctIndex": 0,
+      "definition": "devoutly religious; making a show of virtue or religion",
+      "word": "pious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Reclusive most nearly means:",
+      "choices": [
+        "Extremely poor; lacking the basic necessities of life",
+        "One and only; existing alone; the underside of a foot or shoe",
+        "Eager to show concern and care; anxiously attentive",
+        "Preferring to live in isolation, avoiding other people"
+      ],
+      "correctIndex": 3,
+      "definition": "preferring to live in isolation, avoiding other people",
+      "word": "reclusive"
+    },
+    {
+      "question": "The manuscript's illuminated borders were _____, each page a work of devotional art as well as a vehicle for text \u2014 the beauty part of the argument, not decorative supplement to it.",
+      "choices": [
+        "Aria",
+        "Extol",
+        "Resplendent",
+        "Versatile"
+      ],
+      "correctIndex": 2,
+      "definition": "brilliantly dazzling in appearance; splendid",
+      "word": "resplendent",
+      "contextVariant": 4
+    },
+    {
+      "question": "Revelation most nearly means:",
+      "choices": [
+        "A surprising and previously unknown fact made known",
+        "Resolutely firm and unwavering; not changing",
+        "Never stopping; continuing without pause",
+        "Able to adapt or be adapted to many different functions or activities"
+      ],
+      "correctIndex": 0,
+      "definition": "a surprising and previously unknown fact made known",
+      "word": "revelation"
+    },
+    {
+      "question": "The essay argues that _____ exposure to another culture \u2014 a week's vacation, a translated novel \u2014 produces confident but unreliable intuitions about it, which can be more misleading than no exposure at all.",
+      "choices": [
+        "Advocate",
+        "Extol",
+        "Scanty",
+        "Betray"
+      ],
+      "correctIndex": 2,
+      "definition": "barely sufficient; meager and less than needed",
+      "word": "scanty",
+      "contextVariant": 3
+    },
+    {
+      "question": "Scorn most nearly means:",
+      "choices": [
+        "Open contempt; to treat with contempt or disdain",
+        "A person who publicly supports a cause; to publicly recommend",
+        "Having great knowledge from study; scholarly and learned",
+        "Eager to show concern and care; anxiously attentive"
+      ],
+      "correctIndex": 0,
+      "definition": "open contempt; to treat with contempt or disdain",
+      "word": "scorn"
+    },
+    {
+      "question": "The essay asks whether individual choice can be the _____ framework for evaluating social outcomes, or whether outcomes that result from many individual choices need to be assessed by a different standard.",
+      "choices": [
+        "Betray",
+        "Sole",
+        "Reclusive",
+        "Incessant"
+      ],
+      "correctIndex": 1,
+      "definition": "one and only; existing alone; the underside of a foot or shoe",
+      "word": "sole",
+      "contextVariant": 3
+    },
+    {
+      "question": "Solicitous most nearly means:",
+      "choices": [
+        "Eager to show concern and care; anxiously attentive",
+        "Resolutely firm and unwavering; not changing",
+        "Having great knowledge from study; scholarly and learned",
+        "Mentally or physically inactive; sluggish"
+      ],
+      "correctIndex": 0,
+      "definition": "eager to show concern and care; anxiously attentive",
+      "word": "solicitous"
+    },
+    {
+      "question": "The design was _____ in a way that was either beautiful or cold depending on who was looking \u2014 white walls, minimal furniture, nothing that wasn't necessary \u2014 the result of someone who had decided that less was always more.",
+      "choices": [
+        "Stark",
+        "Condescend",
+        "Scorn",
+        "Cajole"
+      ],
+      "correctIndex": 0,
+      "definition": "harsh and uncompromising; bare and desolate",
+      "word": "stark",
+      "contextVariant": 3
+    },
+    {
+      "question": "Steadfast most nearly means:",
+      "choices": [
+        "Friendly and lively; fond of good company and festivity",
+        "An elaborate solo vocal piece in an opera",
+        "Eager to show concern and care; anxiously attentive",
+        "Resolutely firm and unwavering; not changing"
+      ],
+      "correctIndex": 3,
+      "definition": "resolutely firm and unwavering; not changing",
+      "word": "steadfast"
+    },
+    {
+      "question": "The reception provided a _____ of food that bordered on deliberate excess \u2014 tables lined with dishes, each one replaced before it was finished, in a display that was more about abundance as message than abundance as hospitality.",
+      "choices": [
+        "Scanty",
+        "Aria",
+        "Solicitous",
+        "Surfeit"
+      ],
+      "correctIndex": 3,
+      "definition": "an excessive amount of something; to supply or feed to excess",
+      "word": "surfeit",
+      "contextVariant": 3
+    },
+    {
+      "question": "Temperate most nearly means:",
+      "choices": [
+        "A surprising and previously unknown fact made known",
+        "Equal in value, meaning, or effect",
+        "Moderate in behavior or climate; not extreme",
+        "One and only; existing alone; the underside of a foot or shoe"
+      ],
+      "correctIndex": 2,
+      "definition": "moderate in behavior or climate; not extreme",
+      "word": "temperate"
+    },
+    {
+      "question": "She was _____ with people she had just met and confident with people she knew well, which meant that first impressions consistently underestimated her in ways that took time and proximity to correct.",
+      "choices": [
+        "Destitute",
+        "Forthright",
+        "Timid",
+        "Erudite"
+      ],
+      "correctIndex": 2,
+      "definition": "lacking courage; easily frightened; shy",
+      "word": "timid",
+      "contextVariant": 4
+    },
+    {
+      "question": "Torpid most nearly means:",
+      "choices": [
+        "Able to adapt or be adapted to many different functions or activities",
+        "To praise enthusiastically and highly",
+        "Mentally or physically inactive; sluggish",
+        "To present or give as a gift or honor"
+      ],
+      "correctIndex": 2,
+      "definition": "mentally or physically inactive; sluggish",
+      "word": "torpid"
+    },
+    {
+      "question": "She was the most _____ person on the team \u2014 capable of taking any role depending on what the project required, shifting between strategy and execution without visible effort or visible preference.",
+      "choices": [
+        "Incessant",
+        "Scorn",
+        "Acerbic",
+        "Versatile"
+      ],
+      "correctIndex": 3,
+      "definition": "able to adapt or be adapted to many different functions or activities",
+      "word": "versatile",
+      "contextVariant": 2
+    }
+  ]
+}

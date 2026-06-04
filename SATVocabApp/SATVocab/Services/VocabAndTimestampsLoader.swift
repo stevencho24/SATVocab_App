@@ -49,6 +49,15 @@ enum VocabAndTimestampsLoader {
         return list
     }
 
+    /// Words for the day from `word_timestamps.json`, ordered by audio timestamp. Preferred for Review tab when it matches the lesson schedule.
+    static func wordsFromWordTimestamps(forDayKey key: String) -> [String]? {
+        guard let url = Bundle.main.url(forResource: "word_timestamps", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let json = try? JSONSerialization.jsonObject(with: data) as? [String: [String: Double]],
+              let dayDict = json[key], !dayDict.isEmpty else { return nil }
+        return dayDict.sorted { $0.value < $1.value }.map(\.key)
+    }
+
     /// Word -> timestamp for the day (from word_timestamps). Returns nil if no key or missing file.
     static func timestampsByWord(forDayKey key: String) -> [String: TimeInterval]? {
         guard let url = Bundle.main.url(forResource: "word_timestamps", withExtension: "json"),

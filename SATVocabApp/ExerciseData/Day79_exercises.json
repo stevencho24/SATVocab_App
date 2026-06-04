@@ -1,0 +1,255 @@
+{
+  "day": 79,
+  "questions": [
+    {
+      "question": "Accustom most nearly means:",
+      "choices": [
+        "Worn out or ruined because of age or neglect",
+        "A person or thing that is mysterious and difficult to understand",
+        "Showing great care, persistence, and effort; diligent",
+        "To make familiar with something through repeated exposure"
+      ],
+      "correctIndex": 3,
+      "definition": "to make familiar with something through repeated exposure",
+      "word": "accustom"
+    },
+    {
+      "question": "Her _____ documentation of every decision \u2014 the reasoning, the alternatives considered, the information available at the time \u2014 made her the most useful person in the room when the decision needed to be revisited and everyone else had forgotten why it had been made.",
+      "choices": [
+        "Assiduous",
+        "Equivocal",
+        "Accustom",
+        "Partisan"
+      ],
+      "correctIndex": 0,
+      "definition": "showing great care, persistence, and effort; diligent",
+      "word": "assiduous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Compelling most nearly means:",
+      "choices": [
+        "Evoking strong interest or conviction; impossible to resist or ignore",
+        "To overwhelm with a large volume; to flood",
+        "To hinder or obstruct the movement or progress of",
+        "Not certain or fixed; done without confidence; provisional"
+      ],
+      "correctIndex": 0,
+      "definition": "evoking strong interest or conviction; impossible to resist or ignore",
+      "word": "compelling"
+    },
+    {
+      "question": "The building was _____ in ways that a casual inspection missed and a structural assessment revealed \u2014 the surfaces maintained, the bones compromised, the gap between appearance and condition exactly the kind of problem that buildings have when the incentive to show well exceeds the incentive to be safe.",
+      "choices": [
+        "Decrepit",
+        "Compelling",
+        "Perpetuate",
+        "Desultory"
+      ],
+      "correctIndex": 0,
+      "definition": "worn out or ruined because of age or neglect",
+      "word": "decrepit",
+      "contextVariant": 1
+    },
+    {
+      "question": "Desultory most nearly means:",
+      "choices": [
+        "To hinder or obstruct the movement or progress of",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection",
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 1,
+      "definition": "lacking purpose or enthusiasm; moving from one thing to another without connection",
+      "word": "desultory"
+    },
+    {
+      "question": "He _____ d the statement he had made on air \u2014 not by claiming he had been misquoted, since the recording was available, but by claiming the context had been misunderstood, in a way that satisfied neither those who had agreed with him nor those who had not.",
+      "choices": [
+        "Hamper",
+        "Pundit",
+        "Tentative",
+        "Disavow"
+      ],
+      "correctIndex": 3,
+      "definition": "to deny any knowledge of or responsibility for; to repudiate",
+      "word": "disavow",
+      "contextVariant": 1
+    },
+    {
+      "question": "Hamper most nearly means:",
+      "choices": [
+        "Respectful submission to another's judgment or authority",
+        "Not certain or fixed; done without confidence; provisional",
+        "Notorious for a bad quality or deed; having a very bad reputation",
+        "To hinder or obstruct the movement or progress of"
+      ],
+      "correctIndex": 3,
+      "definition": "to hinder or obstruct the movement or progress of",
+      "word": "hamper"
+    },
+    {
+      "question": "The decision became _____ not because it was the worst the institution had made but because it was made publicly, with documentation, in circumstances where it could not be quietly revised \u2014 and it became the reference point for everything that followed.",
+      "choices": [
+        "Tentative",
+        "Infamous",
+        "Disavow",
+        "Perpetuate"
+      ],
+      "correctIndex": 1,
+      "definition": "notorious for a bad quality or deed; having a very bad reputation",
+      "word": "infamous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Inimitable most nearly means:",
+      "choices": [
+        "So distinctive as to be impossible to copy",
+        "To hinder or obstruct the movement or progress of",
+        "Not certain or fixed; done without confidence; provisional",
+        "Lacking purpose or enthusiasm; moving from one thing to another without connection"
+      ],
+      "correctIndex": 0,
+      "definition": "so distinctive as to be impossible to copy",
+      "word": "inimitable"
+    },
+    {
+      "question": "The essay argues that charitable institutions can _____ the conditions they were created to address \u2014 by making the condition livable rather than solvable, by building organizations whose survival depends on the problem's continuation.",
+      "choices": [
+        "Enigma",
+        "Delectable",
+        "Perpetuate",
+        "Assiduous"
+      ],
+      "correctIndex": 2,
+      "definition": "to make something continue indefinitely",
+      "word": "perpetuate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deference most nearly means:",
+      "choices": [
+        "Worn out or ruined because of age or neglect",
+        "Not certain or fixed; done without confidence; provisional",
+        "To overwhelm with a large volume; to flood",
+        "Respectful submission to another's judgment or authority"
+      ],
+      "correctIndex": 3,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference"
+    },
+    {
+      "question": "The meal was _____ in a way that stalled conversation \u2014 the food was so specifically good that eating it seemed to require more attention than talking, and the table went quiet in a way that the host took as the highest available compliment.",
+      "choices": [
+        "Accustom",
+        "Inundate",
+        "Delectable",
+        "Disavow"
+      ],
+      "correctIndex": 2,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable",
+      "contextVariant": 2
+    },
+    {
+      "question": "Eccentric most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "A person or thing that is mysterious and difficult to understand",
+        "To make familiar with something through repeated exposure"
+      ],
+      "correctIndex": 0,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric"
+    },
+    {
+      "question": "The essay describes the author as 'a biographical _____' \u2014 someone who produced meticulous documentation of others' lives while systematically obscuring her own, leaving the people who tried to write about her only the same tools she had made unavailable to others.",
+      "choices": [
+        "Pundit",
+        "Enigma",
+        "Delectable",
+        "Tentative"
+      ],
+      "correctIndex": 1,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma",
+      "contextVariant": 2
+    },
+    {
+      "question": "Equivocal most nearly means:",
+      "choices": [
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "To deny any knowledge of or responsibility for; to repudiate",
+        "To make something continue indefinitely",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 0,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal"
+    },
+    {
+      "question": "The essay examines what happens when voters are _____ d with information \u2014 not manipulated by false information but overwhelmed by genuine information in volumes that exceed the capacity to evaluate it \u2014 and argues this is its own form of manipulation.",
+      "choices": [
+        "Infamous",
+        "Tentative",
+        "Inundate",
+        "Compelling"
+      ],
+      "correctIndex": 2,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Partisan most nearly means:",
+      "choices": [
+        "Requiring or using great effort and energy",
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "To overwhelm with a large volume; to flood",
+        "Showing great care, persistence, and effort; diligent"
+      ],
+      "correctIndex": 1,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan"
+    },
+    {
+      "question": "The essay argues that the _____ 's incentive structure is not accuracy but engagement \u2014 being interestingly wrong produces more attention than being correctly cautious, which systematically favors overconfidence.",
+      "choices": [
+        "Strenuous",
+        "Delectable",
+        "Partisan",
+        "Pundit"
+      ],
+      "correctIndex": 3,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit",
+      "contextVariant": 2
+    },
+    {
+      "question": "Strenuous most nearly means:",
+      "choices": [
+        "Requiring or using great effort and energy",
+        "Worn out or ruined because of age or neglect",
+        "Showing great care, persistence, and effort; diligent",
+        "A person or thing that is mysterious and difficult to understand"
+      ],
+      "correctIndex": 0,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous"
+    },
+    {
+      "question": "She made _____ steps back into the social world after the long withdrawal \u2014 one evening, then nothing for two weeks, then two evenings close together \u2014 in a pattern that was its own form of progress even if it didn't look like it from outside.",
+      "choices": [
+        "Compelling",
+        "Deference",
+        "Tentative",
+        "Pundit"
+      ],
+      "correctIndex": 2,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative",
+      "contextVariant": 2
+    }
+  ]
+}

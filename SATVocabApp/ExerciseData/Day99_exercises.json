@@ -1,0 +1,380 @@
+{
+  "day": 99,
+  "questions": [
+    {
+      "question": "Augment most nearly means:",
+      "choices": [
+        "To adopt or support a belief or cause",
+        "Widespread; commonly occurring or existing",
+        "To stop resisting; to give in to demands",
+        "To make larger or more; to increase"
+      ],
+      "correctIndex": 3,
+      "definition": "to make larger or more; to increase",
+      "word": "augment"
+    },
+    {
+      "question": "The garrison _____d after seventeen days, having run out of the ammunition and water that resistance required \u2014 the decision practical rather than moral, made when the calculation had become undeniable.",
+      "choices": [
+        "Precede",
+        "Diverse",
+        "Capitulate",
+        "Expound"
+      ],
+      "correctIndex": 2,
+      "definition": "to stop resisting; to give in to demands",
+      "word": "capitulate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Capricious most nearly means:",
+      "choices": [
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "Corrosively critical; sharp and biting in tone",
+        "Not harmful; unlikely to offend or provoke",
+        "To adopt or support a belief or cause"
+      ],
+      "correctIndex": 0,
+      "definition": "given to sudden changes of mood or behavior; unpredictable",
+      "word": "capricious"
+    },
+    {
+      "question": "A _____ remark delivered in the wrong tone is just hostility; delivered precisely, at the right moment, it can be the observation that changes how a room understands what is happening.",
+      "choices": [
+        "Hackneyed",
+        "Caustic",
+        "Espouse",
+        "Conception"
+      ],
+      "correctIndex": 1,
+      "definition": "corrosively critical; sharp and biting in tone",
+      "word": "caustic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Conception most nearly means:",
+      "choices": [
+        "The forming of an idea or plan; the beginning of something",
+        "To adopt or support a belief or cause",
+        "Lacking effort or determination; carelessly lazy",
+        "To make someone feel annoyed or frustrated"
+      ],
+      "correctIndex": 0,
+      "definition": "the forming of an idea or plan; the beginning of something",
+      "word": "conception"
+    },
+    {
+      "question": "A _____ virtue \u2014 performed for an audience \u2014 is not a virtue at all but a social claim, and the essay argues that distinguishing between the two matters more than it is usually given credit for.",
+      "choices": [
+        "Garrulous",
+        "Conspicuous",
+        "Idiosyncratic",
+        "Conception"
+      ],
+      "correctIndex": 1,
+      "definition": "clearly visible; attracting attention; standing out",
+      "word": "conspicuous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Denigrate most nearly means:",
+      "choices": [
+        "Widespread; commonly occurring or existing",
+        "Not harmful; unlikely to offend or provoke",
+        "To criticize unfairly; to belittle or disparage",
+        "Strongly reminiscent or suggestive of; having a strong smell"
+      ],
+      "correctIndex": 2,
+      "definition": "to criticize unfairly; to belittle or disparage",
+      "word": "denigrate"
+    },
+    {
+      "question": "A genuinely _____ curriculum does not add token examples from underrepresented groups \u2014 it changes the framing questions, the default assumptions, and the selection of what counts as significant.",
+      "choices": [
+        "Nautical",
+        "Innocuous",
+        "Diverse",
+        "Vindicate"
+      ],
+      "correctIndex": 2,
+      "definition": "showing great variety; made up of many different elements",
+      "word": "diverse",
+      "contextVariant": 6
+    },
+    {
+      "question": "Economical most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "The beginning or establishment of something",
+        "To respond in kind; to return a gesture or feeling",
+        "Avoiding waste; using resources efficiently"
+      ],
+      "correctIndex": 3,
+      "definition": "avoiding waste; using resources efficiently",
+      "word": "economical"
+    },
+    {
+      "question": "She had _____ d positions she no longer held, a natural consequence of twenty years in a field where what counts as evidence has changed \u2014 and she said so directly rather than quietly revising the record.",
+      "choices": [
+        "Espouse",
+        "Lackadaisical",
+        "Garrulous",
+        "Expound"
+      ],
+      "correctIndex": 0,
+      "definition": "to adopt or support a belief or cause",
+      "word": "espouse",
+      "contextVariant": 5
+    },
+    {
+      "question": "Expound most nearly means:",
+      "choices": [
+        "To explain in detail; to elaborate on",
+        "The beginning or establishment of something",
+        "Flexible; bending and moving easily without stiffness",
+        "Corrosively critical; sharp and biting in tone"
+      ],
+      "correctIndex": 0,
+      "definition": "to explain in detail; to elaborate on",
+      "word": "expound"
+    },
+    {
+      "question": "He was _____ on topics he knew well and almost silent on topics he didn't, which made him a reliable guide to his own expertise and a poor guide to everything else.",
+      "choices": [
+        "Garrulous",
+        "Capricious",
+        "Nautical",
+        "Reciprocate"
+      ],
+      "correctIndex": 0,
+      "definition": "excessively talkative; rambling in speech",
+      "word": "garrulous",
+      "contextVariant": 6
+    },
+    {
+      "question": "Hackneyed most nearly means:",
+      "choices": [
+        "Clearly visible; attracting attention; standing out",
+        "Showing great variety; made up of many different elements",
+        "To criticize unfairly; to belittle or disparage",
+        "Overused to the point of losing impact; trite"
+      ],
+      "correctIndex": 3,
+      "definition": "overused to the point of losing impact; trite",
+      "word": "hackneyed"
+    },
+    {
+      "question": "Every great practitioner develops _____ methods \u2014 the specific variations on technique that emerge from years of practice and that constitute, accumulated, what people call style.",
+      "choices": [
+        "Inception",
+        "Idiosyncratic",
+        "Garrulous",
+        "Nautical"
+      ],
+      "correctIndex": 1,
+      "definition": "peculiar to the individual; distinctive and unusual",
+      "word": "idiosyncratic",
+      "contextVariant": 6
+    },
+    {
+      "question": "Inception most nearly means:",
+      "choices": [
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "Clever and inventive; showing originality and skill",
+        "The beginning or establishment of something",
+        "Clearly visible; attracting attention; standing out"
+      ],
+      "correctIndex": 2,
+      "definition": "the beginning or establishment of something",
+      "word": "inception"
+    },
+    {
+      "question": "The mechanism was _____ in ways that only became visible once you understood what problem it was solving \u2014 the elegance was invisible without the context, which is why descriptions of it without demonstration tended to underwhelm.",
+      "choices": [
+        "Ingenious",
+        "Economical",
+        "Intermittent",
+        "Nautical"
+      ],
+      "correctIndex": 0,
+      "definition": "clever and inventive; showing originality and skill",
+      "word": "ingenious",
+      "contextVariant": 5
+    },
+    {
+      "question": "Innocuous most nearly means:",
+      "choices": [
+        "Thin, supple, and graceful; bending easily",
+        "Not harmful; unlikely to offend or provoke",
+        "Clever and inventive; showing originality and skill",
+        "The beginning or establishment of something"
+      ],
+      "correctIndex": 1,
+      "definition": "not harmful; unlikely to offend or provoke",
+      "word": "innocuous"
+    },
+    {
+      "question": "The contact between them had become _____ in a way that didn't signal the end of the relationship but had changed it \u2014 less close than it had been, not absent, somewhere in a middle state that neither had named.",
+      "choices": [
+        "Intermittent",
+        "Lithe",
+        "Prevalent",
+        "Vindicate"
+      ],
+      "correctIndex": 0,
+      "definition": "not continuous; occurring at irregular intervals",
+      "word": "intermittent",
+      "contextVariant": 5
+    },
+    {
+      "question": "Lackadaisical most nearly means:",
+      "choices": [
+        "Lacking effort or determination; carelessly lazy",
+        "To criticize unfairly; to belittle or disparage",
+        "Thin, supple, and graceful; bending easily",
+        "Clearly visible; attracting attention; standing out"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking effort or determination; carelessly lazy",
+      "word": "lackadaisical"
+    },
+    {
+      "question": "The gymnast's _____ frame was not just a physical asset but a psychological one \u2014 she had trained herself to move without fear of contortion, and the absence of fear was visible in every routine.",
+      "choices": [
+        "Garrulous",
+        "Reciprocate",
+        "Lithe",
+        "Innocuous"
+      ],
+      "correctIndex": 2,
+      "definition": "thin, supple, and graceful; bending easily",
+      "word": "lithe",
+      "contextVariant": 6
+    },
+    {
+      "question": "Nautical most nearly means:",
+      "choices": [
+        "Thin, supple, and graceful; bending easily",
+        "To adopt or support a belief or cause",
+        "Promoting health; beneficial to well-being",
+        "Relating to ships, sailors, or navigation"
+      ],
+      "correctIndex": 3,
+      "definition": "relating to ships, sailors, or navigation",
+      "word": "nautical"
+    },
+    {
+      "question": "The cultural conditions that _____ a political movement are often more important than the movement itself \u2014 the accumulation of grievance, the erosion of trust, the emergence of language for naming what people had felt without words.",
+      "choices": [
+        "Hackneyed",
+        "Lackadaisical",
+        "Nautical",
+        "Precede"
+      ],
+      "correctIndex": 3,
+      "definition": "to come before in time or order",
+      "word": "precede",
+      "contextVariant": 5
+    },
+    {
+      "question": "Prevalent most nearly means:",
+      "choices": [
+        "Optimistic, especially in difficult situations",
+        "To make larger or more; to increase",
+        "Widespread; commonly occurring or existing",
+        "Showing great variety; made up of many different elements"
+      ],
+      "correctIndex": 2,
+      "definition": "widespread; commonly occurring or existing",
+      "word": "prevalent"
+    },
+    {
+      "question": "The chemical reaction is _____ ing \u2014 each compound acting on the other simultaneously \u2014 which makes modeling it more complex than a linear cause-and-effect relationship would require.",
+      "choices": [
+        "Supple",
+        "Reciprocate",
+        "Sanguine",
+        "Espouse"
+      ],
+      "correctIndex": 1,
+      "definition": "to respond in kind; to return a gesture or feeling",
+      "word": "reciprocate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Redolent most nearly means:",
+      "choices": [
+        "Not harmful; unlikely to offend or provoke",
+        "Strongly reminiscent or suggestive of; having a strong smell",
+        "The forming of an idea or plan; the beginning of something",
+        "To make someone feel annoyed or frustrated"
+      ],
+      "correctIndex": 1,
+      "definition": "strongly reminiscent or suggestive of; having a strong smell",
+      "word": "redolent"
+    },
+    {
+      "question": "A _____ environment for learning is not the same as a comfortable one \u2014 it requires challenge, but challenge in conditions where the person is supported enough to actually engage with the difficulty.",
+      "choices": [
+        "Salubrious",
+        "Redolent",
+        "Capricious",
+        "Nautical"
+      ],
+      "correctIndex": 0,
+      "definition": "promoting health; beneficial to well-being",
+      "word": "salubrious",
+      "contextVariant": 6
+    },
+    {
+      "question": "Sanguine most nearly means:",
+      "choices": [
+        "Not continuous; occurring at irregular intervals",
+        "Relating to ships, sailors, or navigation",
+        "To make larger or more; to increase",
+        "Optimistic, especially in difficult situations"
+      ],
+      "correctIndex": 3,
+      "definition": "optimistic, especially in difficult situations",
+      "word": "sanguine"
+    },
+    {
+      "question": "She was _____ in her social register, moving between formal and informal with the ease of someone who was genuinely at home in both, never performing either one.",
+      "choices": [
+        "Reciprocate",
+        "Inception",
+        "Supple",
+        "Caustic"
+      ],
+      "correctIndex": 2,
+      "definition": "flexible; bending and moving easily without stiffness",
+      "word": "supple",
+      "contextVariant": 6
+    },
+    {
+      "question": "Vex most nearly means:",
+      "choices": [
+        "Clearly visible; attracting attention; standing out",
+        "Promoting health; beneficial to well-being",
+        "Given to sudden changes of mood or behavior; unpredictable",
+        "To make someone feel annoyed or frustrated"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone feel annoyed or frustrated",
+      "word": "vex"
+    },
+    {
+      "question": "History tends to _____ the people it initially condemns and condemn the people it initially elevates, which is either a reason for humility about current judgments or evidence that historical revision is itself unreliable.",
+      "choices": [
+        "Vindicate",
+        "Augment",
+        "Diverse",
+        "Supple"
+      ],
+      "correctIndex": 0,
+      "definition": "to clear from blame or suspicion; to justify",
+      "word": "vindicate",
+      "contextVariant": 6
+    }
+  ]
+}

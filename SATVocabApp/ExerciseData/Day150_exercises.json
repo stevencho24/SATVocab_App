@@ -1,0 +1,255 @@
+{
+  "day": 150,
+  "questions": [
+    {
+      "question": "Altruistic most nearly means:",
+      "choices": [
+        "To comply with rules, standards, or expectations; to be similar in form",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "Feeling sad and dispirited; downcast",
+        "Not important or significant; of no consequence"
+      ],
+      "correctIndex": 1,
+      "definition": "showing selfless concern for the well-being of others; unselfish",
+      "word": "altruistic"
+    },
+    {
+      "question": "The committee _____ d for the first time in three years \u2014 the urgency that had been insufficient to overcome the scheduling obstacle for three years having become sufficient \u2014 in a gathering that the previous three years of not _____ ing had made more consequential than it would otherwise have been.",
+      "choices": [
+        "Reprimand",
+        "Dispel",
+        "Verbose",
+        "Convene"
+      ],
+      "correctIndex": 3,
+      "definition": "to come together for a meeting or activity; to summon to assemble",
+      "word": "convene",
+      "contextVariant": 1
+    },
+    {
+      "question": "Dispel most nearly means:",
+      "choices": [
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "Feeling sad and dispirited; downcast",
+        "Giving the impression that something bad is about to happen; threatening"
+      ],
+      "correctIndex": 0,
+      "definition": "to drive away or scatter; to cause a feeling or belief to disappear",
+      "word": "dispel"
+    },
+    {
+      "question": "The _____ ed account was not a lie \u2014 every fact it contained was accurate \u2014 but the selection of which facts to include and how to arrange them had produced an impression that the full account wouldn't have supported.",
+      "choices": [
+        "Distort",
+        "Querulous",
+        "Dejected",
+        "Convene"
+      ],
+      "correctIndex": 0,
+      "definition": "to pull or twist out of shape; to give a misleading account of",
+      "word": "distort",
+      "contextVariant": 1
+    },
+    {
+      "question": "Querulous most nearly means:",
+      "choices": [
+        "Complaining in a petulant or whining manner; habitually complaining",
+        "Not influenced by strong emotion; impartial and rational",
+        "To express sharp disapproval of; a formal rebuke",
+        "To drive away or scatter; to cause a feeling or belief to disappear"
+      ],
+      "correctIndex": 0,
+      "definition": "complaining in a petulant or whining manner; habitually complaining",
+      "word": "querulous"
+    },
+    {
+      "question": "The treaty was _____ ed by enough signatories to be binding and not by enough to be effective \u2014 the formal threshold having been met and the practical requirement of the parties most relevant to the subject matter having not been.",
+      "choices": [
+        "Jocular",
+        "Verbose",
+        "Inconsequential",
+        "Ratify"
+      ],
+      "correctIndex": 3,
+      "definition": "to give formal consent to make something valid; to sign or give formal approval",
+      "word": "ratify",
+      "contextVariant": 1
+    },
+    {
+      "question": "Reprimand most nearly means:",
+      "choices": [
+        "To express sharp disapproval of; a formal rebuke",
+        "Feeling sad and dispirited; downcast",
+        "Giving the impression that something bad is about to happen; threatening",
+        "To drive away or scatter; to cause a feeling or belief to disappear"
+      ],
+      "correctIndex": 0,
+      "definition": "to express sharp disapproval of; a formal rebuke",
+      "word": "reprimand"
+    },
+    {
+      "question": "The archival project _____ d interest in a poet who had been read widely in her time and not at all in the century since \u2014 the recovery being less a discovery than a retrieval, the work having been available but not in circulation.",
+      "choices": [
+        "Inconsequential",
+        "Revive",
+        "Altruistic",
+        "Reprimand"
+      ],
+      "correctIndex": 1,
+      "definition": "to restore to life, health, or activity; to bring back",
+      "word": "revive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Scrupulous most nearly means:",
+      "choices": [
+        "Diligent, careful, and exact; having moral integrity; very thorough",
+        "Feeling sad and dispirited; downcast",
+        "To drive away or scatter; to cause a feeling or belief to disappear",
+        "To express sharp disapproval of; a formal rebuke"
+      ],
+      "correctIndex": 0,
+      "definition": "diligent, careful, and exact; having moral integrity; very thorough",
+      "word": "scrupulous"
+    },
+    {
+      "question": "The _____ report \u2014 forty pages where ten would have served \u2014 was either thorough (the complexity of the subject requiring the length) or defensively detailed (the author unsure which parts were important and including everything rather than choosing).",
+      "choices": [
+        "Potent",
+        "Verbose",
+        "Querulous",
+        "Fabricate"
+      ],
+      "correctIndex": 1,
+      "definition": "using more words than needed; wordy and long-winded",
+      "word": "verbose",
+      "contextVariant": 1
+    },
+    {
+      "question": "Analogous most nearly means:",
+      "choices": [
+        "Comparable in certain respects; similar in function but different in origin",
+        "Not important or significant; of no consequence",
+        "To invent facts in order to deceive; to construct or manufacture",
+        "Having great power or influence; producing a strong effect"
+      ],
+      "correctIndex": 0,
+      "definition": "comparable in certain respects; similar in function but different in origin",
+      "word": "analogous"
+    },
+    {
+      "question": "The essay examines what it costs to _____ \u2014 the specific adaptations that belonging requires \u2014 and asks whether the cost is evenly distributed or whether some people pay more for the same membership.",
+      "choices": [
+        "Dispel",
+        "Conform",
+        "Querulous",
+        "Revive"
+      ],
+      "correctIndex": 1,
+      "definition": "to comply with rules, standards, or expectations; to be similar in form",
+      "word": "conform",
+      "contextVariant": 2
+    },
+    {
+      "question": "Confound most nearly means:",
+      "choices": [
+        "Feeling sad and dispirited; downcast",
+        "To restore to life, health, or activity; to bring back",
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To invent facts in order to deceive; to construct or manufacture"
+      ],
+      "correctIndex": 2,
+      "definition": "to cause surprise or confusion; to mix up; to prove wrong",
+      "word": "confound"
+    },
+    {
+      "question": "The essay examines _____ ness as a distinct emotional state \u2014 not sadness, not disappointment, but the specific collapse of motivation that follows sustained effort that hasn't produced the expected result.",
+      "choices": [
+        "Analogous",
+        "Dejected",
+        "Reprimand",
+        "Convene"
+      ],
+      "correctIndex": 1,
+      "definition": "feeling sad and dispirited; downcast",
+      "word": "dejected",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dispassionate most nearly means:",
+      "choices": [
+        "To express sharp disapproval of; a formal rebuke",
+        "To give formal consent to make something valid; to sign or give formal approval",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Not influenced by strong emotion; impartial and rational"
+      ],
+      "correctIndex": 3,
+      "definition": "not influenced by strong emotion; impartial and rational",
+      "word": "dispassionate"
+    },
+    {
+      "question": "The essay examines the _____ ion of consensus \u2014 the presentation of a manufactured agreement as though it were organic \u2014 as a political strategy that doesn't require any individual to lie, only to participate in an arrangement that collectively produces a false impression.",
+      "choices": [
+        "Dispel",
+        "Dejected",
+        "Fabricate",
+        "Inconsequential"
+      ],
+      "correctIndex": 2,
+      "definition": "to invent facts in order to deceive; to construct or manufacture",
+      "word": "fabricate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inconsequential most nearly means:",
+      "choices": [
+        "To cause surprise or confusion; to mix up; to prove wrong",
+        "To come together for a meeting or activity; to summon to assemble",
+        "Fond of or characterized by joking; playful and humorous",
+        "Not important or significant; of no consequence"
+      ],
+      "correctIndex": 3,
+      "definition": "not important or significant; of no consequence",
+      "word": "inconsequential"
+    },
+    {
+      "question": "The essay examines _____ political speech \u2014 the joke, the self-deprecating aside, the knowing wit \u2014 as a specific rhetorical register that builds connection with the audience in ways that earnest speech cannot, while limiting what can be said with conviction.",
+      "choices": [
+        "Scrupulous",
+        "Querulous",
+        "Ratify",
+        "Jocular"
+      ],
+      "correctIndex": 3,
+      "definition": "fond of or characterized by joking; playful and humorous",
+      "word": "jocular",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ominous most nearly means:",
+      "choices": [
+        "Having great power or influence; producing a strong effect",
+        "Giving the impression that something bad is about to happen; threatening",
+        "Showing selfless concern for the well-being of others; unselfish",
+        "To come together for a meeting or activity; to summon to assemble"
+      ],
+      "correctIndex": 1,
+      "definition": "giving the impression that something bad is about to happen; threatening",
+      "word": "ominous"
+    },
+    {
+      "question": "The essay examines _____ rhetoric \u2014 language that produces conviction disproportionate to the evidence it rests on \u2014 and asks what makes certain formulations _____ while others that make equivalent claims don't produce the same effect.",
+      "choices": [
+        "Convene",
+        "Potent",
+        "Jocular",
+        "Dejected"
+      ],
+      "correctIndex": 1,
+      "definition": "having great power or influence; producing a strong effect",
+      "word": "potent",
+      "contextVariant": 2
+    }
+  ]
+}

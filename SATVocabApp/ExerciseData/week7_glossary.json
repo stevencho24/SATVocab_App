@@ -1,0 +1,458 @@
+{
+  "description": "Definitions and numbered context sentences (1–6) for Week 7 words (Day 43–47 batches). Slot 1 is first exposure; slots 2–6 rotate for review batches in generated exercises. Meaning questions use other words' definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "amicable": "friendly; peaceable",
+    "facetious": "joking inappropriately; not meant to be taken seriously",
+    "dexterous": "skillful, especially with the hands",
+    "distract": "to draw attention away; to divert",
+    "collusion": "secret cooperation for a dishonest purpose",
+    "obliterate": "to destroy completely; to wipe out",
+    "decry": "to publicly criticize; to denounce",
+    "nascent": "just beginning to exist or develop; emerging",
+    "regressive": "returning to an earlier, worse state; reversing progress",
+    "contrite": "genuinely sorry; remorseful",
+    "rationale": "reasoning; the underlying justification",
+    "pacify": "to calm down; to bring peace to",
+    "rectify": "to correct; to make right",
+    "impeccable": "flawless; without fault",
+    "embellish": "to decorate; to add details, sometimes exaggerating",
+    "retract": "to take back; to withdraw a statement",
+    "conversant": "familiar and comfortable with a topic",
+    "minute": "very small; tiny",
+    "truce": "a temporary agreement to stop fighting",
+    "judicious": "showing good judgment; wise",
+    "defy": "to resist openly; to refuse to obey",
+    "complaisant": "willing to please; agreeable",
+    "abstain": "to choose not to do something; to refrain",
+    "flourish": "to grow or develop successfully; to thrive",
+    "copious": "abundant; plentiful",
+    "approbation": "approval; praise",
+    "inexplicable": "unable to be explained; puzzling",
+    "charlatan": "a fraud; someone who pretends to have expertise",
+    "derived": "obtained from; developed from a source",
+    "imperceptible": "too slight to be noticed",
+    "dissipate": "to scatter or disappear; to waste",
+    "palatable": "pleasant to taste; acceptable",
+    "disdain": "contempt; a feeling of scorn",
+    "gratify": "to please; to satisfy",
+    "culprit": "the person responsible for a wrongdoing",
+    "ruminate": "to think deeply; to ponder",
+    "demonstrative": "openly expressive; showing feelings clearly",
+    "gregarious": "sociable; enjoying the company of others",
+    "stern": "strict and serious; harsh",
+    "profane": "disrespectful toward sacred things; vulgar",
+    "insidious": "stealthily harmful; gradually dangerous",
+    "circumvent": "to get around by strategy or trickery",
+    "integrity": "honesty; strong moral principles; wholeness",
+    "mirth": "joy; amusement; laughter",
+    "fissure": "a crack or split, often deep",
+    "rivalry": "competition between opponents",
+    "abrasive": "harsh or irritating; rough",
+    "competent": "capable; having the necessary skill",
+    "flippant": "not showing serious thought; casually disrespectful",
+    "inflammatory": "provoking anger or strong reactions; irritating"
+  },
+  "contextSentences": {
+    "amicable": {
+      "1": "Despite the messy divorce, they kept the conversation _____ in front of their kids, focusing on schedules instead of blame.",
+      "2": "The two teams were fierce on the field but remained _____ afterward, trading jerseys and taking photos together.",
+      "3": "Her email stayed _____ even while disagreeing, which made it easier to find a solution.",
+      "4": "The neighbors reached an _____ agreement about the fence line and signed it without drama.",
+      "5": "Their breakup was surprisingly _____; they returned each other’s things and wished each other well.",
+      "6": "The mediator pushed for an _____ tone so neither side felt attacked during negotiations."
+    },
+    "facetious": {
+      "1": "His _____ comment during the safety briefing earned no laughs and a long stare from the supervisor.",
+      "2": "She thought he was being _____ until she realized he actually hadn’t read the instructions.",
+      "3": "The judge warned the lawyer not to be _____ in court, especially with victims in the room.",
+      "4": "A _____ caption under the serious photo made the post seem insensitive.",
+      "5": "He tried to lighten the mood with a _____ joke, but it landed badly after the bad news.",
+      "6": "The teacher could tolerate humor, but not _____ remarks that undermined the discussion."
+    },
+    "dexterous": {
+      "1": "The watchmaker was so _____ that he could replace a spring smaller than a grain of rice without trembling.",
+      "2": "Her _____ fingers made the violin passage look effortless, even at full tempo.",
+      "3": "The surgeon’s _____ movements reduced bleeding and shortened the operation.",
+      "4": "He wasn’t very _____ with tools, so assembling the bike took all afternoon.",
+      "5": "A _____ goalkeeper can redirect a shot with a single quick touch.",
+      "6": "The pianist stayed _____ even after a key stuck, adjusting mid-song without stopping."
+    },
+    "distract": {
+      "1": "The buzzing phone would _____ him from studying, so he left it in another room before starting the practice test.",
+      "2": "She tried not to _____ the driver with small talk while they navigated icy roads.",
+      "3": "Bright ads on the page can _____ readers from the article’s main point.",
+      "4": "He used a joke to _____ the audience from the awkward pause on stage.",
+      "5": "Pain can _____ you from thinking clearly, which is why the doctor asked questions slowly.",
+      "6": "The coach told the team not to let heckling _____ them from their strategy."
+    },
+    "collusion": {
+      "1": "The investigation found _____ between bidders who agreed to take turns winning contracts at inflated prices.",
+      "2": "What looked like coincidence became obvious _____ once emails showed the two firms coordinating.",
+      "3": "Students accused the group of _____ after they noticed identical answers on three tests.",
+      "4": "The regulator warned that _____ harms consumers by making competition fake.",
+      "5": "There was no proof of _____, only suspicion fueled by rumors and a shared consultant.",
+      "6": "The documentary explained how _____ can occur quietly when oversight is weak."
+    },
+    "obliterate": {
+      "1": "A wildfire raced through the canyon and threatened to _____ the entire town before firefighters contained it at the ridge.",
+      "2": "The storm surge nearly _____d the boardwalk, leaving only twisted beams by morning.",
+      "3": "She didn’t want to _____ his argument; she wanted to understand it and respond fairly.",
+      "4": "The city voted to _____ the abandoned building after it became unsafe for neighbors.",
+      "5": "A careless comment can _____ trust that took years to build.",
+      "6": "The historian described how the empire tried to _____ local languages by banning schools."
+    },
+    "decry": {
+      "1": "Residents _____ the noise ordinance changes, saying the new rules favored tourists over locals.",
+      "2": "The editorial _____d the company’s apology as empty because it included no concrete repairs.",
+      "3": "He would often _____ modern art, but he had never visited the museum he criticized.",
+      "4": "Activists _____d the law as discriminatory and organized weekly demonstrations.",
+      "5": "Some parents _____ standardized tests, while others see them as necessary accountability.",
+      "6": "The speaker began by _____ing corruption, then outlined specific reforms to prevent it."
+    },
+    "nascent": {
+      "1": "The startup’s _____ product still crashed sometimes, but early users loved the core idea.",
+      "2": "A _____ friendship formed during group work and grew into a lasting partnership.",
+      "3": "The scientist could see a _____ pattern in the data before anyone else believed it.",
+      "4": "The movement was still _____, meeting in basements before it filled public squares.",
+      "5": "They protected the _____ wetlands, knowing development could destroy them before they matured.",
+      "6": "His _____ confidence needed encouragement; one harsh comment could have ended it."
+    },
+    "regressive": {
+      "1": "Cutting the tutoring program felt _____, as if the school were giving up on students who needed help most.",
+      "2": "The policy was criticized as _____ because it revived restrictions the country had already rejected.",
+      "3": "After months of therapy, the sudden relapse seemed _____, but the counselor reminded her progress isn’t linear.",
+      "4": "The economist warned that the tax change was _____, placing a heavier burden on low-income families.",
+      "5": "His comments sounded _____, like he wanted society to return to an older hierarchy.",
+      "6": "The report showed that the reform’s repeal had _____ effects on graduation rates."
+    },
+    "contrite": {
+      "1": "He looked genuinely _____ when he returned the wallet, explaining how panic had led him to take it.",
+      "2": "Her _____ letter didn’t make excuses; it named the harm and promised specific changes.",
+      "3": "The apology felt performative, not _____, because she blamed everyone else in the same breath.",
+      "4": "After the argument, he came back _____ and asked what he could do to repair the trust.",
+      "5": "The principal asked the student to sound _____, not sarcastic, when apologizing to the teacher.",
+      "6": "A truly _____ response usually includes action—returning what was taken, not just saying sorry."
+    },
+    "rationale": {
+      "1": "The proposal included a clear _____ for the new rule, explaining how it would reduce accidents.",
+      "2": "Without a convincing _____, the budget cut looked more like punishment than planning.",
+      "3": "She asked for the _____ behind the decision so she could explain it to her team.",
+      "4": "The scientist outlined the _____ for the experiment, including what result would disprove the hypothesis.",
+      "5": "His _____ was simple: if the system rewards shortcuts, people will take them.",
+      "6": "The essay’s _____ connects each example back to a single claim about power and responsibility."
+    },
+    "pacify": {
+      "1": "To _____ the angry crowd, the mayor promised an independent review and opened a public forum.",
+      "2": "She tried to _____ the toddler with snacks, but he wanted attention more than food.",
+      "3": "The treaty aimed to _____ the region by setting clear borders and monitoring violations.",
+      "4": "He couldn’t _____ his nerves with deep breaths alone, so he asked for extra time.",
+      "5": "Offering refunds helped _____ customers after the delayed flight, though some still demanded answers.",
+      "6": "The manager sent a calm, detailed update to _____ rumors before they spread further."
+    },
+    "rectify": {
+      "1": "The company moved quickly to _____ the billing error and issued refunds with an apology.",
+      "2": "She tried to _____ the misunderstanding by restating what she had meant in the meeting.",
+      "3": "To _____ the damage, the city replaced the broken pipe and tested water quality daily.",
+      "4": "He wanted to _____ the situation, but first he had to admit he was wrong.",
+      "5": "The editor asked the author to _____ inconsistent dates before the book went to print.",
+      "6": "A settlement was reached to _____ the harm done to workers who had been underpaid."
+    },
+    "impeccable": {
+      "1": "Her résumé was _____, but the interview revealed she couldn’t explain her own projects.",
+      "2": "The chef’s timing was _____—every dish arrived hot, crisp, and perfectly seasoned.",
+      "3": "He had an _____ record until the audit uncovered a single, careless violation.",
+      "4": "The detective noticed the suspect’s _____ alibi was too perfect, as if rehearsed.",
+      "5": "Even under pressure, she maintained _____ manners and thanked everyone who helped.",
+      "6": "The presentation’s design was _____, making complex data easy to understand at a glance."
+    },
+    "embellish": {
+      "1": "He didn’t lie outright, but he did _____ the story, turning a short chat into a heroic rescue.",
+      "2": "The architect chose not to _____ the façade, keeping the building simple and functional.",
+      "3": "She warned her brother not to _____ the report, because exaggeration would ruin credibility.",
+      "4": "The scrapbook was _____ed with ticket stubs and handwritten notes from each trip.",
+      "5": "A witness who tends to _____ makes it harder for jurors to trust the core facts.",
+      "6": "The museum tried to _____ the exhibit with lighting and sound without distracting from the artifacts."
+    },
+    "retract": {
+      "1": "After the data was corrected, the journal had to _____ its headline claim and publish a revision.",
+      "2": "He refused to _____ the accusation, even when shown evidence that it was wrong.",
+      "3": "The politician issued a statement to _____ the remark, saying it didn’t reflect her views.",
+      "4": "Once the rumor spread, it was hard to _____, no matter how many times she denied it.",
+      "5": "She asked him to _____ the insult before they could continue the conversation.",
+      "6": "The paper agreed to _____ the quote, admitting it had been taken out of context."
+    },
+    "conversant": {
+      "1": "To lead the workshop, you don’t need to be an expert, but you must be _____ with the basic tools.",
+      "2": "He was _____ in three languages, which made travel and research much easier.",
+      "3": "She wasn’t _____ with the new software yet, so she asked for a quick walkthrough.",
+      "4": "The lawyer was deeply _____ with contract law and spotted a loophole immediately.",
+      "5": "Being _____ with the history helped him understand why the community resisted change.",
+      "6": "The interviewer stayed _____ with the topic, asking follow-ups that showed real preparation."
+    },
+    "minute": {
+      "1": "A _____ crack in the glass spread into a long fracture when the temperature dropped overnight.",
+      "2": "The difference was _____, but the scientist could still measure it with the right instrument.",
+      "3": "She noticed a _____ change in his expression, the kind that reveals a hidden worry.",
+      "4": "Even a _____ delay can cause missed connections when flights are scheduled tightly.",
+      "5": "The jeweler worked with _____ precision, adjusting the setting without scratching the stone.",
+      "6": "He gave a _____ nod, barely acknowledging the question before moving on."
+    },
+    "truce": {
+      "1": "They agreed to a _____ for the weekend so they could attend their sister’s wedding without arguing.",
+      "2": "The ceasefire was only a _____; both sides kept weapons nearby and mistrust remained.",
+      "3": "A snowstorm forced a brief _____ in the campaign, as volunteers stayed home.",
+      "4": "The siblings called a _____ after their mother asked them to stop fighting at dinner.",
+      "5": "The negotiators tried to extend the _____ into a longer peace agreement.",
+      "6": "Even a fragile _____ can save lives if it allows food and medicine to get through."
+    },
+    "judicious": {
+      "1": "A _____ editor cuts what’s unnecessary without changing the author’s meaning.",
+      "2": "She made a _____ choice to wait a day before responding to the angry email.",
+      "3": "The judge praised the jury’s _____ evaluation of evidence instead of emotion.",
+      "4": "He used money _____ly, saving for emergencies rather than spending on every impulse.",
+      "5": "A _____ compromise satisfied neither side completely, but it prevented a shutdown.",
+      "6": "The counselor offered _____ advice: focus on what you can control and document the rest."
+    },
+    "defy": {
+      "1": "Students chose to _____ the ban and held the protest anyway, accepting the risk of suspension.",
+      "2": "The tiny plant seemed to _____ the desert, blooming after months without rain.",
+      "3": "He would _____ his doctor’s orders, then complain when his recovery took longer.",
+      "4": "The athlete continued to _____ expectations, improving even after critics said he had peaked.",
+      "5": "She didn’t _____ authority for fun; she did it because the rule endangered people.",
+      "6": "The novel’s hero must _____ a corrupt system while still protecting the family he loves."
+    },
+    "complaisant": {
+      "1": "He was so _____ that he agreed to every plan, even the ones he clearly didn’t understand.",
+      "2": "A _____ smile can hide disagreement, which is why the manager asked for honest feedback.",
+      "3": "She stayed _____ with customers, but she still enforced the return policy politely.",
+      "4": "His _____ nature made him popular, though friends sometimes wished he’d say what he wanted.",
+      "5": "The diplomat remained _____ in tone while refusing the demand outright.",
+      "6": "Being _____ isn’t the same as being weak; it can be a deliberate choice to keep peace."
+    },
+    "abstain": {
+      "1": "He decided to _____ from social media for a month to focus on sleep and schoolwork.",
+      "2": "Jurors were told to _____ from discussing the case until deliberations began.",
+      "3": "She chose to _____ from dessert, not because she hated it, but because she had a goal.",
+      "4": "The senator would not _____ from the vote, even though both options were unpopular.",
+      "5": "To avoid escalating the argument, he tried to _____ from sarcasm and speak plainly.",
+      "6": "The team agreed to _____ from celebrating until the final results were confirmed."
+    },
+    "flourish": {
+      "1": "In a supportive classroom, shy students often _____ and begin asking bold questions.",
+      "2": "The business began to _____ once shipping delays were fixed and reviews improved.",
+      "3": "Rumors _____ in the absence of clear information, spreading faster than facts.",
+      "4": "The garden will _____ if it gets steady water and enough sunlight each day.",
+      "5": "Her confidence seemed to _____ after she found a mentor who believed in her work.",
+      "6": "The essay argues that democracy cannot _____ without trust in shared evidence."
+    },
+    "copious": {
+      "1": "She kept _____ notes during the interview, writing down quotes and details she could verify later.",
+      "2": "After the storm, the river ran with _____ mud, turning the water brown and fast.",
+      "3": "The chef used _____ garlic, and the dish overwhelmed every other flavor on the plate.",
+      "4": "He offered a _____ explanation, but most of it repeated the same point in different words.",
+      "5": "The manual includes _____ diagrams so readers don’t have to guess how parts fit together.",
+      "6": "With _____ evidence, the prosecutor built a timeline that was hard to dispute."
+    },
+    "approbation": {
+      "1": "She didn’t need constant _____, but a simple ‘good job’ kept her motivated during training.",
+      "2": "The artist sought _____ from critics, yet the most important feedback came from peers.",
+      "3": "He smiled at the teacher’s _____ after finally mastering the proof.",
+      "4": "A leader who depends on _____ may avoid tough decisions that risk disapproval.",
+      "5": "The committee gave its _____ only after reviewing costs, safety, and community impact.",
+      "6": "The memoir describes craving _____ so intensely that failure feels like rejection."
+    },
+    "inexplicable": {
+      "1": "The power outage was _____ at first, until engineers found a single overheated transformer.",
+      "2": "Her sudden silence felt _____, because she was usually the first to respond in group chats.",
+      "3": "The detective treated the missing file as _____ only until he traced who last accessed it.",
+      "4": "Some people have an _____ fear of heights even when they know the railing is secure.",
+      "5": "The team lost for reasons that seemed _____, given how strong their practices had been.",
+      "6": "The novel uses an _____ event to show how fragile everyday routines can be."
+    },
+    "charlatan": {
+      "1": "The ‘guru’ turned out to be a _____ who sold fake cures and vanished when customers asked for refunds.",
+      "2": "She learned to spot a _____ by asking for evidence, not just confident promises.",
+      "3": "A smooth-talking _____ can sound convincing until independent experts test the claims.",
+      "4": "The documentary followed a famous _____ whose stage shows fooled thousands.",
+      "5": "He worried the consultant was a _____ because the advice was vague and the fees were enormous.",
+      "6": "The judge warned that desperate people are easy targets for any _____ offering quick answers."
+    },
+    "derived": {
+      "1": "Her conclusion was _____ from two experiments and a careful review of older studies.",
+      "2": "The sauce is _____ from tomatoes, but the spices make it taste completely different.",
+      "3": "Many English words are _____ from Latin, which is why they resemble terms in Romance languages.",
+      "4": "The rule seems _____ from tradition rather than evidence, so the committee reconsidered it.",
+      "5": "He used a formula _____ from physics to estimate the cost of materials.",
+      "6": "The plot twist felt _____ from earlier clues, not pasted in at the last minute."
+    },
+    "imperceptible": {
+      "1": "At first the change was _____, but over months the river’s course shifted and flooded new fields.",
+      "2": "An _____ tremor rattled the glass just enough to make the dog bark.",
+      "3": "Her confidence rose in _____ steps, the kind you notice only when you look back.",
+      "4": "The perfume’s scent was nearly _____ unless you stood close.",
+      "5": "The scientist recorded an _____ difference in mass using a sensitive scale.",
+      "6": "The essay describes an _____ shift in values that quietly reshaped the community."
+    },
+    "dissipate": {
+      "1": "As the sun warmed the street, the fog began to _____, revealing houses one by one.",
+      "2": "A single honest conversation helped _____ the tension that had built up all week.",
+      "3": "He tried to _____ rumors by posting the full data and answering questions publicly.",
+      "4": "If you keep leaving lights on, the battery will _____ quickly and die before morning.",
+      "5": "The teacher used humor to _____ anxiety before the exam started.",
+      "6": "The protest slowly _____d after organizers announced the next meeting time."
+    },
+    "palatable": {
+      "1": "The manager offered a compromise that made the schedule change more _____ to employees.",
+      "2": "The soup was finally _____ after she added salt and let it simmer longer.",
+      "3": "He tried to make the bad news more _____ by starting with what had gone well.",
+      "4": "The proposal became _____ once the costs were explained clearly and phased in over time.",
+      "5": "A joke can make criticism more _____, but it can also make it feel less sincere.",
+      "6": "The medicine was barely _____, so the nurse mixed it with juice for the child."
+    },
+    "disdain": {
+      "1": "He spoke with open _____ about the job, but he still depended on the paycheck.",
+      "2": "Her _____ for gossip made her leave the room whenever the conversation turned cruel.",
+      "3": "The critic’s _____ was obvious; he dismissed the film without engaging its themes.",
+      "4": "She felt _____ when classmates laughed at her accent, as if she didn’t belong.",
+      "5": "The essay argues that _____ for ‘ordinary’ people can become a political weapon.",
+      "6": "He tried to hide his _____, but the eye roll gave him away instantly."
+    },
+    "gratify": {
+      "1": "It would _____ him to win, but he cared more about learning than applause.",
+      "2": "The chef was _____ed by the quiet smile from a picky customer who finally approved the dish.",
+      "3": "She didn’t ask for praise, but it did _____ her to hear her mentor say she was ready.",
+      "4": "Some leaders try to _____ everyone and end up making promises they can’t keep.",
+      "5": "The donation was meant to _____ the board, not to solve the problem at its root.",
+      "6": "He felt _____ed when the team used his idea and credited him publicly."
+    },
+    "culprit": {
+      "1": "After testing each circuit, the electrician found the _____: a frayed wire hidden behind the panel.",
+      "2": "The teacher reminded the class not to blame a single _____ when many small choices led to the mess.",
+      "3": "In the mystery, the obvious suspect isn’t the _____; the real one is the person with access and motive.",
+      "4": "The _____ behind the slow computer was a program quietly running in the background.",
+      "5": "He looked for the _____ in the budget shortfall and discovered an outdated subscription renewing automatically.",
+      "6": "The report named the _____ and explained how oversight failed to stop the damage earlier."
+    },
+    "ruminate": {
+      "1": "Instead of reacting immediately, she chose to _____ on the feedback overnight and respond calmly the next day.",
+      "2": "He would _____ on every small mistake, turning minor errors into reasons to doubt himself.",
+      "3": "The philosopher urged students to _____ on the question, not rush to the first easy answer.",
+      "4": "After the breakup, she couldn’t stop _____ing on what she might have said differently.",
+      "5": "The essay asks readers to _____ on how convenience can quietly reshape values.",
+      "6": "He went for a long walk to _____, letting his thoughts settle into something clearer."
+    },
+    "demonstrative": {
+      "1": "She is naturally _____, hugging friends goodbye and cheering loudly at their successes.",
+      "2": "His support wasn’t very _____; he helped behind the scenes and rarely spoke about it.",
+      "3": "The teacher’s _____ praise made the shy student blush, but it also built confidence.",
+      "4": "During the ceremony, the crowd became _____, clapping and shouting as names were called.",
+      "5": "In some cultures, being _____ with emotion is expected; in others, it can feel uncomfortable.",
+      "6": "He remained calm, but his _____ gestures—tight fists and pacing—revealed how worried he was."
+    },
+    "gregarious": {
+      "1": "The _____ freshman made friends quickly, introducing himself to everyone at the club fair.",
+      "2": "She’s usually _____, but after the long week she wanted silence and a book.",
+      "3": "A _____ host keeps conversations flowing and notices when someone is left out.",
+      "4": "The puppy was surprisingly _____, wagging at strangers as if they were lifelong friends.",
+      "5": "His _____ nature helped in sales, where energy and warmth matter.",
+      "6": "The novel contrasts a _____ character with a solitary one to show different kinds of strength."
+    },
+    "stern": {
+      "1": "The judge’s _____ expression signaled that excuses would not change the sentence.",
+      "2": "Her father’s _____ rules about homework made weekends feel like school, but they also built discipline.",
+      "3": "A _____ warning from the coach ended the joking and refocused the team immediately.",
+      "4": "He tried to sound _____, but his smile ruined the effect and everyone laughed.",
+      "5": "The teacher was _____ about deadlines yet flexible when students had emergencies.",
+      "6": "The biography shows how a _____ leader can earn results, but also resentment."
+    },
+    "profane": {
+      "1": "The comedian’s _____ language got him removed from the family-friendly stage.",
+      "2": "She found the graffiti _____, not clever, because it mocked a memorial.",
+      "3": "The monk refused to repeat the _____ joke, saying it disrespected what people held sacred.",
+      "4": "His rant grew _____, and the meeting ended before any plan could be discussed.",
+      "5": "The report criticized the company’s _____ ads for exploiting tragedy to sell products.",
+      "6": "They asked fans to keep chants from becoming _____ so children could attend games."
+    },
+    "insidious": {
+      "1": "The problem was _____: small errors in the spreadsheet quietly changed the final totals for months.",
+      "2": "An _____ rumor campaign turned neighbors against each other without anyone noticing who started it.",
+      "3": "The doctor warned that untreated high blood pressure is _____ because damage builds without pain.",
+      "4": "The novel shows how _____ prejudice can hide behind ‘jokes’ and polite smiles.",
+      "5": "At first the app’s tracking seemed harmless, but its _____ data collection raised privacy concerns.",
+      "6": "The policy had an _____ effect, discouraging people from applying even when they qualified."
+    },
+    "circumvent": {
+      "1": "He tried to _____ the age restriction by using his older brother’s ID, but the bouncer noticed immediately.",
+      "2": "Companies sometimes _____ regulations by moving operations to places with weaker enforcement.",
+      "3": "The student attempted to _____ the filter, but the school network blocked the workaround.",
+      "4": "She didn’t want to _____ the rules; she wanted to change them through the proper process.",
+      "5": "Hackers look for ways to _____ security, often by tricking humans rather than breaking code.",
+      "6": "The politician was accused of _____ing ethics guidelines by routing donations through a third party."
+    },
+    "integrity": {
+      "1": "Even when nobody was watching, she acted with _____, returning the extra change to the cashier.",
+      "2": "The engineer refused to sign off on the bridge until he was sure its _____ was sound.",
+      "3": "A leader’s _____ is tested when telling the truth costs votes.",
+      "4": "The journalist’s _____ depended on verifying claims before publishing them.",
+      "5": "Without _____, the organization’s mission statement is just marketing.",
+      "6": "The audit focused on data _____, checking whether records had been altered after the fact."
+    },
+    "mirth": {
+      "1": "Their dinner filled with _____ as old friends retold stories that still made them laugh years later.",
+      "2": "He tried to force _____ during the tense meeting, but the joke fell flat.",
+      "3": "The children’s _____ echoed through the hallway, making the quiet house feel alive again.",
+      "4": "In the memoir, brief moments of _____ break up long stretches of hardship.",
+      "5": "Her calm sense of _____ helped the team handle setbacks without despair.",
+      "6": "The actor delivered the line with such timing that the audience erupted in genuine _____."
+    },
+    "fissure": {
+      "1": "A deep _____ opened in the sidewalk after the earthquake, wide enough to swallow a bicycle tire.",
+      "2": "The argument created a _____ in the friend group that lasted through the summer.",
+      "3": "Geologists mapped the _____ to understand how pressure had built under the mountain.",
+      "4": "A small _____ in trust can widen if people avoid talking honestly about what happened.",
+      "5": "The report describes a growing _____ between rich and poor neighborhoods in the city.",
+      "6": "Water seeped through a hidden _____ in the pipe, slowly rotting the floorboards."
+    },
+    "rivalry": {
+      "1": "Their _____ pushed both schools to train harder, but it also sparked ugly insults online.",
+      "2": "A friendly _____ can motivate improvement as long as respect remains.",
+      "3": "The siblings’ _____ began with board games and ended with competing careers.",
+      "4": "The novel turns political _____ into personal betrayal when two allies want the same power.",
+      "5": "The coach tried to keep the _____ from becoming dangerous by banning fights and taunts.",
+      "6": "Industry _____ often leads to better products, but it can also tempt companies to cut corners."
+    },
+    "abrasive": {
+      "1": "His _____ tone made the helpful feedback sound like an attack, so people stopped asking him questions.",
+      "2": "The rock felt _____ against her palms as she climbed, scraping skin through thin gloves.",
+      "3": "She can be _____ under stress, snapping at coworkers even when they didn’t cause the problem.",
+      "4": "An _____ cleaner removed the stain but also damaged the finish on the table.",
+      "5": "The reviewer called the comedian’s style _____, more insulting than funny.",
+      "6": "He softened his message so it wouldn’t come across as _____, especially in an email."
+    },
+    "competent": {
+      "1": "The mechanic was _____ and honest, explaining what needed fixing and what could wait.",
+      "2": "She felt more _____ after practicing the interview questions with a mentor.",
+      "3": "A _____ pilot follows checklists even when conditions seem normal.",
+      "4": "The new hire proved _____ by solving a bug on day one and documenting the fix clearly.",
+      "5": "Being _____ isn’t the same as being perfect; it means you can do the job reliably.",
+      "6": "The board wanted a _____ manager who could lead calmly through the transition."
+    },
+    "flippant": {
+      "1": "His _____ remark about the layoffs made him seem out of touch with people who were scared.",
+      "2": "She apologized for sounding _____, explaining that nervousness made her joke at the wrong time.",
+      "3": "The teacher disliked _____ answers that dodged the question instead of engaging the text.",
+      "4": "A _____ attitude toward safety rules can lead to real injuries.",
+      "5": "The judge warned the defendant not to be _____ during testimony.",
+      "6": "The essay argues that being _____ about history allows societies to repeat old mistakes."
+    },
+    "inflammatory": {
+      "1": "The headline was so _____ that it triggered angry calls before anyone read the actual article.",
+      "2": "He posted an _____ comment, then acted surprised when the conversation turned hostile.",
+      "3": "The report avoided _____ language and stuck to verifiable facts to keep peace.",
+      "4": "An _____ rumor can spread quickly in a fearful community and lead to violence.",
+      "5": "The senator condemned the _____ speech, saying it encouraged hatred rather than solutions.",
+      "6": "The teacher explained that some words are _____ in certain contexts because of their history."
+    }
+  }
+}
+

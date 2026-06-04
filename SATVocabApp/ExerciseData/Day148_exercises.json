@@ -1,0 +1,255 @@
+{
+  "day": 148,
+  "questions": [
+    {
+      "question": "Calamity most nearly means:",
+      "choices": [
+        "An event causing great harm or damage; a serious disaster",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "To free from constraint or difficulty; to disentangle"
+      ],
+      "correctIndex": 0,
+      "definition": "an event causing great harm or damage; a serious disaster",
+      "word": "calamity"
+    },
+    {
+      "question": "The budget _____ ment \u2014 the reduction in funding across every program simultaneously \u2014 was either a necessary response to changed circumstances or a strategic use of financial pressure to produce organizational change that the stated rationale concealed.",
+      "choices": [
+        "Lionize",
+        "Voracious",
+        "Vacuous",
+        "Curtail"
+      ],
+      "correctIndex": 3,
+      "definition": "to reduce in extent or quantity; to impose a restriction on",
+      "word": "curtail",
+      "contextVariant": 1
+    },
+    {
+      "question": "Defunct most nearly means:",
+      "choices": [
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "To begin to grow or increase rapidly; to flourish",
+        "No longer existing or functioning; dead or inoperative",
+        "To free from constraint or difficulty; to disentangle"
+      ],
+      "correctIndex": 2,
+      "definition": "no longer existing or functioning; dead or inoperative",
+      "word": "defunct"
+    },
+    {
+      "question": "The _____ remarks were better than the prepared speech \u2014 the preparation having produced a version that was technically correct and emotionally managed, and the _____ remarks producing a version that was unguarded enough to be real.",
+      "choices": [
+        "Extricate",
+        "Defunct",
+        "Profligate",
+        "Extemporaneous"
+      ],
+      "correctIndex": 3,
+      "definition": "spoken or done without preparation; improvised",
+      "word": "extemporaneous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Humble most nearly means:",
+      "choices": [
+        "To reduce in extent or quantity; to impose a restriction on",
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "Having a very eager appetite; consuming large amounts greedily",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation"
+      ],
+      "correctIndex": 3,
+      "definition": "not proud or arrogant; modest; to lower in rank or self-estimation",
+      "word": "humble"
+    },
+    {
+      "question": "The _____ response \u2014 the brief dismissal delivered without looking up, as if the question had been beneath the dignity of a reply \u2014 was the specific form of disrespect that the person asking it found hardest to address, because addressing it would have required naming it.",
+      "choices": [
+        "Extricate",
+        "Insolent",
+        "Profligate",
+        "Humble"
+      ],
+      "correctIndex": 1,
+      "definition": "showing a rude and arrogant lack of respect; presumptuously disrespectful",
+      "word": "insolent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Novelty most nearly means:",
+      "choices": [
+        "The quality of being new and original; a new or unfamiliar thing",
+        "An event causing great harm or damage; a serious disaster",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "Recklessly extravagant; having no moral restraint; dissolute"
+      ],
+      "correctIndex": 0,
+      "definition": "the quality of being new and original; a new or unfamiliar thing",
+      "word": "novelty"
+    },
+    {
+      "question": "The _____ spending of the first year \u2014 the assumption that the funding would continue, the failure to build reserves \u2014 left the organization in a position where the second year's contraction produced a crisis that the first year's discipline would have prevented.",
+      "choices": [
+        "Profligate",
+        "Humble",
+        "Defunct",
+        "Indiscriminate"
+      ],
+      "correctIndex": 0,
+      "definition": "recklessly extravagant; having no moral restraint; dissolute",
+      "word": "profligate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Vacuous most nearly means:",
+      "choices": [
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "An event causing great harm or damage; a serious disaster",
+        "A battle or fight; to unravel or become worn at the edge; to strain",
+        "Having or showing a lack of thought or intelligence; empty of meaning"
+      ],
+      "correctIndex": 3,
+      "definition": "having or showing a lack of thought or intelligence; empty of meaning",
+      "word": "vacuous"
+    },
+    {
+      "question": "The _____ reader had consumed three books a week since the age of twelve \u2014 not as a discipline but as a compulsion \u2014 and the accumulation of that reading had produced a density of reference that made her thinking both unusually rich and occasionally difficult to follow.",
+      "choices": [
+        "Voracious",
+        "Defunct",
+        "Licentious",
+        "Curtail"
+      ],
+      "correctIndex": 0,
+      "definition": "having a very eager appetite; consuming large amounts greedily",
+      "word": "voracious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Burgeon most nearly means:",
+      "choices": [
+        "To treat someone as a celebrity; to give great attention to",
+        "Showing a rude and arrogant lack of respect; presumptuously disrespectful",
+        "To begin to grow or increase rapidly; to flourish",
+        "Reserved or uncommunicative in speech; saying little"
+      ],
+      "correctIndex": 2,
+      "definition": "to begin to grow or increase rapidly; to flourish",
+      "word": "burgeon"
+    },
+    {
+      "question": "The policy was designed to _____ the cost onto a different party \u2014 the expense real, the accounting shifted \u2014 in a way that changed who complained about it without changing what it cost.",
+      "choices": [
+        "Extricate",
+        "Calamity",
+        "Progenitor",
+        "Deflect"
+      ],
+      "correctIndex": 3,
+      "definition": "to cause something to change direction; to turn aside an attack or criticism",
+      "word": "deflect",
+      "contextVariant": 4
+    },
+    {
+      "question": "Extricate most nearly means:",
+      "choices": [
+        "Promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+        "To free from constraint or difficulty; to disentangle",
+        "An event causing great harm or damage; a serious disaster",
+        "To cause something to change direction; to turn aside an attack or criticism"
+      ],
+      "correctIndex": 1,
+      "definition": "to free from constraint or difficulty; to disentangle",
+      "word": "extricate"
+    },
+    {
+      "question": "The fabric of the agreement had _____ ed at the implementation level \u2014 the high-level commitments intact, the specific provisions that governed the daily interaction either ignored or contested \u2014 in a way that was eroding the agreement from the inside.",
+      "choices": [
+        "Taciturn",
+        "Fray",
+        "Calamity",
+        "Indiscriminate"
+      ],
+      "correctIndex": 1,
+      "definition": "a battle or fight; to unravel or become worn at the edge; to strain",
+      "word": "fray",
+      "contextVariant": 4
+    },
+    {
+      "question": "Indiscriminate most nearly means:",
+      "choices": [
+        "A battle or fight; to unravel or become worn at the edge; to strain",
+        "Spoken or done without preparation; improvised",
+        "Done at random or without careful judgment; not making distinctions",
+        "No longer existing or functioning; dead or inoperative"
+      ],
+      "correctIndex": 2,
+      "definition": "done at random or without careful judgment; not making distinctions",
+      "word": "indiscriminate"
+    },
+    {
+      "question": "She found the _____ interpretation of the regulation \u2014 the reading that gave the regulated party maximum freedom regardless of the protective purpose the regulation served \u2014 less intellectually honest than it was legally defensible.",
+      "choices": [
+        "Calamity",
+        "Extemporaneous",
+        "Licentious",
+        "Extricate"
+      ],
+      "correctIndex": 2,
+      "definition": "promiscuous and unprincipled in sexual matters; disregarding accepted rules",
+      "word": "licentious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Lionize most nearly means:",
+      "choices": [
+        "To free from constraint or difficulty; to disentangle",
+        "Having a very eager appetite; consuming large amounts greedily",
+        "To treat someone as a celebrity; to give great attention to",
+        "A battle or fight; to unravel or become worn at the edge; to strain"
+      ],
+      "correctIndex": 2,
+      "definition": "to treat someone as a celebrity; to give great attention to",
+      "word": "lionize"
+    },
+    {
+      "question": "The technology was the _____ of an ecosystem \u2014 not itself commercially significant, but the parent of a generation of products that collectively transformed the industry and that would not have existed without the properties it had established.",
+      "choices": [
+        "Burgeon",
+        "Soliloquy",
+        "Indiscriminate",
+        "Progenitor"
+      ],
+      "correctIndex": 3,
+      "definition": "a person or thing from which a person or group is descended; an originator",
+      "word": "progenitor",
+      "contextVariant": 4
+    },
+    {
+      "question": "Soliloquy most nearly means:",
+      "choices": [
+        "Recklessly extravagant; having no moral restraint; dissolute",
+        "Not proud or arrogant; modest; to lower in rank or self-estimation",
+        "An event causing great harm or damage; a serious disaster",
+        "An act of speaking one's thoughts aloud when alone or regardless of hearers"
+      ],
+      "correctIndex": 3,
+      "definition": "an act of speaking one's thoughts aloud when alone or regardless of hearers",
+      "word": "soliloquy"
+    },
+    {
+      "question": "The _____ leader communicated primarily through decisions \u2014 the actions saying what the words didn't, the pattern of decisions over time being the actual statement of position \u2014 which required people around him to learn to read the decisions as communication.",
+      "choices": [
+        "Extemporaneous",
+        "Novelty",
+        "Insolent",
+        "Taciturn"
+      ],
+      "correctIndex": 3,
+      "definition": "reserved or uncommunicative in speech; saying little",
+      "word": "taciturn",
+      "contextVariant": 4
+    }
+  ]
+}

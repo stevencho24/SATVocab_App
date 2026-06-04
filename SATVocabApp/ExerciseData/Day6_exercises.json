@@ -2,484 +2,504 @@
   "day": 6,
   "questions": [
     {
-      "question": "Vandals had ______ the war monument with graffiti, damaging the stone surface and offending the community.",
+      "question": "Admonish most nearly means:",
       "choices": [
-        "Expound",
-        "Outlandish",
-        "Deface",
-        "Exotic"
+        "Idealistic but impractical; unrealistic",
+        "To include; to surround",
+        "Unclear or confusing; not logically connected",
+        "To warn or scold firmly"
       ],
-      "correctIndex": 2,
-      "definition": "to damage or spoil the surface of",
-      "word": "deface"
+      "correctIndex": 3,
+      "definition": "to warn or scold firmly",
+      "word": "admonish"
     },
     {
-      "question": "The town's population began to ______ after the new highway was built, growing and expanding so rapidly that new schools were needed.",
+      "question": "Her _____ to volunteer made her the first person the organizers called.",
       "choices": [
-        "Concur",
-        "Burgeon",
-        "Preservation",
-        "Dearth"
+        "Precursor",
+        "Alacrity",
+        "Impecunious",
+        "Aptitude"
       ],
       "correctIndex": 1,
-      "definition": "to grow or expand rapidly",
-      "word": "burgeon"
+      "definition": "eager willingness; cheerful readiness",
+      "word": "alacrity",
+      "contextVariant": 4
     },
     {
-      "question": "Deter most nearly means:",
+      "question": "Altercation most nearly means:",
       "choices": [
-        "To discourage or prevent from acting",
-        "To publicly condemn",
-        "Fat; having a large body",
-        "To continue despite difficulty"
+        "A heated argument; a quarrel",
+        "An independent thinker who resists norms",
+        "Something that comes before and signals what follows",
+        "Overly sweet or sentimental to the point of disgust"
       ],
       "correctIndex": 0,
-      "definition": "to discourage or prevent from acting",
-      "word": "deter"
+      "definition": "a heated argument; a quarrel",
+      "word": "altercation"
     },
     {
-      "question": "Lament most nearly means:",
+      "question": "Even without experience, her _____ for design improved the presentation\u2019s layout and clarity.",
       "choices": [
-        "To agree",
-        "Unclear; not well known",
-        "To express grief or regret",
-        "To show to be false"
-      ],
-      "correctIndex": 2,
-      "definition": "to express grief or regret",
-      "word": "lament"
-    },
-    {
-      "question": "He would ______ for days on a single problem, thinking deeply about every angle before making a decision.",
-      "choices": [
-        "Burgeon",
-        "Heinous",
-        "Opportune",
-        "Ruminate"
+        "Incoherent",
+        "Effervescent",
+        "Regeneration",
+        "Aptitude"
       ],
       "correctIndex": 3,
-      "definition": "to think deeply; to chew cud",
-      "word": "ruminate"
+      "definition": "a natural ability or talent",
+      "word": "aptitude",
+      "contextVariant": 4
     },
     {
-      "question": "Cajole most nearly means:",
+      "question": "Banal most nearly means:",
       "choices": [
-        "To persuade by flattery or coaxing",
-        "To think deeply; to chew cud",
-        "Sweet-sounding; pleasing to the ear",
-        "Rude; mean-spirited"
-      ],
-      "correctIndex": 0,
-      "definition": "to persuade by flattery or coaxing",
-      "word": "cajole"
-    },
-    {
-      "question": "The ______ child believed every promise he was told and had no idea that the stranger might be lying.",
-      "choices": [
-        "Abolish",
-        "Opportune",
-        "Impeccable",
-        "Ingenuous"
-      ],
-      "correctIndex": 3,
-      "definition": "innocent or naive; frank",
-      "word": "ingenuous"
-    },
-    {
-      "question": "The two amounts were ______ in value, so exchanging one for the other would not change the total.",
-      "choices": [
-        "Equivalent",
-        "Exacerbate",
-        "Rectify",
-        "Exotic"
-      ],
-      "correctIndex": 0,
-      "definition": "equal in value or meaning",
-      "word": "equivalent"
-    },
-    {
-      "question": "Outlandish most nearly means:",
-      "choices": [
-        "Bizarre; strikingly odd",
-        "Firm and unwavering",
-        "To express grief or regret",
-        "Innocent or naive; frank"
-      ],
-      "correctIndex": 0,
-      "definition": "bizarre; strikingly odd",
-      "word": "outlandish"
-    },
-    {
-      "question": "New data ______ the earlier hypothesis and showed it to be false, so the researchers had to propose a new theory.",
-      "choices": [
-        "Adjudicate",
-        "Deface",
-        "Disprove",
-        "Heinous"
-      ],
-      "correctIndex": 2,
-      "definition": "to show to be false",
-      "word": "disprove"
-    },
-    {
-      "question": "Churlish most nearly means:",
-      "choices": [
-        "A scarcity or lack of something",
-        "Rude; mean-spirited",
-        "The act of keeping something intact",
-        "Utterly wicked; abominable"
+        "To include; to surround",
+        "Boring because it\u2019s overused; unoriginal",
+        "Quickly changing moods; unpredictable",
+        "To appease; to win favor; to placate"
       ],
       "correctIndex": 1,
-      "definition": "rude; mean-spirited",
-      "word": "churlish"
+      "definition": "boring because it\u2019s overused; unoriginal",
+      "word": "banal"
     },
     {
-      "question": "The market sold ______ fruits from tropical regions that most customers had never seen or tasted before.",
+      "question": "Her _____ feedback stung, but it fixed the flaw investors would have noticed anyway.",
       "choices": [
-        "Concession",
-        "Absurd",
-        "Exotic",
-        "Opportune"
+        "Candid",
+        "Regeneration",
+        "Egotistical",
+        "Indolent"
+      ],
+      "correctIndex": 0,
+      "definition": "honest and direct; frank",
+      "word": "candid",
+      "contextVariant": 2
+    },
+    {
+      "question": "Chicanery most nearly means:",
+      "choices": [
+        "Eager willingness; cheerful readiness",
+        "Narrow in outlook; unsophisticated; relating to a province",
+        "Deceitful trickery; dishonesty",
+        "Overly sweet or sentimental to the point of disgust"
       ],
       "correctIndex": 2,
-      "definition": "foreign; strikingly unusual",
-      "word": "exotic"
+      "definition": "deceitful trickery; dishonesty",
+      "word": "chicanery"
     },
     {
-      "question": "There was a ______ of qualified applicants for the job, so the company had to extend the search and offer a higher salary.",
+      "question": "The song\u2019s _____ lyrics sounded like an advertisement for happiness, not a real story.",
       "choices": [
-        "Exquisite",
-        "Steadfast",
-        "Dearth",
-        "Ingenuous"
+        "Hinder",
+        "Incantation",
+        "Cloying",
+        "Quixotic"
       ],
       "correctIndex": 2,
-      "definition": "a scarcity or lack of something",
-      "word": "dearth"
+      "definition": "overly sweet or sentimental to the point of disgust",
+      "word": "cloying",
+      "contextVariant": 4
     },
     {
-      "question": "The ______ ended the stalemate: one side granted a compromise that the other had asked for, and the deal was finally signed.",
+      "question": "Coalesce most nearly means:",
       "choices": [
-        "Heinous",
-        "Persevere",
-        "Menace",
-        "Concession"
+        "Overly dramatic; theatrical",
+        "A person who flatters to gain favor; a yes-man",
+        "Very great in size or amount; remarkable",
+        "To come together; to unite into one"
       ],
       "correctIndex": 3,
-      "definition": "something granted; a compromise",
-      "word": "concession"
+      "definition": "to come together; to unite into one",
+      "word": "coalesce"
     },
     {
-      "question": "Exacerbate most nearly means:",
+      "question": "He sued the blogger who tried to _____ him with anonymous accusations about his business.",
       "choices": [
-        "Flawless; without fault",
-        "To grow or expand rapidly",
-        "To make worse",
-        "Capable of being touched; real"
-      ],
-      "correctIndex": 2,
-      "definition": "to make worse",
-      "word": "exacerbate"
-    },
-    {
-      "question": "The plan produced ______ results that could be measured and touched—donations increased and the new community garden was finally built.",
-      "choices": [
-        "Exotic",
-        "Obscure",
-        "Absurd",
-        "Tangible"
+        "Quixotic",
+        "Prodigious",
+        "Mercurial",
+        "Defame"
       ],
       "correctIndex": 3,
-      "definition": "capable of being touched; real",
-      "word": "tangible"
+      "definition": "to damage someone\u2019s reputation; to slander",
+      "word": "defame",
+      "contextVariant": 2
     },
     {
-      "question": "Heinous most nearly means:",
+      "question": "Divine most nearly means:",
       "choices": [
-        "To formally end or eliminate",
-        "To damage or spoil the surface of",
-        "Utterly wicked; abominable",
-        "Equal in value or meaning"
+        "To discover by intuition; to predict",
+        "Common; not specific; lacking distinctive features",
+        "Overly sweet or sentimental to the point of disgust",
+        "Knowledge of events before they happen; foresight"
       ],
-      "correctIndex": 2,
-      "definition": "utterly wicked; abominable",
-      "word": "heinous"
+      "correctIndex": 0,
+      "definition": "to discover by intuition; to predict",
+      "word": "divine"
     },
     {
-      "question": "Propagate most nearly means:",
+      "question": "The host\u2019s _____ energy kept the event lively when the schedule ran late.",
       "choices": [
+        "Effervescent",
+        "Divine",
+        "Candid",
+        "Egotistical"
+      ],
+      "correctIndex": 0,
+      "definition": "bubbly and lively; sparkling",
+      "word": "effervescent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Egotistical most nearly means:",
+      "choices": [
+        "Excessively self-centered; conceited",
+        "A person who flatters to gain favor; a yes-man",
         "To spread or multiply",
-        "Utterly wicked; abominable",
-        "To think deeply; to chew cud",
-        "Distress caused by humiliation or failure"
+        "To warn or scold firmly"
       ],
       "correctIndex": 0,
-      "definition": "to spread or multiply",
-      "word": "propagate"
+      "definition": "excessively self-centered; conceited",
+      "word": "egotistical"
     },
     {
-      "question": "Preservation most nearly means:",
+      "question": "The park will _____ several habitats, from wetlands to forest trails.",
       "choices": [
-        "To make worse",
-        "Ridiculous; contrary to reason",
-        "To discourage or prevent from acting",
-        "The act of keeping something intact"
+        "Pontificate",
+        "Rabid",
+        "Quixotic",
+        "Encompass"
       ],
       "correctIndex": 3,
-      "definition": "the act of keeping something intact",
-      "word": "preservation"
+      "definition": "to include; to surround",
+      "word": "encompass",
+      "contextVariant": 3
     },
     {
-      "question": "When the two neighbors could not agree on the property line, they went to court and asked a judge to ______ the dispute once and for all.",
+      "question": "Feign most nearly means:",
       "choices": [
-        "Corpulent",
-        "Mellifluous",
-        "Menace",
-        "Adjudicate"
+        "Very great in size or amount; remarkable",
+        "Narrow in outlook; unsophisticated; relating to a province",
+        "To pretend; to fake",
+        "To obstruct; to slow down"
+      ],
+      "correctIndex": 2,
+      "definition": "to pretend; to fake",
+      "word": "feign"
+    },
+    {
+      "question": "The slogan was so _____ that nobody remembered which company it advertised.",
+      "choices": [
+        "Generic",
+        "Banal",
+        "Aptitude",
+        "Propitiate"
+      ],
+      "correctIndex": 0,
+      "definition": "common; not specific; lacking distinctive features",
+      "word": "generic",
+      "contextVariant": 3
+    },
+    {
+      "question": "Hinder most nearly means:",
+      "choices": [
+        "To speak in a pompous, preachy way",
+        "To waste recklessly",
+        "To warn or scold firmly",
+        "To obstruct; to slow down"
       ],
       "correctIndex": 3,
-      "definition": "to judge or settle a dispute",
-      "word": "adjudicate"
+      "definition": "to obstruct; to slow down",
+      "word": "hinder"
     },
     {
-      "question": "The senator rose to ______ the policy in a speech, publicly condemning it as harmful to working families.",
+      "question": "He wasn\u2019t upset; he was being _____ to pull attention back to himself.",
       "choices": [
-        "Steadfast",
-        "Denounce",
-        "Heinous",
-        "Tangible"
+        "Generic",
+        "Histrionic",
+        "Provincial",
+        "Impecunious"
       ],
       "correctIndex": 1,
-      "definition": "to publicly condemn",
-      "word": "denounce"
+      "definition": "overly dramatic; theatrical",
+      "word": "histrionic",
+      "contextVariant": 3
     },
     {
-      "question": "She remained ______ in her support, firm and unwavering even when others tried to change her mind.",
+      "question": "Illuminate most nearly means:",
       "choices": [
-        "Steadfast",
-        "Cajole",
-        "Rectify",
-        "Ruminate"
-      ],
-      "correctIndex": 0,
-      "definition": "firm and unwavering",
-      "word": "steadfast"
-    },
-    {
-      "question": "Rectify most nearly means:",
-      "choices": [
-        "To spread or multiply",
-        "To correct or make right",
-        "Flawless; without fault",
-        "Capable of being touched; real"
-      ],
-      "correctIndex": 1,
-      "definition": "to correct or make right",
-      "word": "rectify"
-    },
-    {
-      "question": "Obscure most nearly means:",
-      "choices": [
-        "To show to be false",
-        "To express grief or regret",
-        "To make worse",
-        "Unclear; not well known"
-      ],
-      "correctIndex": 3,
-      "definition": "unclear; not well known",
-      "word": "obscure"
-    },
-    {
-      "question": "Concur most nearly means:",
-      "choices": [
-        "Foreign; strikingly unusual",
-        "Ridiculous; contrary to reason",
-        "To judge or settle a dispute",
-        "To agree"
-      ],
-      "correctIndex": 3,
-      "definition": "to agree",
-      "word": "concur"
-    },
-    {
-      "question": "Absurd most nearly means:",
-      "choices": [
-        "Ridiculous; contrary to reason",
-        "Foreign; strikingly unusual",
-        "To damage or spoil the surface of",
-        "The act of keeping something intact"
-      ],
-      "correctIndex": 0,
-      "definition": "ridiculous; contrary to reason",
-      "word": "absurd"
-    },
-    {
-      "question": "The ______ lace was hand-made and so extremely beautiful and delicate that collectors offered high prices for it.",
-      "choices": [
-        "Exquisite",
-        "Heinous",
-        "Shrewd",
-        "Disprove"
-      ],
-      "correctIndex": 0,
-      "definition": "extremely beautiful or delicate",
-      "word": "exquisite"
-    },
-    {
-      "question": "Variegated most nearly means:",
-      "choices": [
-        "To correct or make right",
-        "To formally end or eliminate",
-        "Utterly wicked; abominable",
-        "Varied in appearance; multicolored"
-      ],
-      "correctIndex": 3,
-      "definition": "varied in appearance; multicolored",
-      "word": "variegated"
-    },
-    {
-      "question": "The movement sought to ______ the tax and formally eliminate it, gathering signatures so that the law would be repealed.",
-      "choices": [
-        "Abolish",
-        "Rectify",
-        "Denounce",
-        "Charlatan"
-      ],
-      "correctIndex": 0,
-      "definition": "to formally end or eliminate",
-      "word": "abolish"
-    },
-    {
-      "question": "Mellifluous most nearly means:",
-      "choices": [
-        "The act of keeping something intact",
-        "Distress caused by humiliation or failure",
-        "Sweet-sounding; pleasing to the ear",
-        "Well-timed; suitable for the occasion"
+        "Honest and direct; frank",
+        "To damage someone\u2019s reputation; to slander",
+        "To light up; to make clear",
+        "A spoken spell; a set of words used like magic"
       ],
       "correctIndex": 2,
-      "definition": "sweet-sounding; pleasing to the ear",
-      "word": "mellifluous"
+      "definition": "to light up; to make clear",
+      "word": "illuminate"
     },
     {
-      "question": "Persevere most nearly means:",
+      "question": "The program offered free lunches so _____ families wouldn\u2019t have to choose between food and utilities.",
       "choices": [
-        "To damage or spoil the surface of",
-        "To publicly condemn",
-        "To continue despite difficulty",
-        "To spread or multiply"
+        "Histrionic",
+        "Egotistical",
+        "Impecunious",
+        "Defame"
       ],
       "correctIndex": 2,
-      "definition": "to continue despite difficulty",
-      "word": "persevere"
+      "definition": "having little or no money; poor",
+      "word": "impecunious",
+      "contextVariant": 4
     },
     {
-      "question": "Pollution from the factory was a ______ to public health, and residents demanded that the company reduce emissions.",
+      "question": "Incantation most nearly means:",
       "choices": [
-        "Menace",
-        "Equivalent",
-        "Concur",
-        "Burgeon"
+        "A spoken spell; a set of words used like magic",
+        "To obstruct; to slow down",
+        "Renewal; restoration to a better state; regrowth",
+        "Bubbly and lively; sparkling"
       ],
       "correctIndex": 0,
-      "definition": "a threat or danger",
-      "word": "menace"
+      "definition": "a spoken spell; a set of words used like magic",
+      "word": "incantation"
     },
     {
-      "question": "To his ______, he forgot his lines on stage in front of a full audience, and the distress of that humiliation stayed with him.",
+      "question": "Under cross-examination, the witness grew _____ and couldn\u2019t keep the timeline straight.",
       "choices": [
-        "Corpulent",
-        "Charlatan",
-        "Abolish",
-        "Chagrin"
+        "Altercation",
+        "Histrionic",
+        "Squander",
+        "Incoherent"
       ],
       "correctIndex": 3,
-      "definition": "distress caused by humiliation or failure",
-      "word": "chagrin"
-    },
-    {
-      "question": "The ______ sold fake cures to the sick, pretending to have medical skills and taking money from desperate people.",
-      "choices": [
-        "Tangible",
-        "Cajole",
-        "Charlatan",
-        "Outlandish"
-      ],
-      "correctIndex": 2,
-      "definition": "a fraud; someone who pretends to have skills",
-      "word": "charlatan"
-    },
-    {
-      "question": "Opportune most nearly means:",
-      "choices": [
-        "To publicly condemn",
-        "Well-timed; suitable for the occasion",
-        "A scarcity or lack of something",
-        "Fat; having a large body"
-      ],
-      "correctIndex": 1,
-      "definition": "well-timed; suitable for the occasion",
-      "word": "opportune"
-    },
-    {
-      "question": "Impeccable most nearly means:",
-      "choices": [
-        "Flawless; without fault",
-        "Bizarre; strikingly odd",
-        "Distress caused by humiliation or failure",
-        "A fraud; someone who pretends to have skills"
-      ],
-      "correctIndex": 0,
-      "definition": "flawless; without fault",
-      "word": "impeccable"
-    },
-    {
-      "question": "A ______ investor studies the market carefully and avoids unnecessary risks, which is why her portfolio outperformed others.",
-      "choices": [
-        "Rectify",
-        "Opportune",
-        "Shrewd",
-        "Burgeon"
-      ],
-      "correctIndex": 2,
-      "definition": "clever and sharp in judgment",
-      "word": "shrewd"
+      "definition": "unclear or confusing; not logically connected",
+      "word": "incoherent",
+      "contextVariant": 4
     },
     {
       "question": "Indolent most nearly means:",
       "choices": [
+        "A person who flatters to gain favor; a yes-man",
+        "Unclear or confusing; not logically connected",
         "Lazy; avoiding effort",
-        "Extremely beautiful or delicate",
-        "To formally end or eliminate",
-        "A scarcity or lack of something"
+        "Isolated; narrow-minded; uninterested in outsiders"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "definition": "lazy; avoiding effort",
       "word": "indolent"
     },
     {
-      "question": "The ______ man struggled to climb the stairs because of his large build, and he had to stop on the landing to catch his breath.",
+      "question": "His worldview felt _____, as if nothing outside his neighborhood mattered.",
       "choices": [
-        "Mellifluous",
-        "Disprove",
-        "Tangible",
-        "Corpulent"
+        "Quixotic",
+        "Generic",
+        "Alacrity",
+        "Insular"
       ],
       "correctIndex": 3,
-      "definition": "fat; having a large body",
-      "word": "corpulent"
+      "definition": "isolated; narrow-minded; uninterested in outsiders",
+      "word": "insular",
+      "contextVariant": 3
     },
     {
-      "question": "Expound most nearly means:",
+      "question": "Maverick most nearly means:",
       "choices": [
-        "Innocent or naive; frank",
-        "Sweet-sounding; pleasing to the ear",
-        "To explain in detail",
-        "Equal in value or meaning"
+        "Unclear or confusing; not logically connected",
+        "To damage someone\u2019s reputation; to slander",
+        "An independent thinker who resists norms",
+        "A person who flatters to gain favor; a yes-man"
       ],
       "correctIndex": 2,
-      "definition": "to explain in detail",
-      "word": "expound"
+      "definition": "an independent thinker who resists norms",
+      "word": "maverick"
+    },
+    {
+      "question": "The shelter stretched _____ donations into a week of meals by cooking in bulk.",
+      "choices": [
+        "Cloying",
+        "Meager",
+        "Sycophant",
+        "Indolent"
+      ],
+      "correctIndex": 1,
+      "definition": "small in quantity; lacking; insufficient",
+      "word": "meager",
+      "contextVariant": 4
+    },
+    {
+      "question": "Mercurial most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "Quickly changing moods; unpredictable",
+        "To spread or multiply",
+        "Overly sweet or sentimental to the point of disgust"
+      ],
+      "correctIndex": 1,
+      "definition": "quickly changing moods; unpredictable",
+      "word": "mercurial"
+    },
+    {
+      "question": "The detective\u2019s _____ work turned scattered clues into a clear sequence of events.",
+      "choices": [
+        "Propitiate",
+        "Insular",
+        "Coalesce",
+        "Painstaking"
+      ],
+      "correctIndex": 3,
+      "definition": "done with great care and effort",
+      "word": "painstaking",
+      "contextVariant": 4
+    },
+    {
+      "question": "Pontificate most nearly means:",
+      "choices": [
+        "A spoken spell; a set of words used like magic",
+        "A heated argument; a quarrel",
+        "To speak in a pompous, preachy way",
+        "To waste recklessly"
+      ],
+      "correctIndex": 2,
+      "definition": "to speak in a pompous, preachy way",
+      "word": "pontificate"
+    },
+    {
+      "question": "Historians see the protest as a _____ to larger reforms that came years later.",
+      "choices": [
+        "Meager",
+        "Precursor",
+        "Admonish",
+        "Insular"
+      ],
+      "correctIndex": 1,
+      "definition": "something that comes before and signals what follows",
+      "word": "precursor",
+      "contextVariant": 2
+    },
+    {
+      "question": "Prescience most nearly means:",
+      "choices": [
+        "Extremely intense or fanatical",
+        "Eager willingness; cheerful readiness",
+        "Something that comes before and signals what follows",
+        "Knowledge of events before they happen; foresight"
+      ],
+      "correctIndex": 3,
+      "definition": "knowledge of events before they happen; foresight",
+      "word": "prescience"
+    },
+    {
+      "question": "The museum houses a _____ collection, filling three floors with rare artifacts.",
+      "choices": [
+        "Admonish",
+        "Impecunious",
+        "Prodigious",
+        "Histrionic"
+      ],
+      "correctIndex": 2,
+      "definition": "very great in size or amount; remarkable",
+      "word": "prodigious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Propagate most nearly means:",
+      "choices": [
+        "Boring because it\u2019s overused; unoriginal",
+        "To spread or multiply",
+        "To light up; to make clear",
+        "Deceitful trickery; dishonesty"
+      ],
+      "correctIndex": 1,
+      "definition": "to spread or multiply",
+      "word": "propagate"
+    },
+    {
+      "question": "In the novel, villagers leave offerings to _____ the river spirit after a flood.",
+      "choices": [
+        "Impecunious",
+        "Egotistical",
+        "Propitiate",
+        "Effervescent"
+      ],
+      "correctIndex": 2,
+      "definition": "to appease; to win favor; to placate",
+      "word": "propitiate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Provincial most nearly means:",
+      "choices": [
+        "To spread or multiply",
+        "Common; not specific; lacking distinctive features",
+        "To waste recklessly",
+        "Narrow in outlook; unsophisticated; relating to a province"
+      ],
+      "correctIndex": 3,
+      "definition": "narrow in outlook; unsophisticated; relating to a province",
+      "word": "provincial"
+    },
+    {
+      "question": "Launching a bookstore in a digital age seemed _____ to investors, yet loyal readers kept it alive.",
+      "choices": [
+        "Meager",
+        "Chicanery",
+        "Quixotic",
+        "Prodigious"
+      ],
+      "correctIndex": 2,
+      "definition": "idealistic but impractical; unrealistic",
+      "word": "quixotic",
+      "contextVariant": 2
+    },
+    {
+      "question": "Rabid most nearly means:",
+      "choices": [
+        "Extremely intense or fanatical",
+        "To speak in a pompous, preachy way",
+        "A heated argument; a quarrel",
+        "Honest and direct; frank"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely intense or fanatical",
+      "word": "rabid"
+    },
+    {
+      "question": "The author uses _____ as a metaphor for rebuilding a life after failure.",
+      "choices": [
+        "Regeneration",
+        "Hinder",
+        "Mercurial",
+        "Illuminate"
+      ],
+      "correctIndex": 0,
+      "definition": "renewal; restoration to a better state; regrowth",
+      "word": "regeneration",
+      "contextVariant": 4
+    },
+    {
+      "question": "Squander most nearly means:",
+      "choices": [
+        "To waste recklessly",
+        "To appease; to win favor; to placate",
+        "Quickly changing moods; unpredictable",
+        "Common; not specific; lacking distinctive features"
+      ],
+      "correctIndex": 0,
+      "definition": "to waste recklessly",
+      "word": "squander"
+    },
+    {
+      "question": "The memoir mocks a court of _____s who survive by praising the king\u2019s worst impulses.",
+      "choices": [
+        "Illuminate",
+        "Rabid",
+        "Alacrity",
+        "Sycophant"
+      ],
+      "correctIndex": 3,
+      "definition": "a person who flatters to gain favor; a yes-man",
+      "word": "sycophant",
+      "contextVariant": 4
     }
   ]
 }

@@ -1,0 +1,380 @@
+{
+  "day": 144,
+  "questions": [
+    {
+      "question": "Agile most nearly means:",
+      "choices": [
+        "Dangerously high or steep; done suddenly and without care",
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "Lacking imagination or vitality; commonplace and unromantic"
+      ],
+      "correctIndex": 1,
+      "definition": "able to move quickly and easily; alert and adaptable in thought",
+      "word": "agile"
+    },
+    {
+      "question": "The investigation's first task was to _____ what had actually happened \u2014 the official account and the witness accounts diverging at specific points \u2014 before it could address the question of why it had happened or what it implied.",
+      "choices": [
+        "Ascertain",
+        "Abate",
+        "Penchant",
+        "Precipitous"
+      ],
+      "correctIndex": 0,
+      "definition": "to find out for certain; to determine through investigation",
+      "word": "ascertain",
+      "contextVariant": 1
+    },
+    {
+      "question": "Baffle most nearly means:",
+      "choices": [
+        "A strong inclination or liking; a tendency toward something",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "To find out for certain; to determine through investigation",
+        "Tending to obstruct or harm; hostile and unfriendly"
+      ],
+      "correctIndex": 1,
+      "definition": "to perplex or confuse; to restrain or regulate the flow of something",
+      "word": "baffle"
+    },
+    {
+      "question": "The _____ quality of the summer \u2014 the specific freedom from the obligations that would resume in September, the lightness of days without structure \u2014 was something she had spent the school year anticipating and found, when it arrived, harder to inhabit than the anticipation had suggested.",
+      "choices": [
+        "Tedious",
+        "Carefree",
+        "Prosaic",
+        "Truculent"
+      ],
+      "correctIndex": 1,
+      "definition": "free from anxiety or responsibility; unconcerned",
+      "word": "carefree",
+      "contextVariant": 1
+    },
+    {
+      "question": "Inchoate most nearly means:",
+      "choices": [
+        "To expose the falseness of an idea or belief; to show something is not true",
+        "Just begun and not fully formed or developed; undeveloped",
+        "Free from anxiety or responsibility; unconcerned",
+        "Dependent on circumstances beyond one's control; dangerously uncertain"
+      ],
+      "correctIndex": 1,
+      "definition": "just begun and not fully formed or developed; undeveloped",
+      "word": "inchoate"
+    },
+    {
+      "question": "The _____ endowment \u2014 large enough to fund the program in perpetuity, with conditions that gave the institution genuine freedom over its use \u2014 was the kind of gift that the development office had been working toward for a decade and that changed what the institution could do permanently.",
+      "choices": [
+        "Munificent",
+        "Precarious",
+        "Trifle",
+        "Malevolent"
+      ],
+      "correctIndex": 0,
+      "definition": "very generous in giving; larger or more than enough",
+      "word": "munificent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Penchant most nearly means:",
+      "choices": [
+        "A strong inclination or liking; a tendency toward something",
+        "To increase the volume, size, or effect of; to add detail to",
+        "Dependent on circumstances beyond one's control; dangerously uncertain",
+        "Involving or causing sudden great damage or suffering; disastrous"
+      ],
+      "correctIndex": 0,
+      "definition": "a strong inclination or liking; a tendency toward something",
+      "word": "penchant"
+    },
+    {
+      "question": "The _____ explanation \u2014 the mundane combination of budget constraints, scheduling conflicts, and institutional inertia \u2014 was less satisfying than the conspiratorial account and was, as far as the investigation could determine, correct.",
+      "choices": [
+        "Prosaic",
+        "Reiterate",
+        "Precipitous",
+        "Ubiquitous"
+      ],
+      "correctIndex": 0,
+      "definition": "lacking imagination or vitality; commonplace and unromantic",
+      "word": "prosaic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Reiterate most nearly means:",
+      "choices": [
+        "To say or do again or repeatedly; to repeat for clarity or emphasis",
+        "A strong inclination or liking; a tendency toward something",
+        "To make a problem or situation worse; to aggravate",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 0,
+      "definition": "to say or do again or repeatedly; to repeat for clarity or emphasis",
+      "word": "reiterate"
+    },
+    {
+      "question": "The _____ witness had been prepared for the deposition by lawyers who had not anticipated that preparation would make the deposition worse \u2014 the combativeness that had been coached as assertiveness producing a record that served neither the witness nor the case.",
+      "choices": [
+        "Carefree",
+        "Truculent",
+        "Amplify",
+        "Inimical"
+      ],
+      "correctIndex": 1,
+      "definition": "eager to argue or fight; defiant and aggressive",
+      "word": "truculent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Abate most nearly means:",
+      "choices": [
+        "Eager to argue or fight; defiant and aggressive",
+        "Free from anxiety or responsibility; unconcerned",
+        "To come in or involve oneself without invitation; to encroach",
+        "To become less intense or widespread; to reduce or subside"
+      ],
+      "correctIndex": 3,
+      "definition": "to become less intense or widespread; to reduce or subside",
+      "word": "abate"
+    },
+    {
+      "question": "The essay examines how certain institutions _____ certain voices \u2014 the press conference, the lecture hall, the published book \u2014 and asks what the _____ ification implies for whose contributions become part of the public record.",
+      "choices": [
+        "Garish",
+        "Exhaustive",
+        "Amplify",
+        "Subsequent"
+      ],
+      "correctIndex": 2,
+      "definition": "to increase the volume, size, or effect of; to add detail to",
+      "word": "amplify",
+      "contextVariant": 2
+    },
+    {
+      "question": "Catastrophic most nearly means:",
+      "choices": [
+        "Involving or causing sudden great damage or suffering; disastrous",
+        "Obtrusively bright and showy; lurid and gaudy",
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "Eager to argue or fight; defiant and aggressive"
+      ],
+      "correctIndex": 0,
+      "definition": "involving or causing sudden great damage or suffering; disastrous",
+      "word": "catastrophic"
+    },
+    {
+      "question": "The psychologist spent a career _____ ing cognitive biases that the popular accounts of them had oversimplified \u2014 not arguing that the biases didn't exist but that they didn't work the way the popular accounts said they did.",
+      "choices": [
+        "Debunk",
+        "Trite",
+        "Subsequent",
+        "Baffle"
+      ],
+      "correctIndex": 0,
+      "definition": "to expose the falseness of an idea or belief; to show something is not true",
+      "word": "debunk",
+      "contextVariant": 2
+    },
+    {
+      "question": "Exacerbate most nearly means:",
+      "choices": [
+        "To provoke or challenge with cruel or mocking words; a jeering remark",
+        "Dependent on circumstances beyond one's control; dangerously uncertain",
+        "To come in or involve oneself without invitation; to encroach",
+        "To make a problem or situation worse; to aggravate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make a problem or situation worse; to aggravate",
+      "word": "exacerbate"
+    },
+    {
+      "question": "The essay is not _____ \u2014 it acknowledges specific important cases it has not treated \u2014 and the acknowledgment is itself part of the argument: the essay is modeling an approach that includes the limits of its own account rather than suppressing them.",
+      "choices": [
+        "Prosaic",
+        "Exhaustive",
+        "Ascertain",
+        "Carefree"
+      ],
+      "correctIndex": 1,
+      "definition": "covering all possibilities; thorough and comprehensive",
+      "word": "exhaustive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Garish most nearly means:",
+      "choices": [
+        "To come in or involve oneself without invitation; to encroach",
+        "Eager to argue or fight; defiant and aggressive",
+        "Obtrusively bright and showy; lurid and gaudy",
+        "To make a problem or situation worse; to aggravate"
+      ],
+      "correctIndex": 2,
+      "definition": "obtrusively bright and showy; lurid and gaudy",
+      "word": "garish"
+    },
+    {
+      "question": "The essay examines what it means to be _____ d in a culture \u2014 not exposed to it or familiar with it but living within it in a way that changes what feels normal, what goes without saying, what requires explanation.",
+      "choices": [
+        "Agile",
+        "Subsequent",
+        "Immerse",
+        "Trifle"
+      ],
+      "correctIndex": 2,
+      "definition": "to plunge deeply into an activity or interest; to dip in liquid",
+      "word": "immerse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inimical most nearly means:",
+      "choices": [
+        "Eager to argue or fight; defiant and aggressive",
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "Present, appearing, or found everywhere; omnipresent"
+      ],
+      "correctIndex": 1,
+      "definition": "tending to obstruct or harm; hostile and unfriendly",
+      "word": "inimical"
+    },
+    {
+      "question": "The essay examines how commercial concerns _____ on domains that had previously been organized by different values \u2014 the market logic entering relationships, institutions, and practices that had operated on other principles \u2014 and asks what is lost in the _____ ion.",
+      "choices": [
+        "Taunt",
+        "Tedious",
+        "Intrude",
+        "Amplify"
+      ],
+      "correctIndex": 2,
+      "definition": "to come in or involve oneself without invitation; to encroach",
+      "word": "intrude",
+      "contextVariant": 2
+    },
+    {
+      "question": "Malevolent most nearly means:",
+      "choices": [
+        "Present, appearing, or found everywhere; omnipresent",
+        "Wishing ill to others; having evil intentions",
+        "Eager to argue or fight; defiant and aggressive",
+        "Lacking imagination or vitality; commonplace and unromantic"
+      ],
+      "correctIndex": 1,
+      "definition": "wishing ill to others; having evil intentions",
+      "word": "malevolent"
+    },
+    {
+      "question": "The _____ position she held \u2014 technically secure, actually contingent on the continuing goodwill of people whose goodwill she was not certain of \u2014 was managed through the sustained performance of relationships she had learned not to fully trust.",
+      "choices": [
+        "Ubiquitous",
+        "Ascertain",
+        "Immerse",
+        "Precarious"
+      ],
+      "correctIndex": 3,
+      "definition": "dependent on circumstances beyond one's control; dangerously uncertain",
+      "word": "precarious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Precipitous most nearly means:",
+      "choices": [
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "A strong inclination or liking; a tendency toward something",
+        "Able to move quickly and easily; alert and adaptable in thought",
+        "Dangerously high or steep; done suddenly and without care"
+      ],
+      "correctIndex": 3,
+      "definition": "dangerously high or steep; done suddenly and without care",
+      "word": "precipitous"
+    },
+    {
+      "question": "The _____ conversation \u2014 the one that happened after the formal meeting had ended \u2014 was where the actual positions were stated and where the actual agreement was reached, with the formal meeting serving as the record of the agreement rather than its origin.",
+      "choices": [
+        "Ubiquitous",
+        "Exacerbate",
+        "Subsequent",
+        "Exhaustive"
+      ],
+      "correctIndex": 2,
+      "definition": "coming after something in time or order; following",
+      "word": "subsequent",
+      "contextVariant": 3
+    },
+    {
+      "question": "Taunt most nearly means:",
+      "choices": [
+        "Wishing ill to others; having evil intentions",
+        "Using or expressing dry, especially mocking humor; twisted or bent",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "To provoke or challenge with cruel or mocking words; a jeering remark"
+      ],
+      "correctIndex": 3,
+      "definition": "to provoke or challenge with cruel or mocking words; a jeering remark",
+      "word": "taunt"
+    },
+    {
+      "question": "She found the meeting _____ in direct proportion to how far the conversation had moved from the question she had come to resolve \u2014 the tangents, the procedural discussions, the disagreements about things that didn't affect the outcome all consuming time she had planned to use.",
+      "choices": [
+        "Carefree",
+        "Tedious",
+        "Inimical",
+        "Penchant"
+      ],
+      "correctIndex": 1,
+      "definition": "too long or slow; boring and monotonous",
+      "word": "tedious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Trifle most nearly means:",
+      "choices": [
+        "Tending to obstruct or harm; hostile and unfriendly",
+        "To plunge deeply into an activity or interest; to dip in liquid",
+        "A thing of little value or importance; to treat without seriousness",
+        "Able to move quickly and easily; alert and adaptable in thought"
+      ],
+      "correctIndex": 2,
+      "definition": "a thing of little value or importance; to treat without seriousness",
+      "word": "trifle"
+    },
+    {
+      "question": "The essay examines _____ formulations in political speech \u2014 the phrases that have been repeated into meaninglessness \u2014 and asks what they are doing when they can no longer be doing what they appear to do, finding that they are performing consensus rather than expressing it.",
+      "choices": [
+        "Catastrophic",
+        "Precarious",
+        "Trite",
+        "Subsequent"
+      ],
+      "correctIndex": 2,
+      "definition": "overused and consequently lacking impact; lacking in freshness or originality",
+      "word": "trite",
+      "contextVariant": 2
+    },
+    {
+      "question": "Ubiquitous most nearly means:",
+      "choices": [
+        "Covering all possibilities; thorough and comprehensive",
+        "Present, appearing, or found everywhere; omnipresent",
+        "To perplex or confuse; to restrain or regulate the flow of something",
+        "Obtrusively bright and showy; lurid and gaudy"
+      ],
+      "correctIndex": 1,
+      "definition": "present, appearing, or found everywhere; omnipresent",
+      "word": "ubiquitous"
+    },
+    {
+      "question": "Her _____ expression as she read the correspondence \u2014 the slight pull at the corner of the mouth, the recognition of something she had predicted \u2014 was the only visible sign that she found the situation as absurd as she found it.",
+      "choices": [
+        "Ascertain",
+        "Wry",
+        "Malevolent",
+        "Immerse"
+      ],
+      "correctIndex": 1,
+      "definition": "using or expressing dry, especially mocking humor; twisted or bent",
+      "word": "wry",
+      "contextVariant": 3
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "day": 17,
+  "questions": [
+    {
+      "question": "Nullify most nearly means:",
+      "choices": [
+        "Persisting tirelessly; incapable of being worn down",
+        "To rise above or go beyond the limits of",
+        "To make legally null and void; to cancel out",
+        "Unable to make decisions quickly or confidently"
+      ],
+      "correctIndex": 2,
+      "definition": "to make legally null and void; to cancel out",
+      "word": "nullify"
+    },
+    {
+      "question": "Indefatigable most nearly means:",
+      "choices": [
+        "Deserving censure or condemnation",
+        "Persisting tirelessly; incapable of being worn down",
+        "Containing all necessary information concisely",
+        "To rise above or go beyond the limits of"
+      ],
+      "correctIndex": 1,
+      "definition": "persisting tirelessly; incapable of being worn down",
+      "word": "indefatigable"
+    },
+    {
+      "question": "NASA advisory panels asked whether lunar ice mining was economically ______ with current heavy-lift rocket payloads, or merely a PowerPoint fantasy for lobbyists.",
+      "choices": [
+        "Transcend",
+        "Disperse",
+        "Feasible",
+        "Peripatetic"
+      ],
+      "correctIndex": 2,
+      "definition": "possible to do easily or conveniently; practical",
+      "word": "feasible",
+      "contextVariant": 1
+    },
+    {
+      "question": "The adjunct philosopher taught as a ______ hire in three cities each semester, living from a carry-on stowed in partners' guest rooms between budget flights.",
+      "choices": [
+        "Knack",
+        "Indecisive",
+        "Compendious",
+        "Peripatetic"
+      ],
+      "correctIndex": 3,
+      "definition": "traveling from place to place; walking about",
+      "word": "peripatetic",
+      "contextVariant": 1
+    },
+    {
+      "question": "After warnings on bullhorns failed, riot police used water cannons to ______ the crowd that had blocked the interstate bridge since dawn, chanting against tuition hikes.",
+      "choices": [
+        "Reprehensible",
+        "Indefatigable",
+        "Disperse",
+        "Indecisive"
+      ],
+      "correctIndex": 2,
+      "definition": "to scatter or spread widely; to drive away",
+      "word": "disperse",
+      "contextVariant": 1
+    },
+    {
+      "question": "Knack most nearly means:",
+      "choices": [
+        "Unable to make decisions quickly or confidently",
+        "To scatter or spread widely; to drive away",
+        "Traveling from place to place; walking about",
+        "A special skill or habit; a clever way of doing something"
+      ],
+      "correctIndex": 3,
+      "definition": "a special skill or habit; a clever way of doing something",
+      "word": "knack"
+    },
+    {
+      "question": "Reprehensible most nearly means:",
+      "choices": [
+        "Traveling from place to place; walking about",
+        "To rise above or go beyond the limits of",
+        "Deserving censure or condemnation",
+        "To make legally null and void; to cancel out"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving censure or condemnation",
+      "word": "reprehensible"
+    },
+    {
+      "question": "Transcend most nearly means:",
+      "choices": [
+        "Deserving censure or condemnation",
+        "Unable to make decisions quickly or confidently",
+        "A special skill or habit; a clever way of doing something",
+        "To rise above or go beyond the limits of"
+      ],
+      "correctIndex": 3,
+      "definition": "to rise above or go beyond the limits of",
+      "word": "transcend"
+    },
+    {
+      "question": "The accountant's self-published guide offered a genuinely ______ summary of the tax sections most gig workers actually trigger—Schedule C, quarterly estimates, home-office safe harbors.",
+      "choices": [
+        "Reprehensible",
+        "Indecisive",
+        "Indefatigable",
+        "Compendious"
+      ],
+      "correctIndex": 3,
+      "definition": "containing all necessary information concisely",
+      "word": "compendious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Facing donor threats from both sides, the museum board's ______ committee postponed the acquisition vote again, leaving the contested colonial loot in climate-controlled limbo.",
+      "choices": [
+        "Peripatetic",
+        "Feasible",
+        "Transcend",
+        "Indecisive"
+      ],
+      "correctIndex": 3,
+      "definition": "unable to make decisions quickly or confidently",
+      "word": "indecisive",
+      "contextVariant": 1
+    },
+    {
+      "question": "Corpulent most nearly means:",
+      "choices": [
+        "Containing all necessary information concisely",
+        "Honest and direct in speech; plain",
+        "Fat; having a large, heavy body",
+        "Traveling from place to place; walking about"
+      ],
+      "correctIndex": 2,
+      "definition": "fat; having a large, heavy body",
+      "word": "corpulent"
+    },
+    {
+      "question": "City charter rules require the planning commission to ______ the developer's variance request for thirty public days before any vote on the shadow study.",
+      "choices": [
+        "Epitome",
+        "Feasible",
+        "Contemplate",
+        "Disperse"
+      ],
+      "correctIndex": 2,
+      "definition": "to look at thoughtfully; to consider carefully",
+      "word": "contemplate",
+      "contextVariant": 2
+    },
+    {
+      "question": "Discordant most nearly means:",
+      "choices": [
+        "Remedy or compensation for a wrong",
+        "Disagreeing or incongruous; harsh-sounding",
+        "To scatter or spread widely; to drive away",
+        "Containing all necessary information concisely"
+      ],
+      "correctIndex": 1,
+      "definition": "disagreeing or incongruous; harsh-sounding",
+      "word": "discordant"
+    },
+    {
+      "question": "Redress most nearly means:",
+      "choices": [
+        "Persisting tirelessly; incapable of being worn down",
+        "Mutual trust and friendship among people who spend time together",
+        "Remedy or compensation for a wrong",
+        "A special skill or habit; a clever way of doing something"
+      ],
+      "correctIndex": 2,
+      "definition": "remedy or compensation for a wrong",
+      "word": "redress"
+    },
+    {
+      "question": "Epitome most nearly means:",
+      "choices": [
+        "To look at thoughtfully; to consider carefully",
+        "Disagreeing or incongruous; harsh-sounding",
+        "A perfect example; summary of a larger whole",
+        "The state of being widely known and celebrated"
+      ],
+      "correctIndex": 2,
+      "definition": "a perfect example; summary of a larger whole",
+      "word": "epitome"
+    },
+    {
+      "question": "The thru-hike built unexpected ______ among strangers who shared leaky tents, blister tape, and the last spoonful of peanut butter above treeline.",
+      "choices": [
+        "Frank",
+        "Compendious",
+        "Camaraderie",
+        "Transcend"
+      ],
+      "correctIndex": 2,
+      "definition": "mutual trust and friendship among people who spend time together",
+      "word": "camaraderie",
+      "contextVariant": 2
+    },
+    {
+      "question": "The conductor was famously ______ of lateness; one missed rehearsal during tech week meant forfeiting a solo no matter how gifted the flutist.",
+      "choices": [
+        "Frank",
+        "Transcend",
+        "Contemplate",
+        "Intolerant"
+      ],
+      "correctIndex": 3,
+      "definition": "unwilling to accept views or behavior different from one's own",
+      "word": "intolerant",
+      "contextVariant": 2
+    },
+    {
+      "question": "Frank most nearly means:",
+      "choices": [
+        "To make legally null and void; to cancel out",
+        "Persisting tirelessly; incapable of being worn down",
+        "Honest and direct in speech; plain",
+        "Containing all necessary information concisely"
+      ],
+      "correctIndex": 2,
+      "definition": "honest and direct in speech; plain",
+      "word": "frank"
+    },
+    {
+      "question": "Burned out on autograph lines, he traded tabloid ______ for small-town anonymity, moving somewhere the hardware clerk cared nothing about his Olympic medals.",
+      "choices": [
+        "Disperse",
+        "Contemplate",
+        "Renown",
+        "Feasible"
+      ],
+      "correctIndex": 2,
+      "definition": "the state of being widely known and celebrated",
+      "word": "renown",
+      "contextVariant": 2
+    },
+    {
+      "question": "Mixing stems in the basement studio, her ______ hearing caught the faint buzz of a failing hard drive three minutes before the backup RAID threw errors.",
+      "choices": [
+        "Contemplate",
+        "Acute",
+        "Corpulent",
+        "Indecisive"
+      ],
+      "correctIndex": 1,
+      "definition": "sharp or severe; keenly perceptive",
+      "word": "acute",
+      "contextVariant": 2
+    }
+  ]
+}

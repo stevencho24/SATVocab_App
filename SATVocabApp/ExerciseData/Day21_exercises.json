@@ -1,0 +1,630 @@
+{
+  "day": 21,
+  "questions": [
+    {
+      "question": "Temperament most nearly means:",
+      "choices": [
+        "Sharp or severe; keenly perceptive",
+        "A person's nature, especially as it affects behavior",
+        "A perfect example; summary of a larger whole",
+        "Honest and direct in speech; plain"
+      ],
+      "correctIndex": 1,
+      "definition": "a person's nature, especially as it affects behavior",
+      "word": "temperament"
+    },
+    {
+      "question": "In the annual review, her ______ voice rose barely above a whisper when she finally asked for a cost-of-living raise, as if naming money might summon punishment.",
+      "choices": [
+        "Knack",
+        "Timorous",
+        "Lucrative",
+        "Sobriety"
+      ],
+      "correctIndex": 1,
+      "definition": "showing or suffering from nervous fear",
+      "word": "timorous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Epitome most nearly means:",
+      "choices": [
+        "To oppose successfully; prevent from accomplishing",
+        "Lenient; allowing excessive freedom or pleasure",
+        "A perfect example; summary of a larger whole",
+        "Unable to rest or relax; constantly in motion"
+      ],
+      "correctIndex": 2,
+      "definition": "a perfect example; summary of a larger whole",
+      "word": "epitome"
+    },
+    {
+      "question": "Historic preservation tax credits made recycling the old post office financially more ______ than demolition and asbestos abatement, even with leaky plumbing.",
+      "choices": [
+        "Feasible",
+        "Reprehensible",
+        "Compendious",
+        "Discordant"
+      ],
+      "correctIndex": 0,
+      "definition": "possible to do easily or conveniently; practical",
+      "word": "feasible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nullify most nearly means:",
+      "choices": [
+        "A public condemnation; strong criticism",
+        "To make legally null and void; to cancel out",
+        "A person's nature, especially as it affects behavior",
+        "To absolve from blame; officially declare not guilty"
+      ],
+      "correctIndex": 1,
+      "definition": "to make legally null and void; to cancel out",
+      "word": "nullify"
+    },
+    {
+      "question": "The legal writing professor remained ______ of lazy Bluebook citations, failing papers without apology when footnotes pointed to dead links or missing page numbers.",
+      "choices": [
+        "Anachronistic",
+        "Thwart",
+        "Intolerant",
+        "Tepid"
+      ],
+      "correctIndex": 2,
+      "definition": "unwilling to accept views or behavior different from one's own",
+      "word": "intolerant",
+      "contextVariant": 5
+    },
+    {
+      "question": "Transcend most nearly means:",
+      "choices": [
+        "Difficult to find, catch, or achieve",
+        "To make legally null and void; to cancel out",
+        "To rise above or go beyond the limits of",
+        "Honest and direct in speech; plain"
+      ],
+      "correctIndex": 2,
+      "definition": "to rise above or go beyond the limits of",
+      "word": "transcend"
+    },
+    {
+      "question": "Time-stamped toll receipts from a conference two states away ______ her during the robbery window prosecutors had hammered in opening statements.",
+      "choices": [
+        "Reprehensible",
+        "Denunciation",
+        "Exonerate",
+        "Sobriety"
+      ],
+      "correctIndex": 2,
+      "definition": "to absolve from blame; officially declare not guilty",
+      "word": "exonerate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Indefatigable most nearly means:",
+      "choices": [
+        "The state of being sober; seriousness or gravity",
+        "Unwilling to accept views or behavior different from one's own",
+        "Remedy or compensation for a wrong",
+        "Persisting tirelessly; incapable of being worn down"
+      ],
+      "correctIndex": 3,
+      "definition": "persisting tirelessly; incapable of being worn down",
+      "word": "indefatigable"
+    },
+    {
+      "question": "Reprehensible most nearly means:",
+      "choices": [
+        "Stubbornly refusing to change one's attitude or course",
+        "Kept secret, especially because improper",
+        "Deserving censure or condemnation",
+        "Sharp or severe; keenly perceptive"
+      ],
+      "correctIndex": 2,
+      "definition": "deserving censure or condemnation",
+      "word": "reprehensible"
+    },
+    {
+      "question": "Laudatory most nearly means:",
+      "choices": [
+        "Stubbornly refusing to change one's attitude or course",
+        "To apply force or influence; to make a physical or mental effort",
+        "Expressing praise; full of compliments",
+        "A person's nature, especially as it affects behavior"
+      ],
+      "correctIndex": 2,
+      "definition": "expressing praise; full of compliments",
+      "word": "laudatory"
+    },
+    {
+      "question": "Buried under pull quotes about cinematography, the review's core was a sharp ______ of the sequel's lazy plotting, which recycled the first film's twist with louder explosions.",
+      "choices": [
+        "Dissolution",
+        "Redress",
+        "Reprehensible",
+        "Denunciation"
+      ],
+      "correctIndex": 3,
+      "definition": "a public condemnation; strong criticism",
+      "word": "denunciation",
+      "contextVariant": 5
+    },
+    {
+      "question": "Lucrative most nearly means:",
+      "choices": [
+        "Difficult to find, catch, or achieve",
+        "A special skill or habit; a clever way of doing something",
+        "Belonging to a period other than that being portrayed; old-fashioned",
+        "Producing much profit; profitable"
+      ],
+      "correctIndex": 3,
+      "definition": "producing much profit; profitable",
+      "word": "lucrative"
+    },
+    {
+      "question": "Sobriety most nearly means:",
+      "choices": [
+        "Fat; having a large, heavy body",
+        "To pay careful attention to",
+        "The state of being sober; seriousness or gravity",
+        "To perceive clearly with the mind or senses"
+      ],
+      "correctIndex": 2,
+      "definition": "the state of being sober; seriousness or gravity",
+      "word": "sobriety"
+    },
+    {
+      "question": "Heed most nearly means:",
+      "choices": [
+        "To examine closely and critically",
+        "Traveling from place to place; walking about",
+        "To pay careful attention to",
+        "Fat; having a large, heavy body"
+      ],
+      "correctIndex": 2,
+      "definition": "to pay careful attention to",
+      "word": "heed"
+    },
+    {
+      "question": "Her ______ texting—typing, deleting, typing again—revealed nerves about the wedding invitation from a friend who had ghosted her during college.",
+      "choices": [
+        "Nullify",
+        "Indecisive",
+        "Elusive",
+        "Feasible"
+      ],
+      "correctIndex": 1,
+      "definition": "unable to make decisions quickly or confidently",
+      "word": "indecisive",
+      "contextVariant": 4
+    },
+    {
+      "question": "Coherent most nearly means:",
+      "choices": [
+        "To rise above or go beyond the limits of",
+        "The state of being sober; seriousness or gravity",
+        "Logical and consistent; forming a unified whole",
+        "Unwilling to accept views or behavior different from one's own"
+      ],
+      "correctIndex": 2,
+      "definition": "logical and consistent; forming a unified whole",
+      "word": "coherent"
+    },
+    {
+      "question": "Engineers admitted that sustainable work-life balance felt ______ once the startup doubled headcount and 'optional' weekend deploys became ritual.",
+      "choices": [
+        "Epitome",
+        "Discordant",
+        "Truncate",
+        "Elusive"
+      ],
+      "correctIndex": 3,
+      "definition": "difficult to find, catch, or achieve",
+      "word": "elusive",
+      "contextVariant": 3
+    },
+    {
+      "question": "Scrutinize most nearly means:",
+      "choices": [
+        "To examine closely and critically",
+        "A peculiar trait or habit; a sudden twist",
+        "Persisting tirelessly; incapable of being worn down",
+        "To scatter or spread widely; to drive away"
+      ],
+      "correctIndex": 0,
+      "definition": "to examine closely and critically",
+      "word": "scrutinize"
+    },
+    {
+      "question": "Corpulent most nearly means:",
+      "choices": [
+        "Lukewarm; lacking enthusiasm or intensity",
+        "To deny someone something essential or desirable",
+        "Expressing praise; full of compliments",
+        "Fat; having a large, heavy body"
+      ],
+      "correctIndex": 3,
+      "definition": "fat; having a large, heavy body",
+      "word": "corpulent"
+    },
+    {
+      "question": "The Oxford entry on the obsolete verb was admirably ______—definitions, dialect map, three historical citations—yet still fit on a single folio column.",
+      "choices": [
+        "Camaraderie",
+        "Egregious",
+        "Compendious",
+        "Timorous"
+      ],
+      "correctIndex": 2,
+      "definition": "containing all necessary information concisely",
+      "word": "compendious",
+      "contextVariant": 4
+    },
+    {
+      "question": "Constitutional scholars argue whether a ceremonial monarchy is morally ______ inside an otherwise modern democracy, or merely a tourist-friendly link to history.",
+      "choices": [
+        "Indecisive",
+        "Anachronistic",
+        "Transcend",
+        "Knack"
+      ],
+      "correctIndex": 1,
+      "definition": "belonging to a period other than that being portrayed; old-fashioned",
+      "word": "anachronistic",
+      "contextVariant": 3
+    },
+    {
+      "question": "Egregious most nearly means:",
+      "choices": [
+        "Difficult to find, catch, or achieve",
+        "To scatter or spread widely; to drive away",
+        "Outstandingly bad; shocking",
+        "Remedy or compensation for a wrong"
+      ],
+      "correctIndex": 2,
+      "definition": "outstandingly bad; shocking",
+      "word": "egregious"
+    },
+    {
+      "question": "Pliable most nearly means:",
+      "choices": [
+        "Easily bent; easily influenced",
+        "To make legally null and void; to cancel out",
+        "Disagreeing or incongruous; harsh-sounding",
+        "Expressing praise; full of compliments"
+      ],
+      "correctIndex": 0,
+      "definition": "easily bent; easily influenced",
+      "word": "pliable"
+    },
+    {
+      "question": "Test audiences walked out during the film's ______ first act—endless establishing shots—before the murder mystery bothered to introduce a suspect.",
+      "choices": [
+        "Temperament",
+        "Obstinate",
+        "Ponderous",
+        "Timorous"
+      ],
+      "correctIndex": 2,
+      "definition": "slow and clumsy because of great weight; dull or labored",
+      "word": "ponderous",
+      "contextVariant": 5
+    },
+    {
+      "question": "The indie band's eighteen-month ______ tour left the drummer with chronic jet lag, tinnitus, and a custody hearing he would lose.",
+      "choices": [
+        "Peripatetic",
+        "Elusive",
+        "Redress",
+        "Knack"
+      ],
+      "correctIndex": 0,
+      "definition": "traveling from place to place; walking about",
+      "word": "peripatetic",
+      "contextVariant": 4
+    },
+    {
+      "question": "While the host basted upstairs, the tabby made a ______ raid on the Thanksgiving turkey, darting under the table with a drumstick like a furry shoplifter.",
+      "choices": [
+        "Surreptitious",
+        "Transcend",
+        "Recant",
+        "Knack"
+      ],
+      "correctIndex": 0,
+      "definition": "kept secret, especially because improper",
+      "word": "surreptitious",
+      "contextVariant": 3
+    },
+    {
+      "question": "Late-afternoon sunlight through Venetian blinds ______ alternating stripes of gold and shadow across the nursery wall where the newborn tracked dust motes in silence.",
+      "choices": [
+        "Streamline",
+        "Feasible",
+        "Disperse",
+        "Discern"
+      ],
+      "correctIndex": 2,
+      "definition": "to scatter or spread widely; to drive away",
+      "word": "disperse",
+      "contextVariant": 4
+    },
+    {
+      "question": "Knack most nearly means:",
+      "choices": [
+        "A special skill or habit; a clever way of doing something",
+        "A peculiar trait or habit; a sudden twist",
+        "The closing down or dismissal of an assembly or partnership; disintegration",
+        "Sharp or severe; keenly perceptive"
+      ],
+      "correctIndex": 0,
+      "definition": "a special skill or habit; a clever way of doing something",
+      "word": "knack"
+    },
+    {
+      "question": "Tepid most nearly means:",
+      "choices": [
+        "To examine closely and critically",
+        "Deserving censure or condemnation",
+        "Lukewarm; lacking enthusiasm or intensity",
+        "Slow and clumsy because of great weight; dull or labored"
+      ],
+      "correctIndex": 2,
+      "definition": "lukewarm; lacking enthusiasm or intensity",
+      "word": "tepid"
+    },
+    {
+      "question": "Under oath she refused to ______ her testimony about the cover-up, insisting the oversight committee hear the full timeline even when counsel threatened contempt theater.",
+      "choices": [
+        "Corpulent",
+        "Truncate",
+        "Dissolution",
+        "Redress"
+      ],
+      "correctIndex": 1,
+      "definition": "to shorten by cutting off a part",
+      "word": "truncate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Discordant most nearly means:",
+      "choices": [
+        "Outstandingly bad; shocking",
+        "Possible to do easily or conveniently; practical",
+        "Persisting tirelessly; incapable of being worn down",
+        "Disagreeing or incongruous; harsh-sounding"
+      ],
+      "correctIndex": 3,
+      "definition": "disagreeing or incongruous; harsh-sounding",
+      "word": "discordant"
+    },
+    {
+      "question": "Redress most nearly means:",
+      "choices": [
+        "Sharp or severe; keenly perceptive",
+        "Remedy or compensation for a wrong",
+        "Mutual trust and friendship among people who spend time together",
+        "To apply force or influence; to make a physical or mental effort"
+      ],
+      "correctIndex": 1,
+      "definition": "remedy or compensation for a wrong",
+      "word": "redress"
+    },
+    {
+      "question": "Obstinate most nearly means:",
+      "choices": [
+        "Stubbornly refusing to change one's attitude or course",
+        "The state of being widely known and celebrated",
+        "Showing or suffering from nervous fear",
+        "To examine closely and critically"
+      ],
+      "correctIndex": 0,
+      "definition": "stubbornly refusing to change one's attitude or course",
+      "word": "obstinate"
+    },
+    {
+      "question": "After the coup, she refused to ______ personal control over the aid committee her predecessor had hoarded, insisting votes stay public and minutes archived.",
+      "choices": [
+        "Recant",
+        "Exert",
+        "Obstinate",
+        "Egregious"
+      ],
+      "correctIndex": 1,
+      "definition": "to apply force or influence; to make a physical or mental effort",
+      "word": "exert",
+      "contextVariant": 3
+    },
+    {
+      "question": "The small-town editor refused to ______ his opioid-investigation editorial even when hospital advertisers threatened to pull full-page funding.",
+      "choices": [
+        "Overt",
+        "Tepid",
+        "Recant",
+        "Intolerant"
+      ],
+      "correctIndex": 2,
+      "definition": "to withdraw a statement or belief formally",
+      "word": "recant",
+      "contextVariant": 3
+    },
+    {
+      "question": "Two years into remote work from a cul-de-sac, she grew ______ in the quiet suburb, missing the grime and noise of the city that had wired her nervous system.",
+      "choices": [
+        "Restless",
+        "Redress",
+        "Quirk",
+        "Truncate"
+      ],
+      "correctIndex": 0,
+      "definition": "unable to rest or relax; constantly in motion",
+      "word": "restless",
+      "contextVariant": 3
+    },
+    {
+      "question": "Shareholders weary of bailouts voted for the orderly ______ of the biotech subsidiary that had never turned a profit despite dazzling conference posters.",
+      "choices": [
+        "Disperse",
+        "Nullify",
+        "Anachronistic",
+        "Dissolution"
+      ],
+      "correctIndex": 3,
+      "definition": "the closing down or dismissal of an assembly or partnership; disintegration",
+      "word": "dissolution",
+      "contextVariant": 3
+    },
+    {
+      "question": "Employment lawyers stress that discrimination need not be ______ slurs to poison a workplace; exclusionary scheduling and 'culture fit' memos can do the same damage.",
+      "choices": [
+        "Laudatory",
+        "Egregious",
+        "Overt",
+        "Indecisive"
+      ],
+      "correctIndex": 2,
+      "definition": "done openly; not concealed",
+      "word": "overt",
+      "contextVariant": 3
+    },
+    {
+      "question": "The marine lab's academic ______ still rests on one mid-century Nobel laureate and a century of stubborn, underfunded tide-pool research no headline ever celebrates.",
+      "choices": [
+        "Obstinate",
+        "Thwart",
+        "Renown",
+        "Deprive"
+      ],
+      "correctIndex": 2,
+      "definition": "the state of being widely known and celebrated",
+      "word": "renown",
+      "contextVariant": 5
+    },
+    {
+      "question": "High-altitude towns face ______ shortages of family doctors when avalanches close the passes, leaving urgent cares staffed solely by traveling PAs.",
+      "choices": [
+        "Truncate",
+        "Feasible",
+        "Deprive",
+        "Acute"
+      ],
+      "correctIndex": 3,
+      "definition": "sharp or severe; keenly perceptive",
+      "word": "acute",
+      "contextVariant": 5
+    },
+    {
+      "question": "Anger therapists warn clients not to ______ elaborate revenge fantasies at 2 a.m.; sleep deprivation turns imagination into certainty.",
+      "choices": [
+        "Egregious",
+        "Laudatory",
+        "Elusive",
+        "Contemplate"
+      ],
+      "correctIndex": 3,
+      "definition": "to look at thoughtfully; to consider carefully",
+      "word": "contemplate",
+      "contextVariant": 5
+    },
+    {
+      "question": "Discern most nearly means:",
+      "choices": [
+        "To perceive clearly with the mind or senses",
+        "To absolve from blame; officially declare not guilty",
+        "Possible to do easily or conveniently; practical",
+        "To look at thoughtfully; to consider carefully"
+      ],
+      "correctIndex": 0,
+      "definition": "to perceive clearly with the mind or senses",
+      "word": "discern"
+    },
+    {
+      "question": "Thwart most nearly means:",
+      "choices": [
+        "To oppose successfully; prevent from accomplishing",
+        "Mutual trust and friendship among people who spend time together",
+        "Showing or suffering from nervous fear",
+        "Disagreeing or incongruous; harsh-sounding"
+      ],
+      "correctIndex": 0,
+      "definition": "to oppose successfully; prevent from accomplishing",
+      "word": "thwart"
+    },
+    {
+      "question": "Infantry memoirs insist soldiers rely on foxhole ______ to endure night patrols and casualty evacuations no single person could survive psychologically alone.",
+      "choices": [
+        "Obstinate",
+        "Quirk",
+        "Restless",
+        "Camaraderie"
+      ],
+      "correctIndex": 3,
+      "definition": "mutual trust and friendship among people who spend time together",
+      "word": "camaraderie",
+      "contextVariant": 5
+    },
+    {
+      "question": "Streamline most nearly means:",
+      "choices": [
+        "Persisting tirelessly; incapable of being worn down",
+        "Mutual trust and friendship among people who spend time together",
+        "To make more efficient by simplifying",
+        "Lenient; allowing excessive freedom or pleasure"
+      ],
+      "correctIndex": 2,
+      "definition": "to make more efficient by simplifying",
+      "word": "streamline"
+    },
+    {
+      "question": "Deprive most nearly means:",
+      "choices": [
+        "To make more efficient by simplifying",
+        "Containing all necessary information concisely",
+        "To deny someone something essential or desirable",
+        "Kept secret, especially because improper"
+      ],
+      "correctIndex": 2,
+      "definition": "to deny someone something essential or desirable",
+      "word": "deprive"
+    },
+    {
+      "question": "Leaked ledgers showed the autocrat's regime ______ toward loyal oligarchs—tax holidays, seized rivals—while student dissenters vanished into remote prisons.",
+      "choices": [
+        "Indulgent",
+        "Exert",
+        "Exonerate",
+        "Overt"
+      ],
+      "correctIndex": 0,
+      "definition": "lenient; allowing excessive freedom or pleasure",
+      "word": "indulgent",
+      "contextVariant": 5
+    },
+    {
+      "question": "The third-act twist hinged on a forgotten ______ of colonial inheritance law that only a paralegal who had clerked for a trusts judge would notice.",
+      "choices": [
+        "Laudatory",
+        "Quirk",
+        "Sobriety",
+        "Renown"
+      ],
+      "correctIndex": 1,
+      "definition": "a peculiar trait or habit; a sudden twist",
+      "word": "quirk",
+      "contextVariant": 3
+    },
+    {
+      "question": "Frank most nearly means:",
+      "choices": [
+        "Containing all necessary information concisely",
+        "Honest and direct in speech; plain",
+        "To make legally null and void; to cancel out",
+        "Mutual trust and friendship among people who spend time together"
+      ],
+      "correctIndex": 1,
+      "definition": "honest and direct in speech; plain",
+      "word": "frank"
+    }
+  ]
+}

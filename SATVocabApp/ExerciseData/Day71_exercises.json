@@ -1,0 +1,130 @@
+{
+  "day": 71,
+  "questions": [
+    {
+      "question": "Caustic most nearly means:",
+      "choices": [
+        "Flexible; bending and moving easily without stiffness",
+        "To explain in detail; to elaborate on",
+        "Corrosively critical; sharp and biting in tone",
+        "Promoting health; beneficial to well-being"
+      ],
+      "correctIndex": 2,
+      "definition": "corrosively critical; sharp and biting in tone",
+      "word": "caustic"
+    },
+    {
+      "question": "Her absence from the ceremony was _____ in a way her presence would not have been \u2014 everyone knew she had been invited, everyone knew what her absence signaled, and nobody said it aloud.",
+      "choices": [
+        "Conspicuous",
+        "Expound",
+        "Economical",
+        "Lithe"
+      ],
+      "correctIndex": 0,
+      "definition": "clearly visible; attracting attention; standing out",
+      "word": "conspicuous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Diverse most nearly means:",
+      "choices": [
+        "Promoting health; beneficial to well-being",
+        "Showing great variety; made up of many different elements",
+        "Corrosively critical; sharp and biting in tone",
+        "Avoiding waste; using resources efficiently"
+      ],
+      "correctIndex": 1,
+      "definition": "showing great variety; made up of many different elements",
+      "word": "diverse"
+    },
+    {
+      "question": "The design was _____ in its elegance \u2014 every element doing exactly the work it needed to do, nothing decorative, nothing redundant, the minimum required to achieve the maximum intended effect.",
+      "choices": [
+        "Conspicuous",
+        "Caustic",
+        "Expound",
+        "Economical"
+      ],
+      "correctIndex": 3,
+      "definition": "avoiding waste; using resources efficiently",
+      "word": "economical",
+      "contextVariant": 1
+    },
+    {
+      "question": "Expound most nearly means:",
+      "choices": [
+        "Avoiding waste; using resources efficiently",
+        "To explain in detail; to elaborate on",
+        "Clearly visible; attracting attention; standing out",
+        "Promoting health; beneficial to well-being"
+      ],
+      "correctIndex": 1,
+      "definition": "to explain in detail; to elaborate on",
+      "word": "expound"
+    },
+    {
+      "question": "The filing system was _____ in a way that only made sense to its creator \u2014 functional, internally consistent, and completely opaque to anyone trying to work with it without a guide.",
+      "choices": [
+        "Economical",
+        "Diverse",
+        "Salubrious",
+        "Idiosyncratic"
+      ],
+      "correctIndex": 3,
+      "definition": "peculiar to the individual; distinctive and unusual",
+      "word": "idiosyncratic",
+      "contextVariant": 1
+    },
+    {
+      "question": "Lithe most nearly means:",
+      "choices": [
+        "Thin, supple, and graceful; bending easily",
+        "Avoiding waste; using resources efficiently",
+        "Promoting health; beneficial to well-being",
+        "Corrosively critical; sharp and biting in tone"
+      ],
+      "correctIndex": 0,
+      "definition": "thin, supple, and graceful; bending easily",
+      "word": "lithe"
+    },
+    {
+      "question": "The doctor recommended relocating to a more _____ climate \u2014 dry, mild, at elevation \u2014 after the patient's respiratory condition had worsened through three consecutive winters in the damp lowlands.",
+      "choices": [
+        "Caustic",
+        "Salubrious",
+        "Lithe",
+        "Expound"
+      ],
+      "correctIndex": 1,
+      "definition": "promoting health; beneficial to well-being",
+      "word": "salubrious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Supple most nearly means:",
+      "choices": [
+        "Flexible; bending and moving easily without stiffness",
+        "Clearly visible; attracting attention; standing out",
+        "Peculiar to the individual; distinctive and unusual",
+        "To explain in detail; to elaborate on"
+      ],
+      "correctIndex": 0,
+      "definition": "flexible; bending and moving easily without stiffness",
+      "word": "supple"
+    },
+    {
+      "question": "The appeal _____ d her completely \u2014 not just overturning the conviction but establishing that the evidence had never supported it and that the original proceedings had been fundamentally flawed.",
+      "choices": [
+        "Lithe",
+        "Supple",
+        "Idiosyncratic",
+        "Vindicate"
+      ],
+      "correctIndex": 3,
+      "definition": "to clear from blame or suspicion; to justify",
+      "word": "vindicate",
+      "contextVariant": 1
+    }
+  ]
+}

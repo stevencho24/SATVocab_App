@@ -1,0 +1,457 @@
+{
+  "description": "Definitions and numbered context sentences (1\u20136) for Week 13 words (Day 85\u201389 batches from word_timestamps.json). Slot 1 is first exposure; slots 2\u20136 rotate for review batches in generated exercises. Meaning questions use other words definitions as wrong options. Context sentences use _____ as the blank.",
+  "definitions": {
+    "tangential": "only loosely related; off-topic",
+    "novice": "a beginner; someone new to a skill",
+    "monotonous": "dull and repetitive; unvarying",
+    "assimilate": "to absorb and incorporate; to take in",
+    "divulge": "to reveal (often a secret)",
+    "absolve": "to free from blame or responsibility; to forgive",
+    "pallor": "an unhealthy paleness",
+    "belittle": "to make seem unimportant; to put down",
+    "garner": "to gather; to obtain",
+    "extrapolate": "to infer beyond the known data",
+    "relish": "to enjoy greatly; enjoyment",
+    "disclose": "to reveal; to make known",
+    "elude": "to escape; to avoid capture or understanding",
+    "iconoclastic": "challenging established beliefs; attacking traditions",
+    "compunction": "a feeling of guilt or unease about wrongdoing",
+    "constrain": "to restrict; to limit; to force",
+    "impeach": "to accuse; to charge with wrongdoing",
+    "affable": "friendly and easy to talk to",
+    "exacting": "demanding; requiring great effort or precision",
+    "autonomy": "self-rule; independence",
+    "resilient": "able to recover quickly; tough",
+    "rejuvenate": "to make young or fresh again; to renew",
+    "tyranny": "cruel, oppressive rule",
+    "fickle": "changing quickly; inconsistent",
+    "dread": "great fear; to fear intensely",
+    "clemency": "mercy; lenience",
+    "wistful": "sadly longing; reflective",
+    "finesse": "skillful handling; subtle strategy",
+    "clairvoyant": "able to foresee; seemingly psychic",
+    "strident": "loud and harsh; grating",
+    "scarce": "rare; in short supply",
+    "nebulous": "vague; unclear",
+    "preempt": "to act before; to prevent by acting first",
+    "perfidious": "treacherous; disloyal",
+    "audacious": "bold; daring",
+    "surmise": "to guess from limited evidence",
+    "negligible": "so small it can be ignored",
+    "encumber": "to burden; to weigh down",
+    "menace": "a threat; a danger",
+    "subdue": "to calm or bring under control; to conquer",
+    "discord": "conflict; lack of harmony",
+    "affirm": "to state firmly; to confirm",
+    "blight": "to damage or ruin; a harmful condition",
+    "frivolous": "not serious; trivial",
+    "candor": "honesty; openness",
+    "lackluster": "dull; without energy",
+    "adversary": "an opponent; an enemy",
+    "canine": "relating to dogs",
+    "ossify": "to become rigid or fixed; to harden",
+    "turbulent": "stormy; chaotic; unstable"
+  },
+  "contextSentences": {
+    "tangential": {
+      "1": "When asked about the budget cuts, his response was _____ \u2014 he spent fifteen minutes discussing his childhood memories when the real question was why three departments had overspent.",
+      "2": "The professor circled 'DELETE' next to the _____ paragraph about Greek mythology, noting that the essay was supposed to be about climate policy, not ancient history.",
+      "3": "Her comment about the cafeteria food was _____ to the meeting about student safety \u2014 it might be worth raising, but this was not the time or the agenda.",
+      "4": "The editor cut the _____ anecdote about the author's travels because it had nothing to do with the argument the book was making, even if the story itself was entertaining.",
+      "5": "The lawyer objected that the question was _____, since the witness's childhood had no connection to the fraud case being tried.",
+      "6": "His footnotes were so _____ that the professor joked it would be faster to just read a different book \u2014 every note led somewhere completely unrelated to the chapter."
+    },
+    "novice": {
+      "1": "She was a _____ at chess and could not yet anticipate more than one move ahead, while her opponent was already thinking five moves into the future.",
+      "2": "The instructor slowed the lesson when she noticed the _____ students in the back row frowning at the terminology everyone else already knew.",
+      "3": "As a _____ in the operating room, he was allowed to observe and hold instruments but was not permitted to make any incisions himself.",
+      "4": "The guide was written for a complete _____, using plain language and avoiding jargon, because the designers knew most readers would never have touched the software before.",
+      "5": "Even a _____ can tell the difference between a talented speaker and a nervous one, because confidence shows in posture and pacing before a word is spoken.",
+      "6": "She felt like a _____ surrounded by veterans \u2014 everyone else in the workshop already had two published novels, while she was still revising her first chapter."
+    },
+    "monotonous": {
+      "1": "The lecturer delivered every sentence in the same flat, _____ tone, so students found themselves reading ahead in the textbook just to stay awake.",
+      "2": "After six months of the same _____ routine \u2014 wake, commute, data entry, commute, sleep \u2014 he finally quit and applied for something that required actual thinking.",
+      "3": "The assembly line work was so _____ that workers reported losing track of hours, repeating the same hand motion hundreds of times without any variation.",
+      "4": "The narrator's _____ voice drained all the suspense from the thriller audiobook, delivering a murder scene with the same energy as a grocery list.",
+      "5": "The essay argued that _____ tasks do not build resilience \u2014 they just produce boredom and make workers more likely to make careless mistakes from inattention.",
+      "6": "She introduced small weekly challenges to break the _____ routine because research showed that repetition without variation caused people to disengage within weeks."
+    },
+    "assimilate": {
+      "1": "The new employee struggled to _____ three years' worth of company policy in her first week, often printing pages to annotate rather than trying to memorize everything at once.",
+      "2": "The immigrant family worked hard to _____ local customs \u2014 learning the language, attending community events, and adjusting their schedules \u2014 while preserving their own traditions at home.",
+      "3": "It takes weeks to _____ a new vocabulary word so fully that you use it automatically in speech, rather than consciously reaching for it during a test.",
+      "4": "The body uses enzymes to _____ nutrients from food, breaking down complex molecules so cells can absorb what they need to function.",
+      "5": "The army tried to _____ the conquered territories into the empire, adopting local leaders and laws rather than imposing entirely foreign structures that would spark rebellion.",
+      "6": "She paused after reading the difficult passage, giving herself time to _____ the argument before moving forward, because rushing past complexity usually meant rereading it anyway."
+    },
+    "divulge": {
+      "1": "The journalist refused to _____ her source's name, even under subpoena, because doing so would expose someone who had risked their career to share the truth.",
+      "2": "He promised not to _____ the surprise party details, but when his little sister started crying because she felt left out, he almost broke.",
+      "3": "The company's legal team advised executives not to _____ the settlement terms, since public disclosure could invite copycat lawsuits from other claimants.",
+      "4": "She didn't want to _____ the private messages her friend had sent during a breakdown, even though the messages would have helped explain her own behavior.",
+      "5": "The spy's entire mission depended on never _____ing her cover identity \u2014 one slip, one wrong name in conversation, and the operation would collapse.",
+      "6": "He accidentally _____d the plot twist while enthusiastically describing 'the best part of the movie,' leaving everyone at the table staring at him in disbelief."
+    },
+    "absolve": {
+      "1": "The new evidence didn't just raise doubt \u2014 it fully _____d him, proving that he had been two hundred miles away when the crime was committed.",
+      "2": "Apologizing publicly may help repair your image, but it doesn't _____ you of the responsibility to fix the actual harm you caused.",
+      "3": "The committee tried to _____ the executives by blaming 'systemic failures,' but internal emails showed that specific people had made specific decisions to cut corners.",
+      "4": "She hoped the confession would _____ the guilt she'd carried for years, but even after admitting what she'd done, she couldn't stop thinking about it.",
+      "5": "The essay argues that good intentions cannot _____ harmful outcomes \u2014 what matters is whether you caused harm, not whether you meant to.",
+      "6": "The priest _____d him of his sins in the confessional, but the man knew the harder work was making amends to the people he had actually wronged."
+    },
+    "pallor": {
+      "1": "The doctor noticed an alarming _____ in the patient's face \u2014 the skin, which had been healthy and tan, had drained to a waxy white, as if every drop of blood had vanished.",
+      "2": "When she walked out of the exam room and her mother saw the _____ across her daughter's face, she knew without asking that the results were bad.",
+      "3": "His sudden _____ \u2014 cheeks white, lips bloodless \u2014 told the paramedics he was going into shock before he could even describe where the pain was.",
+      "4": "The memoir describes the patient's _____ in vivid, uncomfortable detail: skin the color of old paper, lips barely pink, fingernails turning faintly blue.",
+      "5": "She covered the dark circles and _____ with makeup before the interview, hoping nobody would ask why she looked like she hadn't slept in a week.",
+      "6": "The nurse recognized the _____ spreading across his face as a warning sign of low blood pressure and had him lie down before he could protest."
+    },
+    "belittle": {
+      "1": "Instead of responding to her data, he tried to _____ her entire project by calling it 'a cute little experiment,' a dismissal that silenced the room.",
+      "2": "A good mentor does not _____ a student's early mistakes \u2014 they explain what went wrong and why, treating errors as information rather than evidence of failure.",
+      "3": "She felt deeply _____d by the offhand comment, especially because she had spent three months on the work he dismissed in a single sentence.",
+      "4": "The editorial warned that leaders who _____ dissent \u2014 mocking critics rather than engaging their arguments \u2014 eventually surround themselves only with people who agree.",
+      "5": "He didn't intend to _____ her, but laughing at her idea in front of the whole team had that effect, whether he meant it or not.",
+      "6": "They refused to _____ the achievement by calling it 'lucky,' instead listing the specific hours of practice, the failed attempts, and the methodical improvements that led there."
+    },
+    "garner": {
+      "1": "The fundraising campaign managed to _____ over three million dollars in small donations, most of them from people who had never given to a political cause before.",
+      "2": "Her essay _____ed widespread praise, not just for its argument, but for the clarity with which it explained concepts that had always seemed complicated before.",
+      "3": "The startup spent a year trying to _____ the trust of investors, publishing open financial reports and doing everything transparently before asking anyone for money.",
+      "4": "He worked methodically to _____ evidence before making any public accusations, knowing that a claim without documentation would be dismissed and would ruin his credibility.",
+      "5": "The documentary _____ed interviews from seventeen different people on opposite sides of the issue, giving viewers enough perspectives to draw their own conclusions.",
+      "6": "She slowly began to _____ confidence as smaller successes stacked up, each one proving she was more capable than she had believed at the start."
+    },
+    "extrapolate": {
+      "1": "You cannot _____ a universal rule from a single case study \u2014 one school's success doesn't tell you what will work in schools with different resources and different populations.",
+      "2": "Scientists were careful to _____ the trend only within a narrow range, explicitly warning that their model broke down if applied beyond the conditions they had tested.",
+      "3": "He tried to _____ the ending from the clues scattered in the first half of the novel, but the author had deliberately planted false signals to mislead him.",
+      "4": "The essay warns against _____ing too aggressively from early data, because preliminary results often look more dramatic than they actually are once the full picture emerges.",
+      "5": "They _____ed future infrastructure costs from the current rate of maintenance expenses, then added a thirty percent buffer because surprise failures always increased the final bill.",
+      "6": "The analyst _____ed the company's five-year trajectory from three quarters of data, but acknowledged in footnotes that any number of market shocks could make the projection worthless."
+    },
+    "relish": {
+      "1": "She _____ed the challenge of translating the ancient text \u2014 the ambiguity, the guesswork, the thrill of choosing one word over another and changing meaning entirely.",
+      "2": "He didn't _____ confrontation in general, but he found himself genuinely enjoying this particular argument because his opponent was intelligent and the stakes were real.",
+      "3": "The coach told his players to _____ the pressure of the final game rather than shrink from it, because those who perform best treat high stakes as a gift.",
+      "4": "They _____ed the silence after three weeks of noise and deadlines, sitting at the kitchen table with coffee, saying nothing, just breathing without urgency.",
+      "5": "He _____ed the compliment far more than he admitted, replaying the exact words in his head on the walk home and again before falling asleep.",
+      "6": "She learned to genuinely _____ the early morning practice sessions once she started tracking her improvements \u2014 seeing the numbers move made the discomfort feel worth it."
+    },
+    "disclose": {
+      "1": "The company was legally required to _____ the data breach within seventy-two hours, explaining to customers what information had been exposed and what steps were being taken.",
+      "2": "He refused to _____ where he had gotten the documents, saying only that the source had provided them at personal risk and deserved protection.",
+      "3": "She didn't _____ her diagnosis to her employer immediately, waiting until she understood the prognosis herself before deciding how much to share with anyone.",
+      "4": "The essay argues that elected officials should be required to _____ their financial interests so voters can judge whether those interests influence their votes.",
+      "5": "The witness finally _____d what she had seen that night \u2014 details she had kept quiet for two years because she feared retaliation from the people involved.",
+      "6": "Surgeons must _____ the risks of a procedure in plain language before operating, because consent is only meaningful if the patient actually understands what they are agreeing to."
+    },
+    "elude": {
+      "1": "The key detail continued to _____ the detective \u2014 she had read the file six times and still couldn't identify the inconsistency that the informant had hinted at.",
+      "2": "Sleep seemed to _____ him every night that week, his mind cycling through the conversation he wished he'd handled differently, replaying it until four in the morning.",
+      "3": "The suspect had managed to _____ capture for three weeks by moving constantly, using cash only, and never contacting anyone from his previous life.",
+      "4": "The poem's central metaphor may _____ readers who rush through it expecting simple narrative, but it rewards those who slow down and sit with the images.",
+      "5": "The solution _____d her for days until she approached the problem from the opposite direction, working backward from the answer rather than forward from the equation.",
+      "6": "Success had _____d him not because he lacked talent, but because he kept changing direction before any single effort had time to develop into something real."
+    },
+    "iconoclastic": {
+      "1": "Her _____ thesis challenged a framework that scholars had accepted for decades, arguing that the original data had been misread and that everyone had built on a flawed foundation.",
+      "2": "The artist was deliberately _____, rejecting the gallery's expectations and submitting work that made the selection committee deeply uncomfortable \u2014 which she considered a sign of success.",
+      "3": "An _____ scientist doesn't attack tradition for sport but asks whether the tradition is actually supported by evidence, and is willing to go where the data leads even if it's unpopular.",
+      "4": "The essay celebrates _____ thinkers throughout history \u2014 people who were dismissed or ridiculed in their time and later proved to have been right all along.",
+      "5": "His _____ humor made audiences laugh nervously because he was exposing contradictions in beliefs they held deeply, and the joke worked because the truth underneath it stung.",
+      "6": "The movement began with a handful of _____ voices publishing pamphlets nobody read, then grew into a force that changed the law within a decade."
+    },
+    "compunction": {
+      "1": "He felt no _____ whatsoever after lying to his teammates \u2014 no guilt, no unease, no second thoughts \u2014 which worried them far more than the lie itself had.",
+      "2": "With genuine _____, she returned the money she had taken, wrote a full apology explaining exactly what she had done, and accepted whatever consequences followed.",
+      "3": "The essay asks whether executives ever feel _____ when their cost-cutting decisions result in layoffs \u2014 real guilt about real people \u2014 or whether the abstraction of 'headcount' removes the sting.",
+      "4": "He signed the contract without a moment of _____, despite knowing that the terms would force the smaller company out of business and put forty people out of work.",
+      "5": "Her _____ grew sharper when she saw the faces of the families affected \u2014 they had always been numbers on a spreadsheet before, and numbers don't produce guilt the way faces do.",
+      "6": "A single flash of _____ made him confess before anyone accused him, because he couldn't carry the weight of knowing what he'd done while watching others take the blame."
+    },
+    "constrain": {
+      "1": "The tight budget threatened to _____ the entire curriculum \u2014 if funding wasn't restored, the school would lose its music program, its art electives, and two teaching positions.",
+      "2": "The tiny stage forced the cast to _____ their movement so dramatically that the director had to rethink every scene involving more than three actors.",
+      "3": "He felt increasingly _____ed by expectations he had never agreed to, particularly the unspoken rule that answering work messages after ten at night was just part of the job.",
+      "4": "The essay explores how social norms _____ behavior in powerful ways \u2014 people often conform not because a rule exists, but because they fear judgment from people around them.",
+      "5": "Time pressure _____ed their options to one: make a decision immediately with incomplete information, or miss the deadline and lose the opportunity entirely.",
+      "6": "She refused to let fear _____ her choices, reminding herself that staying in a bad situation because change felt risky was its own kind of trap."
+    },
+    "impeach": {
+      "1": "The opposing attorney spent an hour trying to _____ the witness, pointing to three separate interviews where the witness had given different accounts of the same event.",
+      "2": "Congress voted to _____ the official, accusing him of abusing his authority and directing public funds toward projects that personally benefited him.",
+      "3": "The leaked emails could _____ his entire testimony \u2014 they showed he had known about the problem months before he claimed to have first learned of it.",
+      "4": "Rather than address the substance of her argument, he tried to _____ her character by raising old controversies that had nothing to do with the current debate.",
+      "5": "The essay explains the constitutional process used to _____ a president, clarifying that it is a formal accusation and trial, not a removal \u2014 removal requires a separate vote.",
+      "6": "They gathered surveillance records specifically to _____ his alibi, showing that his claimed location at the time of the incident was physically impossible given where his phone had been."
+    },
+    "affable": {
+      "1": "His _____ manner immediately put the nervous interviewee at ease \u2014 he laughed at her small joke, asked follow-up questions with genuine curiosity, and never once glanced at the clock.",
+      "2": "She was _____ with everyone she met, remembering names after a single introduction, asking about people's families, and making every conversation feel like it mattered.",
+      "3": "An _____ host scans the room constantly, noticing who is standing alone at the edge, and walks over specifically to bring them into a group where they might feel welcome.",
+      "4": "The essay warns that _____ leadership can be a liability \u2014 when a leader is too pleasant to deliver difficult feedback, problems fester and people are never given the honesty they need.",
+      "5": "Even critics who disagreed with her policies admitted she was _____ in person, greeting everyone at the town hall by name and listening without defensiveness.",
+      "6": "He remained _____ throughout the tense negotiation, never raising his voice or showing irritation, which unnerved the other side because they couldn't tell what he actually thought."
+    },
+    "exacting": {
+      "1": "The job was _____ in ways he hadn't anticipated \u2014 a single decimal error in the calibration data could cause a structural failure, so every number had to be verified twice.",
+      "2": "Her standards were _____ but entirely fair: every claim needed a citation, every citation needed to be checked, and every argument needed to anticipate the strongest counterargument.",
+      "3": "The entrance exam was _____,  testing not just knowledge but speed, accuracy, and the ability to stay calm while juggling five different problems simultaneously.",
+      "4": "The essay praises _____ academic habits \u2014 the kind that involve actually reading the original source rather than the summary, actually checking the footnote rather than assuming it says what you think.",
+      "5": "He found the training _____ in the first month, when it felt like nothing he did was good enough \u2014 but by the end, he realized the high bar had made him genuinely excellent.",
+      "6": "An _____ copy editor does not just catch spelling errors \u2014 she catches the wrong date, the misattributed quote, the statistic that doesn't match its cited source."
+    },
+    "autonomy": {
+      "1": "Teenagers often want more _____ than their parents are comfortable granting \u2014 the freedom to set their own schedules, manage their own social lives, and make decisions without constant oversight.",
+      "2": "The region had been pushing for political _____ for decades, arguing that decisions about local land, resources, and culture should be made locally, not by a distant capital.",
+      "3": "She valued _____ at work above almost everything else and would have taken a lower salary in exchange for the freedom to design her own projects without micromanagement.",
+      "4": "The essay argues that surveillance technology fundamentally undermines _____ \u2014 when people know they are being watched, they self-censor and conform, even when no rule requires it.",
+      "5": "A lack of _____ breeds resentment over time, especially in workplaces where employees are treated as incapable of making any decision without first getting three layers of approval.",
+      "6": "The new policy gave individual schools more _____ over their curriculum, allowing them to adapt pacing and content to their specific communities rather than following a one-size-fits-all mandate."
+    },
+    "resilient": {
+      "1": "The community was remarkably _____ after the hurricane \u2014 within six months, the neighbors had rebuilt the school, restored the market, and organized a disaster-response network for the future.",
+      "2": "She proved far more _____ than anyone expected, returning to training just two months after the injury that doctors said would sideline her for an entire year.",
+      "3": "The engineers designed the bridge to be _____, using flexible materials that could absorb vibration and bend under stress rather than cracking under the first unusual load.",
+      "4": "The essay argues that _____ people are not those who never fail, but those who fail, study what went wrong, adjust, and try again without letting one setback define them.",
+      "5": "His _____ attitude kept the team functioning through three rounds of layoffs \u2014 he acknowledged what was hard without catastrophizing, and people followed his steadiness.",
+      "6": "They built a more _____ supply chain by adding redundant suppliers for every critical component, so that losing one vendor would delay production by days rather than months."
+    },
+    "rejuvenate": {
+      "1": "Two weeks away from the city completely _____d her \u2014 she returned to the office with ideas she hadn't been able to generate in months of grinding through the same routine.",
+      "2": "The neighborhood association planted trees, repainted storefronts, and added benches in an effort to _____ a block that had looked neglected and unwelcoming for years.",
+      "3": "Sleep is the primary mechanism by which the body _____s itself \u2014 during deep sleep, cells repair, stress hormones drop, and the brain clears the metabolic waste that builds up during the day.",
+      "4": "The essay argues that public art projects can _____ civic identity in cities where residents have lost any shared sense of pride or connection to the place where they live.",
+      "5": "The coach introduced entirely new drills in the second half of the season to _____ a team that had grown stale, complacent, and visibly bored with their own routine.",
+      "6": "She felt genuinely _____d after the weekend retreat, as though a layer of accumulated exhaustion had been scraped off and she could finally see clearly again."
+    },
+    "tyranny": {
+      "1": "The novel depicts _____ not as a sudden seizure of power but as a slow erosion: one small restriction accepted, then another, until people could no longer imagine what freedom had felt like.",
+      "2": "They fled the _____ of a government that imprisoned journalists, disappeared critics, and rewrote school textbooks to erase any account of what had been done to the previous generation.",
+      "3": "The essay warns that _____ does not require a dictator \u2014 it can be the _____ of a majority that votes to strip a minority of its rights, perfectly legally.",
+      "4": "She jokingly called the strict homework policy '_____ ' but knew, honestly, that 'I have to read thirty pages tonight' was a completely different category of problem from what the word actually described.",
+      "5": "History shows that _____ tends to grow gradually through institutional capture \u2014 first the courts, then the press, then the schools \u2014 until the machinery of resistance has been quietly disassembled.",
+      "6": "They organized not because they expected to win immediately, but because allowing _____ to go unchallenged was, as one speaker put it, its own form of complicity."
+    },
+    "fickle": {
+      "1": "Public opinion proved _____ in a way that surprised even seasoned politicians \u2014 the candidate who was leading by twelve points in October was trailing by eight by election day.",
+      "2": "He was notoriously _____ when it came to commitments: he would promise enthusiastically to help, cancel the day before, and then act puzzled when people stopped asking him.",
+      "3": "The spring weather was impossibly _____ \u2014 warm and sunny in the morning, sleet by noon, and sunshine again by four \u2014 making it impossible to dress appropriately for any of it.",
+      "4": "The essay describes the _____ ally who supported the cause passionately for two months and then, when the political winds shifted, quietly disappeared and denied ever having been involved.",
+      "5": "She feared her own confidence was _____: it surged when things were going well but collapsed entirely at the first setback, which made long projects particularly difficult to sustain.",
+      "6": "Investors can be deeply _____ \u2014 pouring money into a sector when it is fashionable and pulling out the moment returns flatten, regardless of the underlying fundamentals."
+    },
+    "dread": {
+      "1": "He woke each Sunday with a familiar _____, knowing that in less than twenty-four hours he would have to stand in front of three hundred people and give a speech he still wasn't ready for.",
+      "2": "She began to _____ opening her email in the morning, because every inbox was another set of problems she hadn't solved and questions she didn't yet have answers to.",
+      "3": "The essay captures the particular _____ of waiting for medical results \u2014 a kind of suspended anxiety where the imagination is free to construct all the worst possibilities.",
+      "4": "A low _____ settled over the room the moment the principal walked in without saying good morning, because everyone instantly understood that the news was going to be bad.",
+      "5": "He tried not to _____ the conversation he needed to have with his parents, telling himself it was necessary and that avoiding it would only make things worse \u2014 but he kept delaying.",
+      "6": "They lived with constant _____ during the months of uncertainty, unable to plan, unable to relax, unable to feel anything other than a low hum of anxiety about what came next."
+    },
+    "clemency": {
+      "1": "The defense attorney made a passionate plea for _____, arguing that his client's entire criminal history stemmed from a childhood without stability, support, or any viable alternative.",
+      "2": "She had expected punishment and prepared herself for it, so when the board showed _____ and gave her a second chance, she was too stunned to respond immediately.",
+      "3": "The essay debates when _____ is genuinely just \u2014 when mercy reflects wisdom and context \u2014 versus when it simply means the powerful protect each other from consequences.",
+      "4": "He expected no _____ and asked for none, telling the judge that he understood what he had done and accepted whatever sentence was appropriate.",
+      "5": "A plea for _____ does not erase guilt, but it invites the court to consider whether the full weight of punishment serves justice or merely satisfies anger.",
+      "6": "The governor granted _____ to fourteen prisoners after a review found their sentences had been far harsher than those given to people convicted of the same crime in other counties."
+    },
+    "wistful": {
+      "1": "He grew _____ whenever the conversation turned to the summers he had spent at his grandfather's farm \u2014 a place that no longer existed in any form he would recognize.",
+      "2": "The photograph made her _____ in a way that surprised her: she hadn't thought she missed that period of her life, but seeing their young faces brought something aching back.",
+      "3": "The essay ends on a _____ note, acknowledging what the author has lost without pretending the loss can be undone, and finding something like peace in simply naming it honestly.",
+      "4": "She smiled in a _____ way when the old song came on \u2014 not sad exactly, but not quite happy either, lost in a memory that was more real in that moment than the room around her.",
+      "5": "His _____ tone when he talked about the old neighborhood told the interviewer that what he felt wasn't nostalgia for buildings, but grief for who he'd been when he lived there.",
+      "6": "The memoir is _____ without being sentimental \u2014 the author remembers the past clearly, including its difficulties, but still mourns the things time has taken that cannot be recovered."
+    },
+    "finesse": {
+      "1": "She handled the complaint with remarkable _____, acknowledging the customer's frustration, apologizing specifically rather than generically, and offering a solution before being asked for one.",
+      "2": "He used _____ to win the debate rather than volume \u2014 instead of shouting his point louder, he reframed the question so his position was the obvious, reasonable answer.",
+      "3": "The essay argues that the most complex social problems require _____, not force \u2014 they cannot be solved by pressure alone but by careful, sustained attention to competing interests.",
+      "4": "The midfielder scored with pure _____, curling the ball just inside the post from thirty yards with a touch so precise it looked effortless, though no one watching believed it was.",
+      "5": "A skilled negotiator uses _____ to move both parties toward agreement without either side feeling they've been maneuvered \u2014 everyone leaves thinking the outcome was their idea.",
+      "6": "He lacked the _____ to deliver the bad news without making it worse \u2014 he said the right words in the wrong order and accidentally made it sound like the client's fault."
+    },
+    "clairvoyant": {
+      "1": "Her ability to predict which vendors would go bankrupt seemed _____, but it was actually the result of years of reading financial signals that less experienced buyers simply hadn't learned to notice.",
+      "2": "He wasn't _____ \u2014 he just paid close attention to small behavioral changes that others ignored, and those changes reliably predicted bigger shifts before they became obvious to anyone else.",
+      "3": "The essay mocks leaders who pretend to be _____, acting as if their judgment is infallible rather than acknowledging that all predictions involve uncertainty and error.",
+      "4": "She sounded almost _____ when she predicted three months in advance that the project would run over budget \u2014 but her prediction was based on a detailed analysis of the timeline, not intuition.",
+      "5": "The novel features a _____ character who receives fragmented visions of future disasters, none of them clear enough to prevent what's coming, which makes the gift feel more like a curse.",
+      "6": "His supposedly _____ investment call turned out to be luck \u2014 the same reasoning had failed him four times before, but this time the market happened to behave as he predicted."
+    },
+    "strident": {
+      "1": "His _____ delivery undermined what might have been a reasonable argument \u2014 the harsh, grinding tone made listeners defensive rather than persuaded, even those who were initially sympathetic.",
+      "2": "The _____ alarm tore through the building at three in the morning, so loud and shrill that everyone stumbled into the hallway half-awake before they could even think clearly.",
+      "3": "The essay deliberately avoids _____ rhetoric, choosing measured language instead of outrage because the author wanted to reach readers who were skeptical, not just validate those already convinced.",
+      "4": "Her voice grew _____ as the meeting progressed and her concerns kept being dismissed \u2014 the sharper her tone became, the less seriously anyone seemed to take what she was actually saying.",
+      "5": "The music critic called the debut album _____ and exhausting, saying the band had confused loudness for power and abrasiveness for edge in a way that made forty minutes feel like three hours.",
+      "6": "The debate degenerated into _____ back-and-forth, with neither side listening \u2014 both parties shouting over each other in a way that generated heat but produced no understanding."
+    },
+    "scarce": {
+      "1": "Clean water was _____ in the weeks following the hurricane \u2014 the treatment plant was offline, distribution was overwhelmed, and bottled supplies ran out in hours at every distribution point.",
+      "2": "Good-paying jobs had become _____ in the region over twenty years as factories closed and nothing replaced them, leaving a generation with credentials but nowhere to apply them.",
+      "3": "The essay notes that genuine political courage \u2014 the willingness to vote against your own interest when it is the right thing to do \u2014 is remarkably _____ in every era.",
+      "4": "Food was so _____ during the siege that families rationed a single loaf across a week, and even that became difficult to find in the third month.",
+      "5": "He made such _____ appearances at the weekly meetings that people had stopped saving him a seat, assuming he simply no longer considered himself part of the group.",
+      "6": "Resources were too _____ to waste on a project with uncertain returns \u2014 every dollar had to justify itself before anyone would approve the next step."
+    },
+    "nebulous": {
+      "1": "His plan was deeply _____ \u2014 he talked confidently about 'disrupting the industry' and 'creating synergies' but could not answer basic questions about timeline, cost, or staffing.",
+      "2": "The essay's central thesis felt _____ until the final two paragraphs, where the author finally made a specific, falsifiable claim that the first eight pages had been orbiting without landing.",
+      "3": "Their instructions were so _____ that each team member interpreted them differently, producing four completely incompatible deliverables that all technically matched what had been asked for.",
+      "4": "She gave a deliberately _____ answer to avoid committing to a position on a question she hadn't yet thought through carefully enough to defend.",
+      "5": "The policy remained _____ after months of public comment \u2014 officials kept using phrases like 'appropriate measures' and 'reasonable timelines' without specifying what any of those words actually meant.",
+      "6": "A _____ rumor spread through the office \u2014 nobody knew the source, nobody knew the specifics, but everyone walked around with the unsettling sense that something significant was about to happen."
+    },
+    "preempt": {
+      "1": "She apologized first, specifically and in writing, deliberately choosing to _____ the confrontation before it could escalate into something harder to resolve.",
+      "2": "The company published its own audit results before the regulator released them, trying to _____ criticism by demonstrating transparency before they could be accused of hiding anything.",
+      "3": "He answered the obvious objection before anyone raised it, specifically to _____ the interruption and keep the presentation moving without getting derailed.",
+      "4": "The essay praises leaders who act early to _____ crises rather than waiting until problems are undeniable \u2014 because by then, options have usually narrowed to the most expensive ones.",
+      "5": "They ordered three months of extra inventory specifically to _____ the shortage everyone could see coming in the supply chain, a move that saved them six weeks of production delays.",
+      "6": "A quick, inexpensive fix now can _____ a catastrophic, expensive failure later \u2014 the entire logic of preventive maintenance is that acting before something breaks is always cheaper than waiting."
+    },
+    "perfidious": {
+      "1": "The novel centers on a _____ betrayal \u2014 a general who handed military plans to the enemy not out of ideological conviction, but simply because the enemy paid more.",
+      "2": "He was publicly punished for the _____ act of selling alliance secrets to a rival nation while continuing to accept the trust and protection of the people he was undermining.",
+      "3": "The essay warns that _____ friends \u2014 those who smile to your face while working against you \u2014 are more dangerous than open enemies, because you never see the damage until it is done.",
+      "4": "They came to fear the _____ clause buried in the contract: it allowed the partner to terminate the agreement without notice, taking the customer list and the intellectual property with them.",
+      "5": "His smile never wavered, which only made his _____ intentions harder to detect \u2014 he was charming precisely because betrayal requires that the target trust you first.",
+      "6": "History remembers quislings and traitors not merely as cowards but as _____ figures who chose personal safety or personal gain over every obligation they had sworn to uphold."
+    },
+    "audacious": {
+      "1": "Her _____ proposal \u2014 to cut the product line in half and double the investment in the one that was struggling \u2014 shocked the board, but the numbers behind it were sound.",
+      "2": "It was _____ to challenge the reigning champion in the first round of the tournament rather than waiting for a lower-ranked opponent, but he believed the shock would rattle her.",
+      "3": "The essay praises _____ questions \u2014 the ones that assume nothing and challenge frameworks everyone else treats as settled, even when asking them marks you as difficult or disrespectful.",
+      "4": "He made an _____ claim without any evidence to support it, apparently confident that saying something with enough certainty would substitute for actually having data.",
+      "5": "They attempted the _____ rescue in complete darkness, in deteriorating weather, with one rope and two headlamps \u2014 and somehow managed to bring all four climbers down safely.",
+      "6": "An _____ idea spoken in a meeting full of cautious people usually gets dismissed in the moment and vindicated quietly afterward, when someone else implements a version of it."
+    },
+    "surmise": {
+      "1": "From the empty coffee pot and the stack of notes on the table, she could _____ that her partner had been working through the night again without telling her how anxious he was.",
+      "2": "He didn't actually know what had gone wrong in the negotiation \u2014 he could only _____ based on the body language he'd observed and the silence that followed the final offer.",
+      "3": "The essay asks readers to _____ motives carefully rather than assume the simplest or most self-serving explanation, because complex situations rarely have simple causes.",
+      "4": "Investigators _____d that the fire had started in the electrical panel based on the pattern of burn damage, but they couldn't confirm it without retrieving the original components.",
+      "5": "She could _____ his mood from the way he was holding his coffee \u2014 both hands, not one, which he only did when something was bothering him that he hadn't decided how to say.",
+      "6": "Don't _____ \u2014 check the data before drawing any conclusions, because a confident guess dressed up as a finding can cause more damage than admitting you don't know yet."
+    },
+    "negligible": {
+      "1": "The difference in test scores between the two groups was statistically _____ \u2014 less than a single point \u2014 meaning the intervention had effectively no measurable impact at all.",
+      "2": "After a thorough inspection, they found _____ structural damage: one small crack in a non-load-bearing wall that could be sealed in an afternoon and would never threaten the building.",
+      "3": "The essay calls the cost increase _____ relative to the benefits \u2014 a three-dollar-per-month rise in fees that would fund a service saving hours of work every week.",
+      "4": "His role in the final outcome was essentially _____, since the major decisions had already been made before he joined the project, and his suggestions changed none of them.",
+      "5": "A _____ error in a low-stakes calculation might not matter \u2014 but the same tiny mistake repeated across a thousand transactions compounds into a discrepancy that auditors will notice.",
+      "6": "The environmental impact was deemed _____ by the initial review, but environmental groups challenged the assessment, arguing the methodology had underestimated cumulative long-term effects."
+    },
+    "encumber": {
+      "1": "Forty pounds of gear would _____ even an experienced hiker on flat ground \u2014 on a steep incline in summer heat, it turned the trail into an ordeal that lasted twice as long as expected.",
+      "2": "Years of accumulated debt continued to _____ the family financially, making it impossible to save, impossible to invest, and impossible to respond to any unexpected expense without crisis.",
+      "3": "The essay warns that excessive regulation can _____ innovation \u2014 not because rules are inherently bad, but because compliance costs can consume so much energy that nothing new gets built.",
+      "4": "He felt _____ed by obligations he had never explicitly chosen \u2014 the assumption that he would be available for every family request, every time, without being asked whether he had capacity.",
+      "5": "Redundant paperwork and duplicated approval chains _____ed the nurses, consuming hours of every shift on administrative tasks that bore no relationship to actual patient care.",
+      "6": "She removed every distraction that _____ed her thinking \u2014 turned off notifications, cleared her desk, blocked the sites she habitually visited \u2014 and found she could finally sustain focus."
+    },
+    "menace": {
+      "1": "The unregulated chemical runoff had become a genuine _____ to public health, producing measurable increases in respiratory disease in communities within three miles of the plant.",
+      "2": "The dog looked intimidating \u2014 large, deep-chested, with a low growl \u2014 but the shelter staff insisted it was not a _____, just an anxious animal that needed a calm home.",
+      "3": "The essay describes unchecked corruption as a _____ to democracy itself, because once institutions are captured, the formal mechanisms for removing power no longer function as designed.",
+      "4": "The approaching storm posed a serious _____ to the coastal homes built on sand rather than bedrock \u2014 the sea wall looked reassuring right up until it was overtopped.",
+      "5": "He treated the hacker's intrusion as a critical _____ rather than a minor embarrassment, immediately convening a security review and taking two systems offline until they could be audited.",
+      "6": "A small, persistent lie can become a _____ to an entire relationship \u2014 it doesn't destroy trust all at once, but erodes it slowly until the foundation has nothing left to stand on."
+    },
+    "subdue": {
+      "1": "It took firefighters six hours to _____ the blaze, which had spread across three floors before the first crew arrived and continued to reignite in the walls long after it seemed controlled.",
+      "2": "He learned to _____ the immediate surge of anger before speaking, giving himself ten seconds to decide whether what he was about to say would improve the situation or make it worse.",
+      "3": "The army sent three divisions to _____ the rebellion, expecting a quick operation and encountering instead a guerrilla campaign that stretched across two years.",
+      "4": "Soft music and dim lighting helped _____ the anxious child, gradually lowering the intensity of the environment until she could breathe normally and stop crying.",
+      "5": "The essay asks how a society _____ fear without suppressing it \u2014 how to acknowledge danger honestly while preventing panic from distorting judgment and turning people against each other.",
+      "6": "She learned to _____ the panic that rose in her chest during performances, using a breathing pattern her coach had taught her until her hands steadied and her voice leveled out."
+    },
+    "discord": {
+      "1": "The unexpected budget cuts created serious _____ between departments, with each team accusing the others of protecting their own programs at everyone else's expense.",
+      "2": "The essay traces the political _____ tearing through the community back to a single decision made five years earlier \u2014 one that had been rushed, poorly explained, and never revisited.",
+      "3": "Their friendship descended into _____ after the argument, a fracture that neither person knew how to repair because both believed they had been the wronged party.",
+      "4": "The choir's _____ was obvious from the very first chord \u2014 half the group had been rehearsing one arrangement while the other half had been sent a revised version by email.",
+      "5": "Online _____ spreads faster than correction \u2014 a misleading headline travels in hours while the clarification earns a fraction of the engagement three days later.",
+      "6": "He tried to reduce _____ in the team by clarifying who was responsible for each decision, because most of the conflict had stemmed from overlapping roles and unclear authority."
+    },
+    "affirm": {
+      "1": "She took the stage not to introduce new arguments but to _____ the shared values her audience had held for decades, reminding them why they had started the organization in the first place.",
+      "2": "The judge asked the witness to _____ that the statement he had provided was accurate, complete, and given freely without any form of coercion.",
+      "3": "The essay aims to _____ that careful reasoning and honest evidence still matter \u2014 that in an era of noise and assertion, precision and humility remain meaningful tools.",
+      "4": "He nodded slowly to _____ that he understood what was being asked, then took a breath before answering, choosing his words with unusual care.",
+      "5": "A robust dataset can _____ or challenge a hypothesis with equal validity \u2014 the scientist's job is to report what the data shows, not to decide in advance what the answer should be.",
+      "6": "They wrote a joint pledge to _____ their shared goals, listing specific commitments with deadlines so that agreement didn't remain only in the realm of good intentions."
+    },
+    "blight": {
+      "1": "A fast-moving fungal infection began to _____ the apple orchard in late August, spreading from tree to tree until a third of the crop was lost before treatment could begin.",
+      "2": "The abandoned building on the corner had become a _____ on the neighborhood \u2014 broken windows, overgrown lot, and a smell that drifted two blocks on warm days.",
+      "3": "The essay describes decades of disinvestment as a _____ on the city's south side, a deliberate neglect that produced deteriorating schools, crumbling infrastructure, and falling property values.",
+      "4": "Unchecked corruption can _____ even the most promising public program, redirecting money away from its purpose until the program fails and officials blame the idea rather than the theft.",
+      "5": "The oil spill left a visible _____ across twelve miles of coastline, killing the intertidal ecosystem and making the shoreline unusable for tourism or fishing for years.",
+      "6": "He feared one high-profile mistake would _____ his reputation permanently \u2014 that a single well-publicized failure would define how colleagues saw him for the rest of his career."
+    },
+    "frivolous": {
+      "1": "The judge dismissed the _____ lawsuit within minutes, noting that it wasted the court's time, had no legal merit, and appeared designed primarily to harass rather than seek remedy.",
+      "2": "His spending during the crisis year was _____ by any measure \u2014 designer clothes, expensive meals, weekend trips \u2014 while his employees were waiting for paychecks that were three weeks late.",
+      "3": "The essay warns against _____ distractions during moments of genuine urgency, because the ability to distinguish between what is important and what merely feels urgent is a rare and valuable skill.",
+      "4": "She apologized for the _____ joke the moment she saw that it had landed badly \u2014 what had seemed clever in her head had been cruel in the hearing.",
+      "5": "The complaint wasn't _____ at all \u2014 underneath what looked like a petty grievance was a pattern of behavior that, once investigated, turned out to be consistent and serious.",
+      "6": "They cut every _____ feature from the product to meet the release deadline, keeping only the functionality that users actually needed and removing everything that had seemed cool during brainstorming."
+    },
+    "candor": {
+      "1": "Her _____ made the feedback unusually easy to receive \u2014 she told him exactly what was wrong, specifically and without softening, and because she was honest she was also credible.",
+      "2": "The essay praises _____ in public debate as a virtue that has become rare: the willingness to admit uncertainty, acknowledge error, and engage with the strongest version of an opposing argument.",
+      "3": "He spoke with striking _____ about his own failures during the panel, naming decisions he regretted and explaining what he had actually been thinking at the time \u2014 not what sounded good in retrospect.",
+      "4": "A lack of _____ is eventually self-defeating in leadership \u2014 when people learn they can't trust what they're told, they stop bringing problems forward and the leader loses access to reality.",
+      "5": "She asked for _____ and got it: the evaluator told her plainly that two sections were weak, explained exactly why, and suggested specific changes rather than offering praise she hadn't earned.",
+      "6": "Their working relationship improved dramatically once they replaced careful diplomatic avoidance with direct _____, saying what they actually meant in meetings rather than circling the real issue for weeks."
+    },
+    "lackluster": {
+      "1": "The performance was _____ in the worst possible way \u2014 not bad enough to be interesting, just low-energy and half-committed, as if the actors were waiting for the show to be over.",
+      "2": "A _____ r\u00e9sum\u00e9 doesn't just fail to impress \u2014 it actively signals that the applicant doesn't understand what makes a candidate worth interviewing, which is its own form of information.",
+      "3": "The essay delivers a damning critique of the _____ official response to the early outbreak, noting that weeks of delay and indecision cost far more than decisive action would have.",
+      "4": "His first draft was _____ not because the ideas were bad but because every sentence was doing the minimum required work \u2014 no specificity, no evidence, nothing to make a claim stick.",
+      "5": "The crowd offered a _____ cheer \u2014 scattered applause that stopped almost before it started \u2014 which said more about the team's season than any post-game commentary could have.",
+      "6": "They completely redesigned the packaging after the _____ initial launch, learning that the product's quality was invisible at a distance because the presentation communicated nothing worth picking up."
+    },
+    "adversary": {
+      "1": "He genuinely respected his _____ in the championship, studying her technique the way a scholar studies a text \u2014 because defeating someone you don't understand is luck, not mastery.",
+      "2": "The essay traces how fear transforms neighbors into _____s \u2014 how scarcity and misinformation can turn people who share a block into people who believe the other is a threat.",
+      "3": "The team spent an entire day watching film of their _____ before the playoff game, cataloging tendencies and signals that would be invisible to a less prepared opponent.",
+      "4": "In a deposition, the attorney treated every witness as a potential _____, asking questions designed to produce admissions rather than to understand what the witness actually knew.",
+      "5": "The rival had been a colleague for years before a contractual dispute turned him into an _____, a shift that made every shared history feel retroactively strategic.",
+      "6": "She learned to negotiate calmly with her most difficult _____ by separating the person from the position \u2014 treating the argument as the problem rather than the human making it."
+    },
+    "canine": {
+      "1": "The veterinary clinic specialized exclusively in _____ behavior, treating everything from separation anxiety to aggression with structured conditioning programs rather than medication when possible.",
+      "2": "The search-and-rescue _____ unit located the hiker within two hours, covering terrain that would have taken a human team two days to search systematically.",
+      "3": "The shelter improved _____ health outcomes significantly by adding enrichment activities \u2014 puzzles, socialization sessions, and outdoor time \u2014 that reduced stress hormones and shortened recovery times.",
+      "4": "He spent three years studying _____ cognition, specifically the question of whether dogs understand pointing as a communicative gesture or merely respond to motion reflexively.",
+      "5": "The essay uses _____ loyalty as a metaphor for unconditional trust \u2014 the kind that does not require explanation, does not keep score, and does not flinch when the cost becomes clear.",
+      "6": "A _____ bark from somewhere down the corridor made everyone in the waiting room look up simultaneously, then exchange the awkward smiles of people who were all startled by the same thing."
+    },
+    "ossify": {
+      "1": "Old habits can _____ into rigid routines that feel like identity \u2014 patterns that started as useful shortcuts and became, over years, things a person simply cannot imagine changing.",
+      "2": "The organization began to _____ in its third decade, its procedures growing heavier and its leadership less willing to question whether the original mission still matched the current reality.",
+      "3": "The essay warns that institutions _____ when they stop recruiting from outside their own networks, because homogeneity of perspective produces resistance to any idea that challenges existing assumptions.",
+      "4": "Rules designed to bring order can _____ into permanent barriers if they are never revisited \u2014 what made sense in one context becomes an obstacle in the next, and no one remembers why it was written.",
+      "5": "His opinions had fully _____d by the time he reached his fifties \u2014 new evidence, new arguments, and new data slid off him without leaving any impression, because the conclusions were already fixed.",
+      "6": "They worked actively to prevent the organizational culture from _____ing, deliberately rotating teams, inviting external criticism, and rewarding people who identified problems rather than those who maintained the status quo."
+    },
+    "turbulent": {
+      "1": "The flight became violently _____ somewhere over the mountains \u2014 passengers grabbed armrests, luggage rattled in the overhead bins, and a full cup of coffee ended up on someone's lap.",
+      "2": "It was the most _____ year in the company's history, marked by three rounds of layoffs, two changes in leadership, a product recall, and a regulatory investigation that consumed everyone's attention.",
+      "3": "The essay chronicles a _____ era in which nearly every institution \u2014 the press, the courts, the universities \u2014 was simultaneously under attack from different directions at once.",
+      "4": "Their relationship became _____ after the first serious breach of trust \u2014 not hostile exactly, but unstable, full of sudden arguments and reconciliations that both people were exhausted by.",
+      "5": "The sea was too _____ to sail \u2014 eight-foot swells, sixty-knot winds, and visibility down to fifty meters \u2014 conditions that would have been dangerous even for a vessel twice the size.",
+      "6": "He remained steady and methodical through the _____ transition, resisting the urge to react to every new crisis and instead keeping the team focused on the handful of things they could actually control."
+    }
+  }
+}

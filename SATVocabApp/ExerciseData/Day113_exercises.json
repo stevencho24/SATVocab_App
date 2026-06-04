@@ -1,0 +1,255 @@
+{
+  "day": 113,
+  "questions": [
+    {
+      "question": "Abash most nearly means:",
+      "choices": [
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "Having an unemotional and stolidly calm disposition",
+        "A quality that evokes pity, sadness, or sympathy",
+        "Wishing to do what is right; careful and thorough"
+      ],
+      "correctIndex": 0,
+      "definition": "to cause someone to feel embarrassed or ashamed; to disconcert",
+      "word": "abash"
+    },
+    {
+      "question": "The formal _____ \u2014 the official expression of the institution's disapproval, the matter having been investigated and adjudicated \u2014 was the end of the formal process and the beginning of the informal one, in which the _____ 's actual consequences would be worked out.",
+      "choices": [
+        "Amalgam",
+        "Censure",
+        "Expedient",
+        "Heterogeneous"
+      ],
+      "correctIndex": 1,
+      "definition": "formal and severe disapproval; to express severe criticism officially",
+      "word": "censure",
+      "contextVariant": 1
+    },
+    {
+      "question": "Despondent most nearly means:",
+      "choices": [
+        "A mixture or blend; an alloy of mercury with another metal",
+        "Having an unemotional and stolidly calm disposition",
+        "In low spirits from loss of hope or courage; very disheartened",
+        "Diverse in character or content; made up of dissimilar elements"
+      ],
+      "correctIndex": 2,
+      "definition": "in low spirits from loss of hope or courage; very disheartened",
+      "word": "despondent"
+    },
+    {
+      "question": "The _____ solution was chosen over the principled one not from cynicism but from timeline \u2014 the principled solution required resources and time that the situation didn't permit, and the _____ one was available now.",
+      "choices": [
+        "Spare",
+        "Phlegmatic",
+        "Expedient",
+        "Pathos"
+      ],
+      "correctIndex": 2,
+      "definition": "useful for a particular purpose; convenient but possibly improper",
+      "word": "expedient",
+      "contextVariant": 1
+    },
+    {
+      "question": "Heterogeneous most nearly means:",
+      "choices": [
+        "Unable to be touched or grasped; difficult to define or describe",
+        "To make someone feel more lively and energetic; to animate",
+        "Diverse in character or content; made up of dissimilar elements",
+        "Loyal, reliable, and hardworking; a staunch and committed person"
+      ],
+      "correctIndex": 2,
+      "definition": "diverse in character or content; made up of dissimilar elements",
+      "word": "heterogeneous"
+    },
+    {
+      "question": "The _____ disclosure \u2014 the information revealed in an email sent to the wrong list, the detail mentioned in a context where it became visible to people who weren't supposed to have it \u2014 was as damaging as a deliberate leak and considerably harder to explain.",
+      "choices": [
+        "Inadvertent",
+        "Stalwart",
+        "Castigate",
+        "Invigorate"
+      ],
+      "correctIndex": 0,
+      "definition": "not resulting from deliberate planning; accidental or unintentional",
+      "word": "inadvertent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Invigorate most nearly means:",
+      "choices": [
+        "A mixture or blend; an alloy of mercury with another metal",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "To regard or represent as being of little worth; to belittle",
+        "To make someone feel more lively and energetic; to animate"
+      ],
+      "correctIndex": 3,
+      "definition": "to make someone feel more lively and energetic; to animate",
+      "word": "invigorate"
+    },
+    {
+      "question": "The _____ prose style \u2014 every unnecessary word removed, nothing decorative, the sentence doing exactly what it needs to do and stopping \u2014 was the result of a revision process that had been as long as the writing process and that was visible only in what it had eliminated.",
+      "choices": [
+        "Despondent",
+        "Intangible",
+        "Spare",
+        "Expedient"
+      ],
+      "correctIndex": 2,
+      "definition": "additional to what is required; lean and plain; to use sparingly",
+      "word": "spare",
+      "contextVariant": 1
+    },
+    {
+      "question": "Stalwart most nearly means:",
+      "choices": [
+        "To regard or represent as being of little worth; to belittle",
+        "Extremely severe or harmful; bitterly hostile",
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "Loyal, reliable, and hardworking; a staunch and committed person"
+      ],
+      "correctIndex": 3,
+      "definition": "loyal, reliable, and hardworking; a staunch and committed person",
+      "word": "stalwart"
+    },
+    {
+      "question": "The _____ strain spread faster than the standard response protocols had been designed for \u2014 not because the protocols were inadequate but because the pace of spread violated the assumptions about detection time that the protocols were built on.",
+      "choices": [
+        "Virulent",
+        "Despondent",
+        "Abash",
+        "Latent"
+      ],
+      "correctIndex": 0,
+      "definition": "extremely severe or harmful; bitterly hostile",
+      "word": "virulent",
+      "contextVariant": 1
+    },
+    {
+      "question": "Amalgam most nearly means:",
+      "choices": [
+        "A mixture or blend; an alloy of mercury with another metal",
+        "To regard or represent as being of little worth; to belittle",
+        "Wishing to do what is right; careful and thorough",
+        "To reprimand or criticize severely"
+      ],
+      "correctIndex": 0,
+      "definition": "a mixture or blend; an alloy of mercury with another metal",
+      "word": "amalgam"
+    },
+    {
+      "question": "The report _____ d the agency not for lack of resources but for lack of attention \u2014 the resources had existed, the data had been available, the warnings had been issued \u2014 and the conclusion was that nothing structural would prevent the same failure from recurring.",
+      "choices": [
+        "Castigate",
+        "Virulent",
+        "Heterogeneous",
+        "Abash"
+      ],
+      "correctIndex": 0,
+      "definition": "to reprimand or criticize severely",
+      "word": "castigate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Conscientious most nearly means:",
+      "choices": [
+        "Wishing to do what is right; careful and thorough",
+        "To reprimand or criticize severely",
+        "Unable to be touched or grasped; difficult to define or describe",
+        "To regard or represent as being of little worth; to belittle"
+      ],
+      "correctIndex": 0,
+      "definition": "wishing to do what is right; careful and thorough",
+      "word": "conscientious"
+    },
+    {
+      "question": "She had been _____ in her early teaching in a way that had gradually resolved into something more dialogic \u2014 the discovery that students learned more from being asked to reason than from being told what the reasoning concluded.",
+      "choices": [
+        "Didactic",
+        "Castigate",
+        "Spare",
+        "Latent"
+      ],
+      "correctIndex": 0,
+      "definition": "intended to teach or instruct; excessively moralistic",
+      "word": "didactic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Disparage most nearly means:",
+      "choices": [
+        "Not resulting from deliberate planning; accidental or unintentional",
+        "To regard or represent as being of little worth; to belittle",
+        "A mixture or blend; an alloy of mercury with another metal",
+        "Loyal, reliable, and hardworking; a staunch and committed person"
+      ],
+      "correctIndex": 1,
+      "definition": "to regard or represent as being of little worth; to belittle",
+      "word": "disparage"
+    },
+    {
+      "question": "The _____ benefits of the program \u2014 the sense of community, the confidence built through participation, the change in how members understood themselves \u2014 were the primary reasons participants continued, and were absent from every impact assessment.",
+      "choices": [
+        "Conscientious",
+        "Pathos",
+        "Intangible",
+        "Virulent"
+      ],
+      "correctIndex": 2,
+      "definition": "unable to be touched or grasped; difficult to define or describe",
+      "word": "intangible",
+      "contextVariant": 4
+    },
+    {
+      "question": "Latent most nearly means:",
+      "choices": [
+        "Unable to be touched or grasped; difficult to define or describe",
+        "Existing but not yet developed or manifest; hidden",
+        "To regard or represent as being of little worth; to belittle",
+        "Extremely severe or harmful; bitterly hostile"
+      ],
+      "correctIndex": 1,
+      "definition": "existing but not yet developed or manifest; hidden",
+      "word": "latent"
+    },
+    {
+      "question": "There was genuine _____ in the abandoned project \u2014 the years of work visible in the notebooks, the materials still arranged, the problem unsolved \u2014 in a way that the abandonment didn't diminish but concentrated.",
+      "choices": [
+        "Pathos",
+        "Censure",
+        "Castigate",
+        "Virulent"
+      ],
+      "correctIndex": 0,
+      "definition": "a quality that evokes pity, sadness, or sympathy",
+      "word": "pathos",
+      "contextVariant": 4
+    },
+    {
+      "question": "Phlegmatic most nearly means:",
+      "choices": [
+        "To cause someone to feel embarrassed or ashamed; to disconcert",
+        "Having an unemotional and stolidly calm disposition",
+        "A quality that evokes pity, sadness, or sympathy",
+        "Existing but not yet developed or manifest; hidden"
+      ],
+      "correctIndex": 1,
+      "definition": "having an unemotional and stolidly calm disposition",
+      "word": "phlegmatic"
+    },
+    {
+      "question": "The _____ response to the interview questions \u2014 the careful brevity, the absence of elaboration \u2014 was either disciplined or evasive, and the difference mattered because the two required different follow-up approaches.",
+      "choices": [
+        "Censure",
+        "Didactic",
+        "Castigate",
+        "Reticent"
+      ],
+      "correctIndex": 3,
+      "definition": "not revealing one's thoughts or feelings readily; reserved",
+      "word": "reticent",
+      "contextVariant": 4
+    }
+  ]
+}

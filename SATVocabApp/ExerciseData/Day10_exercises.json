@@ -1,0 +1,255 @@
+{
+  "day": 10,
+  "questions": [
+    {
+      "question": "The editorial page used openly ______ language to describe the housing reform, belittling tenant organizers as naive idealists who had never signed a payroll check.",
+      "choices": [
+        "Derogatory",
+        "Staid",
+        "Succinct",
+        "Aesthetic"
+      ],
+      "correctIndex": 0,
+      "definition": "showing a disrespectful attitude; belittling",
+      "word": "derogatory",
+      "contextVariant": 1
+    },
+    {
+      "question": "Filed under 'analysis,' the column was little more than cocktail-party ______ about which downtown developers would bankroll a celebrity challenger for mayor next year.",
+      "choices": [
+        "Aesthetic",
+        "Pervasive",
+        "Antiquated",
+        "Speculation"
+      ],
+      "correctIndex": 3,
+      "definition": "theory without firm evidence; risky investment",
+      "word": "speculation",
+      "contextVariant": 1
+    },
+    {
+      "question": "Pervasive most nearly means:",
+      "choices": [
+        "Mysterious or obscure in meaning",
+        "Spreading widely throughout",
+        "Clear and sharp; penetrating in thought",
+        "Sedate, respectable, and unadventurous"
+      ],
+      "correctIndex": 1,
+      "definition": "spreading widely throughout",
+      "word": "pervasive"
+    },
+    {
+      "question": "Improvident most nearly means:",
+      "choices": [
+        "Sedate, respectable, and unadventurous",
+        "Spreading widely throughout",
+        "Not providing for the future; wasteful",
+        "Clear and sharp; penetrating in thought"
+      ],
+      "correctIndex": 2,
+      "definition": "not providing for the future; wasteful",
+      "word": "improvident"
+    },
+    {
+      "question": "Marketing research showed the regional bank still preferred a deliberately ______ image—charcoal suits, hushed branches, conservative TV spots—because retirees associated flashier brands with hidden fees.",
+      "choices": [
+        "Staid",
+        "Derogatory",
+        "Cryptic",
+        "Improvident"
+      ],
+      "correctIndex": 0,
+      "definition": "sedate, respectable, and unadventurous",
+      "word": "staid",
+      "contextVariant": 1
+    },
+    {
+      "question": "Aesthetic most nearly means:",
+      "choices": [
+        "Theory without firm evidence; risky investment",
+        "Sedate, respectable, and unadventurous",
+        "Relating to beauty or artistic taste",
+        "Spreading widely throughout"
+      ],
+      "correctIndex": 2,
+      "definition": "relating to beauty or artistic taste",
+      "word": "aesthetic"
+    },
+    {
+      "question": "Shipped with the emergency ventilator kit, the instructions were refreshingly ______: three bolded bullet points that covered assembly, alarm codes, and cleaning—no motivational filler.",
+      "choices": [
+        "Succinct",
+        "Incisive",
+        "Derogatory",
+        "Aesthetic"
+      ],
+      "correctIndex": 0,
+      "definition": "expressed clearly in few words",
+      "word": "succinct",
+      "contextVariant": 1
+    },
+    {
+      "question": "Incisive most nearly means:",
+      "choices": [
+        "Theory without firm evidence; risky investment",
+        "Spreading widely throughout",
+        "Old-fashioned; out of date",
+        "Clear and sharp; penetrating in thought"
+      ],
+      "correctIndex": 3,
+      "definition": "clear and sharp; penetrating in thought",
+      "word": "incisive"
+    },
+    {
+      "question": "Antiquated most nearly means:",
+      "choices": [
+        "Not providing for the future; wasteful",
+        "Old-fashioned; out of date",
+        "Clear and sharp; penetrating in thought",
+        "Showing a disrespectful attitude; belittling"
+      ],
+      "correctIndex": 1,
+      "definition": "old-fashioned; out of date",
+      "word": "antiquated"
+    },
+    {
+      "question": "Taped inside the locker, the note contained a ______ message—just a string of primes and dashes—that homicide detectives could not interpret without the victim's old cryptography textbook.",
+      "choices": [
+        "Derogatory",
+        "Staid",
+        "Cryptic",
+        "Speculation"
+      ],
+      "correctIndex": 2,
+      "definition": "mysterious or obscure in meaning",
+      "word": "cryptic",
+      "contextVariant": 1
+    },
+    {
+      "question": "HR slides labeled the firing a 'career transition opportunity,' a corporate ______ so transparent that junior staff exchanged glances, knowing exactly who would be escorted out by security.",
+      "choices": [
+        "Euphemism",
+        "Incisive",
+        "Jubilation",
+        "Aesthetic"
+      ],
+      "correctIndex": 0,
+      "definition": "a mild or indirect word substituted for a harsh one",
+      "word": "euphemism",
+      "contextVariant": 2
+    },
+    {
+      "question": "When the clerk read the guilty counts, the federal courtroom fell utterly ______; even cynical reporters stopped whispering in the gallery, pens suspended over notebooks.",
+      "choices": [
+        "Abase",
+        "Solemn",
+        "Morbid",
+        "Jubilation"
+      ],
+      "correctIndex": 1,
+      "definition": "serious and dignified; formal",
+      "word": "solemn",
+      "contextVariant": 2
+    },
+    {
+      "question": "Cornered by executives eager for a scandal, the reporter would not ______ himself by repeating rumors he knew were fabricated just to secure a promotion to the investigative desk.",
+      "choices": [
+        "Staid",
+        "Derogatory",
+        "Emulate",
+        "Abase"
+      ],
+      "correctIndex": 3,
+      "definition": "to lower in rank, prestige, or self-respect",
+      "word": "abase",
+      "contextVariant": 2
+    },
+    {
+      "question": "Jubilation most nearly means:",
+      "choices": [
+        "Hard to understand; obscure",
+        "Moving apart; differing from a standard",
+        "To imitate with effort to equal or surpass",
+        "Great joy and celebration"
+      ],
+      "correctIndex": 3,
+      "definition": "great joy and celebration",
+      "word": "jubilation"
+    },
+    {
+      "question": "Comprehend most nearly means:",
+      "choices": [
+        "Spreading widely throughout",
+        "To lower in rank, prestige, or self-respect",
+        "To grasp mentally; understand fully",
+        "Moving apart; differing from a standard"
+      ],
+      "correctIndex": 2,
+      "definition": "to grasp mentally; understand fully",
+      "word": "comprehend"
+    },
+    {
+      "question": "Rushed through without rural hearings, the new billing code proved ______ to small clinics, forcing them to hire compliance staff they could not afford on Medicaid reimbursement rates.",
+      "choices": [
+        "Detrimental",
+        "Abase",
+        "Derogatory",
+        "Solemn"
+      ],
+      "correctIndex": 0,
+      "definition": "harmful; causing damage",
+      "word": "detrimental",
+      "contextVariant": 2
+    },
+    {
+      "question": "Emulate most nearly means:",
+      "choices": [
+        "To imitate with effort to equal or surpass",
+        "Expressed clearly in few words",
+        "To grasp mentally; understand fully",
+        "Showing a disrespectful attitude; belittling"
+      ],
+      "correctIndex": 0,
+      "definition": "to imitate with effort to equal or surpass",
+      "word": "emulate"
+    },
+    {
+      "question": "The aircraft maintenance manual was deliberately ______—caution symbols, nested warnings—because only certified technicians were meant to follow its hydraulic diagrams without grounding a fleet.",
+      "choices": [
+        "Jubilation",
+        "Abstruse",
+        "Divergent",
+        "Cryptic"
+      ],
+      "correctIndex": 1,
+      "definition": "hard to understand; obscure",
+      "word": "abstruse",
+      "contextVariant": 2
+    },
+    {
+      "question": "Divergent most nearly means:",
+      "choices": [
+        "Moving apart; differing from a standard",
+        "Not providing for the future; wasteful",
+        "Serious and dignified; formal",
+        "Showing a disrespectful attitude; belittling"
+      ],
+      "correctIndex": 0,
+      "definition": "moving apart; differing from a standard",
+      "word": "divergent"
+    },
+    {
+      "question": "Morbid most nearly means:",
+      "choices": [
+        "Theory without firm evidence; risky investment",
+        "To grasp mentally; understand fully",
+        "Unhealthily fixated on death or unpleasant topics",
+        "Harmful; causing damage"
+      ],
+      "correctIndex": 2,
+      "definition": "unhealthily fixated on death or unpleasant topics",
+      "word": "morbid"
+    }
+  ]
+}

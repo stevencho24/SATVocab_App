@@ -1,0 +1,380 @@
+{
+  "day": 81,
+  "questions": [
+    {
+      "question": "Abstemious most nearly means:",
+      "choices": [
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "Requiring or using great effort and energy",
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Not self-indulgent; restrained, especially in eating and drinking"
+      ],
+      "correctIndex": 3,
+      "definition": "not self-indulgent; restrained, especially in eating and drinking",
+      "word": "abstemious"
+    },
+    {
+      "question": "He was _____ about what he wanted in a way that made negotiating with him straightforward \u2014 the clarity of his stated preferences made it possible to work toward them rather than trying to deduce them from behavior.",
+      "choices": [
+        "Provoke",
+        "Nadir",
+        "Sedulous",
+        "Articulate"
+      ],
+      "correctIndex": 3,
+      "definition": "able to express ideas clearly and effectively; to express or explain clearly",
+      "word": "articulate",
+      "contextVariant": 1
+    },
+    {
+      "question": "Deter most nearly means:",
+      "choices": [
+        "A strong, often prejudiced supporter of a party, cause, or person",
+        "Open to bribery; motivated by personal gain at the expense of integrity",
+        "To discourage from doing something through fear or doubt",
+        "An expert who comments publicly on a subject"
+      ],
+      "correctIndex": 2,
+      "definition": "to discourage from doing something through fear or doubt",
+      "word": "deter"
+    },
+    {
+      "question": "The training was designed to _____ resilience specifically \u2014 to put participants under controlled pressure in conditions that built the capacity to manage pressure rather than simply familiarizing them with its existence.",
+      "choices": [
+        "Strenuous",
+        "Chronicle",
+        "Fortify",
+        "Enigma"
+      ],
+      "correctIndex": 2,
+      "definition": "to strengthen against attack or weakness; to reinforce",
+      "word": "fortify",
+      "contextVariant": 1
+    },
+    {
+      "question": "Gaudy most nearly means:",
+      "choices": [
+        "To discourage from doing something through fear or doubt",
+        "Extravagantly bright or showy in a tasteless way",
+        "A factual written account of events in order of occurrence",
+        "Showing dedication and careful, persistent work"
+      ],
+      "correctIndex": 1,
+      "definition": "extravagantly bright or showy in a tasteless way",
+      "word": "gaudy"
+    },
+    {
+      "question": "The mediator worked hard to appear _____ and was not \u2014 her training had given her an effective performance of neutrality and a set of prior commitments that shaped which agreements she steered the parties toward.",
+      "choices": [
+        "Abstemious",
+        "Explosive",
+        "Impartial",
+        "Plethora"
+      ],
+      "correctIndex": 2,
+      "definition": "treating all competitors equally; not favoring any side; fair",
+      "word": "impartial",
+      "contextVariant": 1
+    },
+    {
+      "question": "Nadir most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "Existing as a natural and permanent part of something",
+        "The lowest point; the worst moment of a particular situation",
+        "To discourage from doing something through fear or doubt"
+      ],
+      "correctIndex": 2,
+      "definition": "the lowest point; the worst moment of a particular situation",
+      "word": "nadir"
+    },
+    {
+      "question": "The _____ researcher spent three years on a question others had dismissed as already answered, checking the prior work carefully enough to find the specific error that had produced the consensus, then rebuilding the answer from the foundation that had been skipped.",
+      "choices": [
+        "Remunerative",
+        "Provoke",
+        "Sedulous",
+        "Partisan"
+      ],
+      "correctIndex": 2,
+      "definition": "showing dedication and careful, persistent work",
+      "word": "sedulous",
+      "contextVariant": 1
+    },
+    {
+      "question": "Tantamount most nearly means:",
+      "choices": [
+        "Deliberate and unprovoked; merciless; sexually unrestrained",
+        "A factual written account of events in order of occurrence",
+        "Equivalent in seriousness or effect to; virtually the same as",
+        "Unconventional in behavior; deviating from accepted norms"
+      ],
+      "correctIndex": 2,
+      "definition": "equivalent in seriousness or effect to; virtually the same as",
+      "word": "tantamount"
+    },
+    {
+      "question": "The _____ destruction of the archive \u2014 not the result of neglect or accident but a deliberate decision to eliminate records that the decision-maker found inconvenient \u2014 was the act that defined how the institution would subsequently be characterized.",
+      "choices": [
+        "Chronicle",
+        "Wanton",
+        "Eccentric",
+        "Pundit"
+      ],
+      "correctIndex": 1,
+      "definition": "deliberate and unprovoked; merciless; sexually unrestrained",
+      "word": "wanton",
+      "contextVariant": 1
+    },
+    {
+      "question": "Catalyst most nearly means:",
+      "choices": [
+        "An expert who comments publicly on a subject",
+        "A person or thing that is mysterious and difficult to understand",
+        "Something that causes or accelerates change without being permanently affected",
+        "Able to express ideas clearly and effectively; to express or explain clearly"
+      ],
+      "correctIndex": 2,
+      "definition": "something that causes or accelerates change without being permanently affected",
+      "word": "catalyst"
+    },
+    {
+      "question": "The essay proposes _____ ling the ordinary \u2014 the specific texture of daily life in a particular time and place \u2014 as historically as valuable as chronicling the exceptional, since the exceptional is only intelligible against a background of the ordinary.",
+      "choices": [
+        "Sedulous",
+        "Chronicle",
+        "Partisan",
+        "Nadir"
+      ],
+      "correctIndex": 1,
+      "definition": "a factual written account of events in order of occurrence",
+      "word": "chronicle",
+      "contextVariant": 2
+    },
+    {
+      "question": "Deference most nearly means:",
+      "choices": [
+        "Treating all competitors equally; not favoring any side; fair",
+        "Respectful submission to another's judgment or authority",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "Aggressively greedy; excessively grasping"
+      ],
+      "correctIndex": 1,
+      "definition": "respectful submission to another's judgment or authority",
+      "word": "deference"
+    },
+    {
+      "question": "The view from the ridge was _____ in a landscape sense \u2014 the light at that hour, the color range, the scale \u2014 in a way that made people stop and say nothing useful because the experience didn't have a verbal equivalent.",
+      "choices": [
+        "Catalyst",
+        "Strenuous",
+        "Delectable",
+        "Inundate"
+      ],
+      "correctIndex": 2,
+      "definition": "highly enjoyable, especially to the taste; delicious",
+      "word": "delectable",
+      "contextVariant": 3
+    },
+    {
+      "question": "Eccentric most nearly means:",
+      "choices": [
+        "Unconventional in behavior; deviating from accepted norms",
+        "To overwhelm with a large volume; to flood",
+        "Highly enjoyable, especially to the taste; delicious",
+        "Aggressively greedy; excessively grasping"
+      ],
+      "correctIndex": 0,
+      "definition": "unconventional in behavior; deviating from accepted norms",
+      "word": "eccentric"
+    },
+    {
+      "question": "The _____ of her motivation \u2014 why she had done what she did, what she had expected, what she had understood at the time \u2014 was not resolved by the documents that came to light later; it only acquired more dimensions.",
+      "choices": [
+        "Enigma",
+        "Explosive",
+        "Fortify",
+        "Partisan"
+      ],
+      "correctIndex": 0,
+      "definition": "a person or thing that is mysterious and difficult to understand",
+      "word": "enigma",
+      "contextVariant": 3
+    },
+    {
+      "question": "Equivocal most nearly means:",
+      "choices": [
+        "The lowest point; the worst moment of a particular situation",
+        "Ambiguous; open to multiple interpretations; deliberately unclear",
+        "Requiring or using great effort and energy",
+        "To strengthen against attack or weakness; to reinforce"
+      ],
+      "correctIndex": 1,
+      "definition": "ambiguous; open to multiple interpretations; deliberately unclear",
+      "word": "equivocal"
+    },
+    {
+      "question": "The essay argues that _____ growth in any system \u2014 a market, a city, an organization \u2014 produces the specific problems of success: infrastructure inadequate to the scale, culture unable to transmit itself, quality unable to be maintained.",
+      "choices": [
+        "Catalyst",
+        "Equivocal",
+        "Tantamount",
+        "Explosive"
+      ],
+      "correctIndex": 3,
+      "definition": "liable to sudden, violent increase or release; tending to cause strong reactions",
+      "word": "explosive",
+      "contextVariant": 2
+    },
+    {
+      "question": "Inherent most nearly means:",
+      "choices": [
+        "Financially rewarding; producing profit or payment",
+        "Existing as a natural and permanent part of something",
+        "To overwhelm with a large volume; to flood",
+        "Showing dedication and careful, persistent work"
+      ],
+      "correctIndex": 1,
+      "definition": "existing as a natural and permanent part of something",
+      "word": "inherent"
+    },
+    {
+      "question": "The phone lines were _____ d immediately after the broadcast \u2014 every available channel engaged at once \u2014 in a way that made it impossible to distinguish which contacts were urgent from those that could wait.",
+      "choices": [
+        "Inundate",
+        "Fortify",
+        "Catalyst",
+        "Enigma"
+      ],
+      "correctIndex": 0,
+      "definition": "to overwhelm with a large volume; to flood",
+      "word": "inundate",
+      "contextVariant": 3
+    },
+    {
+      "question": "Partisan most nearly means:",
+      "choices": [
+        "A person or thing that is mysterious and difficult to understand",
+        "Financially rewarding; producing profit or payment",
+        "Beyond what is normal or natural; extraordinary",
+        "A strong, often prejudiced supporter of a party, cause, or person"
+      ],
+      "correctIndex": 3,
+      "definition": "a strong, often prejudiced supporter of a party, cause, or person",
+      "word": "partisan"
+    },
+    {
+      "question": "The essay argues that a _____ of evidence can function as an obstacle to understanding \u2014 overwhelming the analyst's capacity to integrate it into a coherent picture, in a way that sometimes produces less understanding than a smaller, better-curated set would.",
+      "choices": [
+        "Gaudy",
+        "Plethora",
+        "Equivocal",
+        "Remunerative"
+      ],
+      "correctIndex": 1,
+      "definition": "an excess or overabundance of something",
+      "word": "plethora",
+      "contextVariant": 2
+    },
+    {
+      "question": "Preternatural most nearly means:",
+      "choices": [
+        "A person or thing that is mysterious and difficult to understand",
+        "Beyond what is normal or natural; extraordinary",
+        "Unconventional in behavior; deviating from accepted norms",
+        "Open to bribery; motivated by personal gain at the expense of integrity"
+      ],
+      "correctIndex": 1,
+      "definition": "beyond what is normal or natural; extraordinary",
+      "word": "preternatural"
+    },
+    {
+      "question": "The essay argues that genuinely _____ ative art is not art that shocks \u2014 shock is easy and its effect temporary \u2014 but art that produces a sustained discomfort that forces reconsideration of something the audience had previously treated as settled.",
+      "choices": [
+        "Nadir",
+        "Articulate",
+        "Provoke",
+        "Plethora"
+      ],
+      "correctIndex": 2,
+      "definition": "to stimulate a reaction; to deliberately anger or irritate",
+      "word": "provoke",
+      "contextVariant": 2
+    },
+    {
+      "question": "Pundit most nearly means:",
+      "choices": [
+        "Not self-indulgent; restrained, especially in eating and drinking",
+        "Respectful submission to another's judgment or authority",
+        "An expert who comments publicly on a subject",
+        "Open to bribery; motivated by personal gain at the expense of integrity"
+      ],
+      "correctIndex": 2,
+      "definition": "an expert who comments publicly on a subject",
+      "word": "pundit"
+    },
+    {
+      "question": "The essay examines _____ resource extraction not as an economic choice but as a set of assumptions about the relationship between the extracting party and the territory being extracted from \u2014 assumptions that are prior to the economics.",
+      "choices": [
+        "Preternatural",
+        "Strenuous",
+        "Inundate",
+        "Rapacious"
+      ],
+      "correctIndex": 3,
+      "definition": "aggressively greedy; excessively grasping",
+      "word": "rapacious",
+      "contextVariant": 2
+    },
+    {
+      "question": "Remunerative most nearly means:",
+      "choices": [
+        "Financially rewarding; producing profit or payment",
+        "Liable to sudden, violent increase or release; tending to cause strong reactions",
+        "Beyond what is normal or natural; extraordinary",
+        "To overwhelm with a large volume; to flood"
+      ],
+      "correctIndex": 0,
+      "definition": "financially rewarding; producing profit or payment",
+      "word": "remunerative"
+    },
+    {
+      "question": "The climb was _____ enough that the group stopped talking about anything except the immediate task \u2014 a natural silence that descends when effort is consuming enough to exclude anything that isn't required for the next step.",
+      "choices": [
+        "Deter",
+        "Rapacious",
+        "Strenuous",
+        "Tantamount"
+      ],
+      "correctIndex": 2,
+      "definition": "requiring or using great effort and energy",
+      "word": "strenuous",
+      "contextVariant": 3
+    },
+    {
+      "question": "Tentative most nearly means:",
+      "choices": [
+        "To stimulate a reaction; to deliberately anger or irritate",
+        "Aggressively greedy; excessively grasping",
+        "Not certain or fixed; done without confidence; provisional",
+        "An excess or overabundance of something"
+      ],
+      "correctIndex": 2,
+      "definition": "not certain or fixed; done without confidence; provisional",
+      "word": "tentative"
+    },
+    {
+      "question": "The essay argues that _____ institutions don't produce _____ individuals \u2014 they select for them, by making the environment one in which people who are not _____ leave for environments that are less uncomfortable.",
+      "choices": [
+        "Preternatural",
+        "Explosive",
+        "Inherent",
+        "Venal"
+      ],
+      "correctIndex": 3,
+      "definition": "open to bribery; motivated by personal gain at the expense of integrity",
+      "word": "venal",
+      "contextVariant": 2
+    }
+  ]
+}

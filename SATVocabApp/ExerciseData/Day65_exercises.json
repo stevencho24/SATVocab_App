@@ -1,0 +1,380 @@
+{
+  "day": 65,
+  "questions": [
+    {
+      "question": "Abbreviate most nearly means:",
+      "choices": [
+        "To draw attention away; to divert",
+        "Genuinely sorry; remorseful",
+        "To shorten a word or text",
+        "To honor the memory of; to mark with a ceremony"
+      ],
+      "correctIndex": 2,
+      "definition": "to shorten a word or text",
+      "word": "abbreviate"
+    },
+    {
+      "question": "A parent shouldn\u2019t _____ the duty to teach basic respect just because school is busy.",
+      "choices": [
+        "Tact",
+        "Condone",
+        "Abdicate",
+        "Colloquial"
+      ],
+      "correctIndex": 2,
+      "definition": "to give up power or responsibility, especially a throne",
+      "word": "abdicate",
+      "contextVariant": 4
+    },
+    {
+      "question": "Absurd most nearly means:",
+      "choices": [
+        "Abrupt and blunt in manner",
+        "Just beginning to exist or develop; emerging",
+        "To destroy completely; to wipe out",
+        "Ridiculous; wildly unreasonable"
+      ],
+      "correctIndex": 3,
+      "definition": "ridiculous; wildly unreasonable",
+      "word": "absurd"
+    },
+    {
+      "question": "The families lived in peaceful _____ until a boundary dispute revived old resentment.",
+      "choices": [
+        "Moribund",
+        "Accord",
+        "Superfluous",
+        "Frenetic"
+      ],
+      "correctIndex": 1,
+      "definition": "agreement; harmony",
+      "word": "accord",
+      "contextVariant": 5
+    },
+    {
+      "question": "Amicable most nearly means:",
+      "choices": [
+        "To publicly criticize; to denounce",
+        "Ridiculous; wildly unreasonable",
+        "To give up power or responsibility, especially a throne",
+        "Friendly; peaceable"
+      ],
+      "correctIndex": 3,
+      "definition": "friendly; peaceable",
+      "word": "amicable"
+    },
+    {
+      "question": "Her feedback was honest but not _____; she pointed out problems while offering solutions.",
+      "choices": [
+        "Abdicate",
+        "Irony",
+        "Amicable",
+        "Brusque"
+      ],
+      "correctIndex": 3,
+      "definition": "abrupt and blunt in manner",
+      "word": "brusque",
+      "contextVariant": 5
+    },
+    {
+      "question": "Colloquial most nearly means:",
+      "choices": [
+        "Fast and energetic in a wild way",
+        "Agreement; harmony",
+        "To publicly criticize; to denounce",
+        "Informal; conversational"
+      ],
+      "correctIndex": 3,
+      "definition": "informal; conversational",
+      "word": "colloquial"
+    },
+    {
+      "question": "The documentary explained how _____ can occur quietly when oversight is weak.",
+      "choices": [
+        "Collusion",
+        "Irony",
+        "Obliterate",
+        "Minuscule"
+      ],
+      "correctIndex": 0,
+      "definition": "secret cooperation for a dishonest purpose",
+      "word": "collusion",
+      "contextVariant": 6
+    },
+    {
+      "question": "Commemorate most nearly means:",
+      "choices": [
+        "Out of place; not matching",
+        "Joking inappropriately; not meant to be taken seriously",
+        "To honor the memory of; to mark with a ceremony",
+        "To draw attention away; to divert"
+      ],
+      "correctIndex": 2,
+      "definition": "to honor the memory of; to mark with a ceremony",
+      "word": "commemorate"
+    },
+    {
+      "question": "The report asked whether regulators had effectively _____d the fraud by ignoring early warnings.",
+      "choices": [
+        "Condone",
+        "Decry",
+        "Futile",
+        "Obliterate"
+      ],
+      "correctIndex": 0,
+      "definition": "to approve of or allow (something wrong) to continue",
+      "word": "condone",
+      "contextVariant": 5
+    },
+    {
+      "question": "Contrite most nearly means:",
+      "choices": [
+        "To approve of or allow (something wrong) to continue",
+        "Secret cooperation for a dishonest purpose",
+        "Genuinely sorry; remorseful",
+        "Unnecessary; more than needed"
+      ],
+      "correctIndex": 2,
+      "definition": "genuinely sorry; remorseful",
+      "word": "contrite"
+    },
+    {
+      "question": "The speaker began by _____ing corruption, then outlined specific reforms to prevent it.",
+      "choices": [
+        "Decry",
+        "Accord",
+        "Minuscule",
+        "Obliterate"
+      ],
+      "correctIndex": 0,
+      "definition": "to publicly criticize; to denounce",
+      "word": "decry",
+      "contextVariant": 6
+    },
+    {
+      "question": "Dexterous most nearly means:",
+      "choices": [
+        "Skillful, especially with the hands",
+        "Genuinely sorry; remorseful",
+        "To draw attention away; to divert",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 0,
+      "definition": "skillful, especially with the hands",
+      "word": "dexterous"
+    },
+    {
+      "question": "The coach told the team not to let heckling _____ them from their strategy.",
+      "choices": [
+        "Obliterate",
+        "Amicable",
+        "Distract",
+        "Superfluous"
+      ],
+      "correctIndex": 2,
+      "definition": "to draw attention away; to divert",
+      "word": "distract",
+      "contextVariant": 6
+    },
+    {
+      "question": "Facetious most nearly means:",
+      "choices": [
+        "Joking inappropriately; not meant to be taken seriously",
+        "The act of keeping something safe or intact",
+        "Unnecessary; more than needed",
+        "Fast and energetic in a wild way"
+      ],
+      "correctIndex": 0,
+      "definition": "joking inappropriately; not meant to be taken seriously",
+      "word": "facetious"
+    },
+    {
+      "question": "During finals, the library feels _____ at midnight, with students pacing and whispering formulas.",
+      "choices": [
+        "Frenetic",
+        "Tact",
+        "Distract",
+        "Condone"
+      ],
+      "correctIndex": 0,
+      "definition": "fast and energetic in a wild way",
+      "word": "frenetic",
+      "contextVariant": 4
+    },
+    {
+      "question": "Futile most nearly means:",
+      "choices": [
+        "Fast and energetic in a wild way",
+        "Someone who held a position before another; earlier version",
+        "To shorten a word or text",
+        "Pointless; incapable of producing results"
+      ],
+      "correctIndex": 3,
+      "definition": "pointless; incapable of producing results",
+      "word": "futile"
+    },
+    {
+      "question": "It felt _____ to celebrate while neighbors were still cleaning up after the fire.",
+      "choices": [
+        "Incongruous",
+        "Abbreviate",
+        "Minuscule",
+        "Absurd"
+      ],
+      "correctIndex": 0,
+      "definition": "out of place; not matching",
+      "word": "incongruous",
+      "contextVariant": 5
+    },
+    {
+      "question": "Irascible most nearly means:",
+      "choices": [
+        "Easily angered; irritable",
+        "Ridiculous; wildly unreasonable",
+        "Pointless; incapable of producing results",
+        "To approve of or allow (something wrong) to continue"
+      ],
+      "correctIndex": 0,
+      "definition": "easily angered; irritable",
+      "word": "irascible"
+    },
+    {
+      "question": "The novel ends with bitter _____, as the character finally gets what she wanted and hates it.",
+      "choices": [
+        "Frenetic",
+        "Irony",
+        "Condone",
+        "Tact"
+      ],
+      "correctIndex": 1,
+      "definition": "a contrast between expectation and reality; a meaning opposite to what is said",
+      "word": "irony",
+      "contextVariant": 5
+    },
+    {
+      "question": "Minuscule most nearly means:",
+      "choices": [
+        "Very small; tiny",
+        "To destroy completely; to wipe out",
+        "Fast and energetic in a wild way",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 0,
+      "definition": "very small; tiny",
+      "word": "minuscule"
+    },
+    {
+      "question": "The tradition wasn\u2019t dead, just _____\u2014kept alive by a few dedicated families.",
+      "choices": [
+        "Collusion",
+        "Irascible",
+        "Moribund",
+        "Facetious"
+      ],
+      "correctIndex": 2,
+      "definition": "dying; in decline; stagnant",
+      "word": "moribund",
+      "contextVariant": 4
+    },
+    {
+      "question": "Nascent most nearly means:",
+      "choices": [
+        "Just beginning to exist or develop; emerging",
+        "Informal; conversational",
+        "Agreement; harmony",
+        "Someone who held a position before another; earlier version"
+      ],
+      "correctIndex": 0,
+      "definition": "just beginning to exist or develop; emerging",
+      "word": "nascent"
+    },
+    {
+      "question": "The historian described how the empire tried to _____ local languages by banning schools.",
+      "choices": [
+        "Obliterate",
+        "Decry",
+        "Minuscule",
+        "Predecessor"
+      ],
+      "correctIndex": 0,
+      "definition": "to destroy completely; to wipe out",
+      "word": "obliterate",
+      "contextVariant": 6
+    },
+    {
+      "question": "Polemic most nearly means:",
+      "choices": [
+        "Pointless; incapable of producing results",
+        "Agreement; harmony",
+        "A strong verbal or written attack on someone or something",
+        "Fast and energetic in a wild way"
+      ],
+      "correctIndex": 2,
+      "definition": "a strong verbal or written attack on someone or something",
+      "word": "polemic"
+    },
+    {
+      "question": "The historian compared the treaty to its _____ to show what had changed and what remained.",
+      "choices": [
+        "Amicable",
+        "Incongruous",
+        "Predecessor",
+        "Dexterous"
+      ],
+      "correctIndex": 2,
+      "definition": "someone who held a position before another; earlier version",
+      "word": "predecessor",
+      "contextVariant": 5
+    },
+    {
+      "question": "Preservation most nearly means:",
+      "choices": [
+        "Fast and energetic in a wild way",
+        "Unnecessary; more than needed",
+        "Someone who held a position before another; earlier version",
+        "The act of keeping something safe or intact"
+      ],
+      "correctIndex": 3,
+      "definition": "the act of keeping something safe or intact",
+      "word": "preservation"
+    },
+    {
+      "question": "The report showed that the reform\u2019s repeal had _____ effects on graduation rates.",
+      "choices": [
+        "Collusion",
+        "Abbreviate",
+        "Colloquial",
+        "Regressive"
+      ],
+      "correctIndex": 3,
+      "definition": "returning to an earlier, worse state; reversing progress",
+      "word": "regressive",
+      "contextVariant": 6
+    },
+    {
+      "question": "Superfluous most nearly means:",
+      "choices": [
+        "Friendly; peaceable",
+        "Unnecessary; more than needed",
+        "The act of keeping something safe or intact",
+        "Easily angered; irritable"
+      ],
+      "correctIndex": 1,
+      "definition": "unnecessary; more than needed",
+      "word": "superfluous"
+    },
+    {
+      "question": "It takes _____ to disagree in public while still respecting the other person\u2019s dignity.",
+      "choices": [
+        "Polemic",
+        "Tact",
+        "Nascent",
+        "Decry"
+      ],
+      "correctIndex": 1,
+      "definition": "sensitivity in dealing with others; diplomacy",
+      "word": "tact",
+      "contextVariant": 4
+    }
+  ]
+}

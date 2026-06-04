@@ -1,0 +1,255 @@
+{
+  "day": 44,
+  "questions": [
+    {
+      "question": "Conversant most nearly means:",
+      "choices": [
+        "Showing good judgment; wise",
+        "Returning to an earlier, worse state; reversing progress",
+        "Familiar and comfortable with a topic",
+        "Genuinely sorry; remorseful"
+      ],
+      "correctIndex": 2,
+      "definition": "familiar and comfortable with a topic",
+      "word": "conversant"
+    },
+    {
+      "question": "He didn\u2019t lie outright, but he did _____ the story, turning a short chat into a heroic rescue.",
+      "choices": [
+        "Embellish",
+        "Rectify",
+        "Judicious",
+        "Nascent"
+      ],
+      "correctIndex": 0,
+      "definition": "to decorate; to add details, sometimes exaggerating",
+      "word": "embellish",
+      "contextVariant": 1
+    },
+    {
+      "question": "Impeccable most nearly means:",
+      "choices": [
+        "Just beginning to exist or develop; emerging",
+        "Skillful, especially with the hands",
+        "Flawless; without fault",
+        "To destroy completely; to wipe out"
+      ],
+      "correctIndex": 2,
+      "definition": "flawless; without fault",
+      "word": "impeccable"
+    },
+    {
+      "question": "A _____ editor cuts what\u2019s unnecessary without changing the author\u2019s meaning.",
+      "choices": [
+        "Judicious",
+        "Obliterate",
+        "Conversant",
+        "Dexterous"
+      ],
+      "correctIndex": 0,
+      "definition": "showing good judgment; wise",
+      "word": "judicious",
+      "contextVariant": 1
+    },
+    {
+      "question": "Minute most nearly means:",
+      "choices": [
+        "Reasoning; the underlying justification",
+        "Very small; tiny",
+        "To take back; to withdraw a statement",
+        "To destroy completely; to wipe out"
+      ],
+      "correctIndex": 1,
+      "definition": "very small; tiny",
+      "word": "minute"
+    },
+    {
+      "question": "To _____ the angry crowd, the mayor promised an independent review and opened a public forum.",
+      "choices": [
+        "Pacify",
+        "Rationale",
+        "Facetious",
+        "Obliterate"
+      ],
+      "correctIndex": 0,
+      "definition": "to calm down; to bring peace to",
+      "word": "pacify",
+      "contextVariant": 1
+    },
+    {
+      "question": "Rationale most nearly means:",
+      "choices": [
+        "Familiar and comfortable with a topic",
+        "Just beginning to exist or develop; emerging",
+        "Reasoning; the underlying justification",
+        "Secret cooperation for a dishonest purpose"
+      ],
+      "correctIndex": 2,
+      "definition": "reasoning; the underlying justification",
+      "word": "rationale"
+    },
+    {
+      "question": "The company moved quickly to _____ the billing error and issued refunds with an apology.",
+      "choices": [
+        "Facetious",
+        "Retract",
+        "Pacify",
+        "Rectify"
+      ],
+      "correctIndex": 3,
+      "definition": "to correct; to make right",
+      "word": "rectify",
+      "contextVariant": 1
+    },
+    {
+      "question": "Retract most nearly means:",
+      "choices": [
+        "To take back; to withdraw a statement",
+        "Showing good judgment; wise",
+        "Returning to an earlier, worse state; reversing progress",
+        "To draw attention away; to divert"
+      ],
+      "correctIndex": 0,
+      "definition": "to take back; to withdraw a statement",
+      "word": "retract"
+    },
+    {
+      "question": "They agreed to a _____ for the weekend so they could attend their sister\u2019s wedding without arguing.",
+      "choices": [
+        "Embellish",
+        "Rationale",
+        "Facetious",
+        "Truce"
+      ],
+      "correctIndex": 3,
+      "definition": "a temporary agreement to stop fighting",
+      "word": "truce",
+      "contextVariant": 1
+    },
+    {
+      "question": "Amicable most nearly means:",
+      "choices": [
+        "Reasoning; the underlying justification",
+        "Friendly; peaceable",
+        "Skillful, especially with the hands",
+        "To publicly criticize; to denounce"
+      ],
+      "correctIndex": 1,
+      "definition": "friendly; peaceable",
+      "word": "amicable"
+    },
+    {
+      "question": "What looked like coincidence became obvious _____ once emails showed the two firms coordinating.",
+      "choices": [
+        "Dexterous",
+        "Regressive",
+        "Collusion",
+        "Contrite"
+      ],
+      "correctIndex": 2,
+      "definition": "secret cooperation for a dishonest purpose",
+      "word": "collusion",
+      "contextVariant": 2
+    },
+    {
+      "question": "Contrite most nearly means:",
+      "choices": [
+        "Returning to an earlier, worse state; reversing progress",
+        "To decorate; to add details, sometimes exaggerating",
+        "To correct; to make right",
+        "Genuinely sorry; remorseful"
+      ],
+      "correctIndex": 3,
+      "definition": "genuinely sorry; remorseful",
+      "word": "contrite"
+    },
+    {
+      "question": "The editorial _____d the company\u2019s apology as empty because it included no concrete repairs.",
+      "choices": [
+        "Collusion",
+        "Facetious",
+        "Decry",
+        "Judicious"
+      ],
+      "correctIndex": 2,
+      "definition": "to publicly criticize; to denounce",
+      "word": "decry",
+      "contextVariant": 2
+    },
+    {
+      "question": "Dexterous most nearly means:",
+      "choices": [
+        "A temporary agreement to stop fighting",
+        "Familiar and comfortable with a topic",
+        "Flawless; without fault",
+        "Skillful, especially with the hands"
+      ],
+      "correctIndex": 3,
+      "definition": "skillful, especially with the hands",
+      "word": "dexterous"
+    },
+    {
+      "question": "She tried not to _____ the driver with small talk while they navigated icy roads.",
+      "choices": [
+        "Retract",
+        "Impeccable",
+        "Distract",
+        "Nascent"
+      ],
+      "correctIndex": 2,
+      "definition": "to draw attention away; to divert",
+      "word": "distract",
+      "contextVariant": 2
+    },
+    {
+      "question": "Facetious most nearly means:",
+      "choices": [
+        "To calm down; to bring peace to",
+        "To decorate; to add details, sometimes exaggerating",
+        "Showing good judgment; wise",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 3,
+      "definition": "joking inappropriately; not meant to be taken seriously",
+      "word": "facetious"
+    },
+    {
+      "question": "A _____ friendship formed during group work and grew into a lasting partnership.",
+      "choices": [
+        "Conversant",
+        "Rationale",
+        "Regressive",
+        "Nascent"
+      ],
+      "correctIndex": 3,
+      "definition": "just beginning to exist or develop; emerging",
+      "word": "nascent",
+      "contextVariant": 2
+    },
+    {
+      "question": "Obliterate most nearly means:",
+      "choices": [
+        "To destroy completely; to wipe out",
+        "To decorate; to add details, sometimes exaggerating",
+        "A temporary agreement to stop fighting",
+        "Joking inappropriately; not meant to be taken seriously"
+      ],
+      "correctIndex": 0,
+      "definition": "to destroy completely; to wipe out",
+      "word": "obliterate"
+    },
+    {
+      "question": "The policy was criticized as _____ because it revived restrictions the country had already rejected.",
+      "choices": [
+        "Impeccable",
+        "Dexterous",
+        "Rationale",
+        "Regressive"
+      ],
+      "correctIndex": 3,
+      "definition": "returning to an earlier, worse state; reversing progress",
+      "word": "regressive",
+      "contextVariant": 2
+    }
+  ]
+}
