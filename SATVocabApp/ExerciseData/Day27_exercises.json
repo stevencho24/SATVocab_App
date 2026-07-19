@@ -377,7 +377,7 @@
       "word": "circumscribe"
     },
     {
-      "question": "The puppy's chewing ______ her until training finally stuck.",
+      "question": "The puppy's chewing continued to ______ her until training finally stuck.",
       "choices": [
         "Suppress",
         "Artifice",
@@ -390,7 +390,7 @@
       "contextVariant": 4
     },
     {
-      "question": "Guilt ______ him to confess though lawyers advised silence.",
+      "question": "Guilt was enough to ______ him to confess though lawyers advised silence.",
       "choices": [
         "Obtuse",
         "Precocious",
