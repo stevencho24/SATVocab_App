@@ -82,11 +82,6 @@ struct ShareCardView: View {
             .frame(width: 336, height: 442)
             .clipped()
 
-            if photo == nil {
-                dotTexture
-                SparkleField(seed: seed)
-            }
-
             switch achievement.artwork {
             case .emblem(let systemName):
                 emblemComposition(systemName)
@@ -174,26 +169,6 @@ struct ShareCardView: View {
         )
     }
 
-    /// Photo-booth print texture: faint white dot grid.
-    private var dotTexture: some View {
-        Canvas { context, size in
-            let step: CGFloat = 16
-            var y: CGFloat = 6
-            while y < size.height {
-                var x: CGFloat = 6
-                while x < size.width {
-                    context.fill(
-                        Path(ellipseIn: CGRect(x: x, y: y, width: 2, height: 2)),
-                        with: .color(.white.opacity(0.10))
-                    )
-                    x += step
-                }
-                y += step
-            }
-        }
-        .allowsHitTesting(false)
-    }
-
     /// Sticker-style motif: a ghost echo behind a big glowing symbol, slightly tilted.
     private func emblemComposition(_ systemName: String) -> some View {
         VStack {
@@ -247,34 +222,6 @@ struct ShareCardView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-    }
-}
-
-// MARK: - Sparkle field (seeded, photo-booth sticker energy)
-
-private struct SparkleField: View {
-    let seed: Int
-
-    var body: some View {
-        var rng = SeededRandom(seed: seed &+ 101)
-        let sparkles: [(x: CGFloat, y: CGFloat, size: CGFloat, opacity: CGFloat, glyph: String)] =
-            (0..<9).map { _ in
-                (x: CGFloat(rng.next()),
-                 y: CGFloat(rng.next() * 0.62),
-                 size: CGFloat(10 + rng.next() * 16),
-                 opacity: CGFloat(0.35 + rng.next() * 0.5),
-                 glyph: rng.next() > 0.5 ? "✦" : "✧")
-            }
-        return GeometryReader { geo in
-            ForEach(sparkles.indices, id: \.self) { i in
-                let s = sparkles[i]
-                Text(s.glyph)
-                    .font(.system(size: s.size))
-                    .foregroundStyle(.white.opacity(s.opacity))
-                    .position(x: s.x * geo.size.width, y: 20 + s.y * geo.size.height)
-            }
-        }
-        .allowsHitTesting(false)
     }
 }
 
