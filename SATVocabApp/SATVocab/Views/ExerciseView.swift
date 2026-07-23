@@ -28,6 +28,7 @@ struct ExerciseView: View {
     @State private var completionHopScale: CGFloat = 0.88
     @State private var completionHopOffset: CGFloat = 24
     @State private var completionFanfarePlayer: AVAudioPlayer?
+    @State private var showShareSheet = false
 
     init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
@@ -244,6 +245,20 @@ struct ExerciseView: View {
                 .foregroundStyle(group.themeColor)
             Spacer()
             Button {
+                showShareSheet = true
+            } label: {
+                Label("Share your win", systemImage: "square.and.arrow.up")
+                    .font(.headline)
+                    .foregroundStyle(group.themeColor)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 16)
+                    .background(
+                        RoundedRectangle(cornerRadius: 14)
+                            .strokeBorder(group.themeColor, lineWidth: 1.5)
+                    )
+            }
+            .padding(.horizontal, 24)
+            Button {
                 onBackToHome()
             } label: {
                 Text("Back to home")
@@ -261,6 +276,16 @@ struct ExerciseView: View {
         }
         .scaleEffect(completionHopScale)
         .offset(y: completionHopOffset)
+        .sheet(isPresented: $showShareSheet) {
+            ShareCardSheet(
+                group: group,
+                dayNumber: lessonIndex + 1,
+                correctCount: correctCount,
+                totalQuestions: totalQuestions,
+                streakCount: progress.streakCount,
+                wordsMastered: progress.wordsMastered
+            )
+        }
         .onAppear {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.7)) {
                 completionHopScale = 1.0

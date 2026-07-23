@@ -16,6 +16,8 @@ struct HomepageView: View {
     @EnvironmentObject var progress: UserProgress
     @Environment(\.scenePhase) private var scenePhase
     @State private var showPrizeSheet = false
+    /// DEMO ONLY: previews the completion share card without finishing a lesson. Remove before release.
+    @State private var showShareCardDemo = false
     @State private var selectedLesson: LessonDestination? = nil
     /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
     @State private var resumeToExerciseLessonId: Int? = nil
@@ -52,8 +54,41 @@ struct HomepageView: View {
                 }
             }
             .background(Color(.systemGroupedBackground))
+            // DEMO ONLY: floating button to preview the share card. Remove before release.
+            .overlay(alignment: .bottomTrailing) {
+                Button {
+                    showShareCardDemo = true
+                } label: {
+                    Label("Share demo", systemImage: "square.and.arrow.up")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 10)
+                        .background(Capsule().fill(.indigo))
+                        .shadow(color: .black.opacity(0.2), radius: 6, y: 3)
+                }
+                .padding(.trailing, 16)
+                .padding(.bottom, 12)
+            }
+            // DEMO ONLY: `-shareCardDemo` launch argument auto-opens the sheet (for previews/screenshots).
+            .onAppear {
+                if ProcessInfo.processInfo.arguments.contains("-shareCardDemo") {
+                    showShareCardDemo = true
+                }
+            }
             .sheet(isPresented: $showPrizeSheet) {
                 PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon)
+            }
+            .sheet(isPresented: $showShareCardDemo) {
+                let group = groups[max(0, progress.currentWeek - 1)]
+                ShareCardSheet(
+                    group: group,
+                    dayNumber: progress.nextLessonIndex + 1,
+                    correctCount: 18,
+                    totalQuestions: 20,
+                    streakCount: max(progress.streakCount, 5),
+                    wordsMastered: max(progress.wordsMastered, 80)
+                )
             }
             .navigationDestination(item: $selectedLesson) { dest in
                 destinationView(for: dest)
