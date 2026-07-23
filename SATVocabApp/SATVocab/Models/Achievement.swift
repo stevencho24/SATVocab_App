@@ -14,9 +14,11 @@ import SwiftUI
 struct Achievement {
     /// What fills the card's photo area.
     enum Artwork {
-        /// Asset-catalog photo; nil → theme-color gradient.
+        /// Asset-catalog photo; nil → seeded mesh gradient, no motif.
         case photo(assetName: String?)
-        /// Mini streak calendar over the gradient (monthly recap).
+        /// Mesh gradient + big sticker-style SF Symbol motif + sparkles.
+        case emblem(systemName: String)
+        /// Mini streak calendar panel over the mesh (monthly recap).
         case calendar(completedDays: Set<Date>, month: Date)
     }
 
@@ -37,7 +39,7 @@ struct Achievement {
             subtitle: "Week \(group.id + 1) · \(group.name)",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
         )
     }
 
@@ -47,7 +49,7 @@ struct Achievement {
             subtitle: "Day \(dayNumber) · not a single miss",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
         )
     }
 
@@ -57,7 +59,7 @@ struct Achievement {
             subtitle: group.isReviewWeek ? "\(group.name) — reviewed & proved" : "\(group.name) — complete",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
         )
     }
 
@@ -68,7 +70,7 @@ struct Achievement {
             subtitle: "Showed up every single day",
             streakCount: 0,
             themeColor: .orange,
-            artwork: .photo(assetName: nil)
+            artwork: .emblem(systemName: "flame.fill")
         )
     }
 
@@ -79,7 +81,7 @@ struct Achievement {
             subtitle: "7 straight days — treat earned",
             streakCount: streakCount,
             themeColor: .orange,
-            artwork: .photo(assetName: nil)
+            artwork: .emblem(systemName: "gift.fill")
         )
     }
 
@@ -89,7 +91,7 @@ struct Achievement {
             subtitle: "SAT vocabulary mastered",
             streakCount: streakCount,
             themeColor: .purple,
-            artwork: .photo(assetName: nil)
+            artwork: .emblem(systemName: "text.book.closed.fill")
         )
     }
 
@@ -99,7 +101,7 @@ struct Achievement {
             subtitle: "25 weeks · the whole curriculum",
             streakCount: streakCount,
             themeColor: .indigo,
-            artwork: .photo(assetName: nil)
+            artwork: .emblem(systemName: "graduationcap.fill")
         )
     }
 

@@ -38,10 +38,10 @@ struct AchievementCelebrationView: View {
                 Spacer(minLength: 12)
 
                 if let rendered {
+                    // PNG has transparent corners — it IS the card shape; no re-clip.
                     Image(uiImage: rendered)
                         .resizable()
                         .scaledToFit()
-                        .clipShape(RoundedRectangle(cornerRadius: 20))
                         .shadow(color: .black.opacity(0.3), radius: 22, y: 10)
                         .scaleEffect(cardScale)
                         .offset(y: cardOffset)
