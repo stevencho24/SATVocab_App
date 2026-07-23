@@ -2,11 +2,10 @@
 //  ShareCardView.swift
 //  SAT Vocab App
 //
-//  Photocard-style lesson-completion card (K-pop photocard / photo-booth look)
-//  for sharing to Instagram, iMessage, or parents. Rendered fully on-device
-//  with ImageRenderer — no network. Uses the week's theme image
-//  (Week{N}Theme asset); falls back to a theme-color gradient (review weeks
-//  or missing photo).
+//  Photocard-style achievement card (K-pop photocard / photo-booth look) for
+//  sharing to Instagram, iMessage, or parents. Minimal text: the achievement
+//  headline and the streak. Rendered fully on-device with ImageRenderer — no
+//  network. Photo from the asset catalog; theme-color gradient fallback.
 //
 
 import SwiftUI
@@ -25,14 +24,7 @@ struct ShareCardImage: Transferable {
 }
 
 struct ShareCardView: View {
-    let group: LessonGroup
-    /// Global 1-based day number (1–175).
-    let dayNumber: Int
-    let correctCount: Int
-    let totalQuestions: Int
-    let streakCount: Int
-    let wordsMastered: Int
-    let date: Date
+    let achievement: Achievement
 
     /// Design size in points; rendered at 3x → 1080×1680 px (portrait, story/feed friendly).
     static let cardSize = CGSize(width: 360, height: 560)
@@ -40,70 +32,67 @@ struct ShareCardView: View {
     /// Renders the card to a UIImage for the share sheet. Call on the main actor
     /// (ImageRenderer requirement).
     @MainActor
-    static func renderImage(group: LessonGroup, dayNumber: Int, correctCount: Int,
-                            totalQuestions: Int, streakCount: Int, wordsMastered: Int) -> UIImage? {
-        let card = ShareCardView(
-            group: group, dayNumber: dayNumber, correctCount: correctCount,
-            totalQuestions: totalQuestions, streakCount: streakCount,
-            wordsMastered: wordsMastered, date: Date()
-        )
-        .frame(width: cardSize.width, height: cardSize.height)
+    static func renderImage(achievement: Achievement) -> UIImage? {
+        let card = ShareCardView(achievement: achievement)
+            .frame(width: cardSize.width, height: cardSize.height)
         let renderer = ImageRenderer(content: card)
         renderer.scale = 3
         renderer.proposedSize = ProposedViewSize(cardSize)
         return renderer.uiImage
     }
 
-    private var themeImage: UIImage? {
-        guard !group.isReviewWeek else { return nil }
-        return UIImage(named: "Week\(group.id + 1)Theme")
+    private var photo: UIImage? {
+        guard let name = achievement.imageName else { return nil }
+        return UIImage(named: name)
     }
 
     var body: some View {
         VStack(spacing: 0) {
             photoArea
-            captionBand
+            streakBand
         }
         .background(.white)
         .clipShape(RoundedRectangle(cornerRadius: 22))
         .overlay(
             RoundedRectangle(cornerRadius: 22)
-                .strokeBorder(group.themeColor.opacity(0.25), lineWidth: 1)
+                .strokeBorder(achievement.themeColor.opacity(0.25), lineWidth: 1)
         )
         .padding(10)
         .background(.white)
     }
 
-    // MARK: - Photo (top ~70%): theme image in a polaroid-style frame
+    // MARK: - Photo (fills the card) in a polaroid-style frame
 
     private var photoArea: some View {
         ZStack(alignment: .bottomLeading) {
             Group {
-                if let image = themeImage {
-                    Image(uiImage: image)
+                if let photo {
+                    Image(uiImage: photo)
                         .resizable()
                         .scaledToFill()
                 } else {
                     LinearGradient(
-                        colors: [group.themeColor, group.themeColor.opacity(0.55)],
+                        colors: [achievement.themeColor, achievement.themeColor.opacity(0.55)],
                         startPoint: .topLeading, endPoint: .bottomTrailing
                     )
                 }
             }
-            .frame(width: 340, height: 390)
+            .frame(width: 340, height: 448)
             .clipped()
 
-            // Legibility gradient behind the big day number.
+            // Legibility gradient behind the headline.
             LinearGradient(
                 colors: [.clear, .clear, .black.opacity(0.55)],
                 startPoint: .top, endPoint: .bottom
             )
 
             VStack(alignment: .leading, spacing: 2) {
-                Text("DAY \(dayNumber)")
+                Text(achievement.headline)
                     .font(.system(size: 54, weight: .heavy, design: .rounded))
                     .foregroundStyle(.white)
-                Text("Week \(group.id + 1) · \(group.name)")
+                    .minimumScaleFactor(0.6)
+                    .lineLimit(1)
+                Text(achievement.subtitle)
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.92))
             }
@@ -119,77 +108,47 @@ struct ShareCardView: View {
                         .padding(.vertical, 5)
                         .background(Capsule().fill(.black.opacity(0.35)))
                     Spacer()
-                    if streakCount > 0 {
-                        Label("\(streakCount)", systemImage: "flame.fill")
-                            .font(.caption.weight(.bold))
-                            .foregroundStyle(.orange)
-                            .padding(.horizontal, 10)
-                            .padding(.vertical, 5)
-                            .background(Capsule().fill(.white))
-                    }
                 }
                 .padding(12)
                 Spacer()
             }
         }
-        .frame(width: 340, height: 390)
+        .frame(width: 340, height: 448)
         .clipShape(RoundedRectangle(cornerRadius: 16))
         .padding(.top, 10)
         .padding(.horizontal, 10)
     }
 
-    // MARK: - Caption band (bottom ~30%): photocard-style handwriting + stats
+    // MARK: - Streak band: the card's only stat
 
-    private var captionBand: some View {
-        VStack(spacing: 10) {
-            Text("You did it! ✦")
-                .font(.system(.title2, design: .serif).weight(.semibold).italic())
-                .foregroundStyle(group.themeColor)
-
-            HStack(spacing: 0) {
-                stat(value: "\(correctCount)/\(totalQuestions)", label: "correct")
-                statDivider
-                stat(value: "\(wordsMastered)", label: "words")
-                statDivider
-                stat(value: "\(streakCount) day\(streakCount == 1 ? "" : "s")", label: "streak")
+    private var streakBand: some View {
+        HStack(spacing: 8) {
+            if achievement.streakCount > 0 {
+                Image(systemName: "flame.fill")
+                    .font(.title2)
+                    .foregroundStyle(.orange)
+                Text("\(achievement.streakCount)-day streak")
+                    .font(.system(.title2, design: .rounded).weight(.bold))
+                    .foregroundStyle(achievement.themeColor)
+            } else {
+                Text("SAT VOCAB ✦")
+                    .font(.system(.title3, design: .rounded).weight(.bold))
+                    .tracking(1.5)
+                    .foregroundStyle(achievement.themeColor)
             }
-
-            Text("\(date.formatted(date: .abbreviated, time: .omitted)) · 1,000 SAT words in 25 weeks")
-                .font(.caption2)
-                .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)
-        .padding(.vertical, 18)
-    }
-
-    private func stat(value: String, label: String) -> some View {
-        VStack(spacing: 2) {
-            Text(value)
-                .font(.system(.headline, design: .rounded).weight(.bold))
-                .foregroundStyle(.primary)
-            Text(label)
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-        }
-        .frame(maxWidth: .infinity)
-    }
-
-    private var statDivider: some View {
-        Rectangle()
-            .fill(Color(.systemGray4))
-            .frame(width: 1, height: 28)
+        .padding(.vertical, 22)
     }
 }
 
 #Preview {
     ShareCardView(
-        group: LessonGroup.allGroups(totalLessons: 175)[1],
-        dayNumber: 9,
-        correctCount: 18,
-        totalQuestions: 20,
-        streakCount: 5,
-        wordsMastered: 80,
-        date: Date()
+        achievement: .lessonComplete(
+            group: LessonGroup.allGroups(totalLessons: 175)[1],
+            dayNumber: 9,
+            streakCount: 5
+        )
     )
     .frame(width: ShareCardView.cardSize.width, height: ShareCardView.cardSize.height)
 }

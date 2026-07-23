@@ -276,14 +276,13 @@ struct ExerciseView: View {
         }
         .scaleEffect(completionHopScale)
         .offset(y: completionHopOffset)
-        .sheet(isPresented: $showShareSheet) {
-            ShareCardSheet(
-                group: group,
-                dayNumber: lessonIndex + 1,
-                correctCount: correctCount,
-                totalQuestions: totalQuestions,
-                streakCount: progress.streakCount,
-                wordsMastered: progress.wordsMastered
+        .fullScreenCover(isPresented: $showShareSheet) {
+            AchievementCelebrationView(
+                achievement: .lessonComplete(
+                    group: group,
+                    dayNumber: lessonIndex + 1,
+                    streakCount: progress.streakCount
+                )
             )
         }
         .onAppear {

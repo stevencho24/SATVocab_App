@@ -79,15 +79,14 @@ struct HomepageView: View {
             .sheet(isPresented: $showPrizeSheet) {
                 PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon)
             }
-            .sheet(isPresented: $showShareCardDemo) {
+            .fullScreenCover(isPresented: $showShareCardDemo) {
                 let group = groups[max(0, progress.currentWeek - 1)]
-                ShareCardSheet(
-                    group: group,
-                    dayNumber: progress.nextLessonIndex + 1,
-                    correctCount: 18,
-                    totalQuestions: 20,
-                    streakCount: max(progress.streakCount, 5),
-                    wordsMastered: max(progress.wordsMastered, 80)
+                AchievementCelebrationView(
+                    achievement: .lessonComplete(
+                        group: group,
+                        dayNumber: progress.nextLessonIndex + 1,
+                        streakCount: max(progress.streakCount, 5)
+                    )
                 )
             }
             .navigationDestination(item: $selectedLesson) { dest in
