@@ -20,8 +20,13 @@ struct MeView: View {
         NavigationStack {
             List {
                 Section("Your Progress") {
-                    StreakCalendarView(completedDays: progress.completedDays)
+                    StreakCalendarView(completedDays: progress.completedDays, frozenDays: progress.frozenDays)
                         .padding(.vertical, 6)
+                    if progress.streakFreezes > 0 || !progress.frozenDays.isEmpty {
+                        Label("\(progress.streakFreezes) streak freeze\(progress.streakFreezes == 1 ? "" : "s") held", systemImage: "snowflake")
+                            .font(.subheadline)
+                            .foregroundStyle(.cyan)
+                    }
                 }
                 Section("Mission") {
                     Text("Master 1,000 SAT vocabulary words in 25 weeks with daily audio lessons and exercises. Build a streak and earn rewards.")

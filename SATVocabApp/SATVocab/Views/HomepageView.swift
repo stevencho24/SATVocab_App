@@ -20,6 +20,9 @@ struct HomepageView: View {
     @State private var showShareCardDemo = false
     /// DEMO ONLY: `-demoAchievement <index>` jumps straight to one card's celebration.
     @State private var launchDemoAchievement: Achievement? = nil
+    /// DEMO ONLY: `-demoOnboarding` plays the onboarding flow.
+    @State private var showOnboardingDemo = false
+    @StateObject private var demoPreferences = ReminderPreferences()
     @State private var selectedLesson: LessonDestination? = nil
     /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
     @State private var resumeToExerciseLessonId: Int? = nil
@@ -72,15 +75,21 @@ struct HomepageView: View {
                 .padding(.trailing, 16)
                 .padding(.bottom, 12)
             }
-            // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card.
+            // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card;
+            // `-demoOnboarding` plays the onboarding flow.
             .onAppear {
                 let args = ProcessInfo.processInfo.arguments
                 if let flag = args.firstIndex(of: "-demoAchievement"), args.indices.contains(flag + 1),
                    let index = Int(args[flag + 1]), AchievementDemoGallery.demoItems.indices.contains(index) {
                     launchDemoAchievement = AchievementDemoGallery.demoItems[index].achievement
+                } else if args.contains("-demoOnboarding") {
+                    showOnboardingDemo = true
                 } else if args.contains("-shareCardDemo") {
                     showShareCardDemo = true
                 }
+            }
+            .fullScreenCover(isPresented: $showOnboardingDemo) {
+                OnboardingFlowView(preferences: demoPreferences)
             }
             .fullScreenCover(isPresented: Binding(
                 get: { launchDemoAchievement != nil },

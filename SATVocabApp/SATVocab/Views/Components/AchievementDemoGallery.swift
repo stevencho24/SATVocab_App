@@ -13,7 +13,11 @@ import SwiftUI
 
 struct AchievementDemoGallery: View {
     @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var progress: UserProgress
+    @StateObject private var preferences = ReminderPreferences()
     @State private var selected: DemoItem?
+    @State private var showOnboarding = false
+    @State private var freezeFeedback: String?
 
     struct DemoItem: Identifiable {
         let id: Int
@@ -29,6 +33,13 @@ struct AchievementDemoGallery: View {
         let today = cal.startOfDay(for: Date())
         let offsets = [0, 1, 2, 3, 4, 5, 8, 9, 10, 12, 13, 15, 16, 17, 18, 21, 22, 24]
         return Set(offsets.compactMap { cal.date(byAdding: .day, value: -$0, to: today) })
+    }()
+
+    /// Sample frozen days: the gaps in the run above that a freeze covered.
+    static let sampleFrozenDays: Set<Date> = {
+        let cal = Calendar.current
+        let today = cal.startOfDay(for: Date())
+        return Set([6, 11].compactMap { cal.date(byAdding: .day, value: -$0, to: today) })
     }()
 
     static let demoItems: [DemoItem] = {
@@ -81,8 +92,44 @@ struct AchievementDemoGallery: View {
                         }
                     }
                 }
+                Section("Reminders & onboarding (skeleton)") {
+                    Button {
+                        showOnboarding = true
+                    } label: {
+                        Label("Play onboarding flow", systemImage: "figure.wave")
+                    }
+                    NavigationLink {
+                        ReminderSettingsView(preferences: preferences)
+                    } label: {
+                        Label("Reminder settings + test notification", systemImage: "bell.fill")
+                    }
+                }
+
+                Section("Streak freezes (skeleton)") {
+                    Button {
+                        progress.streakFreezes += 2
+                        freezeFeedback = "Now holding \(progress.streakFreezes) freezes"
+                    } label: {
+                        Label("Grant 2 streak freezes", systemImage: "snowflake")
+                    }
+                    Button {
+                        let cal = Calendar.current
+                        if let yesterday = cal.date(byAdding: .day, value: -1, to: cal.startOfDay(for: Date())) {
+                            progress.frozenDays.insert(yesterday)
+                            freezeFeedback = "Yesterday marked frozen — check the Me-tab calendar"
+                        }
+                    } label: {
+                        Label("Simulate a frozen day (yesterday)", systemImage: "calendar.badge.exclamationmark")
+                    }
+                    if let freezeFeedback {
+                        Text(freezeFeedback)
+                            .font(.caption)
+                            .foregroundStyle(.cyan)
+                    }
+                }
+
                 Section("Streak calendar widget (sample data)") {
-                    StreakCalendarView(completedDays: Self.sampleDays)
+                    StreakCalendarView(completedDays: Self.sampleDays, frozenDays: Self.sampleFrozenDays)
                         .padding(.vertical, 6)
                 }
             }
@@ -96,6 +143,9 @@ struct AchievementDemoGallery: View {
         }
         .fullScreenCover(item: $selected) { item in
             AchievementCelebrationView(achievement: item.achievement)
+        }
+        .fullScreenCover(isPresented: $showOnboarding) {
+            OnboardingFlowView(preferences: preferences)
         }
     }
 }

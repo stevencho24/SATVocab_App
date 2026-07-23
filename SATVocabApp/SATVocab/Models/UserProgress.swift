@@ -19,6 +19,8 @@ private let kResumeLessonIndex = "UserProgress.resumeLessonIndex"
 private let kResumeScreen = "UserProgress.resumeScreen"
 private let kCompletedDays = "UserProgress.completedDays"
 private let kLongestStreak = "UserProgress.longestStreak"
+private let kStreakFreezes = "UserProgress.streakFreezes"
+private let kFrozenDays = "UserProgress.frozenDays"
 
 /// Screen user was on when app went to background; used to resume on .active.
 enum ResumeScreen: String, Codable {
@@ -64,6 +66,13 @@ final class UserProgress: ObservableObject {
     /// Longest run of consecutive completion days ever (uncapped, unlike streakCount).
     @Published var longestStreak: Int
 
+    /// Streak freezes held. SKELETON: earning/buying is not designed yet —
+    /// the demo gallery grants them. Consumed automatically in completeLesson.
+    @Published var streakFreezes: Int
+
+    /// Missed days that a freeze covered (shown as ❄️ on the calendar).
+    @Published var frozenDays: Set<Date>
+
     /// Next prize (shared with homepage popup and Prizes tab).
     var nextPrize: PrizeInfo { PrizeInfo.sample }
 
@@ -103,6 +112,9 @@ final class UserProgress: ObservableObject {
         let dayIntervals = UserDefaults.standard.array(forKey: kCompletedDays) as? [TimeInterval] ?? []
         self.completedDays = Set(dayIntervals.map { Date(timeIntervalSinceReferenceDate: $0) })
         self.longestStreak = UserDefaults.standard.object(forKey: kLongestStreak) as? Int ?? 0
+        self.streakFreezes = UserDefaults.standard.object(forKey: kStreakFreezes) as? Int ?? 0
+        let frozenIntervals = UserDefaults.standard.array(forKey: kFrozenDays) as? [TimeInterval] ?? []
+        self.frozenDays = Set(frozenIntervals.map { Date(timeIntervalSinceReferenceDate: $0) })
     }
 
     /// Debug only: instantly mark all days up to and including `index` as complete.
@@ -121,6 +133,9 @@ final class UserProgress: ObservableObject {
                 // Same day: don't increment streak
             } else if let yesterday = cal.date(byAdding: .day, value: -1, to: today), cal.isDate(last, inSameDayAs: yesterday) {
                 streakCount = min(7, streakCount + 1)
+            } else if coverGapWithFreezes(from: last, to: today, calendar: cal) {
+                // Missed day(s) fully covered by streak freezes: streak survives.
+                streakCount = min(7, streakCount + 1)
             } else {
                 streakCount = 1
             }
@@ -131,6 +146,22 @@ final class UserProgress: ObservableObject {
         completedDays.insert(today)
         longestStreak = max(longestStreak, currentRunLength(endingOn: today, calendar: cal))
         save()
+    }
+
+    /// If every missed day strictly between `last` and `today` can be covered
+    /// by held freezes, consume them, mark the days frozen, and return true.
+    /// SKELETON: covers up to 2 missed days per gap (Duolingo-style cap) so a
+    /// long absence still resets the streak.
+    private func coverGapWithFreezes(from last: Date, to today: Date, calendar cal: Calendar) -> Bool {
+        let gapDays = (cal.dateComponents([.day], from: last, to: today).day ?? 0) - 1
+        guard gapDays > 0, gapDays <= 2, gapDays <= streakFreezes else { return false }
+        for offset in 1...gapDays {
+            if let missed = cal.date(byAdding: .day, value: offset, to: last) {
+                frozenDays.insert(missed)
+            }
+        }
+        streakFreezes -= gapDays
+        return true
     }
 
     /// Consecutive completion days ending on `day` (inclusive), from completedDays.
@@ -243,6 +274,8 @@ final class UserProgress: ObservableObject {
         audioCompletedLessonIds = []
         completedDays = []
         longestStreak = 0
+        streakFreezes = 0
+        frozenDays = []
         clearInProgressExercise()
         clearResumeContext()
         UserDefaults.standard.removeObject(forKey: kLastAudioTimestamps)
@@ -261,5 +294,7 @@ final class UserProgress: ObservableObject {
         UserDefaults.standard.set(Array(audioCompletedLessonIds).sorted(), forKey: kAudioCompletedIds)
         UserDefaults.standard.set(completedDays.map { $0.timeIntervalSinceReferenceDate }.sorted(), forKey: kCompletedDays)
         UserDefaults.standard.set(longestStreak, forKey: kLongestStreak)
+        UserDefaults.standard.set(streakFreezes, forKey: kStreakFreezes)
+        UserDefaults.standard.set(frozenDays.map { $0.timeIntervalSinceReferenceDate }.sorted(), forKey: kFrozenDays)
     }
 }

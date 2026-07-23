@@ -13,6 +13,8 @@ import SwiftUI
 struct StreakCalendarView: View {
     /// Start-of-day dates with at least one completed lesson.
     let completedDays: Set<Date>
+    /// Missed days covered by a streak freeze (❄️ cell).
+    let frozenDays: Set<Date>
     var accentColor: Color = .orange
     /// Compact: smaller cells, no paging chevrons (share-card / embedded use).
     var compact: Bool = false
@@ -21,8 +23,9 @@ struct StreakCalendarView: View {
 
     private let calendar = Calendar.current
 
-    init(completedDays: Set<Date>, accentColor: Color = .orange, compact: Bool = false, initialMonth: Date = Date()) {
+    init(completedDays: Set<Date>, frozenDays: Set<Date> = [], accentColor: Color = .orange, compact: Bool = false, initialMonth: Date = Date()) {
         self.completedDays = completedDays
+        self.frozenDays = frozenDays
         self.accentColor = accentColor
         self.compact = compact
         let comps = Calendar.current.dateComponents([.year, .month], from: initialMonth)
@@ -100,6 +103,11 @@ struct StreakCalendarView: View {
                 Circle().fill(accentColor)
                 Image(systemName: "flame.fill")
                     .font(.system(size: compact ? 11 : 16, weight: .bold))
+                    .foregroundStyle(.white)
+            } else if frozenDays.contains(day) {
+                Circle().fill(.cyan.opacity(0.85))
+                Image(systemName: "snowflake")
+                    .font(.system(size: compact ? 11 : 15, weight: .bold))
                     .foregroundStyle(.white)
             } else {
                 Text("\(calendar.component(.day, from: day))")
