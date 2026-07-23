@@ -4,24 +4,32 @@
 //
 //  A shareable accomplishment shown in the full-screen celebration and
 //  rendered onto the share photocard. General frame: lesson completions,
-//  streak milestones, and future achievements (week complete, coupon earned…)
-//  all fit the same headline/subtitle/streak shape.
+//  streak milestones, words milestones, monthly recaps, and future
+//  achievements all fit the same headline/subtitle/streak/artwork shape.
+//  Full catalog + triggers: docs/achievements.md in the workspace.
 //
 
 import SwiftUI
 
 struct Achievement {
-    /// Big headline on the card, e.g. "DAY 12" or "7-DAY STREAK".
+    /// What fills the card's photo area.
+    enum Artwork {
+        /// Asset-catalog photo; nil → theme-color gradient.
+        case photo(assetName: String?)
+        /// Mini streak calendar over the gradient (monthly recap).
+        case calendar(completedDays: Set<Date>, month: Date)
+    }
+
+    /// Big headline on the card, e.g. "DAY 12" or "30-DAY STREAK".
     let headline: String
     /// One-line context under the headline, e.g. "Week 2 · US History 19th Century".
     let subtitle: String
-    /// Current streak in days — the card's only stat.
+    /// Current streak in days — the card's only stat (0 hides the streak band).
     let streakCount: Int
     let themeColor: Color
-    /// Asset-catalog photo (Week{N}Theme); nil → theme-color gradient.
-    let imageName: String?
+    let artwork: Artwork
 
-    // MARK: - Factories
+    // MARK: - Factories (one per achievement type — see docs/achievements.md)
 
     static func lessonComplete(group: LessonGroup, dayNumber: Int, streakCount: Int) -> Achievement {
         Achievement(
@@ -29,17 +37,82 @@ struct Achievement {
             subtitle: "Week \(group.id + 1) · \(group.name)",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            imageName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme"
+            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
         )
     }
 
-    static func streakMilestone(days: Int, themeColor: Color = .orange) -> Achievement {
+    static func perfectLesson(group: LessonGroup, dayNumber: Int, streakCount: Int) -> Achievement {
+        Achievement(
+            headline: "100%",
+            subtitle: "Day \(dayNumber) · not a single miss",
+            streakCount: streakCount,
+            themeColor: group.themeColor,
+            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
+        )
+    }
+
+    static func weekComplete(group: LessonGroup, streakCount: Int) -> Achievement {
+        Achievement(
+            headline: "WEEK \(group.id + 1)",
+            subtitle: group.isReviewWeek ? "\(group.name) — reviewed & proved" : "\(group.name) — complete",
+            streakCount: streakCount,
+            themeColor: group.themeColor,
+            artwork: .photo(assetName: group.isReviewWeek ? nil : "Week\(group.id + 1)Theme")
+        )
+    }
+
+    static func streakMilestone(days: Int) -> Achievement {
+        // streakCount 0: the headline IS the streak — the band shows the brand instead.
         Achievement(
             headline: "\(days)-DAY STREAK",
             subtitle: "Showed up every single day",
-            streakCount: days,
-            themeColor: themeColor,
-            imageName: nil
+            streakCount: 0,
+            themeColor: .orange,
+            artwork: .photo(assetName: nil)
+        )
+    }
+
+    /// 7-day streak prize — the coupon unlock (boba/cafe partnerships later).
+    static func couponEarned(streakCount: Int) -> Achievement {
+        Achievement(
+            headline: "COUPON UNLOCKED",
+            subtitle: "7 straight days — treat earned",
+            streakCount: streakCount,
+            themeColor: .orange,
+            artwork: .photo(assetName: nil)
+        )
+    }
+
+    static func wordsMilestone(words: Int, streakCount: Int) -> Achievement {
+        Achievement(
+            headline: "\(words) WORDS",
+            subtitle: "SAT vocabulary mastered",
+            streakCount: streakCount,
+            themeColor: .purple,
+            artwork: .photo(assetName: nil)
+        )
+    }
+
+    static func curriculumComplete(streakCount: Int) -> Achievement {
+        Achievement(
+            headline: "1,000 WORDS",
+            subtitle: "25 weeks · the whole curriculum",
+            streakCount: streakCount,
+            themeColor: .indigo,
+            artwork: .photo(assetName: nil)
+        )
+    }
+
+    static func monthlyRecap(completedDays: Set<Date>, month: Date, streakCount: Int) -> Achievement {
+        let dayCount = completedDays.filter {
+            Calendar.current.isDate($0, equalTo: month, toGranularity: .month)
+        }.count
+        return Achievement(
+            headline: "\(dayCount) DAYS",
+            subtitle: month.formatted(.dateTime.month(.wide)) + " on the grind",
+            streakCount: streakCount,
+            themeColor: .mint,
+            artwork: .calendar(completedDays: completedDays, month: month)
         )
     }
 }

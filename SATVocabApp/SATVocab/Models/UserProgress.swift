@@ -17,6 +17,8 @@ private let kInProgressExercise = "UserProgress.inProgressExercise"
 private let kLastAudioTimestamps = "UserProgress.lastAudioTimestamps"
 private let kResumeLessonIndex = "UserProgress.resumeLessonIndex"
 private let kResumeScreen = "UserProgress.resumeScreen"
+private let kCompletedDays = "UserProgress.completedDays"
+private let kLongestStreak = "UserProgress.longestStreak"
 
 /// Screen user was on when app went to background; used to resume on .active.
 enum ResumeScreen: String, Codable {
@@ -54,6 +56,14 @@ final class UserProgress: ObservableObject {
     /// Lesson indices (0–174) for which the user has listened through the audio once.
     @Published var audioCompletedLessonIds: Set<Int>
 
+    /// Start-of-day dates on which at least one lesson was completed.
+    /// Powers the streak calendar and long-streak achievements. Recording began
+    /// with the share feature — earlier completions are not backfilled.
+    @Published var completedDays: Set<Date>
+
+    /// Longest run of consecutive completion days ever (uncapped, unlike streakCount).
+    @Published var longestStreak: Int
+
     /// Next prize (shared with homepage popup and Prizes tab).
     var nextPrize: PrizeInfo { PrizeInfo.sample }
 
@@ -90,6 +100,9 @@ final class UserProgress: ObservableObject {
         }
         let ids = UserDefaults.standard.array(forKey: kAudioCompletedIds) as? [Int] ?? []
         self.audioCompletedLessonIds = Set(ids)
+        let dayIntervals = UserDefaults.standard.array(forKey: kCompletedDays) as? [TimeInterval] ?? []
+        self.completedDays = Set(dayIntervals.map { Date(timeIntervalSinceReferenceDate: $0) })
+        self.longestStreak = UserDefaults.standard.object(forKey: kLongestStreak) as? Int ?? 0
     }
 
     /// Debug only: instantly mark all days up to and including `index` as complete.
@@ -115,7 +128,21 @@ final class UserProgress: ObservableObject {
             streakCount = 1
         }
         lastLessonCompletionDate = today
+        completedDays.insert(today)
+        longestStreak = max(longestStreak, currentRunLength(endingOn: today, calendar: cal))
         save()
+    }
+
+    /// Consecutive completion days ending on `day` (inclusive), from completedDays.
+    private func currentRunLength(endingOn day: Date, calendar cal: Calendar) -> Int {
+        var run = 0
+        var cursor = day
+        while completedDays.contains(cursor) {
+            run += 1
+            guard let previous = cal.date(byAdding: .day, value: -1, to: cursor) else { break }
+            cursor = previous
+        }
+        return run
     }
 
     /// Call when the user has listened through this lesson's audio once.
@@ -214,6 +241,8 @@ final class UserProgress: ObservableObject {
         streakCount = 0
         lastLessonCompletionDate = nil
         audioCompletedLessonIds = []
+        completedDays = []
+        longestStreak = 0
         clearInProgressExercise()
         clearResumeContext()
         UserDefaults.standard.removeObject(forKey: kLastAudioTimestamps)
@@ -230,5 +259,7 @@ final class UserProgress: ObservableObject {
             UserDefaults.standard.removeObject(forKey: kLastLessonCompletionDate)
         }
         UserDefaults.standard.set(Array(audioCompletedLessonIds).sorted(), forKey: kAudioCompletedIds)
+        UserDefaults.standard.set(completedDays.map { $0.timeIntervalSinceReferenceDate }.sorted(), forKey: kCompletedDays)
+        UserDefaults.standard.set(longestStreak, forKey: kLongestStreak)
     }
 }

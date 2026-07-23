@@ -16,8 +16,10 @@ struct HomepageView: View {
     @EnvironmentObject var progress: UserProgress
     @Environment(\.scenePhase) private var scenePhase
     @State private var showPrizeSheet = false
-    /// DEMO ONLY: previews the completion share card without finishing a lesson. Remove before release.
+    /// DEMO ONLY: gallery of shareable achievement cards + calendar widget. Remove before release.
     @State private var showShareCardDemo = false
+    /// DEMO ONLY: `-demoAchievement <index>` jumps straight to one card's celebration.
+    @State private var launchDemoAchievement: Achievement? = nil
     @State private var selectedLesson: LessonDestination? = nil
     /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
     @State private var resumeToExerciseLessonId: Int? = nil
@@ -70,24 +72,29 @@ struct HomepageView: View {
                 .padding(.trailing, 16)
                 .padding(.bottom, 12)
             }
-            // DEMO ONLY: `-shareCardDemo` launch argument auto-opens the sheet (for previews/screenshots).
+            // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card.
             .onAppear {
-                if ProcessInfo.processInfo.arguments.contains("-shareCardDemo") {
+                let args = ProcessInfo.processInfo.arguments
+                if let flag = args.firstIndex(of: "-demoAchievement"), args.indices.contains(flag + 1),
+                   let index = Int(args[flag + 1]), AchievementDemoGallery.demoItems.indices.contains(index) {
+                    launchDemoAchievement = AchievementDemoGallery.demoItems[index].achievement
+                } else if args.contains("-shareCardDemo") {
                     showShareCardDemo = true
+                }
+            }
+            .fullScreenCover(isPresented: Binding(
+                get: { launchDemoAchievement != nil },
+                set: { if !$0 { launchDemoAchievement = nil } }
+            )) {
+                if let achievement = launchDemoAchievement {
+                    AchievementCelebrationView(achievement: achievement)
                 }
             }
             .sheet(isPresented: $showPrizeSheet) {
                 PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon)
             }
-            .fullScreenCover(isPresented: $showShareCardDemo) {
-                let group = groups[max(0, progress.currentWeek - 1)]
-                AchievementCelebrationView(
-                    achievement: .lessonComplete(
-                        group: group,
-                        dayNumber: progress.nextLessonIndex + 1,
-                        streakCount: max(progress.streakCount, 5)
-                    )
-                )
+            .sheet(isPresented: $showShareCardDemo) {
+                AchievementDemoGallery()
             }
             .navigationDestination(item: $selectedLesson) { dest in
                 destinationView(for: dest)

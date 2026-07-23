@@ -42,7 +42,7 @@ struct ShareCardView: View {
     }
 
     private var photo: UIImage? {
-        guard let name = achievement.imageName else { return nil }
+        guard case .photo(let name?) = achievement.artwork else { return nil }
         return UIImage(named: name)
     }
 
@@ -80,6 +80,23 @@ struct ShareCardView: View {
             .frame(width: 340, height: 448)
             .clipped()
 
+            // Monthly recap: mini calendar panel over the gradient.
+            if case .calendar(let completedDays, let month) = achievement.artwork {
+                VStack {
+                    StreakCalendarView(
+                        completedDays: completedDays,
+                        accentColor: achievement.themeColor,
+                        compact: true,
+                        initialMonth: month
+                    )
+                    .padding(14)
+                    .background(RoundedRectangle(cornerRadius: 14).fill(.white))
+                    .padding(.horizontal, 36)
+                    .padding(.top, 52)
+                    Spacer()
+                }
+            }
+
             // Legibility gradient behind the headline.
             LinearGradient(
                 colors: [.clear, .clear, .black.opacity(0.55)],
@@ -90,7 +107,7 @@ struct ShareCardView: View {
                 Text(achievement.headline)
                     .font(.system(size: 54, weight: .heavy, design: .rounded))
                     .foregroundStyle(.white)
-                    .minimumScaleFactor(0.6)
+                    .minimumScaleFactor(0.35)
                     .lineLimit(1)
                 Text(achievement.subtitle)
                     .font(.footnote.weight(.semibold))
