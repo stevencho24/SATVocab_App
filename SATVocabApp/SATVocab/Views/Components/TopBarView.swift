@@ -13,45 +13,30 @@ struct TopBarView: View {
     var body: some View {
         HStack {
             Spacer(minLength: 0)
-            HStack(spacing: 16) {
-                // # weeks / 25 weeks (graduation cap)
-                HStack(spacing: 4) {
-                    Image(systemName: "graduationcap.fill")
-                        .font(.system(size: 18))
-                        .foregroundStyle(.primary)
-                    Text("\(progress.currentWeek) / \(UserProgress.totalWeeks) weeks")
-                        .font(.subheadline.weight(.medium))
-                }
-                
-                Text("|")
-                    .foregroundStyle(.secondary)
-                
+            HStack(spacing: Spacing.base) {
+                // # weeks / 25 weeks
+                StatBadge(
+                    systemImage: "graduationcap.fill",
+                    value: "\(progress.currentWeek) / \(UserProgress.totalWeeks) weeks"
+                )
                 // words mastered (10 per lesson with new words only)
-                HStack(spacing: 4) {
-                    Image(systemName: "text.book.closed.fill")
-                        .font(.system(size: 18))
-                        .foregroundStyle(.blue)
-                    Text("\(progress.wordsMastered) words")
-                        .font(.subheadline.weight(.medium))
-                }
-                
-                Text("|")
-                    .foregroundStyle(.secondary)
-                
-                // streak N / 7 (flame)
-                HStack(spacing: 4) {
-                    Image(systemName: "flame.fill")
-                        .font(.system(size: 18))
-                        .foregroundStyle(.orange)
-                    Text("\(progress.streakCount) / 7")
-                        .font(.subheadline.weight(.medium))
-                }
+                StatBadge(
+                    systemImage: "text.book.closed.fill",
+                    value: "\(progress.wordsMastered) words"
+                )
+                // streak N / 7 — the motivator, so it gets the one accent (HIER-7)
+                StatBadge(
+                    systemImage: "flame.fill",
+                    value: "\(progress.streakCount) / 7",
+                    tint: AppColor.streak,
+                    emphasized: true
+                )
             }
             Spacer(minLength: 0)
         }
-        .padding(.horizontal, 16)
-        .padding(.vertical, 10)
-        .background(Color(.systemBackground))
+        .padding(.horizontal, Spacing.base)
+        .padding(.vertical, Spacing.m)
+        .background(AppColor.barBackground)
     }
 }
 

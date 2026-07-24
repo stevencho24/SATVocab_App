@@ -14,41 +14,36 @@ struct SoftEdgeTabView: View {
     var onPrizeTap: () -> Void = {}
     
     var body: some View {
-        HStack(spacing: 0) {
-            VStack(alignment: .leading, spacing: 4) {
+        HStack(spacing: Spacing.m) {
+            VStack(alignment: .leading, spacing: Spacing.xs) {
                 Text("Week \(currentWeek)")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.caption())
+                    .foregroundStyle(AppColor.textSecondary)
                 Text(currentTopic)
-                    .font(.subheadline.weight(.semibold))
+                    .font(AppFont.headline())
+                    .foregroundStyle(AppColor.textPrimary)
                 if daysToPrize > 0 {
                     Text("\(daysToPrize) days to coupon")
-                        .font(.caption)
-                        .foregroundStyle(.orange)
+                        .font(AppFont.caption(.semibold))
+                        .foregroundStyle(AppColor.prizeDeep)
+                        .padding(.horizontal, Spacing.s)
+                        .padding(.vertical, Spacing.xs)
+                        .background(AppColor.prizeTint, in: Capsule())
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.leading, 16)
-            
+
             Button(action: onPrizeTap) {
-                HStack(spacing: 6) {
+                HStack(spacing: Spacing.xs) {
                     Image(systemName: "gift.fill")
-                        .font(.title3)
                     Text("Prize")
-                        .font(.subheadline.weight(.medium))
                 }
-                .foregroundStyle(.white)
-                .padding(.horizontal, 14)
-                .padding(.vertical, 10)
             }
-            .padding(.trailing, 12)
+            .buttonStyle(PillButtonStyle())
         }
-        .padding(.vertical, 12)
-        .background(
-            RoundedRectangle(cornerRadius: 16)
-                .fill(Color.green)
-        )
-        .padding(.horizontal, 16)
+        .padding(Spacing.base)
+        .background(AppColor.brandTint, in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+        .padding(.horizontal, Spacing.base)
     }
 }
 

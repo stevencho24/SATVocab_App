@@ -58,22 +58,21 @@ struct HomepageView: View {
                     selectedLesson = LessonDestination(id: index)
                 }
             }
-            .background(Color(.systemGroupedBackground))
-            // DEMO ONLY: floating button to preview the share card. Remove before release.
+            .background(AppColor.pageBackground)
+            // DEMO ONLY: floating button to preview the share card. Debug-gated so
+            // it never appears in the shipping hierarchy. Remove before release.
             .overlay(alignment: .bottomTrailing) {
-                Button {
-                    showShareCardDemo = true
-                } label: {
-                    Label("Share demo", systemImage: "square.and.arrow.up")
-                        .font(.footnote.weight(.semibold))
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 14)
-                        .padding(.vertical, 10)
-                        .background(Capsule().fill(.indigo))
-                        .shadow(color: .black.opacity(0.2), radius: 6, y: 3)
+                if progress.debugModeEnabled {
+                    Button {
+                        showShareCardDemo = true
+                    } label: {
+                        Label("Share demo", systemImage: "square.and.arrow.up")
+                    }
+                    .buttonStyle(PillButtonStyle(fill: AppColor.prize))
+                    .elevation(.raised)
+                    .padding(.trailing, Spacing.base)
+                    .padding(.bottom, Spacing.m)
                 }
-                .padding(.trailing, 16)
-                .padding(.bottom, 12)
             }
             // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card;
             // `-demoOnboarding` plays the onboarding flow.

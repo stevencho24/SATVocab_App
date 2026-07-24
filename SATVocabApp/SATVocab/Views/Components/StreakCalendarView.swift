@@ -15,7 +15,7 @@ struct StreakCalendarView: View {
     let completedDays: Set<Date>
     /// Missed days covered by a streak freeze (❄️ cell).
     let frozenDays: Set<Date>
-    var accentColor: Color = .orange
+    var accentColor: Color = AppColor.streak
     /// Compact: smaller cells, no paging chevrons (share-card / embedded use).
     var compact: Bool = false
 
@@ -23,7 +23,7 @@ struct StreakCalendarView: View {
 
     private let calendar = Calendar.current
 
-    init(completedDays: Set<Date>, frozenDays: Set<Date> = [], accentColor: Color = .orange, compact: Bool = false, initialMonth: Date = Date()) {
+    init(completedDays: Set<Date>, frozenDays: Set<Date> = [], accentColor: Color = AppColor.streak, compact: Bool = false, initialMonth: Date = Date()) {
         self.completedDays = completedDays
         self.frozenDays = frozenDays
         self.accentColor = accentColor
@@ -47,33 +47,38 @@ struct StreakCalendarView: View {
             if !compact {
                 Button { page(by: -1) } label: {
                     Image(systemName: "chevron.left")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.system(size: 16, weight: .semibold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .foregroundStyle(accentColor)
+                .foregroundStyle(AppColor.streakDeep)
             }
             Spacer()
             Text(displayedMonth.formatted(.dateTime.month(.wide).year()))
-                .font(compact ? .footnote.weight(.bold) : .headline)
+                .font(compact ? AppFont.footnote(.bold) : AppFont.headline())
+                .foregroundStyle(AppColor.textPrimary)
             Spacer()
             if !compact {
                 Button { page(by: 1) } label: {
                     Image(systemName: "chevron.right")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.system(size: 16, weight: .semibold))
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .foregroundStyle(accentColor)
+                .foregroundStyle(AppColor.streakDeep)
             }
         }
-        .padding(.horizontal, compact ? 0 : 6)
+        .padding(.horizontal, compact ? 0 : Spacing.xs)
     }
 
     private var weekdayRow: some View {
         HStack(spacing: 0) {
             ForEach(calendar.veryShortStandaloneWeekdaySymbols.indices, id: \.self) { i in
                 Text(calendar.veryShortStandaloneWeekdaySymbols[i])
-                    .font(compact ? .system(size: 9, weight: .semibold) : .caption2.weight(.semibold))
-                    .foregroundStyle(.secondary)
+                    .font(compact ? .system(size: 9, weight: .semibold) : AppFont.caption(.semibold))
+                    .foregroundStyle(AppColor.textSecondary)
                     .frame(maxWidth: .infinity)
             }
         }
@@ -102,20 +107,22 @@ struct StreakCalendarView: View {
             if isCompleted {
                 Circle().fill(accentColor)
                 Image(systemName: "flame.fill")
-                    .font(.system(size: compact ? 11 : 16, weight: .bold))
+                    .font(.system(size: compact ? 12 : 16, weight: .bold))
                     .foregroundStyle(.white)
             } else if frozenDays.contains(day) {
-                Circle().fill(.cyan.opacity(0.85))
+                Circle().fill(AppColor.freeze)
                 Image(systemName: "snowflake")
-                    .font(.system(size: compact ? 11 : 15, weight: .bold))
+                    .font(.system(size: compact ? 12 : 16, weight: .bold))
                     .foregroundStyle(.white)
             } else {
                 Text("\(calendar.component(.day, from: day))")
-                    .font(compact ? .system(size: 10, weight: .medium) : .footnote.weight(.medium))
-                    .foregroundStyle(isFuture ? .tertiary : .secondary)
+                    .font(compact ? .system(size: 10, weight: .medium) : AppFont.footnote(.medium))
+                    .foregroundStyle(isFuture ? AppColor.textTertiary : AppColor.textSecondary)
             }
+            // Today ring uses a neutral dark stroke so it stays visible even on a
+            // filled (completed) cell (COLOR-12).
             if isToday {
-                Circle().strokeBorder(accentColor, lineWidth: compact ? 1.5 : 2)
+                Circle().strokeBorder(AppColor.textPrimary, lineWidth: compact ? 1.5 : 2)
             }
         }
         .frame(width: cellSize, height: cellSize)

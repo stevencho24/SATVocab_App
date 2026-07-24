@@ -15,7 +15,7 @@ struct LessonPathView: View {
     
     var body: some View {
         ScrollView(.vertical, showsIndicators: true) {
-            VStack(spacing: 24) {
+            VStack(spacing: Spacing.l) {
                 ForEach(groups) { group in
                     LessonGroupRow(
                         group: group,
@@ -26,15 +26,17 @@ struct LessonPathView: View {
                     )
                 }
             }
-            .padding(.vertical, 20)
-            .padding(.horizontal, 16)
+            .padding(.vertical, Spacing.l)
+            .padding(.horizontal, Spacing.base)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(AppColor.pageBackground)
     }
 }
 
-/// Hero strip height for theme image (same across all week cards).
-private let heroPlaceholderHeight: CGFloat = 160
+/// Hero strip heights: the current week gets a taller, saturated hero so it
+/// visually leads; other weeks are shorter and lighter (HIER-1 / HIER-7).
+private let heroHeightCurrent: CGFloat = 160
+private let heroHeightOther: CGFloat = 120
 
 /// Asset catalog name for week theme image (Week1Theme … Week25Theme). Review weeks use placeholder.
 private func weekThemeImageName(weekIndex: Int) -> String {
@@ -49,15 +51,21 @@ struct LessonGroupRow: View {
     var debugModeEnabled: Bool = false
     var onLessonTap: (Int) -> Void = { _ in }
 
+    /// The week that contains the next lesson leads the path.
+    private var isCurrentWeek: Bool { group.lessonIds.contains(nextLessonIndex) }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            // Hero: theme color background, week image on top (or studying placeholder for review weeks).
+            // Hero: theme background, week image on top (or icon for review weeks).
             ZStack {
-                group.themeColor
+                (isCurrentWeek ? group.theme.base : group.theme.light)
                 if group.isReviewWeek {
-                    Image(systemName: "book.fill")
-                        .font(.system(size: 44))
-                        .foregroundStyle(.white.opacity(0.6))
+                    HeroIcon(
+                        systemName: "book.fill",
+                        size: HeroIconSize.sheet,
+                        color: group.theme.deep,
+                        circleFill: .white.opacity(0.9)
+                    )
                 } else {
                     Image(weekThemeImageName(weekIndex: group.id))
                         .resizable()
@@ -65,49 +73,58 @@ struct LessonGroupRow: View {
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
                 }
             }
-            .frame(height: heroPlaceholderHeight)
+            .frame(height: isCurrentWeek ? heroHeightCurrent : heroHeightOther)
             .frame(maxWidth: .infinity)
             .clipped()
 
-            VStack(alignment: .leading, spacing: 12) {
-                HStack(spacing: 8) {
+            VStack(alignment: .leading, spacing: Spacing.m) {
+                HStack(spacing: Spacing.s) {
                     Image(systemName: group.imageName)
-                        .font(.title2)
-                        .foregroundStyle(group.themeColor)
+                        .font(AppFont.headline())
+                        .foregroundStyle(AppColor.textSecondary)
                     Text("Week \(group.id + 1): \(group.name)")
-                        .font(.headline)
-                        .foregroundStyle(.primary)
+                        .font(AppFont.headline())
+                        .foregroundStyle(AppColor.textPrimary)
                 }
-                .padding(.horizontal, 4)
 
                 ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 12) {
-                    ForEach(Array(group.lessonIds.enumerated()), id: \.element) { offset, index in
-                        let dayInWeek = offset + 1
-                        LessonCircleView(
-                            lessonIndex: index,
-                            dayInWeek: dayInWeek,
-                            state: state(for: index),
-                            innerColor: group.themeColor,
-                            isReviewDay: group.isReviewWeek || dayInWeek == 6 || dayInWeek == 7
-                        ) {
-                            onLessonTap(index)
+                    HStack(spacing: Spacing.m) {
+                        ForEach(Array(group.lessonIds.enumerated()), id: \.element) { offset, index in
+                            let dayInWeek = offset + 1
+                            LessonCircleView(
+                                lessonIndex: index,
+                                dayInWeek: dayInWeek,
+                                state: state(for: index),
+                                theme: group.theme,
+                                isReviewDay: group.isReviewWeek || dayInWeek == 6 || dayInWeek == 7
+                            ) {
+                                onLessonTap(index)
+                            }
                         }
                     }
-                }
-                .padding(.horizontal, 4)
+                    .padding(.horizontal, Spacing.xs)
+                    .padding(.vertical, Spacing.xs)
                 }
                 .frame(maxWidth: .infinity)
+                // Fade the trailing edge so off-screen days 5–7 are discoverable.
+                .mask(
+                    LinearGradient(
+                        stops: [
+                            .init(color: .black, location: 0),
+                            .init(color: .black, location: 0.9),
+                            .init(color: .clear, location: 1)
+                        ],
+                        startPoint: .leading, endPoint: .trailing
+                    )
+                )
             }
-            .padding(16)
+            .padding(Spacing.base)
         }
-        .background(
-            RoundedRectangle(cornerRadius: 16)
-                .fill(Color(.secondarySystemGroupedBackground))
-        )
-        .clipShape(RoundedRectangle(cornerRadius: 16))
+        .background(AppColor.cardBackground)
+        .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+        .elevation(isCurrentWeek ? .raised : nil)
     }
-    
+
     private func state(for index: Int) -> LessonCircleState {
         if index < circlesCompleted { return .completed }
         if index == nextLessonIndex { return .current }

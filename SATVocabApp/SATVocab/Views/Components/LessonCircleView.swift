@@ -19,7 +19,7 @@ struct LessonCircleView: View {
     /// Day within the week (1–7), shown below the circle.
     let dayInWeek: Int
     let state: LessonCircleState
-    let innerColor: Color
+    let theme: WeekTheme
     /// True for day 6–7 in any week or any day in a review week; shows pencil icon.
     var isReviewDay: Bool = false
     var onTap: () -> Void = {}
@@ -28,69 +28,69 @@ struct LessonCircleView: View {
 
     var body: some View {
         Button(action: onTap) {
-            VStack(spacing: 6) {
+            VStack(spacing: Spacing.s) {
                 ZStack {
-                    // Outer ring (yellow/gold for current, otherwise none visible)
-                    Circle()
-                        .strokeBorder(
-                            state == .current ? Color.yellow : Color.clear,
-                            lineWidth: 4
-                        )
-                        .frame(width: circleSize + 8, height: circleSize + 8)
-
-                    // Main circle (inner color from group, or gray for upcoming)
+                    // Main circle: completed = light tint, current = saturated base,
+                    // upcoming = neutral grey (distinct fills + distinct icons, COLOR-12).
                     Circle()
                         .fill(fillColor)
                         .frame(width: circleSize, height: circleSize)
 
-                    // Icon centered in circle (checkmark for completed, headphones otherwise)
+                    // Inner white ring marks the current lesson (no off-brand yellow).
+                    if state == .current {
+                        Circle()
+                            .strokeBorder(.white.opacity(0.9), lineWidth: 3)
+                            .frame(width: circleSize - 10, height: circleSize - 10)
+                    }
+
                     Image(systemName: iconName)
-                        .font(.system(size: 22))
+                        .font(.system(size: 22, weight: .semibold))
                         .foregroundStyle(iconColor)
                 }
+                .frame(width: circleSize + 8, height: circleSize + 8)
+                // Only the current lesson floats (DEPTH-4 / HIER-1).
+                .shadow(color: state == .current ? .black.opacity(0.18) : .clear, radius: 4, y: 2)
 
                 Text("Day \(dayInWeek)")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.caption())
+                    .foregroundStyle(state == .upcoming ? AppColor.textTertiary : AppColor.textSecondary)
             }
             .frame(minWidth: circleSize + 8)
         }
         .buttonStyle(.plain)
         .disabled(state == .upcoming)
     }
-    
+
     private var fillColor: Color {
         switch state {
-        case .completed: return innerColor.opacity(0.9)
-        case .current: return innerColor
-        case .upcoming: return Color.gray.opacity(0.4)
+        case .completed: return theme.light
+        case .current: return theme.base
+        case .upcoming: return Palette.grey100
         }
     }
-    
+
     private var iconName: String {
-        if isReviewDay, state != .completed {
-            return "pencil"
-        }
         switch state {
         case .completed: return "checkmark"
-        case .current, .upcoming: return "headphones"
+        case .current: return isReviewDay ? "pencil" : "headphones"
+        case .upcoming: return "lock.fill"
         }
     }
-    
+
     private var iconColor: Color {
         switch state {
-        case .completed: return .white
+        case .completed: return theme.deep
         case .current: return .white
-        case .upcoming: return .gray
+        case .upcoming: return AppColor.textTertiary
         }
     }
 }
 
 #Preview {
     HStack(spacing: 20) {
-        LessonCircleView(lessonIndex: 0, dayInWeek: 1, state: .completed, innerColor: .green)
-        LessonCircleView(lessonIndex: 1, dayInWeek: 2, state: .current, innerColor: .green)
-        LessonCircleView(lessonIndex: 2, dayInWeek: 3, state: .upcoming, innerColor: .green)
+        LessonCircleView(lessonIndex: 0, dayInWeek: 1, state: .completed, theme: .green)
+        LessonCircleView(lessonIndex: 1, dayInWeek: 2, state: .current, theme: .green)
+        LessonCircleView(lessonIndex: 2, dayInWeek: 3, state: .upcoming, theme: .green)
     }
     .padding()
 }
