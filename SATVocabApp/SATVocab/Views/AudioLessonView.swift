@@ -40,8 +40,6 @@ struct AudioLessonView: View {
     private let wordsWithTimestamps: [WordWithTimestamp]
     @State private var hasCompletedPlaybackOnce = false
     @State private var showExerciseView = false
-    @State private var toExercisesButtonScale: CGFloat = 0.6
-    @State private var toExercisesHighlightOpacity: Double = 1.0
     @State private var showLeaveExerciseWarning = false
 
     init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onComplete: @escaping () -> Void = {}, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
@@ -56,9 +54,9 @@ struct AudioLessonView: View {
         wordsWithTimestamps = VocabAndTimestampsLoader.wordsWithTimestamps(groupIndex: group.id, dayInWeek: dayInWeek)
     }
 
-    private let horizontalPadding: CGFloat = 20
-    private let waveformSideMargin: CGFloat = 16
-    private let coverCornerRadius: CGFloat = 12
+    private let horizontalPadding: CGFloat = Spacing.base
+    private let waveformSideMargin: CGFloat = Spacing.base
+    private let coverCornerRadius: CGFloat = Radius.control
 
     var body: some View {
         GeometryReader { geo in
@@ -69,11 +67,11 @@ struct AudioLessonView: View {
                     let allocatedHeight = max(coverGeo.size.height, 100)
                     let side = min(allocatedHeight, maxCoverWidth)
                     ZStack {
-                        group.themeColor
+                        group.theme.base
                         if group.isReviewWeek {
                             Image(systemName: "book.fill")
-                                .font(.system(size: 36))
-                                .foregroundStyle(.white.opacity(0.6))
+                                .font(AppFont.displayXL())
+                                .foregroundStyle(.white.opacity(0.9))
                         } else {
                             Image(weekThemeImageName(weekIndex: group.id))
                                 .resizable()
@@ -87,77 +85,95 @@ struct AudioLessonView: View {
                 }
                 .frame(maxHeight: .infinity)
 
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(titleText)
-                        .font(.title3.weight(.bold))
-                        .foregroundStyle(.primary)
-                        .multilineTextAlignment(.leading)
-                        .fixedSize(horizontal: false, vertical: true)
+                VStack(alignment: .leading, spacing: Spacing.l) {
+                    // Word section: title, word grid, section label
+                    VStack(alignment: .leading, spacing: Spacing.s) {
+                        Text(titleText)
+                            .font(AppFont.headline(.bold))
+                            .foregroundStyle(AppColor.textPrimary)
+                            .multilineTextAlignment(.leading)
+                            .fixedSize(horizontal: false, vertical: true)
 
-                    // Word buttons above "SAT Vocab" (theme-colored highlight); all active after first completion
-                    wordButtonsGrid(currentTime: audio.currentTime, hasCompletedOnce: hasCompletedPlaybackOnce)
+                        // Word buttons above "SAT Vocab" (theme-colored highlight); all active after first completion
+                        wordButtonsGrid(currentTime: audio.currentTime, hasCompletedOnce: hasCompletedPlaybackOnce)
 
-                    Text("SAT Vocab")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-
-                    // Waveform (filled by progress), full width with side margin, fixed height
-                    let progress = audio.duration > 0 ? audio.currentTime / audio.duration : 0
-                    let waveformSpacing: CGFloat = 2
-                    let barCount = 40
-                    let waveformWidth = max(0, geo.size.width - 2 * horizontalPadding - 2 * waveformSideMargin)
-                    let barWidth = waveformWidth > 0 ? max(2, (waveformWidth - waveformSpacing * CGFloat(barCount - 1)) / CGFloat(barCount)) : 2
-                    HStack(spacing: waveformSpacing) {
-                        ForEach(0..<barCount, id: \.self) { i in
-                            RoundedRectangle(cornerRadius: 1)
-                                .fill(i < Int(progress * Double(barCount)) ? Color.primary.opacity(0.6) : Color.primary.opacity(0.2))
-                                .frame(width: barWidth, height: CGFloat([18, 24, 20, 28, 14, 26, 18, 22, 28, 16][i % 10]))
-                        }
-                    }
-                    .frame(width: waveformWidth, height: 28)
-                    .frame(maxWidth: .infinity)
-
-                    HStack {
-                        Text(formatTime(audio.currentTime))
-                            .font(.caption2.monospacedDigit())
-                            .foregroundStyle(.secondary)
-                        Spacer()
-                        Text(formatTime(audio.duration))
-                            .font(.caption2.monospacedDigit())
-                            .foregroundStyle(.secondary)
+                        Text("SAT Vocab")
+                            .font(AppFont.caption())
+                            .foregroundStyle(AppColor.textSecondary)
                     }
 
-                    // Playback controls (compact)
-                    HStack(spacing: 32) {
-                        Button { audio.skipBackward() } label: {
-                            Image(systemName: "backward.fill")
-                                .font(.title3)
+                    // Transport section: waveform, timestamps, playback controls
+                    VStack(alignment: .leading, spacing: Spacing.s) {
+                        // Waveform (filled by progress), full width with side margin, fixed height
+                        let progress = audio.duration > 0 ? audio.currentTime / audio.duration : 0
+                        let waveformSpacing: CGFloat = 2
+                        let barCount = 40
+                        let waveformWidth = max(0, geo.size.width - 2 * horizontalPadding - 2 * waveformSideMargin)
+                        let barWidth = waveformWidth > 0 ? max(2, (waveformWidth - waveformSpacing * CGFloat(barCount - 1)) / CGFloat(barCount)) : 2
+                        HStack(spacing: waveformSpacing) {
+                            ForEach(0..<barCount, id: \.self) { i in
+                                RoundedRectangle(cornerRadius: 1)
+                                    .fill(i < Int(progress * Double(barCount)) ? group.theme.base : Palette.grey200)
+                                    .frame(width: barWidth, height: CGFloat([18, 24, 20, 28, 14, 26, 18, 22, 28, 16][i % 10]))
+                            }
                         }
-                        .foregroundStyle(.primary)
+                        .frame(width: waveformWidth, height: 28)
+                        .frame(maxWidth: .infinity)
 
-                        Button { audio.togglePlayPause() } label: {
-                            Image(systemName: audio.isPlaying ? "pause.fill" : "play.fill")
-                                .font(.system(size: 36))
-                                .frame(width: 64, height: 64)
-                                .background(Circle().fill(Color.primary.opacity(0.15)))
+                        HStack {
+                            Text(formatTime(audio.currentTime))
+                                .font(AppFont.caption().monospacedDigit())
+                                .foregroundStyle(AppColor.textSecondary)
+                            Spacer()
+                            Text(formatTime(audio.duration))
+                                .font(AppFont.caption().monospacedDigit())
+                                .foregroundStyle(AppColor.textSecondary)
                         }
-                        .foregroundStyle(.primary)
 
-                        Button { audio.skipForward() } label: {
-                            Image(systemName: "forward.fill")
-                                .font(.title3)
+                        // Playback controls (compact)
+                        HStack(spacing: Spacing.xl) {
+                            Button { audio.skipBackward() } label: {
+                                Image(systemName: "backward.fill")
+                                    .font(AppFont.headline())
+                                    .frame(width: 44, height: 44)
+                                    .contentShape(Rectangle())
+                            }
+                            .foregroundStyle(AppColor.textPrimary)
+
+                            Button { audio.togglePlayPause() } label: {
+                                Image(systemName: audio.isPlaying ? "pause.fill" : "play.fill")
+                                    .font(AppFont.displayXL())
+                                    .frame(width: 64, height: 64)
+                                    .background(Circle().fill(AppColor.fill))
+                            }
+                            .foregroundStyle(AppColor.textPrimary)
+
+                            Button { audio.skipForward() } label: {
+                                Image(systemName: "forward.fill")
+                                    .font(AppFont.headline())
+                                    .frame(width: 44, height: 44)
+                                    .contentShape(Rectangle())
+                            }
+                            .foregroundStyle(AppColor.textPrimary)
                         }
-                        .foregroundStyle(.primary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, Spacing.m)
                     }
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 12)
+
+                    // Primary CTA: persistent bottom-anchored once exercises unlock
+                    if hasCompletedPlaybackOnce {
+                        Button("To Exercises!") {
+                            showExerciseView = true
+                        }
+                        .buttonStyle(PrimaryButtonStyle(fill: group.theme.base))
+                    }
                 }
-                .padding(.horizontal, 20)
-                .padding(.top, 12)
+                .padding(.horizontal, Spacing.base)
+                .padding(.top, Spacing.m)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .background(Color(.systemGroupedBackground))
+        .background(AppColor.pageBackground)
         .navigationTitle("Audio Lesson")
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(true)
@@ -174,21 +190,6 @@ struct AudioLessonView: View {
                     Image(systemName: "chevron.left")
                 }
             }
-            ToolbarItem(placement: .topBarTrailing) {
-                if hasCompletedPlaybackOnce {
-                    Button("To Exercises!") {
-                        showExerciseView = true
-                    }
-                    .foregroundStyle(.primary)
-                    .scaleEffect(toExercisesButtonScale)
-                    .overlay {
-                        RoundedRectangle(cornerRadius: 8)
-                            .stroke(group.themeColor, lineWidth: 2)
-                            .opacity(toExercisesHighlightOpacity)
-                            .padding(-4)
-                    }
-                }
-            }
         }
         .alert("Are you sure? Exercise progress will be lost!", isPresented: $showLeaveExerciseWarning) {
             Button("Cancel", role: .cancel) { }
@@ -203,8 +204,6 @@ struct AudioLessonView: View {
             progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .audio)
             if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
                 hasCompletedPlaybackOnce = true
-                toExercisesButtonScale = 1.0
-                toExercisesHighlightOpacity = 0
             }
             if !hasCompletedPlaybackOnce, let saved = progress.loadLastAudioTimestamp(lessonIndex: lessonIndex) {
                 audio.seek(to: saved)
@@ -224,21 +223,6 @@ struct AudioLessonView: View {
             if reached {
                 hasCompletedPlaybackOnce = true
                 progress.markAudioCompleted(lessonIndex: lessonIndex)
-                toExercisesButtonScale = 0.6
-                toExercisesHighlightOpacity = 1.0
-                withAnimation(.spring(response: 0.35, dampingFraction: 0.6)) {
-                    toExercisesButtonScale = 1.15
-                }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) {
-                    withAnimation(.easeOut(duration: 0.2)) {
-                        toExercisesButtonScale = 1.0
-                    }
-                }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
-                    withAnimation(.easeOut(duration: 0.4)) {
-                        toExercisesHighlightOpacity = 0
-                    }
-                }
             }
         }
         .background {
@@ -260,28 +244,14 @@ struct AudioLessonView: View {
     private func wordButtonsGrid(currentTime: TimeInterval, hasCompletedOnce: Bool) -> some View {
         let current = currentWordIndex(currentTime: currentTime)
         let columns = [GridItem(.flexible()), GridItem(.flexible())]
-        LazyVGrid(columns: columns, spacing: 6) {
+        LazyVGrid(columns: columns, spacing: Spacing.s) {
             ForEach(Array(wordsWithTimestamps.enumerated()), id: \.element.id) { index, item in
                 let reached = (currentTime >= item.timestamp) || hasCompletedOnce
                 let isCurrent = index == current
-                Button {
+                let state: WordChip.State = isCurrent ? .current : (reached ? .reached : .locked)
+                WordChip(word: item.word, theme: group.theme, state: state) {
                     if reached { audio.seek(to: item.timestamp) }
-                } label: {
-                    Text(item.word)
-                        .font(.subheadline.weight(isCurrent ? .bold : .medium))
-                        .foregroundStyle(reached ? (isCurrent ? group.themeColor : Color.primary) : Color.secondary)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 8)
-                        .padding(.horizontal, 10)
-                        .background(
-                            RoundedRectangle(cornerRadius: 6)
-                                .fill(isCurrent ? group.themeColor.opacity(0.45) : (reached ? group.themeColor.opacity(0.2) : group.themeColor.opacity(0.1)))
-                        )
                 }
-                .buttonStyle(.plain)
-                .disabled(!reached)
             }
         }
     }

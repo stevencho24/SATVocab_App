@@ -54,7 +54,7 @@ struct ExerciseView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(.systemGroupedBackground))
+        .background(AppColor.pageBackground)
         .navigationTitle("Exercises")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
@@ -83,14 +83,11 @@ struct ExerciseView: View {
     }
 
     private var comingSoonView: some View {
-        VStack(spacing: 16) {
-            Text("Coming soon")
-                .font(.title2.weight(.semibold))
-                .foregroundStyle(.secondary)
-            Text("Week \(group.id + 1): \(group.name) — Day \(dayInWeek)")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-        }
+        EmptyState(
+            title: "Coming soon",
+            systemImage: "hourglass",
+            message: "Week \(group.id + 1): \(group.name) — Day \(dayInWeek)"
+        )
     }
 
     private var questionView: some View {
@@ -103,18 +100,14 @@ struct ExerciseView: View {
                     let isReview = isReviewQuestion(q)
                     VStack(alignment: .leading, spacing: 0) {
                         if isReview {
-                            Text(reviewHeaderText(for: q))
-                                .font(.subheadline.weight(.semibold))
-                                .foregroundStyle(.white)
-                                .frame(maxWidth: .infinity)
-                                .padding(.vertical, 12)
-                                .background(
-                                    RoundedRectangle(cornerRadius: 10)
-                                        .fill(group.themeColor)
-                                )
-                                .padding(.horizontal, 20)
-                                .padding(.top, 16)
-                                .padding(.bottom, 12)
+                            Banner(tint: group.theme.tint, textColor: group.theme.deep) {
+                                Text(reviewHeaderText(for: q))
+                                    .font(AppFont.footnote(.semibold))
+                                    .frame(maxWidth: .infinity)
+                            }
+                            .padding(.horizontal, Spacing.base)
+                            .padding(.top, Spacing.base)
+                            .padding(.bottom, Spacing.m)
                         }
                         MultipleChoiceQuestionView(
                             question: q.question,
@@ -122,7 +115,7 @@ struct ExerciseView: View {
                             correctIndex: q.correctIndex,
                             definition: q.definition,
                             word: q.word,
-                            themeColor: group.themeColor,
+                            theme: group.theme,
                             onAnswer: { correct in
                                 if correct {
                                     correctCount += 1
@@ -133,24 +126,15 @@ struct ExerciseView: View {
                             }
                         )
 
-                        Text("Feel free to go back to the audio lesson and relisten unsure words!")
-                            .font(.subheadline)
-                            .foregroundStyle(.white)
-                            .multilineTextAlignment(.center)
-                            .padding(.horizontal, 16)
-                            .padding(.vertical, 12)
-                            .frame(maxWidth: .infinity)
-                            .background(
-                                ZStack {
-                                    RoundedRectangle(cornerRadius: 12)
-                                        .fill(group.themeColor)
-                                    RoundedRectangle(cornerRadius: 12)
-                                        .fill(.white.opacity(0.2))
-                                }
-                            )
-                            .padding(.horizontal, 20)
-                            .padding(.top, 20)
-                            .padding(.bottom, 16)
+                        Banner(tint: group.theme.tint, textColor: group.theme.deep) {
+                            Text("Feel free to go back to the audio lesson and relisten unsure words!")
+                                .font(AppFont.footnote())
+                                .multilineTextAlignment(.center)
+                                .frame(maxWidth: .infinity)
+                        }
+                        .padding(.horizontal, Spacing.base)
+                        .padding(.top, Spacing.l)
+                        .padding(.bottom, Spacing.base)
                     }
                 }
             }
@@ -159,32 +143,35 @@ struct ExerciseView: View {
 
     private var progressBar: some View {
         let total = totalQuestions
+        // Bar fraction = unique correct / total unique questions. This is already
+        // monotonic (correctCount only increments, denominator is fixed) and reaches
+        // 1.0 at completion, so it never runs backward even as wrong answers re-queue.
         let progressValue = total > 0 ? CGFloat(correctCount) / CGFloat(total) : 0
-        return VStack(alignment: .leading, spacing: 6) {
+        return VStack(alignment: .leading, spacing: Spacing.s) {
             HStack {
                 Text("\(correctCount) / \(total) correct")
-                    .font(.subheadline.weight(.medium))
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote(.medium))
+                    .foregroundStyle(AppColor.textSecondary)
                 Spacer()
             }
             Text("Week \(group.id + 1): \(group.name) Day \(dayInWeek)")
-                .font(.caption)
-                .foregroundStyle(.secondary)
+                .font(AppFont.caption())
+                .foregroundStyle(AppColor.textSecondary)
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
-                    RoundedRectangle(cornerRadius: 4)
-                        .fill(Color(.tertiarySystemFill))
+                    RoundedRectangle(cornerRadius: Radius.chip / 2)
+                        .fill(AppColor.fill)
                         .frame(height: 8)
-                    RoundedRectangle(cornerRadius: 4)
-                        .fill(group.themeColor)
+                    RoundedRectangle(cornerRadius: Radius.chip / 2)
+                        .fill(group.theme.base)
                         .frame(width: max(0, geo.size.width * progressValue), height: 8)
                 }
             }
             .frame(height: 8)
         }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 12)
-        .background(Color(.secondarySystemGroupedBackground))
+        .padding(.horizontal, Spacing.base)
+        .padding(.vertical, Spacing.m)
+        .background(AppColor.cardBackground)
     }
 
     /// True if this question's word is in the current day's reviewBatches (vocab_schedule_25_weeks.json).
@@ -228,51 +215,38 @@ struct ExerciseView: View {
     }
 
     private var completionView: some View {
-        VStack(spacing: 24) {
+        VStack(spacing: Spacing.l) {
             Spacer()
-            Image(systemName: "star.fill")
-                .font(.system(size: 56))
-                .foregroundStyle(group.themeColor)
+            HeroIcon(systemName: "star.fill",
+                     size: HeroIconSize.screen,
+                     color: group.theme.deep,
+                     circleFill: group.theme.tint)
             Text("You did it!")
-                .font(.largeTitle.weight(.bold))
-                .foregroundStyle(.primary)
+                .font(AppFont.display())
+                .foregroundStyle(AppColor.textPrimary)
             Text("\(correctCount) out of \(totalQuestions) correct — way to go!")
-                .font(.title3)
-                .foregroundStyle(.secondary)
+                .font(AppFont.title(.regular))
+                .foregroundStyle(AppColor.textSecondary)
                 .multilineTextAlignment(.center)
             Text("Keep it up! 🎉")
-                .font(.headline)
-                .foregroundStyle(group.themeColor)
+                .font(AppFont.headline())
+                .foregroundStyle(AppColor.textSecondary)
             Spacer()
-            Button {
-                showShareSheet = true
-            } label: {
-                Label("Share your win", systemImage: "square.and.arrow.up")
-                    .font(.headline)
-                    .foregroundStyle(group.themeColor)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 16)
-                    .background(
-                        RoundedRectangle(cornerRadius: 14)
-                            .strokeBorder(group.themeColor, lineWidth: 1.5)
-                    )
-            }
-            .padding(.horizontal, 24)
             Button {
                 onBackToHome()
             } label: {
                 Text("Back to home")
-                    .font(.headline)
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 16)
-                    .background(
-                        RoundedRectangle(cornerRadius: 14)
-                            .fill(group.themeColor)
-                    )
             }
-            .padding(.horizontal, 24)
-            .padding(.bottom, 32)
+            .buttonStyle(PrimaryButtonStyle(fill: group.theme.base))
+            .padding(.horizontal, Spacing.l)
+            Button {
+                showShareSheet = true
+            } label: {
+                Label("Share your win", systemImage: "square.and.arrow.up")
+            }
+            .buttonStyle(SecondaryButtonStyle(tint: group.theme.tint, textColor: group.theme.deep))
+            .padding(.horizontal, Spacing.l)
+            .padding(.bottom, Spacing.xl)
         }
         .scaleEffect(completionHopScale)
         .offset(y: completionHopOffset)

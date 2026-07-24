@@ -20,22 +20,27 @@ struct ReviewDayView: View {
     @State private var showExerciseView = false
 
     var body: some View {
-        VStack(spacing: 24) {
+        VStack(spacing: Spacing.l) {
+            HeroIcon(systemName: group.imageName,
+                     size: HeroIconSize.screen,
+                     color: group.theme.deep,
+                     circleFill: group.theme.tint)
             Text("Review Day")
-                .font(.title.weight(.bold))
-                .foregroundStyle(.primary)
+                .font(AppFont.display())
+                .foregroundStyle(AppColor.textPrimary)
             Text("No audio lesson today. Continue to exercises.")
-                .font(.body)
-                .foregroundStyle(.secondary)
+                .font(AppFont.body())
+                .foregroundStyle(AppColor.textSecondary)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal)
             Button("Continue to exercises") {
                 showExerciseView = true
             }
-            .buttonStyle(.borderedProminent)
+            .buttonStyle(PrimaryButtonStyle(fill: group.theme.base))
+            .padding(.horizontal, Spacing.l)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(.systemGroupedBackground))
+        .background(AppColor.pageBackground)
         .navigationTitle("Week \(group.id + 1): \(group.name) Day \(dayInWeek)")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
@@ -44,7 +49,7 @@ struct ReviewDayView: View {
                 Button("Done") {
                     dismiss()
                 }
-                .foregroundStyle(.primary)
+                .foregroundStyle(AppColor.textPrimary)
             }
         }
         .background {

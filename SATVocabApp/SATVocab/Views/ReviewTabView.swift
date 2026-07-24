@@ -49,7 +49,7 @@ struct ReviewTabView: View {
                     .listSectionSpacing(.compact)
                 }
             }
-            .background(Color(.systemGroupedBackground))
+            .background(AppColor.pageBackground)
             .navigationTitle("Review SAT Vocab")
             .navigationBarTitleDisplayMode(.inline)
             .sheet(item: Binding(
@@ -62,28 +62,32 @@ struct ReviewTabView: View {
     }
 
     private func weekHeader(weekIndex: Int) -> some View {
-        let themeColor = weekIndex < groups.count ? groups[weekIndex].themeColor : Color.primary
-        return HStack(spacing: 8) {
+        let theme = WeekTheme.forWeek(weekIndex)
+        return HStack(spacing: Spacing.s) {
+            // Theme identity lives in a small leading swatch, not in the text color.
+            RoundedRectangle(cornerRadius: Radius.chip, style: .continuous)
+                .fill(theme.base)
+                .frame(width: 12, height: 12)
             Text("Week \(weekIndex + 1)")
-                .font(.headline)
-                .foregroundStyle(themeColor)
+                .font(AppFont.headline())
+                .foregroundStyle(AppColor.textPrimary)
             if weekIndex < groups.count {
                 Text("·")
-                    .foregroundStyle(themeColor.opacity(0.8))
+                    .foregroundStyle(AppColor.textSecondary)
                 Text(groups[weekIndex].name)
-                    .font(.subheadline)
-                    .foregroundStyle(themeColor.opacity(0.9))
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
                     .lineLimit(1)
             }
         }
-        .padding(.vertical, 2)
+        .padding(.vertical, Spacing.xs / 2)
     }
 
     @ViewBuilder
     private func weekContent(weekIndex: Int) -> some View {
         let start = weekIndex * 7
         let end = min(start + 7, progress.circlesCompleted)
-        let themeColor = weekIndex < groups.count ? groups[weekIndex].themeColor : Color.primary
+        let theme = WeekTheme.forWeek(weekIndex)
 
         ForEach(start..<end, id: \.self) { lessonIndex in
             let dayInWeek = (lessonIndex % 7) + 1
@@ -93,69 +97,59 @@ struct ReviewTabView: View {
                 ?? []
 
             Section {
-                wordButtons(words: words, themeColor: themeColor)
+                wordButtons(words: words, theme: theme)
             } header: {
                 Text("Day \(dayInWeek)")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(themeColor)
+                    .font(AppFont.footnote(.semibold))
+                    .foregroundStyle(AppColor.textPrimary)
             }
         }
     }
 
-    private func wordButtons(words: [String], themeColor: Color) -> some View {
-        FlowLayout(spacing: 8) {
+    private func wordButtons(words: [String], theme: WeekTheme) -> some View {
+        FlowLayout(spacing: Spacing.s) {
             ForEach(words, id: \.self) { word in
-                Button {
+                WordChip(word: word, theme: theme, state: .reached) {
                     let def = GlossaryLoader.definition(for: word) ?? "No definition available."
                     let context = GlossaryLoader.contextSentence(for: word)
                     selectedWordDefinition = (word, def, context)
-                } label: {
-                    Text(word)
-                        .font(.subheadline.weight(.medium))
-                        .foregroundStyle(themeColor)
-                        .padding(.horizontal, 12)
-                        .padding(.vertical, 8)
-                        .background(
-                            RoundedRectangle(cornerRadius: 8)
-                                .fill(themeColor.opacity(0.15))
-                        )
                 }
-                .buttonStyle(.plain)
             }
         }
-        .padding(.vertical, 4)
+        .padding(.vertical, Spacing.xs)
     }
 
     private func wordDefinitionSheet(word: String, definition: String, contextSentence: String?) -> some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 12) {
+                VStack(alignment: .leading, spacing: Spacing.m) {
                     Text(word)
-                        .font(.title2.weight(.bold))
+                        .font(AppFont.title())
+                        .foregroundStyle(AppColor.textPrimary)
                         .textSelection(.enabled)
                     Text("Definition:")
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.caption())
+                        .foregroundStyle(AppColor.textSecondary)
                     Text(definition)
-                        .font(.body)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.body())
+                        .foregroundStyle(AppColor.textPrimary)
                         .textSelection(.enabled)
                         .frame(maxWidth: .infinity, alignment: .leading)
                     if let sentence = contextSentence, !sentence.isEmpty {
                         Text("Example Sentence:")
-                            .font(.subheadline.weight(.semibold))
-                            .foregroundStyle(.secondary)
-                            .padding(.top, 4)
+                            .font(AppFont.caption())
+                            .foregroundStyle(AppColor.textSecondary)
+                            .padding(.top, Spacing.xs)
                         Text(sentence)
-                            .font(.body)
-                            .foregroundStyle(.secondary)
+                            .font(AppFont.body())
+                            .foregroundStyle(AppColor.textPrimary)
                             .textSelection(.enabled)
                             .frame(maxWidth: .infinity, alignment: .leading)
                     }
                 }
-                .padding(24)
+                .padding(Spacing.l)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(AppColor.pageBackground)
             .navigationTitle("Definition")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -166,6 +160,7 @@ struct ReviewTabView: View {
                 }
             }
         }
+        .presentationDetents([.medium])
     }
 }
 

@@ -7,13 +7,14 @@
 
 import SwiftUI
 
+// NOTE: unused placeholder; ReviewTabView is the live Review tab.
 struct ReviewPlaceholderView: View {
     var body: some View {
         NavigationStack {
-            ContentUnavailableView(
-                "Review",
-                systemImage: "book.fill",
-                description: Text("Review content coming soon.")
+            EmptyState(
+                title: "Review",
+                systemImage: "book.closed",
+                message: "Review content coming soon."
             )
             .navigationTitle("Review")
             .navigationBarTitleDisplayMode(.inline)

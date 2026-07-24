@@ -14,7 +14,7 @@ struct MultipleChoiceQuestionView: View {
     let correctIndex: Int
     let definition: String
     let word: String?
-    let themeColor: SwiftUI.Color
+    let theme: WeekTheme
     var onAnswer: (Bool) -> Void
 
     @State private var selectedIndex: Int? = nil
@@ -25,14 +25,14 @@ struct MultipleChoiceQuestionView: View {
     private let labels = ["A", "B", "C", "D"]
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 20) {
+        VStack(alignment: .leading, spacing: Spacing.base) {
             Text(question)
-                .font(.title3.weight(.semibold))
-                .foregroundStyle(.primary)
+                .font(AppFont.headline())
+                .foregroundStyle(AppColor.textPrimary)
                 .multilineTextAlignment(.leading)
                 .fixedSize(horizontal: false, vertical: true)
 
-            VStack(spacing: 12) {
+            VStack(spacing: Spacing.m) {
                 ForEach(Array(choices.enumerated()), id: \.offset) { index, choice in
                     choiceButton(index: index, choice: choice)
                 }
@@ -43,8 +43,8 @@ struct MultipleChoiceQuestionView: View {
                     .transition(.opacity.animation(.easeIn(duration: 0.2)))
             }
         }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 16)
+        .padding(.horizontal, Spacing.base)
+        .padding(.vertical, Spacing.base)
     }
 
     @ViewBuilder
@@ -74,87 +74,64 @@ struct MultipleChoiceQuestionView: View {
                 }
             }
         } label: {
-            HStack(alignment: .center, spacing: 12) {
+            HStack(alignment: .center, spacing: Spacing.m) {
                 Text(labels[index])
-                    .font(.headline.weight(.semibold))
+                    .font(AppFont.headline())
                     .foregroundStyle(state.labelColor)
                     .frame(width: 28, height: 28)
                     .background(Circle().fill(state.labelBgColor))
                 Text(choice)
-                    .font(.body)
-                    .foregroundStyle(.primary)
+                    .font(AppFont.body())
+                    .foregroundStyle(state.choiceTextColor)
                     .multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
             }
-            .padding(.horizontal, 16)
-            .padding(.vertical, 14)
+            .padding(.horizontal, Spacing.base)
+            .padding(.vertical, Spacing.m)
             .background(
-                RoundedRectangle(cornerRadius: 12)
+                RoundedRectangle(cornerRadius: Radius.control, style: .continuous)
                     .fill(state.bgColor)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 12)
-                            .stroke(state.borderColor, lineWidth: state.borderWidth)
-                    )
             )
+            .opacity(state.opacity)
             .scaleEffect(isSelected ? pulseScale : 1.0)
         }
         .buttonStyle(.plain)
         .disabled(selectedIndex != nil)
     }
 
-    private func buttonState(for index: Int) -> (labelColor: Color, labelBgColor: Color, bgColor: Color, borderColor: Color, borderWidth: CGFloat) {
+    private func buttonState(for index: Int) -> (labelColor: Color, labelBgColor: Color, bgColor: Color, choiceTextColor: Color, opacity: Double) {
+        // Default (unanswered): theme-deep letter on a theme-tint circle, card surface.
+        let defaultState: (labelColor: Color, labelBgColor: Color, bgColor: Color, choiceTextColor: Color, opacity: Double) =
+            (theme.deep, theme.tint, AppColor.cardBackground, AppColor.textPrimary, 1.0)
         guard showingFeedback, let sel = selectedIndex else {
-            return (themeColor, themeColor.opacity(0.2), Color(.secondarySystemGroupedBackground), .clear, 0)
+            return defaultState
         }
         let correct = (index == correctIndex)
         let wrongSelected = (index == sel && !isCorrect)
         if correct {
-            return (.white, Color.green, Color.green.opacity(0.15), Color.green, 2)
+            // Correct choice: success tint fill + success text (icon still carries it).
+            return (AppColor.successText, AppColor.successTint, AppColor.successTint, AppColor.successText, 1.0)
         }
         if wrongSelected {
-            return (.white, Color.red, Color.red.opacity(0.15), Color.red, 2)
+            return (AppColor.dangerText, AppColor.dangerTint, AppColor.dangerTint, AppColor.dangerText, 1.0)
         }
-        return (themeColor, themeColor.opacity(0.2), Color(.secondarySystemGroupedBackground), .clear, 0)
+        // Non-selected choices after answering: de-emphasized.
+        return (AppColor.textTertiary, AppColor.fill, AppColor.cardBackground, AppColor.textTertiary, 0.4)
     }
 
     @ViewBuilder
     private var feedbackView: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack(spacing: 8) {
+        VStack(alignment: .leading, spacing: Spacing.m) {
+            HStack(spacing: Spacing.s) {
                 Image(systemName: isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
-                    .font(.title2)
-                    .foregroundStyle(isCorrect ? Color.green : Color.red)
+                    .font(AppFont.title())
+                    .foregroundStyle(isCorrect ? AppColor.successText : AppColor.dangerText)
                 Text(isCorrect ? "Correct!" : "Incorrect")
-                    .font(.headline)
-                    .foregroundStyle(isCorrect ? Color.green : Color.red)
+                    .font(AppFont.headline())
+                    .foregroundStyle(isCorrect ? AppColor.successText : AppColor.dangerText)
             }
 
-            if let w = word, !w.isEmpty {
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(w)
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(themeColor)
-                    Text(definition)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                }
-                .padding(12)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(
-                    RoundedRectangle(cornerRadius: 10)
-                        .fill(themeColor.opacity(0.1))
-                )
-            } else {
-                Text(definition)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .padding(12)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(
-                        RoundedRectangle(cornerRadius: 10)
-                            .fill(themeColor.opacity(0.1))
-                    )
-            }
+            definitionBox
 
             Button {
                 showingFeedback = false
@@ -162,17 +139,32 @@ struct MultipleChoiceQuestionView: View {
                 onAnswer(isCorrect)
             } label: {
                 Text("Continue")
-                    .font(.headline)
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 14)
-                    .background(
-                        RoundedRectangle(cornerRadius: 12)
-                            .fill(themeColor)
-                    )
             }
-            .padding(.top, 8)
+            .buttonStyle(PrimaryButtonStyle(fill: theme.base))
+            .padding(.top, Spacing.s)
         }
-        .padding(.top, 8)
+        .padding(.top, Spacing.s)
+    }
+
+    /// Definition callout, identical whether or not a word is present. Labels are
+    /// quieter than the content they describe (HIER-11).
+    @ViewBuilder
+    private var definitionBox: some View {
+        VStack(alignment: .leading, spacing: Spacing.xs) {
+            if let w = word, !w.isEmpty {
+                Text(w)
+                    .font(AppFont.caption())
+                    .foregroundStyle(AppColor.textSecondary)
+            }
+            Text(definition)
+                .font(AppFont.body())
+                .foregroundStyle(AppColor.textPrimary)
+        }
+        .padding(Spacing.m)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: Radius.control, style: .continuous)
+                .fill(theme.tint)
+        )
     }
 }
