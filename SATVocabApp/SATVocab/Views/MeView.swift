@@ -21,63 +21,69 @@ struct MeView: View {
             List {
                 Section("Your Progress") {
                     StreakCalendarView(completedDays: progress.completedDays, frozenDays: progress.frozenDays)
-                        .padding(.vertical, 6)
+                        .padding(.vertical, Spacing.s)
                     if progress.streakFreezes > 0 || !progress.frozenDays.isEmpty {
-                        Label("\(progress.streakFreezes) streak freeze\(progress.streakFreezes == 1 ? "" : "s") held", systemImage: "snowflake")
-                            .font(.subheadline)
-                            .foregroundStyle(.cyan)
+                        Label {
+                            Text("\(progress.streakFreezes) streak freeze\(progress.streakFreezes == 1 ? "" : "s") held")
+                        } icon: {
+                            Image(systemName: "snowflake")
+                                .foregroundStyle(AppColor.freeze)
+                        }
+                        .font(AppFont.caption())
+                        .foregroundStyle(AppColor.textSecondary)
                     }
                 }
                 Section("Mission") {
                     Text("Master 1,000 SAT vocabulary words in 25 weeks with daily audio lessons and exercises. Build a streak and earn rewards.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                 }
                 Section("About Us") {
                     Text("SAT Vocab App helps students prepare for the SAT with structured, audio-centric lessons and spaced review.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                 }
                 Section("Privacy") {
                     Text("Your progress is stored locally on your device. We do not collect or share personal data.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                 }
                 Section("Reset Progress") {
                     Text("Clear all progress: completed lessons, streak, and audio playback state. You will need to start over.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                     Button("Reset Progress", role: .destructive) {
                         showResetConfirmation = true
                     }
+                    .foregroundStyle(AppColor.danger)
                 }
                 Section("Feedback") {
                     Text("Help us improve the app. Your answers are optional but very helpful.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                     Link(destination: URL(string: "https://docs.google.com/forms/d/e/1FAIpQLSdbkTWoigl_PNarKJQsVz_tD6F9-PDhGuW4FTLI7ZOuenUIUQ/viewform?usp=sharing&ouid=112633602950733678192")!) {
                         Label("Take the feedback survey", systemImage: "square.and.pencil")
                     }
                 }
                 Section("Contact Us") {
                     Text("For support or feedback, contact us at support@satvocabapp.example.com")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                 }
 
                 // Debug mode toggle (subtle, bottom of list)
                 Section {
                     if progress.debugModeEnabled {
                         Label("Debug Mode Active", systemImage: "ladybug.fill")
-                            .font(.footnote)
-                            .foregroundStyle(.orange)
+                            .font(AppFont.footnote())
+                            .foregroundStyle(AppColor.warningText)
                     } else {
                         Button("Enable Debug Mode") {
                             debugPassword = ""
                             showDebugEntry = true
                         }
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
+                        .font(AppFont.footnote())
+                        .foregroundStyle(AppColor.textSecondary)
                     }
                 }
             }
@@ -86,16 +92,15 @@ struct MeView: View {
             // DEBUG banner pinned below the nav bar
             .safeAreaInset(edge: .top, spacing: 0) {
                 if progress.debugModeEnabled {
-                    HStack(spacing: 6) {
-                        Image(systemName: "ladybug.fill")
-                        Text("DEBUG MODE — tap any day to jump there")
-                            .fontWeight(.semibold)
+                    Banner(tint: AppColor.warningTint, textColor: AppColor.warningText) {
+                        HStack(spacing: Spacing.s) {
+                            Image(systemName: "ladybug.fill")
+                            Text("DEBUG MODE — tap any day to jump there")
+                                .fontWeight(.semibold)
+                        }
+                        .font(AppFont.caption())
+                        .frame(maxWidth: .infinity)
                     }
-                    .font(.caption)
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 6)
-                    .background(Color.orange)
                 }
             }
             .alert("Are you sure?", isPresented: $showResetConfirmation) {
@@ -136,18 +141,18 @@ private struct DebugPasswordSheet: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 24) {
-                Image(systemName: "ladybug.fill")
-                    .font(.system(size: 48))
-                    .foregroundStyle(.orange)
+            VStack(spacing: Spacing.l) {
+                HeroIcon(systemName: "ladybug.fill",
+                         size: HeroIconSize.sheet,
+                         color: AppColor.warningText)
                 Text("Developer Access")
-                    .font(.title2.bold())
+                    .font(AppFont.title())
                 SecureField("Password", text: $password)
                     .textFieldStyle(.roundedBorder)
                     .padding(.horizontal)
                     .onSubmit(onConfirm)
             }
-            .padding(.top, 40)
+            .padding(.top, Spacing.xl)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

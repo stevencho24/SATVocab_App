@@ -14,13 +14,13 @@ struct PrizeDetailSheet: View {
     var daysToCoupon: Int? = nil
     @Environment(\.dismiss) private var dismiss
 
-    private let cornerRadius: CGFloat = 14
-    private let horizontalPadding: CGFloat = 20
+    private let cornerRadius: CGFloat = Radius.card
+    private let horizontalPadding: CGFloat = Spacing.base
 
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 20) {
+                VStack(alignment: .leading, spacing: Spacing.base) {
                     if let days = daysToCoupon {
                         countdownBanner(days: days)
                     }
@@ -33,9 +33,9 @@ struct PrizeDetailSheet: View {
                     qrCodeSection
                 }
                 .padding(horizontalPadding)
-                .padding(.vertical, 20)
+                .padding(.vertical, Spacing.base)
             }
-            .background(Color(UIColor.systemGroupedBackground))
+            .background(AppColor.pageBackground)
             .navigationTitle("7-Day Streak Prize")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -48,94 +48,84 @@ struct PrizeDetailSheet: View {
     }
 
     private func countdownBanner(days: Int) -> some View {
-        HStack(spacing: 8) {
-            Image(systemName: "clock.badge.checkmark")
-                .font(.title3)
-            Text("\(days) days to coupon")
-                .font(.subheadline.weight(.semibold))
+        Banner(tint: AppColor.prizeTint, textColor: AppColor.prizeDeep) {
+            HStack(spacing: Spacing.s) {
+                Image(systemName: "clock.badge.checkmark")
+                    .font(AppFont.headline())
+                Text("\(days) days to coupon")
+                    .font(AppFont.footnote(.semibold))
+            }
+            .frame(maxWidth: .infinity)
         }
-        .foregroundStyle(.white)
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 12)
-        .background(
-            RoundedRectangle(cornerRadius: cornerRadius)
-                .fill(Color.orange)
-        )
     }
 
     private func couponImageSection(systemName: String) -> some View {
-        Image(systemName: systemName)
-            .font(.system(size: 72))
-            .foregroundStyle(.secondary)
+        HeroIcon(systemName: systemName,
+                 size: HeroIconSize.screen,
+                 color: AppColor.prizeDeep,
+                 circleFill: AppColor.prizeTint)
             .frame(maxWidth: .infinity)
-            .padding(.vertical, 24)
+            .padding(.vertical, Spacing.l)
             .background(
-                RoundedRectangle(cornerRadius: cornerRadius)
-                    .fill(Color(UIColor.secondarySystemGroupedBackground))
+                RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+                    .fill(AppColor.cardBackground)
             )
     }
 
     private var storeInfoSection: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(alignment: .leading, spacing: Spacing.m) {
             Text(prize.storeName)
-                .font(.title2.weight(.bold))
-                .foregroundStyle(.primary)
+                .font(AppFont.title())
+                .foregroundStyle(AppColor.textPrimary)
 
             Label(prize.discountAmount, systemImage: "tag.fill")
-                .font(.headline)
-                .foregroundStyle(.green)
+                .font(AppFont.headline())
+                .foregroundStyle(AppColor.successText)
 
-            HStack(alignment: .top, spacing: 6) {
+            HStack(alignment: .top, spacing: Spacing.s) {
                 Image(systemName: "mappin.circle.fill")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
                 Text(prize.location)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
             }
 
-            HStack(alignment: .top, spacing: 6) {
+            HStack(alignment: .top, spacing: Spacing.s) {
                 Image(systemName: "calendar")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
                 Text("Expires \(prize.expirationDate)")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
             }
         }
-        .padding(20)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(
-            RoundedRectangle(cornerRadius: cornerRadius)
-                .fill(Color(UIColor.secondarySystemGroupedBackground))
-        )
+        .cardStyle()
     }
 
     private var qrCodeSection: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: Spacing.s) {
             Text("Show this QR code at the store")
-                .font(.subheadline.weight(.medium))
-                .foregroundStyle(.secondary)
+                .font(AppFont.footnote(.semibold))
+                .foregroundStyle(AppColor.textSecondary)
 
-            RoundedRectangle(cornerRadius: 12)
+            RoundedRectangle(cornerRadius: Radius.control, style: .continuous)
                 .fill(Color.white)
                 .frame(height: 180)
                 .overlay {
                     Text(prize.qrCodeData)
-                        .font(.caption)
+                        .font(AppFont.caption())
                         .multilineTextAlignment(.center)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(AppColor.textSecondary)
                 }
                 .overlay(
-                    RoundedRectangle(cornerRadius: 12)
-                        .stroke(Color(UIColor.separator), lineWidth: 1)
+                    RoundedRectangle(cornerRadius: Radius.control, style: .continuous)
+                        .stroke(AppColor.hairline, lineWidth: 1)
                 )
         }
-        .padding(20)
-        .background(
-            RoundedRectangle(cornerRadius: cornerRadius)
-                .fill(Color(UIColor.secondarySystemGroupedBackground))
-        )
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle()
     }
 }
 

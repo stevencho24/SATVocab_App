@@ -19,32 +19,31 @@ struct PrizesTabView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
+                VStack(alignment: .leading, spacing: Spacing.l) {
                     // Next Prize — one block, centered at top
                     Section {
-                        VStack(spacing: 8) {
+                        VStack(spacing: Spacing.s) {
                             nextPrizeBlock(prize: progress.nextPrize)
-                            Text("\(progress.daysToCoupon) days to coupon")
-                                .font(.subheadline)
-                                .foregroundStyle(.orange)
                         }
                         .frame(maxWidth: .infinity)
                     } header: {
                         Text("Next Prize")
-                            .font(.headline)
-                            .frame(maxWidth: .infinity)
+                            .font(AppFont.caption(.semibold))
+                            .tracking(0.5)
+                            .foregroundStyle(AppColor.textSecondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
 
                     // Earned Prizes — grid in two columns
                     Section {
                         if earnedPrizes.isEmpty {
-                            Text("No prizes earned yet. Complete a 7-day streak to earn your first prize!")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                                .frame(maxWidth: .infinity)
-                                .padding(.vertical, 20)
+                            EmptyState(
+                                title: "No prizes earned yet",
+                                systemImage: "gift",
+                                message: "Complete a 7-day streak to earn your first prize!"
+                            )
                         } else {
-                            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 16) {
+                            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: Spacing.base) {
                                 ForEach(earnedPrizes) { entry in
                                     earnedPrizeBlock(entry: entry)
                                 }
@@ -52,110 +51,90 @@ struct PrizesTabView: View {
                         }
                     } header: {
                         Text("Earned Prizes")
-                            .font(.headline)
+                            .font(AppFont.caption(.semibold))
+                            .tracking(0.5)
+                            .foregroundStyle(AppColor.textSecondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
                 }
-                .padding(20)
+                .padding(Spacing.base)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(AppColor.pageBackground)
             .navigationTitle("Prizes")
             .navigationBarTitleDisplayMode(.inline)
-            .overlay {
+            .sheet(isPresented: Binding(
+                get: { qrPopupPrize != nil },
+                set: { if !$0 { qrPopupPrize = nil } }
+            )) {
                 if let prize = qrPopupPrize {
-                    qrPopupOverlay(prize: prize)
+                    PrizeDetailSheet(prize: prize)
                 }
             }
         }
     }
 
     private func nextPrizeBlock(prize: PrizeInfo) -> some View {
-        VStack(spacing: 12) {
-            RoundedRectangle(cornerRadius: 12)
-                .fill(Color(.tertiarySystemFill))
+        VStack(alignment: .leading, spacing: Spacing.m) {
+            RoundedRectangle(cornerRadius: Radius.control, style: .continuous)
+                .fill(AppColor.fill)
                 .frame(height: 120)
                 .overlay {
-                    Image(systemName: "gift.fill")
-                        .font(.system(size: 44))
-                        .foregroundStyle(.secondary)
+                    HeroIcon(systemName: "gift.fill",
+                             size: HeroIconSize.sheet,
+                             color: AppColor.prizeDeep)
                 }
+            Text("\(progress.daysToCoupon) days to coupon")
+                .font(AppFont.caption(.semibold))
+                .foregroundStyle(AppColor.prizeDeep)
+                .padding(.vertical, Spacing.xs)
+                .padding(.horizontal, Spacing.s)
+                .background(AppColor.prizeTint, in: Capsule())
             Text(prize.storeName)
-                .font(.headline)
+                .font(AppFont.headline())
+                .foregroundStyle(AppColor.textPrimary)
             Text("Discount: \(prize.discountAmount)")
-                .font(.subheadline)
-                .foregroundStyle(.green)
+                .font(AppFont.footnote())
+                .foregroundStyle(AppColor.successText)
             Text("Expires: \(prize.expirationDate)")
-                .font(.caption)
-                .foregroundStyle(.secondary)
+                .font(AppFont.caption())
+                .foregroundStyle(AppColor.textSecondary)
         }
-        .padding(16)
-        .background(
-            RoundedRectangle(cornerRadius: 16)
-                .fill(Color(.secondarySystemGroupedBackground))
-        )
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle()
         .frame(maxWidth: 320)
     }
 
     private func earnedPrizeBlock(entry: EarnedPrizeEntry) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            RoundedRectangle(cornerRadius: 10)
-                .fill(Color(.tertiarySystemFill))
-                .frame(height: 80)
-                .overlay {
-                    Image(systemName: "ticket.fill")
-                        .font(.title)
-                        .foregroundStyle(.secondary)
-                }
-            Text(entry.prize.storeName)
-                .font(.subheadline.weight(.semibold))
-            Text("Earned: \(entry.dateEarned)")
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-            Text("Expires: \(entry.prize.expirationDate)")
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-            Button {
-                qrPopupPrize = entry.prize
-            } label: {
-                Text("For discount, show store this QR code!")
-                    .font(.caption)
-            }
-        }
-        .padding(12)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(
-            RoundedRectangle(cornerRadius: 12)
-                .fill(Color(.secondarySystemGroupedBackground))
-        )
-    }
-
-    private func qrPopupOverlay(prize: PrizeInfo) -> some View {
-        ZStack {
-            Color.black.opacity(0.4)
-                .ignoresSafeArea()
-                .onTapGesture { qrPopupPrize = nil }
-            VStack(spacing: 16) {
-                Text("Show this QR code at the store")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                RoundedRectangle(cornerRadius: 12)
-                    .fill(Color.white)
-                    .frame(width: 160, height: 160)
+        Button {
+            qrPopupPrize = entry.prize
+        } label: {
+            VStack(alignment: .leading, spacing: Spacing.s) {
+                RoundedRectangle(cornerRadius: Radius.chip, style: .continuous)
+                    .fill(AppColor.fill)
+                    .frame(height: 80)
                     .overlay {
-                        Text(prize.qrCodeData)
-                            .font(.caption2)
-                            .multilineTextAlignment(.center)
+                        Image(systemName: "ticket.fill")
+                            .font(AppFont.title())
+                            .foregroundStyle(AppColor.prizeDeep)
                     }
-                Button("Done") {
-                    qrPopupPrize = nil
-                }
-                .buttonStyle(.borderedProminent)
+                Text(entry.prize.storeName)
+                    .font(AppFont.footnote(.semibold))
+                    .foregroundStyle(AppColor.textPrimary)
+                Text("Earned: \(entry.dateEarned)")
+                    .font(AppFont.caption())
+                    .foregroundStyle(AppColor.textSecondary)
+                Text("Expires: \(entry.prize.expirationDate)")
+                    .font(AppFont.caption())
+                    .foregroundStyle(AppColor.textSecondary)
+                Text("For discount, show store this QR code!")
+                    .font(AppFont.caption(.semibold))
+                    .foregroundStyle(AppColor.prizeDeep)
+                    .multilineTextAlignment(.leading)
             }
-            .padding(24)
-            .background(
-                RoundedRectangle(cornerRadius: 20)
-                    .fill(Color(.systemBackground))
-            )
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .cardStyle(padding: Spacing.m)
         }
+        .buttonStyle(.plain)
     }
 }
 

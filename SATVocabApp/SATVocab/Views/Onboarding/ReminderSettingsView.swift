@@ -15,15 +15,16 @@ struct ReminderWindowsEditor: View {
     @ObservedObject var preferences: ReminderPreferences
 
     var body: some View {
-        VStack(spacing: 12) {
+        VStack(spacing: Spacing.m) {
             ForEach($preferences.windows) { $window in
                 HStack {
                     Toggle(isOn: $window.enabled) {
                         Text(window.label)
-                            .font(.subheadline.weight(.semibold))
+                            .font(AppFont.footnote(.semibold))
+                            .foregroundStyle(window.enabled ? AppColor.textPrimary : AppColor.textSecondary)
                     }
                     .toggleStyle(.switch)
-                    .tint(.blue)
+                    .tint(AppColor.brand)
 
                     DatePicker(
                         "",
@@ -44,17 +45,17 @@ struct ReminderWindowsEditor: View {
                     )
                     .labelsHidden()
                     .disabled(!window.enabled)
-                    .opacity(window.enabled ? 1 : 0.4)
                 }
-                .padding(.horizontal, 14)
-                .padding(.vertical, 8)
-                .background(RoundedRectangle(cornerRadius: 12).fill(Color(.secondarySystemGroupedBackground)))
+                .opacity(window.enabled ? 1 : 0.4)
+                .padding(.horizontal, Spacing.m)
+                .padding(.vertical, Spacing.s)
+                .background(RoundedRectangle(cornerRadius: Radius.control, style: .continuous).fill(AppColor.cardBackground))
             }
 
             ForEach(preferences.overlapWarnings, id: \.self) { warning in
                 Label(warning, systemImage: "exclamationmark.triangle.fill")
-                    .font(.caption)
-                    .foregroundStyle(.orange)
+                    .font(AppFont.caption())
+                    .foregroundStyle(AppColor.warningText)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
         }
@@ -77,8 +78,8 @@ struct ReminderSettingsView: View {
             }
             Section {
                 Text("Reminders stop for the day once you finish your lesson. Windows under \(ReminderPreferences.coalesceGapMinutes) minutes apart are merged.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
             }
             Section("Demo") {
                 Button {
