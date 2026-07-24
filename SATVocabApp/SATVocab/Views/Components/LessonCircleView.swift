@@ -65,7 +65,7 @@ struct LessonCircleView: View {
         switch state {
         case .completed: return theme.light
         case .current: return theme.base
-        case .upcoming: return Palette.grey100
+        case .upcoming: return AppColor.mutedSurface
         }
     }
 

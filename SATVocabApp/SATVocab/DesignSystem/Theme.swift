@@ -93,11 +93,14 @@ enum Palette {
 // MARK: - Semantic color tokens (the app-facing API)
 
 enum AppColor {
-    // Brand / primary action
+    // Brand / primary action.
+    // `brand` (the solid button/active fill) stays fixed — a saturated 500 reads
+    // on both light and dark surfaces. The tint/deep pair flips for dark mode:
+    // light = pale bg + dark text, dark = dark bg + bright text (COLOR-10).
     static let brand = Palette.green500
-    static let brandDeep = Palette.green700
-    static let brandTint = Palette.green050
-    static let brandLight = Palette.green100
+    static let brandDeep = Color.adaptive(light: 0x207227, dark: 0x8AD08E)
+    static let brandTint = Color.adaptive(light: 0xE3F9E5, dark: 0x14351C)
+    static let brandLight = Color.adaptive(light: 0xC1EAC5, dark: 0x1F5029)
 
     // Text — exactly three (HIER-4), adaptive for dark mode
     static let textPrimary = Color.adaptive(light: 0x222222, dark: 0xF2F3F5)
@@ -109,26 +112,29 @@ enum AppColor {
     static let pageBackground = Color(.systemGroupedBackground)
     static let cardBackground = Color(.secondarySystemGroupedBackground)
     static let barBackground = Color(.systemBackground)
-    static let fill = Color(.tertiarySystemFill)
+    static let fill = Color(.tertiarySystemFill)      // thin tracks (progress, waveform)
+    static let mutedSurface = Color(.systemFill)       // neutral disc/pill (locked circle, dots)
     static let hairline = Color(.separator)
 
-    // Semantic states (tinted-bg + deep-text pattern, COLOR-10 "flip the contrast")
-    static let successTint = Palette.green050
-    static let successText = Palette.green700
-    static let dangerTint = Palette.red050
-    static let dangerText = Palette.red700
-    static let danger = Palette.red500          // destructive text / solid
+    // Semantic states (tinted-bg + deep-text pattern, COLOR-10 "flip the contrast").
+    // Tints and their text pairs are adaptive so a "success" chip is a dark green
+    // on dark backgrounds, not a glaring near-white block.
+    static let successTint = Color.adaptive(light: 0xE3F9E5, dark: 0x14351C)
+    static let successText = Color.adaptive(light: 0x207227, dark: 0x8AD08E)
+    static let dangerTint = Color.adaptive(light: 0xFFEEEE, dark: 0x3A1414)
+    static let dangerText = Color.adaptive(light: 0x911111, dark: 0xF29B9B)
+    static let danger = Color.adaptive(light: 0xBA2525, dark: 0xE66A6A) // destructive text / solid
 
-    static let streak = Palette.yellow500       // flame, streak fill
+    static let streak = Palette.yellow500       // flame, streak fill (reads on both modes)
     static let streakBright = Palette.yellow400 // on dark / on-color surfaces
-    static let streakDeep = Palette.yellow700
+    static let streakDeep = Color.adaptive(light: 0xA27C1A, dark: 0xF7D070)
 
     static let prize = Palette.purple500
-    static let prizeTint = Palette.purple050
-    static let prizeDeep = Palette.purple700
+    static let prizeTint = Color.adaptive(light: 0xEAE2F8, dark: 0x281748)
+    static let prizeDeep = Color.adaptive(light: 0x421987, dark: 0xC0A9E6)
 
-    static let warningTint = Palette.yellow050
-    static let warningText = Palette.yellow700
+    static let warningTint = Color.adaptive(light: 0xFFFAEB, dark: 0x3A2E0C)
+    static let warningText = Color.adaptive(light: 0xA27C1A, dark: 0xF7D070)
 
     static let freeze = Color(hex: 0x2BB0C4)    // single streak-freeze token
 }
@@ -144,16 +150,33 @@ struct WeekTheme {
     let deep: Color   // 700 — text / icons on tint (COLOR-5)
 
     // Five hues, all saturated enough that white content is legible on `base`.
-    static let green = WeekTheme(tint: Color(hex: 0xE3F9E5), light: Color(hex: 0xC1EAC5),
-                                 base: Color(hex: 0x3F9142), deep: Color(hex: 0x207227))
-    static let blue = WeekTheme(tint: Color(hex: 0xE6F6FF), light: Color(hex: 0xB6E0FE),
-                                base: Color(hex: 0x2680C2), deep: Color(hex: 0x10559A))
-    static let purple = WeekTheme(tint: Color(hex: 0xEAE2F8), light: Color(hex: 0xCFBCF2),
-                                  base: Color(hex: 0x653CAD), deep: Color(hex: 0x421987))
-    static let teal = WeekTheme(tint: Color(hex: 0xE0FCFF), light: Color(hex: 0xBEF8FD),
-                                base: Color(hex: 0x0E7C86), deep: Color(hex: 0x05606E))
-    static let amber = WeekTheme(tint: Color(hex: 0xFEECDC), light: Color(hex: 0xFAD4B8),
-                                 base: Color(hex: 0xC85D21), deep: Color(hex: 0x8A3B12))
+    // `base` is fixed (works on both appearances); `tint`/`light`/`deep` adapt so
+    // in dark mode a themed chip/hero becomes a dark hue with bright text.
+    static let green = WeekTheme(
+        tint: .adaptive(light: 0xE3F9E5, dark: 0x14351C),
+        light: .adaptive(light: 0xC1EAC5, dark: 0x1F5029),
+        base: Color(hex: 0x3F9142),
+        deep: .adaptive(light: 0x207227, dark: 0x8AD08E))
+    static let blue = WeekTheme(
+        tint: .adaptive(light: 0xE6F6FF, dark: 0x0C2A3F),
+        light: .adaptive(light: 0xB6E0FE, dark: 0x14405E),
+        base: Color(hex: 0x2680C2),
+        deep: .adaptive(light: 0x10559A, dark: 0x8CC8F0))
+    static let purple = WeekTheme(
+        tint: .adaptive(light: 0xEAE2F8, dark: 0x281748),
+        light: .adaptive(light: 0xCFBCF2, dark: 0x3A2266),
+        base: Color(hex: 0x653CAD),
+        deep: .adaptive(light: 0x421987, dark: 0xC0A9E6))
+    static let teal = WeekTheme(
+        tint: .adaptive(light: 0xE0FCFF, dark: 0x08282C),
+        light: .adaptive(light: 0xBEF8FD, dark: 0x0F3C42),
+        base: Color(hex: 0x0E7C86),
+        deep: .adaptive(light: 0x05606E, dark: 0x86DEE4))
+    static let amber = WeekTheme(
+        tint: .adaptive(light: 0xFEECDC, dark: 0x3A1D0C),
+        light: .adaptive(light: 0xFAD4B8, dark: 0x5A2E13),
+        base: Color(hex: 0xC85D21),
+        deep: .adaptive(light: 0x8A3B12, dark: 0xF2AE7D))
 
     static let ramps: [WeekTheme] = [green, blue, purple, teal, amber]
 

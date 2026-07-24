@@ -38,6 +38,9 @@ struct ShareCardView: View {
     static func renderImage(achievement: Achievement) -> UIImage? {
         let card = ShareCardView(achievement: achievement)
             .frame(width: cardSize.width, height: cardSize.height)
+            // The card is a fixed keepsake artifact — always render it light so it
+            // looks identical regardless of the sender's system appearance.
+            .environment(\.colorScheme, .light)
         let renderer = ImageRenderer(content: card)
         renderer.scale = 3
         renderer.isOpaque = false
@@ -140,13 +143,20 @@ struct ShareCardView: View {
             if achievement.streakCount > 0 {
                 VStack {
                     HStack {
-                        Text("SAT VOCAB ✦")
-                            .font(.caption2.weight(.heavy))
-                            .tracking(1.5)
-                            .foregroundStyle(.white)
-                            .padding(.horizontal, 10)
-                            .padding(.vertical, 5)
-                            .background(Capsule().fill(.black.opacity(0.35)))
+                        HStack(spacing: 5) {
+                            Image("AppLogo")
+                                .resizable()
+                                .scaledToFit()
+                                .frame(width: 16, height: 16)
+                                .clipShape(RoundedRectangle(cornerRadius: 3.5, style: .continuous))
+                            Text("SAT VOCAB")
+                                .font(.caption2.weight(.heavy))
+                                .tracking(1.5)
+                                .foregroundStyle(.white)
+                        }
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 5)
+                        .background(Capsule().fill(.black.opacity(0.35)))
                         Spacer()
                     }
                     .padding(12)
@@ -232,7 +242,12 @@ struct ShareCardView: View {
                     .font(.system(.title2, design: .rounded).weight(.bold))
                     .foregroundStyle(achievement.themeColor)
             } else {
-                Text("SAT VOCAB ✦")
+                Image("AppLogo")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 26, height: 26)
+                    .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
+                Text("SAT VOCAB")
                     .font(.system(.title3, design: .rounded).weight(.bold))
                     .tracking(1.5)
                     .foregroundStyle(achievement.themeColor)

@@ -53,8 +53,8 @@ struct OnboardingFlowView: View {
 
     private func dotColor(for i: Int) -> Color {
         if i == step { return AppColor.brand }
-        if i < step { return Palette.green200 }
-        return Palette.grey200
+        if i < step { return AppColor.brandLight }
+        return AppColor.mutedSurface
     }
 
     private var footerButton: some View {
@@ -78,11 +78,26 @@ struct OnboardingFlowView: View {
     // MARK: - Steps
 
     private var welcomeStep: some View {
-        stepLayout(
-            icon: "graduationcap.fill",
-            title: "1,000 SAT words.\n25 weeks.",
-            body: "One short audio lesson and a quick exercise set every day — about 20 minutes. Show up daily, keep your streak, earn real rewards."
-        )
+        VStack(spacing: Spacing.base) {
+            Spacer()
+            Image("AppLogo")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 96, height: 96)
+                .clipShape(RoundedRectangle(cornerRadius: 21, style: .continuous))
+                .elevation(.raised)
+                .accessibilityLabel("SAT Vocab")
+            Text("1,000 SAT words.\n25 weeks.")
+                .font(AppFont.title())
+                .multilineTextAlignment(.center)
+            Text("One short audio lesson and a quick exercise set every day — about 20 minutes. Show up daily, keep your streak, earn real rewards.")
+                .font(AppFont.body())
+                .foregroundStyle(AppColor.textSecondary)
+                .multilineTextAlignment(.center)
+                .padding(.horizontal, Spacing.s)
+            Spacer()
+        }
+        .padding(.horizontal, Spacing.l)
     }
 
     private var rhythmStep: some View {

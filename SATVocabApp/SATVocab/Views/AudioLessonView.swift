@@ -113,7 +113,7 @@ struct AudioLessonView: View {
                         HStack(spacing: waveformSpacing) {
                             ForEach(0..<barCount, id: \.self) { i in
                                 RoundedRectangle(cornerRadius: 1)
-                                    .fill(i < Int(progress * Double(barCount)) ? group.theme.base : Palette.grey200)
+                                    .fill(i < Int(progress * Double(barCount)) ? group.theme.base : AppColor.fill)
                                     .frame(width: barWidth, height: CGFloat([18, 24, 20, 28, 14, 26, 18, 22, 28, 16][i % 10]))
                             }
                         }
