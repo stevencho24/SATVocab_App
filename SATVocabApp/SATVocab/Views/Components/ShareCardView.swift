@@ -58,6 +58,13 @@ struct ShareCardView: View {
         }
         .frame(width: Self.cardSize.width, height: Self.cardSize.height)
         .background(RoundedRectangle(cornerRadius: 26).fill(.white))
+        // Hairline edge so the white card keeps its shape on light backgrounds
+        // (iMessage light mode) where a shadow can't render past the transparent
+        // corners of the exported PNG.
+        .overlay(
+            RoundedRectangle(cornerRadius: 26)
+                .strokeBorder(Color.black.opacity(0.08), lineWidth: 1)
+        )
         .clipShape(RoundedRectangle(cornerRadius: 26))
     }
 
@@ -113,33 +120,43 @@ struct ShareCardView: View {
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(achievement.headline)
-                    .font(.system(size: 54, weight: .heavy, design: .rounded))
+                    // Stable ladder: large, but wraps to two lines and only mildly
+                    // scales, so every card's headline stays visually consistent
+                    // instead of ranging ~19–54pt with the old 0.35 scale factor.
+                    .font(.system(size: 40, weight: .heavy, design: .rounded))
                     .foregroundStyle(.white)
-                    .minimumScaleFactor(0.35)
-                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
                 Text(achievement.subtitle)
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.92))
             }
             .padding(16)
 
-            VStack {
-                HStack {
-                    Text("SAT VOCAB ✦")
-                        .font(.caption2.weight(.heavy))
-                        .tracking(1.5)
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 10)
-                        .padding(.vertical, 5)
-                        .background(Capsule().fill(.black.opacity(0.35)))
+            // Corner wordmark — shown only when the streak band is NOT already
+            // carrying the brand (streakCount == 0), so "SAT VOCAB ✦" never
+            // appears twice on one card.
+            if achievement.streakCount > 0 {
+                VStack {
+                    HStack {
+                        Text("SAT VOCAB ✦")
+                            .font(.caption2.weight(.heavy))
+                            .tracking(1.5)
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 5)
+                            .background(Capsule().fill(.black.opacity(0.35)))
+                        Spacer()
+                    }
+                    .padding(12)
                     Spacer()
                 }
-                .padding(12)
-                Spacer()
             }
         }
         .frame(width: 336, height: 442)
-        .clipShape(RoundedRectangle(cornerRadius: 18))
+        // Concentric with the 26pt outer card minus the 12pt inset.
+        .clipShape(RoundedRectangle(cornerRadius: 14))
         .padding(.top, 12)
         .padding(.horizontal, 12)
     }
@@ -210,7 +227,7 @@ struct ShareCardView: View {
             if achievement.streakCount > 0 {
                 Image(systemName: "flame.fill")
                     .font(.title2)
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(Palette.yellow600)
                 Text("\(achievement.streakCount)-day streak")
                     .font(.system(.title2, design: .rounded).weight(.bold))
                     .foregroundStyle(achievement.themeColor)

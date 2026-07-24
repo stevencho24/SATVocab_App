@@ -66,11 +66,12 @@ struct AchievementCelebrationView: View {
                         Image(systemName: "xmark")
                             .font(.headline.weight(.bold))
                             .foregroundStyle(.white)
-                            .padding(12)
+                            .frame(width: 44, height: 44)
                             .background(Circle().fill(.white.opacity(0.22)))
+                            .contentShape(Circle())
                     }
                 }
-                .padding(.horizontal, 20)
+                .padding(.horizontal, Spacing.base)
                 Spacer()
             }
         }
@@ -94,27 +95,29 @@ struct AchievementCelebrationView: View {
                     item: ShareCardImage(image: rendered),
                     preview: SharePreview(achievement.headline, image: Image(uiImage: rendered))
                 ) {
+                    // Primary CTA: white fill on the colored gradient is the
+                    // highest-contrast treatment; themeColor is always deep enough
+                    // for legible label text now.
                     Label("Share", systemImage: "square.and.arrow.up")
-                        .font(.headline)
+                        .font(AppFont.headline(.bold))
                         .foregroundStyle(achievement.themeColor)
                         .frame(maxWidth: .infinity)
-                        .padding(.vertical, 15)
-                        .background(RoundedRectangle(cornerRadius: 16).fill(.white))
+                        .padding(.vertical, Spacing.base)
+                        .background(RoundedRectangle(cornerRadius: Radius.control, style: .continuous).fill(.white))
                 }
 
                 if InstagramStoryShare.isAvailable {
                     Button {
                         InstagramStoryShare.shareSticker(rendered, themeColor: achievement.themeColor)
                     } label: {
+                        // Secondary: translucent white fill reads on a busy confetti
+                        // background better than a thin stroke (FINISH-6 / HIER-16).
                         Label("Share to Instagram Story", systemImage: "camera.circle.fill")
-                            .font(.headline)
+                            .font(AppFont.headline())
                             .foregroundStyle(.white)
                             .frame(maxWidth: .infinity)
-                            .padding(.vertical, 15)
-                            .background(
-                                RoundedRectangle(cornerRadius: 16)
-                                    .strokeBorder(.white.opacity(0.85), lineWidth: 1.5)
-                            )
+                            .padding(.vertical, Spacing.base)
+                            .background(RoundedRectangle(cornerRadius: Radius.control, style: .continuous).fill(.white.opacity(0.18)))
                     }
                 }
             }
@@ -140,7 +143,9 @@ private struct ConfettiView: View {
     private let pieces: [Piece]
 
     init(baseColor: Color) {
-        colors = [baseColor, .pink, .yellow, .mint, .white, .orange]
+        // Fixed bright, high-contrast set so confetti stays visible on ANY theme
+        // band (the old .mint/.pink vanished on matching gradients).
+        colors = [baseColor, .white, Palette.yellow400, Palette.purple100, Palette.green200, Palette.red100]
         pieces = (0..<70).map { _ in
             Piece(
                 x: .random(in: 0...1),

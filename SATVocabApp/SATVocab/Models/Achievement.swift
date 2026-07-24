@@ -69,7 +69,7 @@ struct Achievement {
             headline: "\(days)-DAY STREAK",
             subtitle: "Showed up every single day",
             streakCount: 0,
-            themeColor: .orange,
+            themeColor: WeekTheme.amber.base,
             artwork: .emblem(systemName: "flame.fill")
         )
     }
@@ -80,7 +80,7 @@ struct Achievement {
             headline: "COUPON UNLOCKED",
             subtitle: "7 straight days — treat earned",
             streakCount: streakCount,
-            themeColor: .orange,
+            themeColor: AppColor.prize,
             artwork: .emblem(systemName: "gift.fill")
         )
     }
@@ -90,7 +90,7 @@ struct Achievement {
             headline: "\(words) WORDS",
             subtitle: "SAT vocabulary mastered",
             streakCount: streakCount,
-            themeColor: .purple,
+            themeColor: Palette.purple500,
             artwork: .emblem(systemName: "text.book.closed.fill")
         )
     }
@@ -100,7 +100,7 @@ struct Achievement {
             headline: "1,000 WORDS",
             subtitle: "25 weeks · the whole curriculum",
             streakCount: streakCount,
-            themeColor: .indigo,
+            themeColor: WeekTheme.blue.deep,
             artwork: .emblem(systemName: "graduationcap.fill")
         )
     }
@@ -113,7 +113,7 @@ struct Achievement {
             headline: "\(dayCount) DAYS",
             subtitle: month.formatted(.dateTime.month(.wide)) + " on the grind",
             streakCount: streakCount,
-            themeColor: .mint,
+            themeColor: WeekTheme.teal.base,
             artwork: .calendar(completedDays: completedDays, month: month)
         )
     }
