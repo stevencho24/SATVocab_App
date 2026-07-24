@@ -1,3 +1,10 @@
 # Lesson audio — keep locally; too large for GitHub (install separately or use LFS later)
 *.wav
 old_audio_lessons/
+
+# Xcode / build artifacts
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store

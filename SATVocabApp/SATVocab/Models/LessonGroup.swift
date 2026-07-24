@@ -20,7 +20,10 @@ struct LessonGroup: Identifiable {
     let name: String
     /// Same as name; used for soft-edge tab (current topic).
     let topicName: String
-    let themeColor: Color
+    /// This week's color identity (tint/light/base/deep ramp).
+    let theme: WeekTheme
+    /// Backward-compatible solid accent; prefer `theme.tint`/`.deep` at call sites.
+    var themeColor: Color { theme.base }
     /// SF Symbol shown next to the week title row.
     let imageName: String
     /// True for weeks 5, 10, 15, 20, 25.
@@ -73,16 +76,6 @@ struct LessonGroup: Identifiable {
         let circlesPerGroup = 7
         let groupCount = (totalLessons + circlesPerGroup - 1) / circlesPerGroup
 
-        let themeColors: [Color] = [
-            .green, .blue, .orange, .purple, .pink,
-            .mint, .teal, .indigo, .cyan, .brown,
-            .green.opacity(0.8), .blue.opacity(0.8), .orange.opacity(0.8),
-            .purple.opacity(0.8), .pink.opacity(0.8), .mint.opacity(0.8),
-            .teal.opacity(0.8), .indigo.opacity(0.8), .cyan.opacity(0.8),
-            .brown.opacity(0.8), .green.opacity(0.7), .blue.opacity(0.7),
-            .orange.opacity(0.7), .purple.opacity(0.7), .pink.opacity(0.7),
-        ]
-
         // Track how many content weeks and review weeks we've seen so far.
         var contentIndex = 0
         var reviewIndex = 0
@@ -113,7 +106,7 @@ struct LessonGroup: Identifiable {
                 id: groupIndex,
                 name: name,
                 topicName: name,
-                themeColor: themeColors[groupIndex % themeColors.count],
+                theme: WeekTheme.forWeek(groupIndex),
                 imageName: icon,
                 isReviewWeek: isReview,
                 lessonIds: Array(start..<end)
