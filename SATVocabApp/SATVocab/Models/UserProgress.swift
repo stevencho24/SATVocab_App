@@ -21,6 +21,8 @@ private let kCompletedDays = "UserProgress.completedDays"
 private let kLongestStreak = "UserProgress.longestStreak"
 private let kStreakFreezes = "UserProgress.streakFreezes"
 private let kFrozenDays = "UserProgress.frozenDays"
+private let kConsecutiveDays = "UserProgress.consecutiveDays"
+private let kFreezeWeeksGranted = "UserProgress.freezeWeeksGranted"
 
 /// Screen user was on when app went to background; used to resume on .active.
 enum ResumeScreen: String, Codable {
@@ -66,12 +68,25 @@ final class UserProgress: ObservableObject {
     /// Longest run of consecutive completion days ever (uncapped, unlike streakCount).
     @Published var longestStreak: Int
 
-    /// Streak freezes held. SKELETON: earning/buying is not designed yet —
-    /// the demo gallery grants them. Consumed automatically in completeLesson.
+    /// Streak freezes held. Earned automatically (see freeze economy below) and
+    /// consumed automatically in completeLesson to cover missed days.
     @Published var streakFreezes: Int
 
     /// Missed days that a freeze covered (shown as ❄️ on the calendar).
     @Published var frozenDays: Set<Date>
+
+    // MARK: - Freeze economy (Steven's PR#1 feedback)
+    // Start with 0 freezes; earn +2 on the first 7-day streak, then +1 for every
+    // additional week the run survives (weeks 1–2 are peak streak-death per Duolingo).
+    // `streakCount` caps at 7 for the weekly-coupon display, so it can't tell week 2
+    // from week 1 — we track an uncapped, freeze-aware run counter for grants.
+
+    /// Uncapped consecutive-day run (freeze-aware), parallel to `streakCount`.
+    private var consecutiveDays: Int
+    /// Highest week milestone (run / 7) we've already granted freezes for; reset when the run breaks.
+    private var freezeWeeksGranted: Int
+    /// Freezes granted for a run reaching `week` weeks: 2 for the first week, 1 thereafter.
+    private func freezeGrant(forWeek week: Int) -> Int { week == 1 ? 2 : 1 }
 
     /// Next prize (shared with homepage popup and Prizes tab).
     var nextPrize: PrizeInfo { PrizeInfo.sample }
@@ -115,6 +130,11 @@ final class UserProgress: ObservableObject {
         self.streakFreezes = UserDefaults.standard.object(forKey: kStreakFreezes) as? Int ?? 0
         let frozenIntervals = UserDefaults.standard.array(forKey: kFrozenDays) as? [TimeInterval] ?? []
         self.frozenDays = Set(frozenIntervals.map { Date(timeIntervalSinceReferenceDate: $0) })
+        // Freeze-economy counters. Backfill an unset run from the (capped) streak so
+        // existing progress isn't penalized; grants haven't been given retroactively.
+        self.consecutiveDays = UserDefaults.standard.object(forKey: kConsecutiveDays) as? Int
+            ?? (UserDefaults.standard.object(forKey: kStreakCount) as? Int ?? 0)
+        self.freezeWeeksGranted = UserDefaults.standard.object(forKey: kFreezeWeeksGranted) as? Int ?? 0
     }
 
     /// Debug only: instantly mark all days up to and including `index` as complete.
@@ -133,19 +153,38 @@ final class UserProgress: ObservableObject {
                 // Same day: don't increment streak
             } else if let yesterday = cal.date(byAdding: .day, value: -1, to: today), cal.isDate(last, inSameDayAs: yesterday) {
                 streakCount = min(7, streakCount + 1)
+                consecutiveDays += 1
             } else if coverGapWithFreezes(from: last, to: today, calendar: cal) {
                 // Missed day(s) fully covered by streak freezes: streak survives.
                 streakCount = min(7, streakCount + 1)
+                consecutiveDays += 1
             } else {
+                // Run broke: reset, and re-arm the first-week (+2) bonus for next time.
                 streakCount = 1
+                consecutiveDays = 1
+                freezeWeeksGranted = 0
             }
         } else {
             streakCount = 1
+            consecutiveDays = 1
+            freezeWeeksGranted = 0
         }
         lastLessonCompletionDate = today
         completedDays.insert(today)
         longestStreak = max(longestStreak, currentRunLength(endingOn: today, calendar: cal))
+        grantStreakFreezesIfEarned()
         save()
+    }
+
+    /// Freeze economy: grant freezes for any newly-reached week milestone in the
+    /// current run — +2 for the first week, +1 for each subsequent week.
+    private func grantStreakFreezesIfEarned() {
+        let weeksReached = consecutiveDays / 7
+        guard weeksReached > freezeWeeksGranted else { return }
+        for week in (freezeWeeksGranted + 1)...weeksReached {
+            streakFreezes += freezeGrant(forWeek: week)
+        }
+        freezeWeeksGranted = weeksReached
     }
 
     /// If every missed day strictly between `last` and `today` can be covered
@@ -276,6 +315,8 @@ final class UserProgress: ObservableObject {
         longestStreak = 0
         streakFreezes = 0
         frozenDays = []
+        consecutiveDays = 0
+        freezeWeeksGranted = 0
         clearInProgressExercise()
         clearResumeContext()
         UserDefaults.standard.removeObject(forKey: kLastAudioTimestamps)
@@ -296,5 +337,7 @@ final class UserProgress: ObservableObject {
         UserDefaults.standard.set(longestStreak, forKey: kLongestStreak)
         UserDefaults.standard.set(streakFreezes, forKey: kStreakFreezes)
         UserDefaults.standard.set(frozenDays.map { $0.timeIntervalSinceReferenceDate }.sorted(), forKey: kFrozenDays)
+        UserDefaults.standard.set(consecutiveDays, forKey: kConsecutiveDays)
+        UserDefaults.standard.set(freezeWeeksGranted, forKey: kFreezeWeeksGranted)
     }
 }

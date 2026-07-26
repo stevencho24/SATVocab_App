@@ -46,10 +46,12 @@ final class ReminderPreferences: ObservableObject {
         didSet { UserDefaults.standard.set(onboardingCompleted, forKey: Self.kOnboardingCompleted) }
     }
 
+    /// Peak free-time hours (4pm / 8pm / 10pm local) — per Steven's PR#1 feedback.
+    /// Frequency/content/timing are flagged for an A/B test; these are the v1 defaults.
     static let defaultWindows: [ReminderWindow] = [
-        ReminderWindow(id: 0, label: "Morning", enabled: true, hour: 7, minute: 30),
-        ReminderWindow(id: 1, label: "After school", enabled: true, hour: 15, minute: 30),
-        ReminderWindow(id: 2, label: "Evening", enabled: true, hour: 20, minute: 0),
+        ReminderWindow(id: 0, label: "Afternoon", enabled: true, hour: 16, minute: 0),
+        ReminderWindow(id: 1, label: "Evening", enabled: true, hour: 20, minute: 0),
+        ReminderWindow(id: 2, label: "Night", enabled: true, hour: 22, minute: 0),
     ]
 
     init() {
