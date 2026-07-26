@@ -59,20 +59,19 @@ struct HomepageView: View {
                 }
             }
             .background(AppColor.pageBackground)
-            // DEMO ONLY: floating button to preview the share card. Debug-gated so
-            // it never appears in the shipping hierarchy. Remove before release.
+            // DEMO ONLY: floating button to open the shareables/achievements gallery.
+            // Visible in this demo build so reviewers can reach every card; remove
+            // before release (all `DEMO ONLY` surfaces get stripped).
             .overlay(alignment: .bottomTrailing) {
-                if progress.debugModeEnabled {
-                    Button {
-                        showShareCardDemo = true
-                    } label: {
-                        Label("Share demo", systemImage: "square.and.arrow.up")
-                    }
-                    .buttonStyle(PillButtonStyle(fill: AppColor.prize))
-                    .elevation(.raised)
-                    .padding(.trailing, Spacing.base)
-                    .padding(.bottom, Spacing.m)
+                Button {
+                    showShareCardDemo = true
+                } label: {
+                    Label("Share demo", systemImage: "square.and.arrow.up")
                 }
+                .buttonStyle(PillButtonStyle(fill: AppColor.prize))
+                .elevation(.raised)
+                .padding(.trailing, Spacing.base)
+                .padding(.bottom, Spacing.m)
             }
             // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card;
             // `-demoOnboarding` plays the onboarding flow.
