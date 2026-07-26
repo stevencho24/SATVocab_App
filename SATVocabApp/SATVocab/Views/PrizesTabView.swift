@@ -10,6 +10,7 @@ import SwiftUI
 struct PrizesTabView: View {
     @EnvironmentObject var progress: UserProgress
     @State private var qrPopupPrize: PrizeInfo?
+    @State private var showStreakShare = false
 
     /// Placeholder earned prizes for layout; replace with real data when earned.
     private var earnedPrizes: [EarnedPrizeEntry] {
@@ -32,6 +33,21 @@ struct PrizesTabView: View {
                             .tracking(0.5)
                             .foregroundStyle(AppColor.textSecondary)
                             .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+
+                    // Share your current streak any time (Steven PR#1 feedback).
+                    if progress.streakCount > 0 {
+                        VStack(spacing: Spacing.s) {
+                            Button { showStreakShare = true } label: {
+                                Label("Share my streak", systemImage: "square.and.arrow.up")
+                            }
+                            .buttonStyle(PrimaryButtonStyle())
+                            Text("Flex to your friends and family")
+                                .font(AppFont.footnote())
+                                .foregroundStyle(AppColor.textSecondary)
+                        }
+                        .frame(maxWidth: 320)
+                        .frame(maxWidth: .infinity)
                     }
 
                     // Earned Prizes — grid in two columns
@@ -69,6 +85,9 @@ struct PrizesTabView: View {
                 if let prize = qrPopupPrize {
                     PrizeDetailSheet(prize: prize)
                 }
+            }
+            .fullScreenCover(isPresented: $showStreakShare) {
+                AchievementCelebrationView(achievement: .streakMilestone(days: progress.streakCount))
             }
         }
     }

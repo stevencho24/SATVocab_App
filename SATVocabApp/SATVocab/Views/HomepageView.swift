@@ -99,7 +99,7 @@ struct HomepageView: View {
                 }
             }
             .sheet(isPresented: $showPrizeSheet) {
-                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon)
+                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon, streakDays: progress.streakCount)
             }
             .sheet(isPresented: $showShareCardDemo) {
                 AchievementDemoGallery()

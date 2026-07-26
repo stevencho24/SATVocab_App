@@ -12,7 +12,10 @@ struct PrizeDetailSheet: View {
     let prize: PrizeInfo
     /// When set, shown under the title (e.g. "3 days to coupon").
     var daysToCoupon: Int? = nil
+    /// Current streak; when > 0, shows a "Share my streak" CTA (Steven PR#1 feedback).
+    var streakDays: Int? = nil
     @Environment(\.dismiss) private var dismiss
+    @State private var showStreakShare = false
 
     private let cornerRadius: CGFloat = Radius.card
     private let horizontalPadding: CGFloat = Spacing.base
@@ -23,6 +26,10 @@ struct PrizeDetailSheet: View {
                 VStack(alignment: .leading, spacing: Spacing.base) {
                     if let days = daysToCoupon {
                         countdownBanner(days: days)
+                    }
+
+                    if let streak = streakDays, streak > 0 {
+                        shareStreakSection
                     }
 
                     if let imageName = prize.couponImageName {
@@ -44,7 +51,24 @@ struct PrizeDetailSheet: View {
                         .fontWeight(.semibold)
                 }
             }
+            .fullScreenCover(isPresented: $showStreakShare) {
+                AchievementCelebrationView(achievement: .streakMilestone(days: streakDays ?? 0))
+            }
         }
+    }
+
+    private var shareStreakSection: some View {
+        VStack(spacing: Spacing.s) {
+            Button { showStreakShare = true } label: {
+                Label("Share my streak", systemImage: "square.and.arrow.up")
+            }
+            .buttonStyle(PrimaryButtonStyle())
+            Text("Flex to your friends and family")
+                .font(AppFont.footnote())
+                .foregroundStyle(AppColor.textSecondary)
+        }
+        .frame(maxWidth: .infinity)
+        .cardStyle()
     }
 
     private func countdownBanner(days: Int) -> some View {

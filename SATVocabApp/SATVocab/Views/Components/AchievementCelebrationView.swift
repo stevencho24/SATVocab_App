@@ -120,6 +120,11 @@ struct AchievementCelebrationView: View {
                             .background(RoundedRectangle(cornerRadius: Radius.control, style: .continuous).fill(.white.opacity(0.18)))
                     }
                 }
+
+                Text("Flex to your friends and family")
+                    .font(AppFont.footnote(.semibold))
+                    .foregroundStyle(.white.opacity(0.92))
+                    .padding(.top, Spacing.xs)
             }
         }
     }
