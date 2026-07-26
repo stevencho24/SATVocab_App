@@ -21,7 +21,7 @@ private let kCompletedDays = "UserProgress.completedDays"
 private let kLongestStreak = "UserProgress.longestStreak"
 private let kStreakFreezes = "UserProgress.streakFreezes"
 private let kFrozenDays = "UserProgress.frozenDays"
-private let kConsecutiveDays = "UserProgress.consecutiveDays"
+private let kConsecutiveDays = "UserProgress.currentStreak"
 private let kFreezeWeeksGranted = "UserProgress.freezeWeeksGranted"
 
 /// Screen user was on when app went to background; used to resume on .active.
@@ -81,8 +81,10 @@ final class UserProgress: ObservableObject {
     // `streakCount` caps at 7 for the weekly-coupon display, so it can't tell week 2
     // from week 1 — we track an uncapped, freeze-aware run counter for grants.
 
-    /// Uncapped consecutive-day run (freeze-aware), parallel to `streakCount`.
-    private var consecutiveDays: Int
+    /// Uncapped consecutive-day streak (freeze-aware) — the "fire" streak shown in
+    /// the top bar. Unlike `streakCount` (capped at 7 for the weekly coupon), this
+    /// keeps counting: 12, 30, 100…
+    @Published private(set) var currentStreak: Int
     /// Highest week milestone (run / 7) we've already granted freezes for; reset when the run breaks.
     private var freezeWeeksGranted: Int
     /// Freezes granted for a run reaching `week` weeks: 2 for the first week, 1 thereafter.
@@ -132,7 +134,7 @@ final class UserProgress: ObservableObject {
         self.frozenDays = Set(frozenIntervals.map { Date(timeIntervalSinceReferenceDate: $0) })
         // Freeze-economy counters. Backfill an unset run from the (capped) streak so
         // existing progress isn't penalized; grants haven't been given retroactively.
-        self.consecutiveDays = UserDefaults.standard.object(forKey: kConsecutiveDays) as? Int
+        self.currentStreak = UserDefaults.standard.object(forKey: kConsecutiveDays) as? Int
             ?? (UserDefaults.standard.object(forKey: kStreakCount) as? Int ?? 0)
         self.freezeWeeksGranted = UserDefaults.standard.object(forKey: kFreezeWeeksGranted) as? Int ?? 0
     }
@@ -153,20 +155,20 @@ final class UserProgress: ObservableObject {
                 // Same day: don't increment streak
             } else if let yesterday = cal.date(byAdding: .day, value: -1, to: today), cal.isDate(last, inSameDayAs: yesterday) {
                 streakCount = min(7, streakCount + 1)
-                consecutiveDays += 1
+                currentStreak += 1
             } else if coverGapWithFreezes(from: last, to: today, calendar: cal) {
                 // Missed day(s) fully covered by streak freezes: streak survives.
                 streakCount = min(7, streakCount + 1)
-                consecutiveDays += 1
+                currentStreak += 1
             } else {
                 // Run broke: reset, and re-arm the first-week (+2) bonus for next time.
                 streakCount = 1
-                consecutiveDays = 1
+                currentStreak = 1
                 freezeWeeksGranted = 0
             }
         } else {
             streakCount = 1
-            consecutiveDays = 1
+            currentStreak = 1
             freezeWeeksGranted = 0
         }
         lastLessonCompletionDate = today
@@ -179,7 +181,7 @@ final class UserProgress: ObservableObject {
     /// Freeze economy: grant freezes for any newly-reached week milestone in the
     /// current run — +2 for the first week, +1 for each subsequent week.
     private func grantStreakFreezesIfEarned() {
-        let weeksReached = consecutiveDays / 7
+        let weeksReached = currentStreak / 7
         guard weeksReached > freezeWeeksGranted else { return }
         for week in (freezeWeeksGranted + 1)...weeksReached {
             streakFreezes += freezeGrant(forWeek: week)
@@ -315,7 +317,7 @@ final class UserProgress: ObservableObject {
         longestStreak = 0
         streakFreezes = 0
         frozenDays = []
-        consecutiveDays = 0
+        currentStreak = 0
         freezeWeeksGranted = 0
         clearInProgressExercise()
         clearResumeContext()
@@ -337,7 +339,7 @@ final class UserProgress: ObservableObject {
         UserDefaults.standard.set(longestStreak, forKey: kLongestStreak)
         UserDefaults.standard.set(streakFreezes, forKey: kStreakFreezes)
         UserDefaults.standard.set(frozenDays.map { $0.timeIntervalSinceReferenceDate }.sorted(), forKey: kFrozenDays)
-        UserDefaults.standard.set(consecutiveDays, forKey: kConsecutiveDays)
+        UserDefaults.standard.set(currentStreak, forKey: kConsecutiveDays)
         UserDefaults.standard.set(freezeWeeksGranted, forKey: kFreezeWeeksGranted)
     }
 }

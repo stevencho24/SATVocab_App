@@ -61,8 +61,10 @@ struct StatBadge: View {
     let value: String
     var tint: Color = AppColor.textSecondary
     var emphasized: Bool = false
+    /// When set, the badge becomes a tappable button with a comfortable hit area.
+    var action: (() -> Void)? = nil
 
-    var body: some View {
+    private var content: some View {
         HStack(spacing: Spacing.xs) {
             Image(systemName: systemImage)
                 .font(AppFont.body())
@@ -71,7 +73,19 @@ struct StatBadge: View {
                 .font(AppFont.footnote(.semibold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
+        .padding(.horizontal, Spacing.xs)
+        .padding(.vertical, Spacing.s)
+        .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
+    }
+
+    var body: some View {
+        if let action {
+            Button(action: action) { content }
+                .buttonStyle(.plain)
+        } else {
+            content
+        }
     }
 }
 

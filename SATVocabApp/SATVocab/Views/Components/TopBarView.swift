@@ -9,34 +9,45 @@ import SwiftUI
 
 struct TopBarView: View {
     @ObservedObject var progress: UserProgress
-    
+
+    /// Which stat's detail sheet is open.
+    private enum StatSheet: Int, Identifiable { case topics, words, streak; var id: Int { rawValue } }
+    @State private var activeSheet: StatSheet?
+
     var body: some View {
         HStack {
             Spacer(minLength: 0)
-            HStack(spacing: Spacing.base) {
-                // # weeks / 25 weeks
+            HStack(spacing: Spacing.s) {
+                // weeks → topic progression ladder
                 StatBadge(
                     systemImage: "graduationcap.fill",
                     value: "\(progress.currentWeek) / \(UserProgress.totalWeeks) weeks"
-                )
-                // words mastered (10 per lesson with new words only)
+                ) { activeSheet = .topics }
+                // words → words the user has learned
                 StatBadge(
                     systemImage: "text.book.closed.fill",
                     value: "\(progress.wordsMastered) words"
-                )
-                // streak N / 7 — the motivator, so it gets the one accent (HIER-7)
+                ) { activeSheet = .words }
+                // fire streak (uncapped) → streak calendar. The motivator gets the accent (HIER-7).
                 StatBadge(
                     systemImage: "flame.fill",
-                    value: "\(progress.streakCount) / 7",
+                    value: "\(progress.currentStreak)",
                     tint: AppColor.streak,
                     emphasized: true
-                )
+                ) { activeSheet = .streak }
             }
             Spacer(minLength: 0)
         }
         .padding(.horizontal, Spacing.base)
-        .padding(.vertical, Spacing.m)
+        .padding(.vertical, Spacing.xs)
         .background(AppColor.barBackground)
+        .sheet(item: $activeSheet) { sheet in
+            switch sheet {
+            case .topics: TopicLadderView(progress: progress)
+            case .words: WordsMasteredView(progress: progress)
+            case .streak: StreakCalendarSheet(progress: progress)
+            }
+        }
     }
 }
 

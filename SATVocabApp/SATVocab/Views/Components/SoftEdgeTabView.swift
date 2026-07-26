@@ -23,12 +23,18 @@ struct SoftEdgeTabView: View {
                     .font(AppFont.headline())
                     .foregroundStyle(AppColor.textPrimary)
                 if daysToPrize > 0 {
-                    Text("\(daysToPrize) days to coupon")
-                        .font(AppFont.caption(.semibold))
-                        .foregroundStyle(AppColor.prizeDeep)
-                        .padding(.horizontal, Spacing.s)
-                        .padding(.vertical, Spacing.xs)
-                        .background(AppColor.prizeTint, in: Capsule())
+                    // Coherent with the green banner (the clashing purple chip is gone):
+                    // a soft translucent chip with a gift glyph.
+                    HStack(spacing: Spacing.xs) {
+                        Image(systemName: "gift.fill")
+                            .font(.system(size: 9))
+                        Text("\(daysToPrize) days to coupon")
+                            .font(AppFont.caption(.semibold))
+                    }
+                    .foregroundStyle(AppColor.brandDeep)
+                    .padding(.horizontal, Spacing.s)
+                    .padding(.vertical, 3)
+                    .background(.white.opacity(0.55), in: Capsule())
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -42,7 +48,16 @@ struct SoftEdgeTabView: View {
             .buttonStyle(PillButtonStyle())
         }
         .padding(Spacing.base)
-        .background(AppColor.brandTint, in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+        // Soft diagonal gradient + a gentle lift so the banner reads as an
+        // intentional raised card rather than a flat block floating on grey.
+        .background(
+            LinearGradient(
+                colors: [AppColor.brandLight, AppColor.brandTint],
+                startPoint: .topLeading, endPoint: .bottomTrailing
+            ),
+            in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
+        )
+        .elevation(.raised)
         .padding(.horizontal, Spacing.base)
     }
 }
