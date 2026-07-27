@@ -23,8 +23,7 @@ struct SoftEdgeTabView: View {
                     .font(AppFont.headline())
                     .foregroundStyle(AppColor.textPrimary)
                 if daysToPrize > 0 {
-                    // Coherent with the green banner (the clashing purple chip is gone):
-                    // a soft translucent chip with a gift glyph.
+                    // Green accent chip on the white card.
                     HStack(spacing: Spacing.xs) {
                         Image(systemName: "gift.fill")
                             .font(.system(size: 9))
@@ -34,7 +33,7 @@ struct SoftEdgeTabView: View {
                     .foregroundStyle(AppColor.brandDeep)
                     .padding(.horizontal, Spacing.s)
                     .padding(.vertical, 3)
-                    .background(.white.opacity(0.55), in: Capsule())
+                    .background(AppColor.brandTint, in: Capsule())
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -48,16 +47,9 @@ struct SoftEdgeTabView: View {
             .buttonStyle(PillButtonStyle())
         }
         .padding(Spacing.base)
-        // Soft diagonal gradient + a gentle lift so the banner reads as an
-        // intentional raised card rather than a flat block floating on grey.
-        .background(
-            LinearGradient(
-                colors: [AppColor.brandLight, AppColor.brandTint],
-                startPoint: .topLeading, endPoint: .bottomTrailing
-            ),
-            in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
-        )
-        .elevation(.raised)
+        // Same white card surface as the lesson cards below, so the banner sits
+        // flush with them (green stays only as accents: the chip + Prize pill).
+        .background(AppColor.cardBackground, in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
         .padding(.horizontal, Spacing.base)
     }
 }
