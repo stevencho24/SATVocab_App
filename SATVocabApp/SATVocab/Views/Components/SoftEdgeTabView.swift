@@ -44,9 +44,9 @@ struct SoftEdgeTabView: View {
             .buttonStyle(PillButtonStyle())
         }
         .padding(Spacing.base)
-        // Same white card surface as the lesson cards below, so the banner sits
-        // flush with them (green stays only as accents: the chip + Prize pill).
+        // White card, gently lifted off the grey page (green stays as accents).
         .background(AppColor.cardBackground, in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+        .elevation(.raised)
         .padding(.horizontal, Spacing.base)
     }
 }

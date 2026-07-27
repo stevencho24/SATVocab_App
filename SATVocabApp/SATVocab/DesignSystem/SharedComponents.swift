@@ -60,23 +60,38 @@ struct StatBadge: View {
     let systemImage: String
     let value: String
     var tint: Color = AppColor.textSecondary
+    /// Optional richer icon fill (e.g. a rainbow gradient); overrides `tint`.
+    var iconStyle: AnyShapeStyle? = nil
     var emphasized: Bool = false
+    /// Shows a small red warning dot on the icon (e.g. today's task not done).
+    var warning: Bool = false
     /// When set, the badge becomes a tappable button with a comfortable hit area.
     var action: (() -> Void)? = nil
 
     private var content: some View {
-        HStack(spacing: Spacing.xs) {
+        HStack(alignment: .center, spacing: Spacing.xs) {
             Image(systemName: systemImage)
-                .font(AppFont.footnote(.semibold))
-                .foregroundStyle(tint)
+                .font(.system(size: 20, weight: .semibold))
+                .foregroundStyle(iconStyle ?? AnyShapeStyle(tint))
+                // Fixed box so every stat's icon centers identically and the three
+                // stats line up on the same vertical axis regardless of glyph shape.
+                .frame(width: 26, height: 24)
+                .overlay(alignment: .topTrailing) {
+                    if warning {
+                        Circle()
+                            .fill(AppColor.danger)
+                            .frame(width: 8, height: 8)
+                            .overlay(Circle().stroke(AppColor.pageBackground, lineWidth: 1.5))
+                            .offset(x: 2, y: -1)
+                    }
+                }
             Text(value)
-                .font(AppFont.footnote(.semibold))
+                .font(AppFont.body(.semibold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
         .padding(.horizontal, Spacing.xs)
         .padding(.vertical, Spacing.s)
-        // No chrome — just icon + number. Tappability is conveyed by the press
-        // feedback; the boxed chip read as clunky.
+        // No chrome — just icon + number. Tappability is conveyed by press feedback.
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
     }

@@ -57,6 +57,12 @@ final class UserProgress: ObservableObject {
     /// Days left to earn the 7-day coupon (0 = ready to claim).
     var daysToCoupon: Int { max(0, 7 - streakCount) }
 
+    /// True once the user has completed at least one lesson today. When false, the
+    /// top-bar streak shows a red warning dot (today's task isn't done yet).
+    var completedToday: Bool {
+        completedDays.contains(Calendar.current.startOfDay(for: Date()))
+    }
+
     /// Lesson indices (0–174) for which the user has listened through the audio once.
     @Published var audioCompletedLessonIds: Set<Int>
 

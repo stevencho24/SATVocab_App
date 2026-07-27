@@ -47,10 +47,9 @@ struct LessonPathView: View {
     }
 }
 
-/// Hero strip heights: the current week gets a taller, saturated hero so it
-/// visually leads; other weeks are shorter and lighter (HIER-1 / HIER-7).
-private let heroHeightCurrent: CGFloat = 160
-private let heroHeightOther: CGFloat = 120
+/// Uniform hero height. Every week hero is fully saturated (vivid variety per
+/// Steven's note); the current week leads by a lift/shadow, not size or opacity.
+private let heroHeight: CGFloat = 150
 
 /// Asset catalog name for week theme image (Week1Theme … Week25Theme). Review weeks use placeholder.
 private func weekThemeImageName(weekIndex: Int) -> String {
@@ -72,7 +71,7 @@ struct LessonGroupRow: View {
         VStack(alignment: .leading, spacing: 0) {
             // Hero: theme background, week image on top (or icon for review weeks).
             ZStack {
-                (isCurrentWeek ? group.theme.base : group.theme.light)
+                group.theme.base
                 if group.isReviewWeek {
                     HeroIcon(
                         systemName: "book.fill",
@@ -87,7 +86,7 @@ struct LessonGroupRow: View {
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
                 }
             }
-            .frame(height: isCurrentWeek ? heroHeightCurrent : heroHeightOther)
+            .frame(height: heroHeight)
             .frame(maxWidth: .infinity)
             .clipped()
 
@@ -136,7 +135,8 @@ struct LessonGroupRow: View {
         }
         .background(AppColor.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
-        .elevation(isCurrentWeek ? .raised : nil)
+        // The current week visibly lifts off the page; other weeks sit flat.
+        .elevation(isCurrentWeek ? .overlay : nil)
     }
 
     private func state(for index: Int) -> LessonCircleState {

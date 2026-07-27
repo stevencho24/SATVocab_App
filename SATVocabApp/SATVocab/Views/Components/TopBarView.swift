@@ -14,34 +14,50 @@ struct TopBarView: View {
     private enum StatSheet: Int, Identifiable { case topics, words, streak; var id: Int { rawValue } }
     @State private var activeSheet: StatSheet?
 
+    /// The current week's theme color, for the study-level (weeks) icon.
+    private var currentWeekColor: Color {
+        WeekTheme.forWeek(max(0, progress.currentWeek - 1)).base
+    }
+
+    /// Rainbow fill for the words icon — the variety of vocabulary learned.
+    static let rainbow = LinearGradient(
+        colors: [.red, .orange, .yellow, .green, .blue, .purple],
+        startPoint: .leading, endPoint: .trailing
+    )
+
     var body: some View {
-        HStack {
-            Spacer(minLength: 0)
-            HStack(spacing: Spacing.l) {
-                // weeks → topic progression ladder (cap icon implies "weeks")
-                StatBadge(
-                    systemImage: "graduationcap.fill",
-                    value: "\(progress.currentWeek) / \(UserProgress.totalWeeks)"
-                ) { activeSheet = .topics }
-                // words → words learned (book icon implies "words")
-                StatBadge(
-                    systemImage: "text.book.closed.fill",
-                    value: "\(progress.wordsMastered)"
-                ) { activeSheet = .words }
-                // fire streak (uncapped) → streak calendar. The motivator gets the accent
-                // (HIER-7) — but the flame only "lights up" once a streak is going.
-                StatBadge(
-                    systemImage: "flame.fill",
-                    value: "\(progress.currentStreak)",
-                    tint: progress.currentStreak > 0 ? AppColor.streak : AppColor.textTertiary,
-                    emphasized: progress.currentStreak > 0
-                ) { activeSheet = .streak }
-            }
-            Spacer(minLength: 0)
+        HStack(spacing: 0) {
+            // weeks (study level) → topic ladder. Cap tinted the current week's color.
+            StatBadge(
+                systemImage: "graduationcap.fill",
+                value: "\(progress.currentWeek) / \(UserProgress.totalWeeks)",
+                tint: currentWeekColor
+            ) { activeSheet = .topics }
+
+            Spacer(minLength: Spacing.s)
+
+            // words → words learned. Rainbow icon = the variety of vocab mastered.
+            StatBadge(
+                systemImage: "text.book.closed.fill",
+                value: "\(progress.wordsMastered)",
+                iconStyle: AnyShapeStyle(Self.rainbow)
+            ) { activeSheet = .words }
+
+            Spacer(minLength: Spacing.s)
+
+            // fire streak (uncapped) → streak calendar. Lights up once a streak is
+            // going; a red dot warns when today's lesson isn't done yet.
+            StatBadge(
+                systemImage: "flame.fill",
+                value: "\(progress.currentStreak)",
+                tint: progress.currentStreak > 0 ? AppColor.streak : AppColor.textTertiary,
+                emphasized: progress.currentStreak > 0,
+                warning: !progress.completedToday
+            ) { activeSheet = .streak }
         }
-        .padding(.horizontal, Spacing.base)
-        .padding(.vertical, Spacing.xs)
-        .background(AppColor.barBackground)
+        .padding(.horizontal, Spacing.xl)
+        .padding(.vertical, Spacing.s)
+        .background(AppColor.pageBackground)
         .sheet(item: $activeSheet) { sheet in
             switch sheet {
             case .topics: TopicLadderView(progress: progress)
