@@ -17,7 +17,7 @@ struct TopBarView: View {
     var body: some View {
         HStack {
             Spacer(minLength: 0)
-            HStack(spacing: Spacing.s) {
+            HStack(spacing: Spacing.l) {
                 // weeks → topic progression ladder (cap icon implies "weeks")
                 StatBadge(
                     systemImage: "graduationcap.fill",

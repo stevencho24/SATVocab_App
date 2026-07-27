@@ -73,12 +73,11 @@ struct StatBadge: View {
                 .font(AppFont.footnote(.semibold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
-        .padding(.horizontal, Spacing.m)
+        .padding(.horizontal, Spacing.xs)
         .padding(.vertical, Spacing.s)
-        // Subtle chip: signals the stat is tappable and groups the icon + number,
-        // without shouting (a faint system fill on the white bar).
-        .background(action != nil ? AppColor.fill : Color.clear, in: Capsule())
-        .contentShape(Capsule())
+        // No chrome — just icon + number. Tappability is conveyed by the press
+        // feedback; the boxed chip read as clunky.
+        .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
     }
 
