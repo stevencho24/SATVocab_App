@@ -298,3 +298,87 @@ struct StreakCalendarSheet: View {
         }
     }
 }
+
+// MARK: - Milestones (words stat)
+
+struct MilestonesView: View {
+    @ObservedObject var progress: UserProgress
+    @Environment(\.dismiss) private var dismiss
+
+    /// Word-count milestones toward the 1,000-word curriculum.
+    static let all: [(words: Int, title: String)] = [
+        (100, "First 100"),
+        (250, "Quarter way"),
+        (500, "Halfway there"),
+        (750, "Home stretch"),
+        (1000, "SAT Vocab Master"),
+    ]
+    static func reachedCount(words: Int) -> Int { all.filter { words >= $0.words }.count }
+
+    private let goal = 1000
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: Spacing.l) {
+                    progressHeader
+                    VStack(spacing: Spacing.m) {
+                        ForEach(Array(Self.all.enumerated()), id: \.offset) { _, milestone in
+                            milestoneRow(words: milestone.words, title: milestone.title)
+                        }
+                    }
+                }
+                .padding(Spacing.base)
+            }
+            .background(AppColor.pageBackground)
+            .navigationTitle("Milestones")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button("Done") { dismiss() }.fontWeight(.semibold)
+                }
+            }
+        }
+    }
+
+    private var progressHeader: some View {
+        let words = progress.wordsMastered
+        return VStack(alignment: .leading, spacing: Spacing.s) {
+            Text("\(words) / \(goal) words")
+                .font(AppFont.display())
+                .foregroundStyle(AppColor.textPrimary)
+            ProgressView(value: Double(min(words, goal)), total: Double(goal))
+                .tint(AppColor.brand)
+            Text("\(Self.reachedCount(words: words)) of \(Self.all.count) milestones reached")
+                .font(AppFont.footnote())
+                .foregroundStyle(AppColor.textSecondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle()
+    }
+
+    private func milestoneRow(words: Int, title: String) -> some View {
+        let reached = progress.wordsMastered >= words
+        return HStack(spacing: Spacing.m) {
+            Image(systemName: reached ? "trophy.fill" : "trophy")
+                .font(.system(size: 22))
+                .foregroundStyle(reached ? Palette.yellow600 : AppColor.textTertiary)
+                .frame(width: 30)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(AppFont.headline())
+                    .foregroundStyle(reached ? AppColor.textPrimary : AppColor.textSecondary)
+                Text("\(words) words")
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
+            }
+            Spacer()
+            if reached {
+                Image(systemName: "checkmark.circle.fill")
+                    .font(.system(size: 20))
+                    .foregroundStyle(AppColor.successText)
+            }
+        }
+        .cardStyle()
+    }
+}

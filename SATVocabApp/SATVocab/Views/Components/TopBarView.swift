@@ -11,7 +11,7 @@ struct TopBarView: View {
     @ObservedObject var progress: UserProgress
 
     /// Which stat's detail sheet is open.
-    private enum StatSheet: Int, Identifiable { case topics, words, streak; var id: Int { rawValue } }
+    private enum StatSheet: Int, Identifiable { case topics, words, milestones, streak; var id: Int { rawValue } }
     @State private var activeSheet: StatSheet?
 
     /// The current week's theme color, for the study-level (weeks) icon.
@@ -37,12 +37,21 @@ struct TopBarView: View {
 
             Spacer(minLength: Spacing.s)
 
-            // words → words learned. Rainbow icon = the variety of vocab mastered.
+            // words → words learned. Semi-branded gradient = the variety of vocab.
             StatBadge(
                 systemImage: "text.book.closed.fill",
                 value: "\(progress.wordsMastered)",
                 iconStyle: AnyShapeStyle(Self.wordsGradient)
             ) { activeSheet = .words }
+
+            Spacer(minLength: Spacing.s)
+
+            // milestones → the achievement ladder toward 1,000 words.
+            StatBadge(
+                systemImage: "trophy.fill",
+                value: "\(MilestonesView.reachedCount(words: progress.wordsMastered))",
+                tint: Palette.yellow600
+            ) { activeSheet = .milestones }
 
             Spacer(minLength: Spacing.s)
 
@@ -56,13 +65,15 @@ struct TopBarView: View {
                 warning: !progress.completedToday
             ) { activeSheet = .streak }
         }
-        .padding(.horizontal, Spacing.xl)
+        // Row inset = the card inset, so the outer two badges align with the card edges.
+        .padding(.horizontal, Spacing.base)
         .padding(.vertical, Spacing.s)
         .background(AppColor.pageBackground)
         .sheet(item: $activeSheet) { sheet in
             switch sheet {
             case .topics: TopicLadderView(progress: progress)
             case .words: WordsMasteredView(progress: progress)
+            case .milestones: MilestonesView(progress: progress)
             case .streak: StreakCalendarSheet(progress: progress)
             }
         }

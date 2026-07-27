@@ -73,9 +73,10 @@ struct StatBadge: View {
             Image(systemName: systemImage)
                 .font(.system(size: 16, weight: .semibold))
                 .foregroundStyle(iconStyle ?? AnyShapeStyle(tint))
-                // Fixed box so every stat's icon centers identically and the three
-                // stats line up on the same vertical axis regardless of glyph shape.
-                .frame(width: 22, height: 20)
+                // Fixed box wide enough to contain wide glyphs (e.g. the graduation
+                // cap) so the leftmost icon doesn't overflow past the card edge, and
+                // so every stat centers on the same vertical axis.
+                .frame(width: 26, height: 20)
                 .overlay(alignment: .topTrailing) {
                     if warning {
                         Circle()
@@ -89,9 +90,9 @@ struct StatBadge: View {
                 .font(.system(size: 16, weight: .bold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
-        .padding(.horizontal, Spacing.xs)
         .padding(.vertical, Spacing.s)
-        // No chrome — just icon + number. Tappability is conveyed by press feedback.
+        // No horizontal padding so the outer badges can sit flush with the card
+        // edges; tappability is conveyed by press feedback.
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
     }
