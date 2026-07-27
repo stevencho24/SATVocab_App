@@ -36,19 +36,15 @@ struct HomepageView: View {
         NavigationStack {
             VStack(spacing: 0) {
                 TopBarView(progress: progress)
-                
-                SoftEdgeTabView(
-                    currentWeek: progress.currentWeek,
-                    currentTopic: currentGroupTopicName,
-                    daysToPrize: daysToNextPrize
-                ) {
-                    showPrizeSheet = true
-                }
-                .padding(.top, 8)
-                
+
+                // The prize banner is the first item in the scroll — treated like a
+                // normal card (same spacing, scrolls + fades with the path).
                 LessonPathView(
                     progress: progress,
-                    groups: groups
+                    groups: groups,
+                    bannerTopic: currentGroupTopicName,
+                    bannerDaysToPrize: daysToNextPrize,
+                    onPrizeTap: { showPrizeSheet = true }
                 ) { index in
                     // In debug mode: instantly mark all days up to this one as complete
                     // so the lesson is unlocked, then open it normally.

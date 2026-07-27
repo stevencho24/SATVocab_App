@@ -11,11 +11,22 @@ import UIKit
 struct LessonPathView: View {
     @ObservedObject var progress: UserProgress
     let groups: [LessonGroup]
+    var bannerTopic: String = ""
+    var bannerDaysToPrize: Int = 0
+    var onPrizeTap: () -> Void = {}
     var onLessonTap: (Int) -> Void = { _ in }
-    
+
     var body: some View {
         ScrollView(.vertical, showsIndicators: true) {
             VStack(spacing: Spacing.l) {
+                // The prize banner is the first "card" — same spacing to Week 1 as
+                // the gap between any two week cards.
+                SoftEdgeTabView(
+                    currentWeek: progress.currentWeek,
+                    currentTopic: bannerTopic,
+                    daysToPrize: bannerDaysToPrize,
+                    onPrizeTap: onPrizeTap
+                )
                 ForEach(groups) { group in
                     LessonGroupRow(
                         group: group,
@@ -28,19 +39,19 @@ struct LessonPathView: View {
             }
             // Top/bottom padding ≥ the fade heights so the first/last card is crisp
             // at rest and only dissolves as it scrolls into the fade zone.
-            .padding(.top, 48)
-            .padding(.bottom, 44)
+            .padding(.top, 36)
+            .padding(.bottom, 40)
             .padding(.horizontal, Spacing.base)
         }
-        // A tall gradient fade so cards melt gradually into the page as they scroll
-        // up under the banner, instead of hard-cutting off.
+        // Gradient fade so cards melt gradually into the page as they scroll under
+        // the top bar, instead of hard-cutting off.
         .mask(
             VStack(spacing: 0) {
                 LinearGradient(colors: [.clear, .black], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 46)
+                    .frame(height: 36)
                 Rectangle().fill(.black)
                 LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 42)
+                    .frame(height: 36)
             }
         )
         .background(AppColor.pageBackground)
@@ -135,8 +146,10 @@ struct LessonGroupRow: View {
         }
         .background(AppColor.cardBackground)
         .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
-        // The current week visibly lifts off the page; other weeks sit flat.
-        .elevation(isCurrentWeek ? .overlay : nil)
+        // The current week lifts off the page; others sit flat. A moderate radius
+        // (not the big .overlay) so the shadow stays inside the horizontal inset
+        // and isn't clipped at the scroll edges.
+        .shadow(color: isCurrentWeek ? .black.opacity(0.16) : .clear, radius: 8, y: 4)
     }
 
     private func state(for index: Int) -> LessonCircleState {

@@ -45,9 +45,9 @@ struct SoftEdgeTabView: View {
         }
         .padding(Spacing.base)
         // White card, gently lifted off the grey page (green stays as accents).
+        // No outer margin — the scroll content padding aligns it with the cards.
         .background(AppColor.cardBackground, in: RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
         .elevation(.raised)
-        .padding(.horizontal, Spacing.base)
     }
 }
 
