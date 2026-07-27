@@ -19,10 +19,11 @@ struct TopBarView: View {
         WeekTheme.forWeek(max(0, progress.currentWeek - 1)).base
     }
 
-    /// Rainbow fill for the words icon — the variety of vocabulary learned.
-    static let rainbow = LinearGradient(
-        colors: [.red, .orange, .yellow, .green, .blue, .purple],
-        startPoint: .leading, endPoint: .trailing
+    /// Semi-branded fill for the words icon — the app's own theme hues (variety of
+    /// vocabulary), not a loud full rainbow.
+    static let wordsGradient = LinearGradient(
+        colors: [WeekTheme.green.base, WeekTheme.blue.base, WeekTheme.purple.base],
+        startPoint: .topLeading, endPoint: .bottomTrailing
     )
 
     var body: some View {
@@ -40,7 +41,7 @@ struct TopBarView: View {
             StatBadge(
                 systemImage: "text.book.closed.fill",
                 value: "\(progress.wordsMastered)",
-                iconStyle: AnyShapeStyle(Self.rainbow)
+                iconStyle: AnyShapeStyle(Self.wordsGradient)
             ) { activeSheet = .words }
 
             Spacer(minLength: Spacing.s)

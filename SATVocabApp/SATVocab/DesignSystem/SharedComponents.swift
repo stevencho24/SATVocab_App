@@ -71,22 +71,22 @@ struct StatBadge: View {
     private var content: some View {
         HStack(alignment: .center, spacing: Spacing.xs) {
             Image(systemName: systemImage)
-                .font(.system(size: 20, weight: .semibold))
+                .font(.system(size: 16, weight: .semibold))
                 .foregroundStyle(iconStyle ?? AnyShapeStyle(tint))
                 // Fixed box so every stat's icon centers identically and the three
                 // stats line up on the same vertical axis regardless of glyph shape.
-                .frame(width: 26, height: 24)
+                .frame(width: 22, height: 20)
                 .overlay(alignment: .topTrailing) {
                     if warning {
                         Circle()
                             .fill(AppColor.danger)
-                            .frame(width: 8, height: 8)
+                            .frame(width: 7, height: 7)
                             .overlay(Circle().stroke(AppColor.pageBackground, lineWidth: 1.5))
-                            .offset(x: 2, y: -1)
+                            .offset(x: 1, y: -1)
                     }
                 }
             Text(value)
-                .font(AppFont.body(.semibold))
+                .font(.system(size: 16, weight: .bold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
         .padding(.horizontal, Spacing.xs)

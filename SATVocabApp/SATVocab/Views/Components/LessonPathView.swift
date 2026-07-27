@@ -37,9 +37,10 @@ struct LessonPathView: View {
                     )
                 }
             }
-            // Top/bottom padding ≥ the fade heights so the first/last card is crisp
-            // at rest and only dissolves as it scrolls into the fade zone.
-            .padding(.top, 36)
+            // Top gap = the inter-card spacing (banner sits the same distance below
+            // the top bar as any two cards sit apart). Fade height matches the top
+            // padding so the banner is crisp at rest and melts on scroll.
+            .padding(.top, Spacing.l)
             .padding(.bottom, 40)
             .padding(.horizontal, Spacing.base)
         }
@@ -48,7 +49,7 @@ struct LessonPathView: View {
         .mask(
             VStack(spacing: 0) {
                 LinearGradient(colors: [.clear, .black], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 36)
+                    .frame(height: Spacing.l)
                 Rectangle().fill(.black)
                 LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom)
                     .frame(height: 36)
