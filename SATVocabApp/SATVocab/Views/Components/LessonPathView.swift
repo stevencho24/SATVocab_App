@@ -26,18 +26,21 @@ struct LessonPathView: View {
                     )
                 }
             }
-            .padding(.vertical, Spacing.l)
+            // Top/bottom padding ≥ the fade heights so the first/last card is crisp
+            // at rest and only dissolves as it scrolls into the fade zone.
+            .padding(.top, 48)
+            .padding(.bottom, 44)
             .padding(.horizontal, Spacing.base)
         }
-        // Gradually fade cards into the page at the top and bottom edges instead of
-        // hard-cutting them off (esp. under the banner when scrolling up).
+        // A tall gradient fade so cards melt gradually into the page as they scroll
+        // up under the banner, instead of hard-cutting off.
         .mask(
             VStack(spacing: 0) {
                 LinearGradient(colors: [.clear, .black], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 22)
+                    .frame(height: 46)
                 Rectangle().fill(.black)
                 LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom)
-                    .frame(height: 32)
+                    .frame(height: 42)
             }
         )
         .background(AppColor.pageBackground)
