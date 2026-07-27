@@ -67,25 +67,38 @@ struct StatBadge: View {
     private var content: some View {
         HStack(spacing: Spacing.xs) {
             Image(systemName: systemImage)
-                .font(AppFont.body())
+                .font(AppFont.footnote(.semibold))
                 .foregroundStyle(tint)
             Text(value)
                 .font(AppFont.footnote(.semibold))
                 .foregroundStyle(emphasized ? AppColor.textPrimary : AppColor.textSecondary)
         }
-        .padding(.horizontal, Spacing.xs)
+        .padding(.horizontal, Spacing.m)
         .padding(.vertical, Spacing.s)
-        .contentShape(Rectangle())
+        // Subtle chip: signals the stat is tappable and groups the icon + number,
+        // without shouting (a faint system fill on the white bar).
+        .background(action != nil ? AppColor.fill : Color.clear, in: Capsule())
+        .contentShape(Capsule())
         .accessibilityElement(children: .combine)
     }
 
     var body: some View {
         if let action {
             Button(action: action) { content }
-                .buttonStyle(.plain)
+                .buttonStyle(StatBadgeButtonStyle())
         } else {
             content
         }
+    }
+}
+
+/// Gentle press feedback for tappable stat chips.
+private struct StatBadgeButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .opacity(configuration.isPressed ? 0.6 : 1)
+            .scaleEffect(configuration.isPressed ? 0.96 : 1)
+            .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }
 

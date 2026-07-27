@@ -18,22 +18,23 @@ struct TopBarView: View {
         HStack {
             Spacer(minLength: 0)
             HStack(spacing: Spacing.s) {
-                // weeks → topic progression ladder
+                // weeks → topic progression ladder (cap icon implies "weeks")
                 StatBadge(
                     systemImage: "graduationcap.fill",
-                    value: "\(progress.currentWeek) / \(UserProgress.totalWeeks) weeks"
+                    value: "\(progress.currentWeek) / \(UserProgress.totalWeeks)"
                 ) { activeSheet = .topics }
-                // words → words the user has learned
+                // words → words learned (book icon implies "words")
                 StatBadge(
                     systemImage: "text.book.closed.fill",
-                    value: "\(progress.wordsMastered) words"
+                    value: "\(progress.wordsMastered)"
                 ) { activeSheet = .words }
-                // fire streak (uncapped) → streak calendar. The motivator gets the accent (HIER-7).
+                // fire streak (uncapped) → streak calendar. The motivator gets the accent
+                // (HIER-7) — but the flame only "lights up" once a streak is going.
                 StatBadge(
                     systemImage: "flame.fill",
                     value: "\(progress.currentStreak)",
-                    tint: AppColor.streak,
-                    emphasized: true
+                    tint: progress.currentStreak > 0 ? AppColor.streak : AppColor.textTertiary,
+                    emphasized: progress.currentStreak > 0
                 ) { activeSheet = .streak }
             }
             Spacer(minLength: 0)

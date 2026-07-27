@@ -23,17 +23,14 @@ struct SoftEdgeTabView: View {
                     .font(AppFont.headline())
                     .foregroundStyle(AppColor.textPrimary)
                 if daysToPrize > 0 {
-                    // Green accent chip on the white card.
+                    // Quiet green accent — plain text, no chip.
                     HStack(spacing: Spacing.xs) {
                         Image(systemName: "gift.fill")
-                            .font(.system(size: 9))
+                            .font(.system(size: 10))
                         Text("\(daysToPrize) days to coupon")
                             .font(AppFont.caption(.semibold))
                     }
                     .foregroundStyle(AppColor.brandDeep)
-                    .padding(.horizontal, Spacing.s)
-                    .padding(.vertical, 3)
-                    .background(AppColor.brandTint, in: Capsule())
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
