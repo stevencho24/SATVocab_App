@@ -26,7 +26,7 @@ struct OnboardingFlowView: View {
 
             TabView(selection: $step) {
                 welcomeStep.tag(0)
-                passiveUseStep.tag(1)
+                howItWorksStep.tag(1)
                 rhythmStep.tag(2)
                 windowsStep.tag(3)
                 permissionStep.tag(4)
@@ -101,52 +101,60 @@ struct OnboardingFlowView: View {
         .padding(.horizontal, Spacing.l)
     }
 
-    /// Passive-use pitch (Steven): learn while walking / commuting / at play.
-    /// Big, playfully scattered kid illustrations (generated to match the palette)
-    /// so the step feels lively and full rather than empty.
-    private var passiveUseStep: some View {
+    /// Informative "how it works" tour — demos the three core functions:
+    /// 1) hands-free audio, 2) exercises, 3) progress & sharing. Illustrations
+    /// depict each function (generated to match the app's pastel palette).
+    private var howItWorksStep: some View {
         VStack(spacing: Spacing.base) {
+            Spacer(minLength: Spacing.base)
             VStack(spacing: Spacing.s) {
-                Text("Learn without lifting a finger")
+                Text("How it works")
                     .font(AppFont.title())
                     .multilineTextAlignment(.center)
-                Text("Lessons are audio-first — learn while you go about your day.")
+                Text("Three quick steps, every day.")
                     .font(AppFont.body())
                     .foregroundStyle(AppColor.textSecondary)
                     .multilineTextAlignment(.center)
             }
-            .padding(.top, Spacing.base)
 
-            // Scattered kids: a big overlapping cascade (top-left → right → bottom)
-            // rotated for energy, so the step feels full instead of empty.
-            ZStack {
-                passiveKid("onboarding-walk", "On a walk", height: 200, rotation: -12)
-                    .offset(x: -66, y: -104)
-                passiveKid("onboarding-gym", "At play", height: 188, rotation: 13)
-                    .offset(x: 78, y: 6)
-                passiveKid("onboarding-commute", "On the bus", height: 205, rotation: -6)
-                    .offset(x: -34, y: 120)
+            VStack(spacing: Spacing.m) {
+                featureRow("onboarding-listen", 1, "Listen, hands-free",
+                           "A short daily audio lesson teaches 10 new words. Headphones in — no need to watch the screen.")
+                featureRow("onboarding-practice", 2, "Practice what you hear",
+                           "Quick multiple-choice exercises lock them in, with instant feedback and the meaning if you miss.")
+                featureRow("onboarding-progress", 3, "Track your progress",
+                           "Build a streak, earn trophies toward all 1,000 words, and share your wins.")
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            Spacer(minLength: Spacing.base)
         }
         .padding(.horizontal, Spacing.base)
-        .padding(.bottom, Spacing.s)
     }
 
-    private func passiveKid(_ image: String, _ caption: String, height: CGFloat, rotation: Double) -> some View {
-        VStack(spacing: Spacing.xs) {
+    private func featureRow(_ image: String, _ number: Int, _ title: String, _ desc: String) -> some View {
+        HStack(spacing: Spacing.m) {
             Image(image)
                 .resizable()
                 .scaledToFit()
-                .frame(height: height)
-            Text(caption)
-                .font(AppFont.caption(.semibold))
-                .foregroundStyle(AppColor.brandDeep)
-                .padding(.horizontal, Spacing.s)
-                .padding(.vertical, 3)
-                .background(Capsule().fill(AppColor.brandTint))
+                .frame(width: 76, height: 76)
+            VStack(alignment: .leading, spacing: 4) {
+                HStack(spacing: Spacing.s) {
+                    Text("\(number)")
+                        .font(AppFont.caption(.bold))
+                        .foregroundStyle(.white)
+                        .frame(width: 20, height: 20)
+                        .background(Circle().fill(AppColor.brand))
+                    Text(title)
+                        .font(AppFont.headline())
+                        .foregroundStyle(AppColor.textPrimary)
+                }
+                Text(desc)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
         }
-        .rotationEffect(.degrees(rotation))
+        .cardStyle()
     }
 
     private var rhythmStep: some View {
