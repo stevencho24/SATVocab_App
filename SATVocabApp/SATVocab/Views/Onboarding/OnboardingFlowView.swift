@@ -101,49 +101,52 @@ struct OnboardingFlowView: View {
         .padding(.horizontal, Spacing.l)
     }
 
-    /// Passive-use pitch (Steven): learn while walking / commuting / working out.
-    /// Cartoon illustrations (generated to match the app's pastel palette).
+    /// Passive-use pitch (Steven): learn while walking / commuting / at play.
+    /// Big, playfully scattered kid illustrations (generated to match the palette)
+    /// so the step feels lively and full rather than empty.
     private var passiveUseStep: some View {
         VStack(spacing: Spacing.base) {
-            Spacer()
-            Text("Learn without lifting a finger")
-                .font(AppFont.title())
-                .multilineTextAlignment(.center)
-            Text("Lessons are audio-first, so you can study while you go about your day — no screen required.")
-                .font(AppFont.body())
-                .foregroundStyle(AppColor.textSecondary)
-                .multilineTextAlignment(.center)
-
-            HStack(alignment: .top, spacing: Spacing.m) {
-                passiveUseCard("onboarding-walk", "On a walk")
-                passiveUseCard("onboarding-commute", "Commuting")
-                passiveUseCard("onboarding-gym", "At the gym")
+            VStack(spacing: Spacing.s) {
+                Text("Learn without lifting a finger")
+                    .font(AppFont.title())
+                    .multilineTextAlignment(.center)
+                Text("Lessons are audio-first — learn while you go about your day.")
+                    .font(AppFont.body())
+                    .foregroundStyle(AppColor.textSecondary)
+                    .multilineTextAlignment(.center)
             }
-            .padding(.top, Spacing.s)
-            Spacer()
+            .padding(.top, Spacing.base)
+
+            // Scattered kids: a big overlapping cascade (top-left → right → bottom)
+            // rotated for energy, so the step feels full instead of empty.
+            ZStack {
+                passiveKid("onboarding-walk", "On a walk", height: 200, rotation: -12)
+                    .offset(x: -66, y: -104)
+                passiveKid("onboarding-gym", "At play", height: 188, rotation: 13)
+                    .offset(x: 78, y: 6)
+                passiveKid("onboarding-commute", "On the bus", height: 205, rotation: -6)
+                    .offset(x: -34, y: 120)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .padding(.horizontal, Spacing.l)
+        .padding(.horizontal, Spacing.base)
+        .padding(.bottom, Spacing.s)
     }
 
-    private func passiveUseCard(_ image: String, _ title: String) -> some View {
-        VStack(spacing: Spacing.s) {
+    private func passiveKid(_ image: String, _ caption: String, height: CGFloat, rotation: Double) -> some View {
+        VStack(spacing: Spacing.xs) {
             Image(image)
                 .resizable()
                 .scaledToFit()
-                .aspectRatio(1, contentMode: .fit)
-                .frame(maxWidth: .infinity)
-                .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
-                .overlay(
-                    RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
-                        .strokeBorder(AppColor.hairline, lineWidth: 1)
-                )
-            Text(title)
+                .frame(height: height)
+            Text(caption)
                 .font(AppFont.caption(.semibold))
-                .foregroundStyle(AppColor.textSecondary)
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
+                .foregroundStyle(AppColor.brandDeep)
+                .padding(.horizontal, Spacing.s)
+                .padding(.vertical, 3)
+                .background(Capsule().fill(AppColor.brandTint))
         }
-        .frame(maxWidth: .infinity)
+        .rotationEffect(.degrees(rotation))
     }
 
     private var rhythmStep: some View {
