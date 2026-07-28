@@ -13,6 +13,7 @@
 
 import SwiftUI
 import UIKit
+import CoreImage.CIFilterBuiltins
 
 /// Share-sheet payload: the rendered card as a PNG. Keeps sharing fully local;
 /// the OS share sheet handles Instagram/iMessage/Save if installed.
@@ -51,6 +52,34 @@ struct ShareCardView: View {
     /// Deterministic seed from the headline (String.hashValue is per-process randomized).
     private var seed: Int {
         achievement.headline.unicodeScalars.reduce(7) { $0 &* 31 &+ Int($1.value) }
+    }
+
+    /// TestFlight join link encoded into the card's QR (Steven: add a QR / app link).
+    /// Offline-safe — the QR is generated on-device with CoreImage, no network.
+    static let joinURL = "https://testflight.apple.com/join/4CnVskKE"
+
+    /// Small pool of motivational quotes (Steven: add a fun quote after completion,
+    /// e.g. "Rome was not built in a day"). Seeded per card so it's stable on re-render.
+    private static let quotes = [
+        "Rome wasn't built in a day.",
+        "A word a day keeps the SAT away.",
+        "Small steps, big scores.",
+        "Little by little, a little becomes a lot.",
+        "Every word you learn is a point you earn.",
+    ]
+    private var quote: String { Self.quotes[abs(seed) % Self.quotes.count] }
+
+    /// On-device QR for `joinURL` (CoreImage, offline). `.interpolation(.none)` keeps
+    /// the modules crisp when scaled up in the band.
+    static func qrImage(from string: String) -> UIImage? {
+        let filter = CIFilter.qrCodeGenerator()
+        filter.message = Data(string.utf8)
+        filter.correctionLevel = "M"
+        guard let output = filter.outputImage else { return nil }
+        let scaled = output.transformed(by: CGAffineTransform(scaleX: 10, y: 10))
+        let context = CIContext()
+        guard let cg = context.createCGImage(scaled, from: scaled.extent) else { return nil }
+        return UIImage(cgImage: cg)
     }
 
     var body: some View {
@@ -233,26 +262,57 @@ struct ShareCardView: View {
     }
 
     private var streakBand: some View {
-        HStack(spacing: 8) {
-            if achievement.streakCount > 0 {
-                Image(systemName: "flame.fill")
-                    .font(.title2)
-                    .foregroundStyle(Palette.yellow600)
-                Text("\(achievement.streakCount)-day streak")
-                    .font(.system(.title2, design: .rounded).weight(.bold))
-                    .foregroundStyle(achievement.themeColor)
-            } else {
-                Image("AppLogo")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 26, height: 26)
-                    .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
-                Text("SAT VOCAB")
-                    .font(.system(.title3, design: .rounded).weight(.bold))
-                    .tracking(1.5)
-                    .foregroundStyle(achievement.themeColor)
+        HStack(alignment: .center, spacing: 12) {
+            VStack(alignment: .leading, spacing: 3) {
+                // Streak (or wordmark when there's no streak) headline line.
+                HStack(spacing: 6) {
+                    if achievement.streakCount > 0 {
+                        Image(systemName: "flame.fill")
+                            .font(.headline)
+                            .foregroundStyle(Palette.yellow600)
+                        Text("\(achievement.streakCount)-day streak")
+                            .font(.system(.headline, design: .rounded).weight(.bold))
+                            .foregroundStyle(achievement.themeColor)
+                    } else {
+                        Image("AppLogo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 20, height: 20)
+                            .clipShape(RoundedRectangle(cornerRadius: 5, style: .continuous))
+                        Text("SAT VOCAB")
+                            .font(.system(.headline, design: .rounded).weight(.bold))
+                            .tracking(1)
+                            .foregroundStyle(achievement.themeColor)
+                    }
+                }
+                // Context so a viewer knows it's SAT vocab prep (Steven: "not US History").
+                Text("SAT Vocabulary Prep")
+                    .font(.caption2.weight(.semibold))
+                    .foregroundStyle(Color.black.opacity(0.5))
+                // Fun quote (Steven).
+                Text("“\(quote)”")
+                    .font(.caption2.italic())
+                    .foregroundStyle(Color.black.opacity(0.45))
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+            }
+
+            Spacer(minLength: 8)
+
+            // Scan-to-join QR (TestFlight). Crisp modules, small caption underneath.
+            VStack(spacing: 3) {
+                if let qr = Self.qrImage(from: Self.joinURL) {
+                    Image(uiImage: qr)
+                        .interpolation(.none)
+                        .resizable()
+                        .frame(width: 54, height: 54)
+                }
+                Text("Scan to try")
+                    .font(.system(size: 8, weight: .semibold))
+                    .foregroundStyle(Color.black.opacity(0.5))
             }
         }
+        .padding(.horizontal, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 }
