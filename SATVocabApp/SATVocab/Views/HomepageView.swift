@@ -14,18 +14,21 @@ struct LessonDestination: Identifiable, Hashable {
 
 struct HomepageView: View {
     @EnvironmentObject var progress: UserProgress
+    @EnvironmentObject var reminderPreferences: ReminderPreferences
     @Environment(\.scenePhase) private var scenePhase
     @State private var showPrizeSheet = false
-    /// DEMO ONLY: gallery of shareable achievement cards + calendar widget. Remove before release.
+    @State private var selectedLesson: LessonDestination? = nil
+    /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
+    @State private var resumeToExerciseLessonId: Int? = nil
+#if DEBUG
+    /// DEMO ONLY: gallery of shareable achievement cards + calendar widget.
     @State private var showShareCardDemo = false
     /// DEMO ONLY: `-demoAchievement <index>` jumps straight to one card's celebration.
     @State private var launchDemoAchievement: Achievement? = nil
     /// DEMO ONLY: `-demoOnboarding` plays the onboarding flow.
     @State private var showOnboardingDemo = false
     @StateObject private var demoPreferences = ReminderPreferences()
-    @State private var selectedLesson: LessonDestination? = nil
-    /// When set, navigation destination shows ExerciseView for this lesson (resume after app became active).
-    @State private var resumeToExerciseLessonId: Int? = nil
+#endif
     
     private let totalLessons = 175
     private var groups: [LessonGroup] {
@@ -55,9 +58,10 @@ struct HomepageView: View {
                 }
             }
             .background(AppColor.pageBackground)
-            // DEMO ONLY: floating button to open the shareables/achievements gallery.
-            // Visible in this demo build so reviewers can reach every card; remove
-            // before release (all `DEMO ONLY` surfaces get stripped).
+#if DEBUG
+            // DEMO ONLY: floating button + launch args to reach the shareables/
+            // achievements gallery and the demo onboarding play-through. Compiled
+            // out of release builds — the NY test build ships without any of this.
             .overlay(alignment: .bottomTrailing) {
                 Button {
                     showShareCardDemo = true
@@ -69,8 +73,6 @@ struct HomepageView: View {
                 .padding(.trailing, Spacing.base)
                 .padding(.bottom, Spacing.m)
             }
-            // DEMO ONLY: `-shareCardDemo` opens the gallery; `-demoAchievement <index>` jumps to a card;
-            // `-demoOnboarding` plays the onboarding flow.
             .onAppear {
                 let args = ProcessInfo.processInfo.arguments
                 if let flag = args.firstIndex(of: "-demoAchievement"), args.indices.contains(flag + 1),
@@ -84,6 +86,7 @@ struct HomepageView: View {
             }
             .fullScreenCover(isPresented: $showOnboardingDemo) {
                 OnboardingFlowView(preferences: demoPreferences)
+                    .environmentObject(progress)
             }
             .fullScreenCover(isPresented: Binding(
                 get: { launchDemoAchievement != nil },
@@ -93,11 +96,12 @@ struct HomepageView: View {
                     AchievementCelebrationView(achievement: achievement)
                 }
             }
-            .sheet(isPresented: $showPrizeSheet) {
-                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon, streakDays: progress.streakCount)
-            }
             .sheet(isPresented: $showShareCardDemo) {
                 AchievementDemoGallery()
+            }
+#endif
+            .sheet(isPresented: $showPrizeSheet) {
+                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon, streakDays: progress.streakCount)
             }
             .navigationDestination(item: $selectedLesson) { dest in
                 destinationView(for: dest)
@@ -129,6 +133,13 @@ struct HomepageView: View {
         }
     }
 
+    /// Advance progress, then re-plan reminders: today's remaining nudges drop
+    /// now the lesson is done, and the rolling horizon stays topped up.
+    private func completeLessonAndReschedule() {
+        progress.completeLesson()
+        ReminderScheduler.shared.refresh(preferences: reminderPreferences, progress: progress)
+    }
+
     @ViewBuilder
     private func destinationView(for dest: LessonDestination) -> some View {
         let groupIndex = min(dest.id / 7, groups.count - 1)
@@ -141,7 +152,7 @@ struct HomepageView: View {
                     group: group,
                     dayInWeek: dayInWeek,
                     onBackToHome: { selectedLesson = nil },
-                    onLessonComplete: { progress.completeLesson() }
+                    onLessonComplete: { completeLessonAndReschedule() }
                 )
             } else {
                 audioLessonDestination(for: dest)
@@ -181,7 +192,7 @@ struct HomepageView: View {
                     group: group,
                     dayInWeek: dayInWeek,
                     onBackToHome: { selectedLesson = nil },
-                    onLessonComplete: { progress.completeLesson() }
+                    onLessonComplete: { completeLessonAndReschedule() }
                 )
             } else {
                 AudioLessonView(
@@ -190,7 +201,7 @@ struct HomepageView: View {
                     dayInWeek: dayInWeek,
                     onComplete: { },
                     onBackToHome: { selectedLesson = nil },
-                    onLessonComplete: { progress.completeLesson() }
+                    onLessonComplete: { completeLessonAndReschedule() }
                 )
             }
         } else {
@@ -202,4 +213,5 @@ struct HomepageView: View {
 #Preview {
     HomepageView()
         .environmentObject(UserProgress())
+        .environmentObject(ReminderPreferences())
 }
