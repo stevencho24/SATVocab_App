@@ -7,8 +7,29 @@
 
 import SwiftUI
 
+/// User-selectable appearance. `.system` follows the device setting (default).
+enum AppearanceMode: String, CaseIterable, Identifiable {
+    case system, light, dark
+    var id: String { rawValue }
+    var label: String {
+        switch self {
+        case .system: return "Automatic"
+        case .light: return "Light"
+        case .dark: return "Dark"
+        }
+    }
+    var colorScheme: ColorScheme? {
+        switch self {
+        case .system: return nil
+        case .light: return .light
+        case .dark: return .dark
+        }
+    }
+}
+
 struct ContentView: View {
     @StateObject private var progress = UserProgress()
+    @AppStorage("appearanceMode") private var appearanceMode: AppearanceMode = .system
     /// Single app-scoped source of truth for reminder windows + onboarding state.
     /// Onboarding, the Me-tab editor, and the scheduler all share this one instance
     /// so `ReminderScheduler.refresh` always sees the user's real windows.
@@ -40,6 +61,7 @@ struct ContentView: View {
                 .tag(3)
         }
         .tint(AppColor.brand)
+        .preferredColorScheme(appearanceMode.colorScheme)
         .environmentObject(progress)
         .environmentObject(reminderPreferences)
         // First-run gate: present onboarding until it's completed. Non-skippable

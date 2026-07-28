@@ -10,6 +10,7 @@ import SwiftUI
 struct MeView: View {
     @ObservedObject var progress: UserProgress
     @EnvironmentObject private var reminderPreferences: ReminderPreferences
+    @AppStorage("appearanceMode") private var appearanceMode: AppearanceMode = .system
     @State private var showResetConfirmation = false
 
     // Debug mode entry
@@ -40,6 +41,14 @@ struct MeView: View {
                     } label: {
                         Label("Daily reminders", systemImage: "bell.badge")
                     }
+                }
+                Section("Appearance") {
+                    Picker("Theme", selection: $appearanceMode) {
+                        ForEach(AppearanceMode.allCases) { mode in
+                            Text(mode.label).tag(mode)
+                        }
+                    }
+                    .pickerStyle(.segmented)
                 }
                 Section("Mission") {
                     Text("Master 1,000 SAT vocabulary words in 25 weeks with daily audio lessons and exercises. Build a streak and earn rewards.")

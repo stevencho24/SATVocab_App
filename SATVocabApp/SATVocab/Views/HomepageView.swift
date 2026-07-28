@@ -60,18 +60,21 @@ struct HomepageView: View {
             .background(AppColor.pageBackground)
 #if DEBUG
             // DEMO ONLY: floating button + launch args to reach the shareables/
-            // achievements gallery and the demo onboarding play-through. Compiled
-            // out of release builds — the NY test build ships without any of this.
+            // achievements gallery. Compiled out of release builds, and additionally
+            // hidden until Debug Mode is enabled (Me tab) so the default state looks
+            // like real usage.
             .overlay(alignment: .bottomTrailing) {
-                Button {
-                    showShareCardDemo = true
-                } label: {
-                    Label("Share demo", systemImage: "square.and.arrow.up")
+                if progress.debugModeEnabled {
+                    Button {
+                        showShareCardDemo = true
+                    } label: {
+                        Label("Share demo", systemImage: "square.and.arrow.up")
+                    }
+                    .buttonStyle(PillButtonStyle(fill: AppColor.prize))
+                    .elevation(.raised)
+                    .padding(.trailing, Spacing.base)
+                    .padding(.bottom, Spacing.m)
                 }
-                .buttonStyle(PillButtonStyle(fill: AppColor.prize))
-                .elevation(.raised)
-                .padding(.trailing, Spacing.base)
-                .padding(.bottom, Spacing.m)
             }
             .onAppear {
                 let args = ProcessInfo.processInfo.arguments
