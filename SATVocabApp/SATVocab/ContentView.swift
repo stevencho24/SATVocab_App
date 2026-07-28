@@ -9,6 +9,11 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject private var progress = UserProgress()
+    /// Single app-scoped source of truth for reminder windows + onboarding state.
+    /// Onboarding, the Me-tab editor, and the scheduler all share this one instance
+    /// so `ReminderScheduler.refresh` always sees the user's real windows.
+    @StateObject private var reminderPreferences = ReminderPreferences()
+    @Environment(\.scenePhase) private var scenePhase
     @State private var selection = 0
 
     var body: some View {
@@ -36,6 +41,29 @@ struct ContentView: View {
         }
         .tint(AppColor.brand)
         .environmentObject(progress)
+        .environmentObject(reminderPreferences)
+        // First-run gate: present onboarding until it's completed. Non-skippable
+        // (fullScreenCover + no skip control) so every tester sets reminder windows
+        // and answers the notification permission prompt before reaching the app.
+        .fullScreenCover(isPresented: Binding(
+            get: { !reminderPreferences.onboardingCompleted },
+            set: { _ in }
+        )) {
+            OnboardingFlowView(preferences: reminderPreferences)
+                .environmentObject(progress)
+        }
+        // Keep the rolling notification schedule topped up: once at launch and on
+        // every return to the foreground. No-op until onboarding is done (windows
+        // aren't set and permission isn't asked before then).
+        .task { refreshReminders() }
+        .onChange(of: scenePhase) { _, newPhase in
+            if newPhase == .active { refreshReminders() }
+        }
+    }
+
+    private func refreshReminders() {
+        guard reminderPreferences.onboardingCompleted else { return }
+        ReminderScheduler.shared.refresh(preferences: reminderPreferences, progress: progress)
     }
 }
 

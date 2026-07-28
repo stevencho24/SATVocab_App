@@ -38,7 +38,7 @@ struct OnboardingFlowView: View {
                 .padding(.bottom, Spacing.l)
         }
         .background(AppColor.pageBackground)
-        .interactiveDismissDisabled(false) // skeleton: allow escaping the demo
+        .interactiveDismissDisabled(true) // first-run gate: finish setup to continue
     }
 
     private var progressDots: some View {
