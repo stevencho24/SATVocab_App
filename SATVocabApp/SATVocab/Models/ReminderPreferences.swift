@@ -91,7 +91,7 @@ final class ReminderPreferences: ObservableObject {
         var warnings: [String] = []
         for (a, b) in zip(sorted, sorted.dropFirst()) {
             if b.minutesSinceMidnight - a.minutesSinceMidnight < Self.coalesceGapMinutes {
-                warnings.append("\(a.label) and \(b.label) are under \(Self.coalesceGapMinutes) min apart — only \(a.label) will fire.")
+                warnings.append("\(a.label) and \(b.label) are under \(Self.coalesceGapMinutes) min apart, so only \(a.label) will fire.")
             }
         }
         return warnings

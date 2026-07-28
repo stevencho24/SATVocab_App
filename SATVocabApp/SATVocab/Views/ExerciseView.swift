@@ -86,7 +86,7 @@ struct ExerciseView: View {
         EmptyState(
             title: "Coming soon",
             systemImage: "hourglass",
-            message: "Week \(group.id + 1): \(group.name) — Day \(dayInWeek)"
+            message: "Week \(group.id + 1): \(group.name), Day \(dayInWeek)"
         )
     }
 
@@ -237,7 +237,7 @@ struct ExerciseView: View {
             Text("You did it!")
                 .font(AppFont.display())
                 .foregroundStyle(AppColor.textPrimary)
-            Text("\(correctCount) out of \(totalQuestions) correct — way to go!")
+            Text("\(correctCount) out of \(totalQuestions) correct. Way to go!")
                 .font(AppFont.title(.regular))
                 .foregroundStyle(AppColor.textSecondary)
                 .multilineTextAlignment(.center)

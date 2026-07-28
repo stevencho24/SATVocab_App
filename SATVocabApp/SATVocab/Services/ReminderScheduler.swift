@@ -81,10 +81,10 @@ final class ReminderScheduler: NSObject, ObservableObject, UNUserNotificationCen
         if streak > 0 {
             return isLastOfDay
                 ? "Last call! Your \(streak)-day streak ends at midnight 🔥"
-                : "🔥 \(streak)-day streak on the line — 10 minutes keeps it alive."
+                : "🔥 \(streak)-day streak on the line. 10 minutes keeps it alive."
         }
         return isLastOfDay
-            ? "Still time today — start your streak with one lesson."
+            ? "Still time today. Start your streak with one lesson."
             : "Your 10 words are waiting. Today's lesson takes ~20 minutes."
     }
 

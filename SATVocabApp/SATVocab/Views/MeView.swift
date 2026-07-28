@@ -103,7 +103,7 @@ struct MeView: View {
                     Banner(tint: AppColor.warningTint, textColor: AppColor.warningText) {
                         HStack(spacing: Spacing.s) {
                             Image(systemName: "ladybug.fill")
-                            Text("DEBUG MODE — tap any day to jump there")
+                            Text("DEBUG MODE: tap any day to jump there")
                                 .fontWeight(.semibold)
                         }
                         .font(AppFont.caption())

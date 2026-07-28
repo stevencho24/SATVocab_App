@@ -56,7 +56,7 @@ struct Achievement {
     static func weekComplete(group: LessonGroup, streakCount: Int) -> Achievement {
         Achievement(
             headline: "WEEK \(group.id + 1)",
-            subtitle: group.isReviewWeek ? "\(group.name) — reviewed & proved" : "\(group.name) — complete",
+            subtitle: group.isReviewWeek ? "\(group.name): reviewed & proved" : "\(group.name): complete",
             streakCount: streakCount,
             themeColor: group.themeColor,
             artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
@@ -78,7 +78,7 @@ struct Achievement {
     static func couponEarned(streakCount: Int) -> Achievement {
         Achievement(
             headline: "COUPON UNLOCKED",
-            subtitle: "7 straight days — treat earned",
+            subtitle: "7 straight days: treat earned",
             streakCount: streakCount,
             themeColor: AppColor.prize,
             artwork: .emblem(systemName: "gift.fill")

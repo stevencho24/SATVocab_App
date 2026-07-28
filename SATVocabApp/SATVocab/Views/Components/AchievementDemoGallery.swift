@@ -61,7 +61,7 @@ struct AchievementDemoGallery: View {
                      achievement: .streakMilestone(days: 30)),
             DemoItem(id: 7, title: "100 words", icon: "textformat.abc",
                      achievement: .wordsMilestone(words: 100, streakCount: 9)),
-            DemoItem(id: 8, title: "500 words — halfway", icon: "gauge.with.needle",
+            DemoItem(id: 8, title: "500 words: halfway", icon: "gauge.with.needle",
                      achievement: .wordsMilestone(words: 500, streakCount: 12)),
             DemoItem(id: 9, title: "Curriculum complete", icon: "graduationcap.fill",
                      achievement: .curriculumComplete(streakCount: 25)),
@@ -73,7 +73,7 @@ struct AchievementDemoGallery: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("Achievement cards — tap to play") {
+                Section("Achievement cards: tap to play") {
                     ForEach(Self.demoItems) { item in
                         Button {
                             selected = item
@@ -116,7 +116,7 @@ struct AchievementDemoGallery: View {
                         let cal = Calendar.current
                         if let yesterday = cal.date(byAdding: .day, value: -1, to: cal.startOfDay(for: Date())) {
                             progress.frozenDays.insert(yesterday)
-                            freezeFeedback = "Yesterday marked frozen — check the Me-tab calendar"
+                            freezeFeedback = "Yesterday marked frozen. Check the Me-tab calendar"
                         }
                     } label: {
                         Label("Simulate a frozen day (yesterday)", systemImage: "calendar.badge.exclamationmark")

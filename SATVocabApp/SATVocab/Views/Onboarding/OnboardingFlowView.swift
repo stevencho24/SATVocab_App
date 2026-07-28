@@ -90,7 +90,7 @@ struct OnboardingFlowView: View {
             Text("1,000 SAT words.\n25 weeks.")
                 .font(AppFont.title())
                 .multilineTextAlignment(.center)
-            Text("One short audio lesson and a quick exercise set every day — about 20 minutes. Show up daily, keep your streak, earn real rewards.")
+            Text("One short audio lesson and a quick exercise set every day, about 20 minutes. Show up daily, keep your streak, earn real rewards.")
                 .font(AppFont.body())
                 .foregroundStyle(AppColor.textSecondary)
                 .multilineTextAlignment(.center)
@@ -118,7 +118,7 @@ struct OnboardingFlowView: View {
 
             VStack(spacing: Spacing.m) {
                 featureRow("onboarding-listen", 1, "Listen, hands-free",
-                           "A short daily audio lesson teaches 10 new words. Headphones in — no need to watch the screen.")
+                           "A short daily audio lesson teaches 10 new words. Headphones in, no need to watch the screen.")
                 featureRow("onboarding-practice", 2, "Practice what you hear",
                            "Quick multiple-choice exercises lock them in, with instant feedback and the meaning if you miss.")
                 featureRow("onboarding-progress", 3, "Track your progress",
@@ -165,7 +165,7 @@ struct OnboardingFlowView: View {
                 Text("When should we remind you?")
                     .font(AppFont.title())
                     .multilineTextAlignment(.center)
-                Text("We'll send a gentle nudge until you finish the day's lesson — then reminders go quiet. Tap a preset to fill the times, then tweak any of them.")
+                Text("We'll send a gentle nudge until you finish the day's lesson, then reminders go quiet. Tap a preset to fill the times, then tweak any of them.")
                     .font(AppFont.body())
                     .foregroundStyle(AppColor.textSecondary)
                     .multilineTextAlignment(.center)
@@ -220,7 +220,7 @@ struct OnboardingFlowView: View {
         stepLayout(
             icon: "bell.badge.fill",
             title: "One tap to stay on track",
-            body: "Allow notifications so your reminders can reach you. Everything stays on your phone — no accounts, no tracking, and reminders go quiet the moment today's lesson is done."
+            body: "Allow notifications so your reminders can reach you. Everything stays on your phone: no accounts, no tracking, and reminders go quiet the moment today's lesson is done."
         )
     }
 
