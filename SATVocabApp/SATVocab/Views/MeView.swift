@@ -9,6 +9,7 @@ import SwiftUI
 
 struct MeView: View {
     @ObservedObject var progress: UserProgress
+    @EnvironmentObject private var reminderPreferences: ReminderPreferences
     @State private var showResetConfirmation = false
 
     // Debug mode entry
@@ -31,6 +32,13 @@ struct MeView: View {
                         }
                         .font(AppFont.caption())
                         .foregroundStyle(AppColor.textSecondary)
+                    }
+                }
+                Section("Reminders") {
+                    NavigationLink {
+                        ReminderSettingsView(preferences: reminderPreferences)
+                    } label: {
+                        Label("Daily reminders", systemImage: "bell.badge")
                     }
                 }
                 Section("Mission") {
@@ -171,4 +179,5 @@ private struct DebugPasswordSheet: View {
 
 #Preview {
     MeView(progress: UserProgress())
+        .environmentObject(ReminderPreferences())
 }

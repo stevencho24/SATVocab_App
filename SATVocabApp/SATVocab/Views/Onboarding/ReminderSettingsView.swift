@@ -81,7 +81,7 @@ struct ReminderSettingsView: View {
                     .font(AppFont.footnote())
                     .foregroundStyle(AppColor.textSecondary)
             }
-            Section("Demo") {
+            Section("Test notifications") {
                 Button {
                     Task {
                         _ = await scheduler.requestPermission()
@@ -90,7 +90,7 @@ struct ReminderSettingsView: View {
                         testScheduled = true
                     }
                 } label: {
-                    Label(testScheduled ? "Test reminder fires in ~5s…" : "Send test reminder (5s)",
+                    Label(testScheduled ? "Test reminder fires in ~5s…" : "Send a test reminder (5s)",
                           systemImage: "bell.badge.fill")
                 }
             }
