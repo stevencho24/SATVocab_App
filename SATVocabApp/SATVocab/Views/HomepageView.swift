@@ -101,7 +101,7 @@ struct HomepageView: View {
             }
 #endif
             .sheet(isPresented: $showPrizeSheet) {
-                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon, streakDays: progress.streakCount)
+                PrizeDetailSheet(prize: progress.nextPrize, daysToCoupon: progress.daysToCoupon, streakDays: progress.streakCount, completedDays: progress.completedDays, frozenDays: progress.frozenDays)
             }
             .navigationDestination(item: $selectedLesson) { dest in
                 destinationView(for: dest)

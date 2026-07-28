@@ -14,6 +14,10 @@ struct PrizeDetailSheet: View {
     var daysToCoupon: Int? = nil
     /// Current streak; when > 0, shows a "Share my streak" CTA (Steven PR#1 feedback).
     var streakDays: Int? = nil
+    /// Completed / frozen days for the embedded streak calendar (Steven A7 — he
+    /// liked the calendar and wanted it in the Prize-button view too).
+    var completedDays: Set<Date> = []
+    var frozenDays: Set<Date> = []
     @Environment(\.dismiss) private var dismiss
     @State private var showStreakShare = false
 
@@ -30,6 +34,10 @@ struct PrizeDetailSheet: View {
 
                     if let streak = streakDays, streak > 0 {
                         shareStreakSection
+                    }
+
+                    if !completedDays.isEmpty {
+                        streakCalendarSection
                     }
 
                     if let imageName = prize.couponImageName {
@@ -55,6 +63,17 @@ struct PrizeDetailSheet: View {
                 AchievementCelebrationView(achievement: .streakMilestone(days: streakDays ?? 0))
             }
         }
+    }
+
+    private var streakCalendarSection: some View {
+        VStack(alignment: .leading, spacing: Spacing.s) {
+            Text("Your streak")
+                .font(AppFont.footnote(.semibold))
+                .foregroundStyle(AppColor.textSecondary)
+            StreakCalendarView(completedDays: completedDays, frozenDays: frozenDays)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle()
     }
 
     private var shareStreakSection: some View {

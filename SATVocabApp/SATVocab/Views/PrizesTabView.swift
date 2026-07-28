@@ -83,7 +83,7 @@ struct PrizesTabView: View {
                 set: { if !$0 { qrPopupPrize = nil } }
             )) {
                 if let prize = qrPopupPrize {
-                    PrizeDetailSheet(prize: prize)
+                    PrizeDetailSheet(prize: prize, streakDays: progress.streakCount, completedDays: progress.completedDays, frozenDays: progress.frozenDays)
                 }
             }
             .fullScreenCover(isPresented: $showStreakShare) {
