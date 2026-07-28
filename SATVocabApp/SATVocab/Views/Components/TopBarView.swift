@@ -14,34 +14,23 @@ struct TopBarView: View {
     private enum StatSheet: Int, Identifiable { case topics, words, milestones, streak; var id: Int { rawValue } }
     @State private var activeSheet: StatSheet?
 
-    /// The current week's theme color, for the study-level (weeks) icon.
-    private var currentWeekColor: Color {
-        WeekTheme.forWeek(max(0, progress.currentWeek - 1)).base
-    }
-
-    /// Semi-branded fill for the words icon — the app's own theme hues (variety of
-    /// vocabulary), not a loud full rainbow.
-    static let wordsGradient = LinearGradient(
-        colors: [WeekTheme.green.base, WeekTheme.blue.base, WeekTheme.purple.base],
-        startPoint: .topLeading, endPoint: .bottomTrailing
-    )
-
     var body: some View {
         HStack(spacing: 0) {
-            // weeks (study level) → topic ladder. Cap tinted the current week's color.
+            // weeks (study level) → topic ladder. Solid black cap per Steven (A8);
+            // adaptive textPrimary so it stays legible in dark mode.
             StatBadge(
                 systemImage: "graduationcap.fill",
                 value: "\(progress.currentWeek) / \(UserProgress.totalWeeks)",
-                tint: currentWeekColor
+                tint: AppColor.textPrimary
             ) { activeSheet = .topics }
 
             Spacer(minLength: Spacing.s)
 
-            // words → words learned. Semi-branded gradient = the variety of vocab.
+            // words → words learned. Solid black book per Steven (A8).
             StatBadge(
                 systemImage: "text.book.closed.fill",
                 value: "\(progress.wordsMastered)",
-                iconStyle: AnyShapeStyle(Self.wordsGradient)
+                tint: AppColor.textPrimary
             ) { activeSheet = .words }
 
             Spacer(minLength: Spacing.s)
