@@ -27,9 +27,8 @@ struct OnboardingFlowView: View {
             TabView(selection: $step) {
                 welcomeStep.tag(0)
                 howItWorksStep.tag(1)
-                rhythmStep.tag(2)
-                windowsStep.tag(3)
-                permissionStep.tag(4)
+                remindersStep.tag(2)
+                permissionStep.tag(3)
             }
             .tabViewStyle(.page(indexDisplayMode: .never))
             .animation(.easeInOut, value: step)
@@ -44,7 +43,7 @@ struct OnboardingFlowView: View {
 
     private var progressDots: some View {
         HStack(spacing: Spacing.s) {
-            ForEach(0..<5, id: \.self) { i in
+            ForEach(0..<4, id: \.self) { i in
                 Capsule()
                     .fill(dotColor(for: i))
                     .frame(width: i == step ? 24 : 8, height: 8)
@@ -60,7 +59,7 @@ struct OnboardingFlowView: View {
 
     private var footerButton: some View {
         Button {
-            if step < 4 {
+            if step < 3 {
                 step += 1
             } else {
                 Task {
@@ -71,7 +70,7 @@ struct OnboardingFlowView: View {
                 }
             }
         } label: {
-            Text(step < 4 ? "Continue" : "Enable reminders & start")
+            Text(step < 3 ? "Continue" : "Enable reminders & start")
         }
         .buttonStyle(PrimaryButtonStyle())
     }
@@ -157,28 +156,36 @@ struct OnboardingFlowView: View {
         .cardStyle()
     }
 
-    private var rhythmStep: some View {
+    /// One consolidated reminders step: explain how reminders behave, offer a
+    /// quick preset to fill the times, then let them fine-tune the same windows.
+    private var remindersStep: some View {
         VStack(spacing: Spacing.base) {
-            Spacer()
-            Text("When do you usually have 20 minutes?")
-                .font(AppFont.title())
-                .multilineTextAlignment(.center)
-            Text("We'll remind you at the right moments. Pick what fits — you can fine-tune next.")
-                .font(AppFont.body())
-                .foregroundStyle(AppColor.textSecondary)
-                .multilineTextAlignment(.center)
-
-            VStack(spacing: Spacing.m) {
-                rhythmPreset("Early bird", "sunrise.fill", [(true, 6, 45), (true, 12, 30), (true, 19, 0)])
-                rhythmPreset("After school", "backpack.fill", [(false, 7, 30), (true, 15, 30), (true, 20, 0)])
-                rhythmPreset("Night owl", "moon.stars.fill", [(false, 7, 30), (true, 17, 0), (true, 21, 30)])
+            Spacer(minLength: Spacing.s)
+            VStack(spacing: Spacing.s) {
+                Text("When should we remind you?")
+                    .font(AppFont.title())
+                    .multilineTextAlignment(.center)
+                Text("We'll send a gentle nudge until you finish the day's lesson — then reminders go quiet. Tap a preset to fill the times, then tweak any of them.")
+                    .font(AppFont.body())
+                    .foregroundStyle(AppColor.textSecondary)
+                    .multilineTextAlignment(.center)
             }
-            Spacer()
+
+            HStack(spacing: Spacing.s) {
+                presetChip("Early bird", [(true, 6, 45), (true, 12, 30), (true, 19, 0)])
+                presetChip("After school", [(false, 7, 30), (true, 15, 30), (true, 20, 0)])
+                presetChip("Night owl", [(false, 7, 30), (true, 17, 0), (true, 21, 30)])
+            }
+
+            ReminderWindowsEditor(preferences: preferences)
+
+            Spacer(minLength: Spacing.s)
         }
         .padding(.horizontal, Spacing.l)
     }
 
-    private func rhythmPreset(_ name: String, _ icon: String, _ times: [(enabled: Bool, hour: Int, minute: Int)]) -> some View {
+    /// Compact preset pill that fills the three windows with a starting rhythm.
+    private func presetChip(_ name: String, _ times: [(enabled: Bool, hour: Int, minute: Int)]) -> some View {
         let selected = presetMatchesCurrent(times)
         return Button {
             for (i, t) in times.enumerated() where i < preferences.windows.count {
@@ -186,25 +193,14 @@ struct OnboardingFlowView: View {
                 preferences.windows[i].hour = t.hour
                 preferences.windows[i].minute = t.minute
             }
-            step = 3
         } label: {
-            HStack(spacing: Spacing.m) {
-                Image(systemName: icon)
-                    .foregroundStyle(accent)
-                    .frame(width: Spacing.l)
-                Text(name)
-                    .font(AppFont.headline())
-                    .foregroundStyle(AppColor.textPrimary)
-                Spacer()
-                Text(times.filter(\.enabled).map { String(format: "%d:%02d", $0.hour, $0.minute) }.joined(separator: " · "))
-                    .font(AppFont.caption())
-                    .foregroundStyle(AppColor.textSecondary)
-            }
-            .cardStyle(fill: selected ? AppColor.brandTint : AppColor.cardBackground)
-            .overlay(
-                RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
-                    .stroke(AppColor.brand, lineWidth: selected ? 2 : 0)
-            )
+            Text(name)
+                .font(AppFont.footnote(.semibold))
+                .foregroundStyle(selected ? .white : AppColor.textSecondary)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, Spacing.s)
+                .background(Capsule().fill(selected ? AppColor.brand : AppColor.cardBackground))
+                .overlay(Capsule().stroke(AppColor.hairline, lineWidth: selected ? 0 : 1))
         }
         .buttonStyle(.plain)
     }
@@ -218,21 +214,6 @@ struct OnboardingFlowView: View {
             }
         }
         return true
-    }
-
-    private var windowsStep: some View {
-        VStack(spacing: Spacing.base) {
-            Spacer()
-            Text("Your reminder windows")
-                .font(AppFont.title())
-            Text("Up to three nudges a day. They stop as soon as you finish your lesson.")
-                .font(AppFont.body())
-                .foregroundStyle(AppColor.textSecondary)
-                .multilineTextAlignment(.center)
-            ReminderWindowsEditor(preferences: preferences)
-            Spacer()
-        }
-        .padding(.horizontal, Spacing.l)
     }
 
     private var permissionStep: some View {
