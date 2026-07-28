@@ -81,9 +81,10 @@ struct LessonGroupRow: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            // Hero: theme background, week image on top (or icon for review weeks).
+            // Hero: pastel theme surface, week image on top (or icon for review
+            // weeks). Pastel container per Steven (lighter/Google-style, not dark).
             ZStack {
-                group.theme.base
+                group.theme.surface
                 if group.isReviewWeek {
                     HeroIcon(
                         systemName: "book.fill",

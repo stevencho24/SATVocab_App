@@ -144,37 +144,44 @@ enum AppColor {
 /// One week's color identity. Every former `themeColor.opacity(x)` maps to one
 /// of these four stops instead of an ad-hoc opacity.
 struct WeekTheme {
-    let tint: Color   // 050 — chip / tinted card backgrounds
-    let light: Color  // 100 — secondary fills, de-emphasized heroes
-    let base: Color   // 500 — solid hero fill, progress fill, active accents
-    let deep: Color   // 700 — text / icons on tint (COLOR-5)
+    let tint: Color    // 050 — chip / tinted card backgrounds
+    let light: Color   // 100 — secondary fills, de-emphasized heroes
+    let surface: Color // 200 — pastel hero-band surface (Steven: lighter/Google-style)
+    let base: Color    // 500 — solid hero fill, progress fill, active accents
+    let deep: Color    // 700 — text / icons on tint (COLOR-5)
 
-    // Five hues, all saturated enough that white content is legible on `base`.
-    // `base` is fixed (works on both appearances); `tint`/`light`/`deep` adapt so
-    // in dark mode a themed chip/hero becomes a dark hue with bright text.
+    // Five hues. `base` stays saturated (primary actions/current circle keep white
+    // content); `surface` is the pastel container for the big week-hero band so the
+    // lesson blocks read light/airy instead of dark. `tint`/`light`/`surface`/`deep`
+    // adapt so in dark mode a themed hero becomes a muted dark hue with bright text.
     static let green = WeekTheme(
         tint: .adaptive(light: 0xE3F9E5, dark: 0x14351C),
         light: .adaptive(light: 0xC1EAC5, dark: 0x1F5029),
+        surface: .adaptive(light: 0xBEE8C2, dark: 0x1C4A26),
         base: Color(hex: 0x3F9142),
         deep: .adaptive(light: 0x207227, dark: 0x8AD08E))
     static let blue = WeekTheme(
         tint: .adaptive(light: 0xE6F6FF, dark: 0x0C2A3F),
         light: .adaptive(light: 0xB6E0FE, dark: 0x14405E),
+        surface: .adaptive(light: 0xBBDEFB, dark: 0x123B57),
         base: Color(hex: 0x2680C2),
         deep: .adaptive(light: 0x10559A, dark: 0x8CC8F0))
     static let purple = WeekTheme(
         tint: .adaptive(light: 0xEAE2F8, dark: 0x281748),
         light: .adaptive(light: 0xCFBCF2, dark: 0x3A2266),
+        surface: .adaptive(light: 0xD8C8F2, dark: 0x342056),
         base: Color(hex: 0x653CAD),
         deep: .adaptive(light: 0x421987, dark: 0xC0A9E6))
     static let teal = WeekTheme(
         tint: .adaptive(light: 0xE0FCFF, dark: 0x08282C),
         light: .adaptive(light: 0xBEF8FD, dark: 0x0F3C42),
+        surface: .adaptive(light: 0xB2EBF0, dark: 0x0D3940),
         base: Color(hex: 0x0E7C86),
         deep: .adaptive(light: 0x05606E, dark: 0x86DEE4))
     static let amber = WeekTheme(
         tint: .adaptive(light: 0xFEECDC, dark: 0x3A1D0C),
         light: .adaptive(light: 0xFAD4B8, dark: 0x5A2E13),
+        surface: .adaptive(light: 0xF8D5B0, dark: 0x552B12),
         base: Color(hex: 0xC85D21),
         deep: .adaptive(light: 0x8A3B12, dark: 0xF2AE7D))
 
