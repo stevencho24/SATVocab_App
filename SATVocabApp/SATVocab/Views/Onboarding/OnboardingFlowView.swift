@@ -102,8 +102,7 @@ struct OnboardingFlowView: View {
     }
 
     /// Passive-use pitch (Steven): learn while walking / commuting / working out.
-    /// SF Symbol placeholders for now — swap in AI-generated cartoon art later by
-    /// replacing each `passiveUseCard` icon with an `Image("onboarding-…")` asset.
+    /// Cartoon illustrations (generated to match the app's pastel palette).
     private var passiveUseStep: some View {
         VStack(spacing: Spacing.base) {
             Spacer()
@@ -115,35 +114,36 @@ struct OnboardingFlowView: View {
                 .foregroundStyle(AppColor.textSecondary)
                 .multilineTextAlignment(.center)
 
-            VStack(spacing: Spacing.m) {
-                passiveUseCard("figure.walk", "On a walk", "Press play and stroll.")
-                passiveUseCard("tram.fill", "On your commute", "Bus, train, or car — learn on the move.")
-                passiveUseCard("figure.run", "At the gym", "Get reps in while you get words in.")
+            HStack(alignment: .top, spacing: Spacing.m) {
+                passiveUseCard("onboarding-walk", "On a walk")
+                passiveUseCard("onboarding-commute", "Commuting")
+                passiveUseCard("onboarding-gym", "At the gym")
             }
+            .padding(.top, Spacing.s)
             Spacer()
         }
         .padding(.horizontal, Spacing.l)
     }
 
-    private func passiveUseCard(_ icon: String, _ title: String, _ subtitle: String) -> some View {
-        HStack(spacing: Spacing.m) {
-            // Placeholder art slot — replace with generated cartoon illustration.
-            Image(systemName: icon)
-                .font(.system(size: 26))
-                .foregroundStyle(accent)
-                .frame(width: 44, height: 44)
-                .background(Circle().fill(AppColor.brandTint))
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title)
-                    .font(AppFont.headline())
-                    .foregroundStyle(AppColor.textPrimary)
-                Text(subtitle)
-                    .font(AppFont.footnote())
-                    .foregroundStyle(AppColor.textSecondary)
-            }
-            Spacer()
+    private func passiveUseCard(_ image: String, _ title: String) -> some View {
+        VStack(spacing: Spacing.s) {
+            Image(image)
+                .resizable()
+                .scaledToFit()
+                .aspectRatio(1, contentMode: .fit)
+                .frame(maxWidth: .infinity)
+                .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+                .overlay(
+                    RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
+                        .strokeBorder(AppColor.hairline, lineWidth: 1)
+                )
+            Text(title)
+                .font(AppFont.caption(.semibold))
+                .foregroundStyle(AppColor.textSecondary)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
         }
-        .cardStyle()
+        .frame(maxWidth: .infinity)
     }
 
     private var rhythmStep: some View {
