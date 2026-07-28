@@ -26,9 +26,10 @@ struct OnboardingFlowView: View {
 
             TabView(selection: $step) {
                 welcomeStep.tag(0)
-                rhythmStep.tag(1)
-                windowsStep.tag(2)
-                permissionStep.tag(3)
+                passiveUseStep.tag(1)
+                rhythmStep.tag(2)
+                windowsStep.tag(3)
+                permissionStep.tag(4)
             }
             .tabViewStyle(.page(indexDisplayMode: .never))
             .animation(.easeInOut, value: step)
@@ -43,7 +44,7 @@ struct OnboardingFlowView: View {
 
     private var progressDots: some View {
         HStack(spacing: Spacing.s) {
-            ForEach(0..<4, id: \.self) { i in
+            ForEach(0..<5, id: \.self) { i in
                 Capsule()
                     .fill(dotColor(for: i))
                     .frame(width: i == step ? 24 : 8, height: 8)
@@ -59,7 +60,7 @@ struct OnboardingFlowView: View {
 
     private var footerButton: some View {
         Button {
-            if step < 3 {
+            if step < 4 {
                 step += 1
             } else {
                 Task {
@@ -70,7 +71,7 @@ struct OnboardingFlowView: View {
                 }
             }
         } label: {
-            Text(step < 3 ? "Continue" : "Enable reminders & start")
+            Text(step < 4 ? "Continue" : "Enable reminders & start")
         }
         .buttonStyle(PrimaryButtonStyle())
     }
@@ -98,6 +99,51 @@ struct OnboardingFlowView: View {
             Spacer()
         }
         .padding(.horizontal, Spacing.l)
+    }
+
+    /// Passive-use pitch (Steven): learn while walking / commuting / working out.
+    /// SF Symbol placeholders for now — swap in AI-generated cartoon art later by
+    /// replacing each `passiveUseCard` icon with an `Image("onboarding-…")` asset.
+    private var passiveUseStep: some View {
+        VStack(spacing: Spacing.base) {
+            Spacer()
+            Text("Learn without lifting a finger")
+                .font(AppFont.title())
+                .multilineTextAlignment(.center)
+            Text("Lessons are audio-first, so you can study while you go about your day — no screen required.")
+                .font(AppFont.body())
+                .foregroundStyle(AppColor.textSecondary)
+                .multilineTextAlignment(.center)
+
+            VStack(spacing: Spacing.m) {
+                passiveUseCard("figure.walk", "On a walk", "Press play and stroll.")
+                passiveUseCard("tram.fill", "On your commute", "Bus, train, or car — learn on the move.")
+                passiveUseCard("figure.run", "At the gym", "Get reps in while you get words in.")
+            }
+            Spacer()
+        }
+        .padding(.horizontal, Spacing.l)
+    }
+
+    private func passiveUseCard(_ icon: String, _ title: String, _ subtitle: String) -> some View {
+        HStack(spacing: Spacing.m) {
+            // Placeholder art slot — replace with generated cartoon illustration.
+            Image(systemName: icon)
+                .font(.system(size: 26))
+                .foregroundStyle(accent)
+                .frame(width: 44, height: 44)
+                .background(Circle().fill(AppColor.brandTint))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(AppFont.headline())
+                    .foregroundStyle(AppColor.textPrimary)
+                Text(subtitle)
+                    .font(AppFont.footnote())
+                    .foregroundStyle(AppColor.textSecondary)
+            }
+            Spacer()
+        }
+        .cardStyle()
     }
 
     private var rhythmStep: some View {
@@ -129,7 +175,7 @@ struct OnboardingFlowView: View {
                 preferences.windows[i].hour = t.hour
                 preferences.windows[i].minute = t.minute
             }
-            step = 2
+            step = 3
         } label: {
             HStack(spacing: Spacing.m) {
                 Image(systemName: icon)
