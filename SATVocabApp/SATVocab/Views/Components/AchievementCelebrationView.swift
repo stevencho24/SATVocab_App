@@ -13,14 +13,24 @@ import SwiftUI
 import UIKit
 
 struct AchievementCelebrationView: View {
-    let achievement: Achievement
+    /// One or more cards shown back-to-back (e.g. lesson complete → 7-day streak).
+    /// The dismiss control reads "Next" until the last card, then closes (Steven A2).
+    let achievements: [Achievement]
+
+    init(achievement: Achievement) { self.achievements = [achievement] }
+    init(achievements: [Achievement]) { self.achievements = achievements.isEmpty ? [] : achievements }
 
     @Environment(\.dismiss) private var dismiss
+    @State private var index = 0
     @State private var rendered: UIImage?
     @State private var cardScale: CGFloat = 0.3
     @State private var cardOffset: CGFloat = 320
     @State private var cardRotation: Double = -14
     @State private var showActions = false
+
+    /// The card currently on screen.
+    private var achievement: Achievement { achievements[min(index, achievements.count - 1)] }
+    private var hasNext: Bool { index < achievements.count - 1 }
 
     var body: some View {
         ZStack {
@@ -60,32 +70,60 @@ struct AchievementCelebrationView: View {
             VStack {
                 HStack {
                     Spacer()
+                    // "Next" advances through queued cards; only the last card closes.
                     Button {
-                        dismiss()
+                        if hasNext { advance() } else { dismiss() }
                     } label: {
-                        Image(systemName: "xmark")
+                        if hasNext {
+                            HStack(spacing: 4) {
+                                Text("Next")
+                                Image(systemName: "arrow.right")
+                            }
                             .font(.headline.weight(.bold))
                             .foregroundStyle(.white)
-                            .frame(width: 44, height: 44)
-                            .background(Circle().fill(.white.opacity(0.22)))
-                            .contentShape(Circle())
+                            .padding(.horizontal, Spacing.base)
+                            .frame(height: 44)
+                            .background(Capsule().fill(.white.opacity(0.22)))
+                            .contentShape(Capsule())
+                        } else {
+                            Image(systemName: "xmark")
+                                .font(.headline.weight(.bold))
+                                .foregroundStyle(.white)
+                                .frame(width: 44, height: 44)
+                                .background(Circle().fill(.white.opacity(0.22)))
+                                .contentShape(Circle())
+                        }
                     }
                 }
                 .padding(.horizontal, Spacing.base)
                 Spacer()
             }
         }
-        .onAppear {
-            rendered = ShareCardView.renderImage(achievement: achievement)
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.62).delay(0.1)) {
-                cardScale = 1.0
-                cardOffset = 0
-                cardRotation = -2
-            }
-            withAnimation(.easeOut(duration: 0.35).delay(0.55)) {
-                showActions = true
-            }
+        .animation(.easeInOut(duration: 0.3), value: index)
+        .onAppear { presentCurrentCard() }
+    }
+
+    /// Render the current card and play its spring-in + actions fade.
+    private func presentCurrentCard() {
+        rendered = ShareCardView.renderImage(achievement: achievement)
+        withAnimation(.spring(response: 0.55, dampingFraction: 0.62).delay(0.1)) {
+            cardScale = 1.0
+            cardOffset = 0
+            cardRotation = -2
         }
+        withAnimation(.easeOut(duration: 0.35).delay(0.55)) {
+            showActions = true
+        }
+    }
+
+    /// Advance to the next queued card: reset the entrance state, then present it.
+    private func advance() {
+        showActions = false
+        cardScale = 0.3
+        cardOffset = 320
+        cardRotation = -14
+        index += 1
+        presentCurrentCard()
     }
 
     private var actions: some View {

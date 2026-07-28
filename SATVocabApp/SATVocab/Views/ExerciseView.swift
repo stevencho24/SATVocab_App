@@ -214,6 +214,19 @@ struct ExerciseView: View {
         }
     }
 
+    /// The celebration stack: the lesson card, followed by a streak-milestone card
+    /// when this completion lands on a 7-day multiple (Steven A2 — back-to-back with
+    /// a "Next" control between them).
+    private var celebrationQueue: [Achievement] {
+        var queue: [Achievement] = [
+            .lessonComplete(group: group, dayNumber: lessonIndex + 1, streakCount: progress.streakCount)
+        ]
+        if progress.currentStreak > 0, progress.currentStreak % 7 == 0 {
+            queue.append(.streakMilestone(days: progress.currentStreak))
+        }
+        return queue
+    }
+
     private var completionView: some View {
         VStack(spacing: Spacing.l) {
             Spacer()
@@ -251,13 +264,7 @@ struct ExerciseView: View {
         .scaleEffect(completionHopScale)
         .offset(y: completionHopOffset)
         .fullScreenCover(isPresented: $showShareSheet) {
-            AchievementCelebrationView(
-                achievement: .lessonComplete(
-                    group: group,
-                    dayNumber: lessonIndex + 1,
-                    streakCount: progress.streakCount
-                )
-            )
+            AchievementCelebrationView(achievements: celebrationQueue)
         }
         .onAppear {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.7)) {
