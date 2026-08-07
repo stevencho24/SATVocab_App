@@ -131,6 +131,9 @@ struct AchievementCelebrationView: View {
             if let rendered {
                 ShareLink(
                     item: ShareCardImage(image: rendered),
+                    // The card image gets cropped in iMessage previews, so a short
+                    // first-person line travels with it and carries the message.
+                    message: Text(achievement.shareText),
                     preview: SharePreview(achievement.headline, image: Image(uiImage: rendered))
                 ) {
                     // Primary CTA: white fill on the colored gradient is the

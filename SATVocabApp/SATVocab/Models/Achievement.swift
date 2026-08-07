@@ -30,6 +30,9 @@ struct Achievement {
     let streakCount: Int
     let themeColor: Color
     let artwork: Artwork
+    /// First-person message sent alongside the card image (iMessage previews
+    /// crop the card, so the text carries the brag on its own).
+    let shareText: String
 
     // MARK: - Factories (one per achievement type — see docs/achievements.md)
 
@@ -39,7 +42,8 @@ struct Achievement {
             subtitle: "Week \(group.id + 1) · \(group.name)",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme"),
+            shareText: "I just learned 10 more SAT words! Day \(dayNumber) done."
         )
     }
 
@@ -49,7 +53,8 @@ struct Achievement {
             subtitle: "Day \(dayNumber) · not a single miss",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme"),
+            shareText: "Perfect lesson today, 10 for 10 on my SAT words!"
         )
     }
 
@@ -59,7 +64,10 @@ struct Achievement {
             subtitle: group.isReviewWeek ? "\(group.name): reviewed & proved" : "\(group.name): complete",
             streakCount: streakCount,
             themeColor: group.themeColor,
-            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme")
+            artwork: group.isReviewWeek ? .emblem(systemName: "book.fill") : .photo(assetName: "Week\(group.id + 1)Theme"),
+            shareText: group.isReviewWeek
+                ? "Review week done, I proved I still know my SAT words!"
+                : "Week \(group.id + 1) done, 50 more SAT words learned!"
         )
     }
 
@@ -70,7 +78,8 @@ struct Achievement {
             subtitle: "Showed up every single day",
             streakCount: 0,
             themeColor: WeekTheme.amber.base,
-            artwork: .emblem(systemName: "flame.fill")
+            artwork: .emblem(systemName: "flame.fill"),
+            shareText: "\(days) days of SAT vocab in a row!"
         )
     }
 
@@ -81,7 +90,8 @@ struct Achievement {
             subtitle: "7 straight days: treat earned",
             streakCount: streakCount,
             themeColor: AppColor.prize,
-            artwork: .emblem(systemName: "gift.fill")
+            artwork: .emblem(systemName: "gift.fill"),
+            shareText: "7 days straight of SAT vocab. I earned myself a treat!"
         )
     }
 
@@ -91,7 +101,8 @@ struct Achievement {
             subtitle: "SAT vocabulary mastered",
             streakCount: streakCount,
             themeColor: Palette.purple500,
-            artwork: .emblem(systemName: "text.book.closed.fill")
+            artwork: .emblem(systemName: "text.book.closed.fill"),
+            shareText: "I've mastered \(words) SAT words!"
         )
     }
 
@@ -101,7 +112,8 @@ struct Achievement {
             subtitle: "25 weeks · the whole curriculum",
             streakCount: streakCount,
             themeColor: WeekTheme.blue.deep,
-            artwork: .emblem(systemName: "graduationcap.fill")
+            artwork: .emblem(systemName: "graduationcap.fill"),
+            shareText: "I finished all 1,000 SAT words. 25 weeks, done!"
         )
     }
 
@@ -114,7 +126,8 @@ struct Achievement {
             subtitle: month.formatted(.dateTime.month(.wide)) + " on the grind",
             streakCount: streakCount,
             themeColor: WeekTheme.teal.base,
-            artwork: .calendar(completedDays: completedDays, month: month)
+            artwork: .calendar(completedDays: completedDays, month: month),
+            shareText: "\(dayCount) days of SAT vocab in \(month.formatted(.dateTime.month(.wide)))!"
         )
     }
 }
