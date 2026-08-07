@@ -13,10 +13,21 @@ import Foundation
 
 struct ReminderWindow: Codable, Identifiable, Equatable {
     let id: Int
-    var label: String
     var enabled: Bool
     var hour: Int
     var minute: Int
+
+    /// Derived from the chosen hour so the name follows the time. A stored
+    /// label kept saying "Afternoon" after the user picked a morning time
+    /// (Steven's NY-test feedback).
+    var label: String {
+        switch hour {
+        case 5..<12: return "Morning"
+        case 12..<17: return "Afternoon"
+        case 17..<21: return "Evening"
+        default: return "Night"
+        }
+    }
 
     var minutesSinceMidnight: Int { hour * 60 + minute }
 
@@ -49,9 +60,9 @@ final class ReminderPreferences: ObservableObject {
     /// Peak free-time hours (4pm / 8pm / 10pm local) — per Steven's PR#1 feedback.
     /// Frequency/content/timing are flagged for an A/B test; these are the v1 defaults.
     static let defaultWindows: [ReminderWindow] = [
-        ReminderWindow(id: 0, label: "Afternoon", enabled: true, hour: 16, minute: 0),
-        ReminderWindow(id: 1, label: "Evening", enabled: true, hour: 20, minute: 0),
-        ReminderWindow(id: 2, label: "Night", enabled: true, hour: 22, minute: 0),
+        ReminderWindow(id: 0, enabled: true, hour: 16, minute: 0),
+        ReminderWindow(id: 1, enabled: true, hour: 20, minute: 0),
+        ReminderWindow(id: 2, enabled: true, hour: 22, minute: 0),
     ]
 
     init() {

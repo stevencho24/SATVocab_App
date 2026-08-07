@@ -81,6 +81,9 @@ struct ContentView: View {
         .onChange(of: scenePhase) { _, newPhase in
             if newPhase == .active { refreshReminders() }
         }
+        // Reschedule the moment a window is toggled or its time edited, so the
+        // pending notifications never lag behind what the editor shows.
+        .onChange(of: reminderPreferences.windows) { _, _ in refreshReminders() }
     }
 
     private func refreshReminders() {
