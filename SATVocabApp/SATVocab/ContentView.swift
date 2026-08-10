@@ -44,11 +44,13 @@ struct ContentView: View {
                     Label("Home", systemImage: selection == 0 ? "house.fill" : "house")
                 }
                 .tag(0)
-            PrizesTabView()
-                .tabItem {
-                    Label("Prizes", systemImage: selection == 1 ? "gift.fill" : "gift")
-                }
-                .tag(1)
+            if FeatureFlags.prizesEnabled {
+                PrizesTabView()
+                    .tabItem {
+                        Label("Prizes", systemImage: selection == 1 ? "gift.fill" : "gift")
+                    }
+                    .tag(1)
+            }
             ReviewTabView()
                 .tabItem {
                     Label("Review", systemImage: selection == 2 ? "book.fill" : "book")

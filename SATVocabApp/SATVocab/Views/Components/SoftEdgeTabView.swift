@@ -22,7 +22,7 @@ struct SoftEdgeTabView: View {
                 Text(currentTopic)
                     .font(AppFont.headline())
                     .foregroundStyle(AppColor.textPrimary)
-                if daysToPrize > 0 {
+                if FeatureFlags.prizesEnabled, daysToPrize > 0 {
                     // Quiet green accent — plain text, no chip.
                     HStack(spacing: Spacing.xs) {
                         Image(systemName: "gift.fill")
@@ -35,13 +35,15 @@ struct SoftEdgeTabView: View {
             }
             .frame(maxWidth: .infinity, alignment: .leading)
 
-            Button(action: onPrizeTap) {
-                HStack(spacing: Spacing.xs) {
-                    Image(systemName: "gift.fill")
-                    Text("Prize")
+            if FeatureFlags.prizesEnabled {
+                Button(action: onPrizeTap) {
+                    HStack(spacing: Spacing.xs) {
+                        Image(systemName: "gift.fill")
+                        Text("Prize")
+                    }
                 }
+                .buttonStyle(PillButtonStyle())
             }
-            .buttonStyle(PillButtonStyle())
         }
         .padding(Spacing.base)
         // White card, gently lifted off the grey page (green stays as accents).
