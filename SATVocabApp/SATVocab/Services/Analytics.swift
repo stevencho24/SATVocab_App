@@ -49,6 +49,8 @@ enum Analytics {
         config.captureApplicationLifecycleEvents = true   // app opened / backgrounded, for retention
         config.captureScreenViews = false
         config.sessionReplay = false
+        config.rageClickConfig.enabled = false        // no automatic tap capture of any kind
+        config.captureAutocaptureElementText = false
         config.personProfiles = .identifiedOnly
         config.preloadFeatureFlags = studentCode != nil
         // No code yet: send nothing, not even the install/open lifecycle events.
