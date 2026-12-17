@@ -122,10 +122,17 @@ final class AudioPlaybackController: NSObject, ObservableObject {
                 // Player stopped: treat as reached end (we only run while playing). Freeze at duration.
                 // Do not rely on p.currentTime — it can reset to 0 when playback ends.
                 if self.duration > 0 {
-                    self.currentTime = self.duration
-                    if !self.didReachEnd {
-                        Analytics.capture("audio_completed", self.analyticsLesson, ["duration_seconds": Int(self.duration), "rate": self.playbackRate])
+                    // Analytics only counts a real finish: the last tick must have been near the end.
+                    // (The app itself treats any stop as the end; e.g. an audio interruption.)
+                    let lastTime = self.currentTime
+                    if lastTime >= self.duration - 2 {
+                        if !self.didReachEnd {
+                            Analytics.capture("audio_completed", self.analyticsLesson, ["duration_seconds": Int(self.duration), "rate": self.playbackRate])
+                        }
+                    } else {
+                        Analytics.capture("audio_interrupted", self.analyticsLesson, ["at_seconds": Int(lastTime), "duration_seconds": Int(self.duration)])
                     }
+                    self.currentTime = self.duration
                     self.didReachEnd = true
                 }
                 self.isPlaying = false
