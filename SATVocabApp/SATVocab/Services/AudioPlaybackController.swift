@@ -2,8 +2,8 @@
 //  AudioPlaybackController.swift
 //  SAT Vocab App
 //
-//  Plays the lesson WAV for the given day. Discovers by name: vocabulary_lesson_Day{N}_*.wav
-//  (e.g. vocabulary_lesson_Day1_2026-02-18.wav, vocabulary_lesson_Day2_2026-02-19.wav).
+//  Plays the lesson audio for the given day. Discovers by name: vocabulary_lesson_Day{N}_*.mp3
+//  (falls back to .wav if present). Example: vocabulary_lesson_Day1_2026-04-03.mp3
 //
 
 import AVFoundation
@@ -12,6 +12,7 @@ import SwiftUI
 
 final class AudioPlaybackController: NSObject, ObservableObject {
     @Published var isPlaying = false
+    @Published private(set) var playbackRate: Float = 1.0
     @Published var currentTime: TimeInterval = 0
     @Published var duration: TimeInterval = 0
     /// True when playback has reached the end (used to show "To Exercises!" and keep word buttons active).
@@ -31,14 +32,20 @@ final class AudioPlaybackController: NSObject, ObservableObject {
         stopTimer()
     }
 
-    /// Find the first WAV in the bundle whose name matches vocabulary_lesson_Day{N}_*.
+    /// Find lesson audio matching vocabulary_lesson_Day{N}_* (prefer mp3, then wav).
     private func audioResourceURL() -> URL? {
         let prefix = "vocabulary_lesson_Day\(dayNumber)_"
-        guard let urls = Bundle.main.urls(forResourcesWithExtension: "wav", subdirectory: nil) else { return nil }
-        return urls.first { url in
-            let name = url.deletingPathExtension().lastPathComponent
-            return name.hasPrefix(prefix) || name == "vocabulary_lesson_Day\(dayNumber)"
+        let exact = "vocabulary_lesson_Day\(dayNumber)"
+        for ext in ["mp3", "wav"] {
+            guard let urls = Bundle.main.urls(forResourcesWithExtension: ext, subdirectory: nil) else { continue }
+            if let match = urls.first(where: { url in
+                let name = url.deletingPathExtension().lastPathComponent
+                return name.hasPrefix(prefix) || name == exact
+            }) {
+                return match
+            }
         }
+        return nil
     }
 
     private func loadAndPrepare() {
@@ -49,6 +56,8 @@ final class AudioPlaybackController: NSObject, ObservableObject {
         do {
             try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
             player = try AVAudioPlayer(contentsOf: url)
+            player?.enableRate = true
+            player?.rate = playbackRate
             player?.prepareToPlay()
             duration = player?.duration ?? 0
         } catch {
@@ -87,6 +96,11 @@ final class AudioPlaybackController: NSObject, ObservableObject {
 
     func skipForward() {
         seek(to: currentTime + 15)
+    }
+    
+    func setPlaybackRate(_ rate: Float) {
+        playbackRate = rate
+        player?.rate = rate
     }
 
     private func startTimer() {

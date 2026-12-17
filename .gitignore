@@ -1,5 +1,6 @@
 # Lesson audio — keep locally; too large for GitHub (install separately or use LFS later)
 *.wav
+vocabulary_lesson_*.mp3
 old_audio_lessons/
 
 # Xcode / build artifacts

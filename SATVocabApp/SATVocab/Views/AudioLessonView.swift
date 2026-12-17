@@ -41,6 +41,7 @@ struct AudioLessonView: View {
     @State private var hasCompletedPlaybackOnce = false
     @State private var showExerciseView = false
     @State private var showLeaveExerciseWarning = false
+    @State private var showSpeedOptions = false
 
     init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onComplete: @escaping () -> Void = {}, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
         self.lessonIndex = lessonIndex
@@ -125,6 +126,78 @@ struct AudioLessonView: View {
                                 .font(AppFont.caption().monospacedDigit())
                                 .foregroundStyle(AppColor.textSecondary)
                             Spacer()
+                            
+                           
+                            Button {
+                                print("SPEED BUTTON TAPPED")
+
+                                showSpeedOptions = true
+                            } label: {
+                                HStack(spacing: 6) {
+                                    Image(systemName: "speedometer")
+                                        .font(.system(size: 12, weight: .semibold))
+
+                                    Text("\(audio.playbackRate.formatted())×")
+                                        .font(.system(size: 14, weight: .bold))
+
+                                    Image(systemName: "chevron.down")
+                                        .font(.system(size: 9, weight: .bold))
+                                }
+                                .foregroundStyle(group.theme.base)
+                                .frame(width: 80, height: 25)
+                                .background(
+                                    Capsule()
+                                        .fill(group.theme.base.opacity(0.08))
+                                )
+                                .overlay(
+                                    Capsule()
+                                        .strokeBorder(group.theme.base.opacity(0.3), lineWidth: 1)
+                                )
+                                .contentShape(Capsule())
+                            }
+                            .buttonStyle(.plain)
+                            .animation(nil, value: audio.playbackRate)
+                            
+                           
+//
+//                            Menu {
+//                                ForEach([Float(0.75), 1, 1.25, 1.5, 1.75, 2], id: \.self) { rate in
+//                                    Button {
+//                                        audio.setPlaybackRate(rate)
+//                                    } label: {
+//                                        if audio.playbackRate == rate {
+//                                            Label("\(rate.formatted())×", systemImage: "checkmark")
+//                                        } else {
+//                                            Text("\(rate.formatted())×")
+//                                        }
+//                                    }
+//                                }
+//                            } label: {
+//                                HStack(spacing: 6) {
+//                                    Image(systemName: "speedometer")
+//                                        .font(.system(size: 14, weight: .semibold))
+//
+//                                    Text("\(audio.playbackRate.formatted())×")
+//                                        .font(.system(size: 15, weight: .bold))
+//
+//                                    Image(systemName: "chevron.down")
+//                                        .font(.system(size: 10, weight: .bold))
+//                                }
+//                                .foregroundStyle(group.theme.base)
+//                                .padding(.horizontal, 12)
+//                                .padding(.vertical, 4)
+//                                .background(
+//                                    Capsule()
+//                                        .fill(group.theme.base.opacity(0.05))
+//                                )
+//                                .overlay(
+//                                    Capsule()
+//                                        .strokeBorder(group.theme.base.opacity(0.3), lineWidth: 1)
+//                                )
+//                            }////////
+                            
+                            Spacer()
+                            
                             Text(formatTime(audio.duration))
                                 .font(AppFont.caption().monospacedDigit())
                                 .foregroundStyle(AppColor.textSecondary)
@@ -200,6 +273,39 @@ struct AudioLessonView: View {
         } message: {
             Text("You have incomplete exercises for this lesson. Leaving will reset your progress.")
         }
+        
+        .sheet(isPresented: $showSpeedOptions) {
+            VStack(spacing: 12) {
+                Text("Playback Speed")
+                    .font(.headline)
+                    .padding(.bottom, 8)
+
+                ForEach([Float(0.75), 1, 1.25, 1.5, 1.75, 2], id: \.self) { rate in
+                    Button {
+                        audio.setPlaybackRate(rate)
+                        showSpeedOptions = false
+                    } label: {
+                        HStack {
+                            Text("\(rate.formatted())×")
+                            Spacer()
+
+                            if audio.playbackRate == rate {
+                                Image(systemName: "checkmark")
+                            }
+                        }
+                        .font(.system(size: 17))
+                        .foregroundStyle(group.theme.base)
+                        .frame(height: 38)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(24)
+            .presentationDetents([.height(400)])
+            .presentationDragIndicator(.visible)
+        }
+        
         .onAppear {
             progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .audio)
             if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
