@@ -205,6 +205,12 @@ struct ExerciseView: View {
             completionHopScale = 0.88
             completionHopOffset = 24
             isComplete = true
+            Analytics.capture("exercise_completed",
+                              Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex),
+                              ["total_questions": totalQuestions,
+                               // Each wrong answer re-queues the question, so extra queue items = wrong answers.
+                               "wrong_answers": max(0, queue.count - totalQuestions),
+                               "is_current_lesson": lessonIndex == progress.nextLessonIndex])
             if lessonIndex == progress.nextLessonIndex {
                 progress.clearInProgressExercise()
                 onLessonComplete()

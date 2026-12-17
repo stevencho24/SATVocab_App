@@ -36,6 +36,8 @@ struct ContentView: View {
     @StateObject private var reminderPreferences = ReminderPreferences()
     @Environment(\.scenePhase) private var scenePhase
     @State private var selection = 0
+    /// Set once the student enters their code (P01–P19). Gates analytics.
+    @State private var studentCode: String? = Analytics.studentCode
 
     var body: some View {
         TabView(selection: $selection) {
@@ -73,6 +75,14 @@ struct ContentView: View {
         )) {
             OnboardingFlowView(preferences: reminderPreferences)
                 .environmentObject(progress)
+        }
+        // Student code: asked once, right after onboarding (and once for existing
+        // students after they update). Analytics stay off until it's entered.
+        .fullScreenCover(isPresented: Binding(
+            get: { reminderPreferences.onboardingCompleted && studentCode == nil },
+            set: { _ in }
+        )) {
+            StudentCodeView { studentCode = $0 }
         }
         // Keep the rolling notification schedule topped up: once at launch and on
         // every return to the foreground. No-op until onboarding is done (windows

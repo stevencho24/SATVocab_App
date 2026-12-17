@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A7E1D032F60000000AB0003 /* PostHog in Frameworks */ = {isa = PBXBuildFile; productRef = 0A7E1D022F60000000AB0002 /* PostHog */; };
 		062FA3352FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 062FA2D02FA4CB37002B49EA /* vocabulary_lesson_Day2_2026-04-03.mp3 */; };
 		062FA3362FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 062FA30A2FA4CB37002B49EA /* vocabulary_lesson_Day94_2026-04-28.mp3 */; };
 		062FA3372FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 062FA3132FA4CB37002B49EA /* vocabulary_lesson_Day114_2026-04-28.mp3 */; };
@@ -274,6 +275,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0A7E1D032F60000000AB0003 /* PostHog in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -437,6 +439,7 @@
 			);
 			name = SATVocabApp;
 			packageProductDependencies = (
+				0A7E1D022F60000000AB0002 /* PostHog */,
 			);
 			productName = SATVocabApp;
 			productReference = 06461A082F4636510008278F /* SATVocabApp.app */;
@@ -520,6 +523,9 @@
 			);
 			mainGroup = 064619FF2F4636510008278F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0A7E1D012F60000000AB0001 /* XCRemoteSwiftPackageReference "posthog-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 06461A092F4636510008278F /* Products */;
 			projectDirPath = "";
@@ -1015,6 +1021,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+		0A7E1D012F60000000AB0001 /* XCRemoteSwiftPackageReference "posthog-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/PostHog/posthog-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.98.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A7E1D022F60000000AB0002 /* PostHog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A7E1D012F60000000AB0001 /* XCRemoteSwiftPackageReference "posthog-ios" */;
+			productName = PostHog;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 06461A002F4636510008278F /* Project object */;
 }
