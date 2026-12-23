@@ -17,6 +17,10 @@ final class AudioPlaybackController: NSObject, ObservableObject {
     @Published var duration: TimeInterval = 0
     /// True when playback has reached the end (used to show "To Exercises!" and keep word buttons active).
     @Published var didReachEnd = false
+    /// Analytics context for this lesson; set by the view. Nil disables events.
+    var analyticsLesson: Analytics.LessonContext?
+    private var hasSentStart = false
+    private var sentQuartiles = Set<Int>()
 
     private var player: AVAudioPlayer?
     private var timer: Timer?
@@ -71,6 +75,10 @@ final class AudioPlaybackController: NSObject, ObservableObject {
         }
         player?.play()
         isPlaying = true
+        if !hasSentStart {
+            hasSentStart = true
+            Analytics.capture("audio_started", analyticsLesson, ["resume_at_seconds": Int(currentTime), "rate": playbackRate])
+        }
         startTimer()
     }
 
@@ -99,6 +107,9 @@ final class AudioPlaybackController: NSObject, ObservableObject {
     }
     
     func setPlaybackRate(_ rate: Float) {
+        if rate != playbackRate {
+            Analytics.capture("audio_speed_changed", analyticsLesson, ["from": playbackRate, "to": rate])
+        }
         playbackRate = rate
         player?.rate = rate
     }
@@ -111,6 +122,16 @@ final class AudioPlaybackController: NSObject, ObservableObject {
                 // Player stopped: treat as reached end (we only run while playing). Freeze at duration.
                 // Do not rely on p.currentTime — it can reset to 0 when playback ends.
                 if self.duration > 0 {
+                    // Analytics only counts a real finish: the last tick must have been near the end.
+                    // (The app itself treats any stop as the end; e.g. an audio interruption.)
+                    let lastTime = self.currentTime
+                    if lastTime >= self.duration - 2 {
+                        if !self.didReachEnd {
+                            Analytics.capture("audio_completed", self.analyticsLesson, ["duration_seconds": Int(self.duration), "rate": self.playbackRate])
+                        }
+                    } else {
+                        Analytics.capture("audio_interrupted", self.analyticsLesson, ["at_seconds": Int(lastTime), "duration_seconds": Int(self.duration)])
+                    }
                     self.currentTime = self.duration
                     self.didReachEnd = true
                 }
@@ -119,8 +140,19 @@ final class AudioPlaybackController: NSObject, ObservableObject {
                 return
             }
             self.currentTime = p.currentTime
+            self.reportProgress()
         }
         if let t = timer { RunLoop.main.add(t, forMode: .common) }
+    }
+
+    /// Sends audio_progress once each at 25/50/75% of the lesson.
+    private func reportProgress() {
+        guard duration > 0 else { return }
+        let percent = Int(currentTime / duration * 100)
+        for q in [25, 50, 75] where percent >= q && !sentQuartiles.contains(q) {
+            sentQuartiles.insert(q)
+            Analytics.capture("audio_progress", analyticsLesson, ["percent": q])
+        }
     }
 
     private func stopTimer() {
