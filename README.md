@@ -16,7 +16,7 @@ Currently in beta with **80 users and 40 student testing sessions**, with ongoin
 
 | Home | Audio Lesson | Vocabulary Exercises | Achievements |
 |:---:|:---:|:---:|:---:|
-| <img src=".IMG_0535.PNG" width="220"> | <img src="./screenshots/IMG_0536.webp" width="220"> | <img src="./screenshots/IMG_0537.webp" width="220"> | <img src="./screenshots/IMG_0538.webp" width="220"> |
+| <img src="IMG_0535.PNG" width="220"> | <img src="./screenshots/IMG_0536.webp" width="220"> | <img src="./screenshots/IMG_0537.webp" width="220"> | <img src="./screenshots/IMG_0538.webp" width="220"> |
 
 ---
 
