@@ -115,7 +115,29 @@ enum Analytics {
     static func capture(_ event: String, _ lesson: LessonContext? = nil, _ extra: [String: Any] = [:]) {
         guard studentCode != nil else { return }
         var props = lesson?.properties ?? [:]
+        props.merge(localTimeProperties()) { _, new in new }
         props.merge(extra) { _, new in new }
         PostHogSDK.shared.capture(event, properties: props)
+    }
+
+    /// The phone's local hour (0–23) and weekday, so "what time of day do students
+    /// study" doesn't depend on the PostHog project's timezone.
+    static func localTimeProperties(_ date: Date = Date()) -> [String: Any] {
+        let cal = Calendar.current
+        return [
+            "local_hour": cal.component(.hour, from: date),
+            "local_weekday": cal.component(.weekday, from: date),   // 1 = Sunday … 7 = Saturday
+        ]
+    }
+
+    private static var lastAppOpened: Date?
+
+    /// Call when the app comes to the foreground. Sends `app_opened` at most once per
+    /// 30 s, because launch and the first `.active` scene phase both call it.
+    static func appBecameActive() {
+        let now = Date()
+        if let last = lastAppOpened, now.timeIntervalSince(last) < 30 { return }
+        lastAppOpened = now
+        capture("app_opened", nil, ["timezone": TimeZone.current.identifier])
     }
 }

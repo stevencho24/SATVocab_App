@@ -21,6 +21,12 @@ final class AudioPlaybackController: NSObject, ObservableObject {
     var analyticsLesson: Analytics.LessonContext?
     private var hasSentStart = false
     private var sentQuartiles = Set<Int>()
+    // Skipper tracking for this visit to the lesson (resets if the student leaves and comes back).
+    private var firstPlayDate: Date?
+    private var lastTickDate: Date?
+    private var listenedSeconds: TimeInterval = 0   // real time the audio was playing
+    private var skippedSeconds: TimeInterval = 0    // audio jumped over by forward seeks
+    private var forwardSeekCount = 0
 
     private var player: AVAudioPlayer?
     private var timer: Timer?
@@ -75,6 +81,8 @@ final class AudioPlaybackController: NSObject, ObservableObject {
         }
         player?.play()
         isPlaying = true
+        lastTickDate = Date()
+        if firstPlayDate == nil { firstPlayDate = Date() }
         if !hasSentStart {
             hasSentStart = true
             Analytics.capture("audio_started", analyticsLesson, ["resume_at_seconds": Int(currentTime), "rate": playbackRate])
@@ -83,6 +91,7 @@ final class AudioPlaybackController: NSObject, ObservableObject {
     }
 
     func pause() {
+        accumulateListening()
         player?.pause()
         isPlaying = false
         stopTimer()
@@ -94,6 +103,12 @@ final class AudioPlaybackController: NSObject, ObservableObject {
 
     func seek(to time: TimeInterval) {
         let t = max(0, min(time, duration))
+        // Count forward jumps once the student has started listening (the saved-position
+        // restore on open happens before play, so it isn't counted).
+        if hasSentStart, t > currentTime + 1 {
+            skippedSeconds += t - currentTime
+            forwardSeekCount += 1
+        }
         player?.currentTime = t
         currentTime = t
     }
@@ -125,9 +140,10 @@ final class AudioPlaybackController: NSObject, ObservableObject {
                     // Analytics only counts a real finish: the last tick must have been near the end.
                     // (The app itself treats any stop as the end; e.g. an audio interruption.)
                     let lastTime = self.currentTime
+                    self.accumulateListening()
                     if lastTime >= self.duration - 2 {
                         if !self.didReachEnd {
-                            Analytics.capture("audio_completed", self.analyticsLesson, ["duration_seconds": Int(self.duration), "rate": self.playbackRate])
+                            Analytics.capture("audio_completed", self.analyticsLesson, self.completionProperties())
                         }
                     } else {
                         Analytics.capture("audio_interrupted", self.analyticsLesson, ["at_seconds": Int(lastTime), "duration_seconds": Int(self.duration)])
@@ -139,10 +155,32 @@ final class AudioPlaybackController: NSObject, ObservableObject {
                 self.stopTimer()
                 return
             }
+            self.accumulateListening()
             self.currentTime = p.currentTime
             self.reportProgress()
         }
         if let t = timer { RunLoop.main.add(t, forMode: .common) }
+    }
+
+    /// Adds the real time since the last tick to `listenedSeconds` while playing.
+    private func accumulateListening() {
+        guard isPlaying, let last = lastTickDate else { return }
+        let now = Date()
+        listenedSeconds += now.timeIntervalSince(last)
+        lastTickDate = now
+    }
+
+    /// For finding skippers: a full listen at 1x takes about `duration_seconds`.
+    /// `listened_seconds` far below `duration_seconds / rate` means the student skipped.
+    private func completionProperties() -> [String: Any] {
+        [
+            "duration_seconds": Int(duration),
+            "rate": playbackRate,
+            "listened_seconds": Int(listenedSeconds.rounded()),
+            "elapsed_seconds": Int((firstPlayDate.map { Date().timeIntervalSince($0) } ?? 0).rounded()),
+            "skipped_seconds": Int(skippedSeconds.rounded()),
+            "forward_seek_count": forwardSeekCount,
+        ]
     }
 
     /// Sends audio_progress once each at 25/50/75% of the lesson.

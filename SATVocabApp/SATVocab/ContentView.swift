@@ -87,9 +87,9 @@ struct ContentView: View {
         // Keep the rolling notification schedule topped up: once at launch and on
         // every return to the foreground. No-op until onboarding is done (windows
         // aren't set and permission isn't asked before then).
-        .task { refreshReminders() }
+        .task { refreshReminders(); Analytics.appBecameActive() }
         .onChange(of: scenePhase) { _, newPhase in
-            if newPhase == .active { refreshReminders() }
+            if newPhase == .active { refreshReminders(); Analytics.appBecameActive() }
         }
         // Reschedule the moment a window is toggled or its time edited, so the
         // pending notifications never lag behind what the editor shows.
