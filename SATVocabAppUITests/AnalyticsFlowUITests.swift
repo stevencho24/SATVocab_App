@@ -47,5 +47,11 @@ final class AnalyticsFlowUITests: XCTestCase {
 
         // Give the SDK time to flush (debug builds send each event right away).
         sleep(5)
+
+        // Relaunch: a device that already has a code sends `app_opened` on launch.
+        app.terminate()
+        app.launch()
+        XCTAssertFalse(app.textFields["studentCodeField"].waitForExistence(timeout: 3))
+        sleep(5)
     }
 }
