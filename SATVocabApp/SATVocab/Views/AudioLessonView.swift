@@ -308,6 +308,11 @@ struct AudioLessonView: View {
         
         .onAppear {
             progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .audio)
+            audio.analyticsLesson = analyticsLesson
+            Analytics.capture("lesson_opened", analyticsLesson, [
+                "audio_already_completed": progress.hasCompletedAudio(lessonIndex: lessonIndex),
+                "is_current_lesson": lessonIndex == progress.nextLessonIndex,
+            ])
             if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
                 hasCompletedPlaybackOnce = true
             }
@@ -360,6 +365,10 @@ struct AudioLessonView: View {
                 }
             }
         }
+    }
+
+    private var analyticsLesson: Analytics.LessonContext {
+        Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex)
     }
 
     private var titleText: String {

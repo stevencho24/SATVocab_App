@@ -25,6 +25,8 @@ struct ExerciseView: View {
     @State private var correctCount: Int = 0
     @State private var isComplete: Bool = false
     @State private var hasRestoredFromPersistence = false
+    /// When the exercises screen opened this visit, for `exercise_completed` timing.
+    @State private var openedAt = Date()
     @State private var completionHopScale: CGFloat = 0.88
     @State private var completionHopOffset: CGFloat = 24
     @State private var completionFanfarePlayer: AVAudioPlayer?
@@ -60,6 +62,7 @@ struct ExerciseView: View {
         .toolbar(.hidden, for: .tabBar)
         .onAppear {
             progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .exercise)
+            openedAt = Date()
             guard !hasRestoredFromPersistence, lessonIndex == progress.nextLessonIndex,
                   let state = progress.loadInProgressExercise(lessonIndex: lessonIndex) else { return }
             queue = state.queue
@@ -205,6 +208,17 @@ struct ExerciseView: View {
             completionHopScale = 0.88
             completionHopOffset = 24
             isComplete = true
+            Analytics.capture("exercise_completed",
+                              Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex),
+                              ["total_questions": totalQuestions,
+                               // Each wrong answer re-queues the question, so extra queue items = wrong answers.
+                               "wrong_answers": max(0, queue.count - totalQuestions),
+                               "is_current_lesson": lessonIndex == progress.nextLessonIndex,
+                               // Time on the exercises screen this visit. If the student left
+                               // mid-quiz and came back, `resumed` is true and this covers
+                               // only the last sitting.
+                               "duration_seconds": Int(Date().timeIntervalSince(openedAt).rounded()),
+                               "resumed": hasRestoredFromPersistence])
             if lessonIndex == progress.nextLessonIndex {
                 progress.clearInProgressExercise()
                 onLessonComplete()
