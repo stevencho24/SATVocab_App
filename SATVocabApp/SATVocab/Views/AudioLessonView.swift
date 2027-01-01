@@ -37,7 +37,11 @@ struct AudioLessonView: View {
     private var dayNumber: Int { group.id * 7 + dayInWeek }
 
     @StateObject private var audio: AudioPlaybackController
-    private let wordsWithTimestamps: [WordWithTimestamp]
+    @State private var wordsWithTimestamps: [WordWithTimestamp]
+    /// Story mode (weeks 18–19). `showsFormatPicker` stays false for every other lesson.
+    @State private var format: StoryFormat = .short
+    @State private var showsFormatPicker = false
+    @State private var showStoryIntro = false
     @State private var hasCompletedPlaybackOnce = false
     @State private var showExerciseView = false
     @State private var showLeaveExerciseWarning = false
@@ -52,7 +56,7 @@ struct AudioLessonView: View {
         self.onLessonComplete = onLessonComplete
         let dayNum = group.id * 7 + dayInWeek
         _audio = StateObject(wrappedValue: AudioPlaybackController(dayNumber: dayNum))
-        wordsWithTimestamps = VocabAndTimestampsLoader.wordsWithTimestamps(groupIndex: group.id, dayInWeek: dayInWeek)
+        _wordsWithTimestamps = State(initialValue: VocabAndTimestampsLoader.wordsWithTimestamps(groupIndex: group.id, dayInWeek: dayInWeek))
     }
 
     private let horizontalPadding: CGFloat = Spacing.base
@@ -94,6 +98,10 @@ struct AudioLessonView: View {
                             .foregroundStyle(AppColor.textPrimary)
                             .multilineTextAlignment(.leading)
                             .fixedSize(horizontal: false, vertical: true)
+
+                        if showsFormatPicker {
+                            StoryFormatPicker(selection: format, theme: group.theme, onSelect: switchFormat)
+                        }
 
                         // Word buttons above "SAT Vocab" (theme-colored highlight); all active after first completion
                         wordButtonsGrid(currentTime: audio.currentTime, hasCompletedOnce: hasCompletedPlaybackOnce)
@@ -306,8 +314,24 @@ struct AudioLessonView: View {
             .presentationDragIndicator(.visible)
         }
         
+        .sheet(isPresented: $showStoryIntro) {
+            StoryModeIntroSheet(theme: group.theme) { choice in
+                showStoryIntro = false
+                StoryFormat.savedChoice = choice
+                apply(choice)
+                Analytics.capture("lesson_format_chosen", analyticsLesson, ["source": "intro"])
+            }
+        }
+        // Flags download after launch, so a student who opens the lesson right away
+        // still gets the picker. Never interrupts a lesson that's already playing.
+        .onReceive(NotificationCenter.default.publisher(for: Analytics.flagsDidLoad).receive(on: RunLoop.main)) { _ in
+            guard !showsFormatPicker, !audio.isPlaying else { return }
+            savePosition()
+            setUpStoryMode()
+        }
         .onAppear {
             progress.setCurrentLessonContext(lessonIndex: lessonIndex, screen: .audio)
+            setUpStoryMode()
             audio.analyticsLesson = analyticsLesson
             Analytics.capture("lesson_opened", analyticsLesson, [
                 "audio_already_completed": progress.hasCompletedAudio(lessonIndex: lessonIndex),
@@ -316,19 +340,13 @@ struct AudioLessonView: View {
             if progress.hasCompletedAudio(lessonIndex: lessonIndex) {
                 hasCompletedPlaybackOnce = true
             }
-            if !hasCompletedPlaybackOnce, let saved = progress.loadLastAudioTimestamp(lessonIndex: lessonIndex) {
-                audio.seek(to: saved)
-                audio.pause()
-            }
+            restorePosition()
             updateNowPlayingInfo()
         }
         .onDisappear {
             progress.clearCurrentLessonContext()
             audio.pause()
-            if !hasCompletedPlaybackOnce {
-                let lastWordTime = lastWordBoundaryPassed(audio.currentTime)
-                progress.saveLastAudioTimestamp(lessonIndex: lessonIndex, time: lastWordTime)
-            }
+            savePosition()
         }
         .onChange(of: audio.didReachEnd) { _, reached in
             if reached {
@@ -338,12 +356,58 @@ struct AudioLessonView: View {
         }
         .background {
             NavigationLink(
-                destination: ExerciseView(lessonIndex: lessonIndex, group: group, dayInWeek: dayInWeek, onBackToHome: onBackToHome, onLessonComplete: onLessonComplete),
+                destination: ExerciseView(lessonIndex: lessonIndex, group: group, dayInWeek: dayInWeek, storyFormat: format, onBackToHome: onBackToHome, onLessonComplete: onLessonComplete),
                 isActive: $showExerciseView
             ) {
                 EmptyView()
             }
         }
+    }
+
+    // MARK: - Story mode
+
+    /// Shows the picker when this lesson has both formats, and the intro card the first time.
+    private func setUpStoryMode() {
+        guard !showsFormatPicker, StoryFormat.isPickerAvailable(day: dayNumber) else { return }
+        showsFormatPicker = true
+        if let choice = StoryFormat.savedChoice {
+            apply(choice)
+        } else {
+            showStoryIntro = true
+        }
+    }
+
+    private func switchFormat(to newFormat: StoryFormat) {
+        guard newFormat != format else { return }
+        let old = format
+        let position = Int(audio.currentTime)
+        audio.pause()
+        savePosition()
+        StoryFormat.savedChoice = newFormat
+        apply(newFormat)
+        Analytics.capture("format_switched", analyticsLesson,
+                          ["from": old.rawValue, "to": newFormat.rawValue, "at_seconds": position])
+    }
+
+    private func apply(_ newFormat: StoryFormat) {
+        guard newFormat != format else { return }
+        format = newFormat
+        wordsWithTimestamps = VocabAndTimestampsLoader.wordsWithTimestamps(groupIndex: group.id, dayInWeek: dayInWeek, format: newFormat)
+        audio.load(format: newFormat)
+        audio.analyticsLesson = analyticsLesson
+        restorePosition()
+    }
+
+    private func savePosition() {
+        guard !hasCompletedPlaybackOnce else { return }
+        progress.saveLastAudioTimestamp(lessonIndex: lessonIndex, format: format, time: lastWordBoundaryPassed(audio.currentTime))
+    }
+
+    private func restorePosition() {
+        guard !hasCompletedPlaybackOnce,
+              let saved = progress.loadLastAudioTimestamp(lessonIndex: lessonIndex, format: format) else { return }
+        audio.seek(to: saved)
+        audio.pause()
     }
 
     /// Current word index: last word whose timestamp <= currentTime. -1 if none.
@@ -368,7 +432,7 @@ struct AudioLessonView: View {
     }
 
     private var analyticsLesson: Analytics.LessonContext {
-        Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex)
+        Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex, format: format.rawValue)
     }
 
     private var titleText: String {

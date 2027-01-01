@@ -154,6 +154,8 @@ struct HomepageView: View {
                     lessonIndex: dest.id,
                     group: group,
                     dayInWeek: dayInWeek,
+                    // Resuming straight into the quiz skips the lesson screen; use the saved choice.
+                    storyFormat: StoryFormat.isPickerAvailable(day: dest.id + 1) ? (StoryFormat.savedChoice ?? .short) : .short,
                     onBackToHome: { selectedLesson = nil },
                     onLessonComplete: { completeLessonAndReschedule() }
                 )
