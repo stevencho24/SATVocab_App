@@ -4,6 +4,7 @@
 //
 //  Plays the lesson audio for the given day. Discovers by name: vocabulary_lesson_Day{N}_*.mp3
 //  (falls back to .wav if present). Example: vocabulary_lesson_Day1_2026-04-03.mp3
+//  Long stories (weeks 18–19) play LongStories/long_story_Day{N}.mp3 instead; see StoryFormat.
 //
 
 import AVFoundation
@@ -31,6 +32,7 @@ final class AudioPlaybackController: NSObject, ObservableObject {
     private var player: AVAudioPlayer?
     private var timer: Timer?
     private let dayNumber: Int
+    private(set) var format: StoryFormat = .short
 
     init(dayNumber: Int) {
         self.dayNumber = dayNumber
@@ -44,6 +46,7 @@ final class AudioPlaybackController: NSObject, ObservableObject {
 
     /// Find lesson audio matching vocabulary_lesson_Day{N}_* (prefer mp3, then wav).
     private func audioResourceURL() -> URL? {
+        if format == .long { return StoryFormat.longAudioURL(day: dayNumber) }
         let prefix = "vocabulary_lesson_Day\(dayNumber)_"
         let exact = "vocabulary_lesson_Day\(dayNumber)"
         for ext in ["mp3", "wav"] {
@@ -56,6 +59,25 @@ final class AudioPlaybackController: NSObject, ObservableObject {
             }
         }
         return nil
+    }
+
+    /// Switches to this lesson's other audio and starts from 0. Everything tracked per
+    /// listen (progress marks, skip counts) resets, so each format reports its own.
+    func load(format newFormat: StoryFormat) {
+        guard newFormat != format else { return }
+        pause()
+        format = newFormat
+        player = nil
+        currentTime = 0
+        didReachEnd = false
+        hasSentStart = false
+        sentQuartiles = []
+        firstPlayDate = nil
+        lastTickDate = nil
+        listenedSeconds = 0
+        skippedSeconds = 0
+        forwardSeekCount = 0
+        loadAndPrepare()
     }
 
     private func loadAndPrepare() {

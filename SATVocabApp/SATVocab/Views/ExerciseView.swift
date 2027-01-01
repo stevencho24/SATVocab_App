@@ -13,6 +13,8 @@ struct ExerciseView: View {
     let lessonIndex: Int
     let group: LessonGroup
     let dayInWeek: Int
+    /// The story format the student just listened to, so quiz scores can be compared by format.
+    var storyFormat: StoryFormat = .short
     var onBackToHome: () -> Void = {}
     /// Called once when the user reaches the completion screen (lesson marked complete).
     var onLessonComplete: () -> Void = {}
@@ -32,7 +34,8 @@ struct ExerciseView: View {
     @State private var completionFanfarePlayer: AVAudioPlayer?
     @State private var showShareSheet = false
 
-    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
+    init(lessonIndex: Int, group: LessonGroup, dayInWeek: Int, storyFormat: StoryFormat = .short, onBackToHome: @escaping () -> Void = {}, onLessonComplete: @escaping () -> Void = {}) {
+        self.storyFormat = storyFormat
         self.lessonIndex = lessonIndex
         self.group = group
         self.dayInWeek = dayInWeek
@@ -209,7 +212,7 @@ struct ExerciseView: View {
             completionHopOffset = 24
             isComplete = true
             Analytics.capture("exercise_completed",
-                              Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex),
+                              Analytics.LessonContext(week: group.id + 1, day: dayInWeek, lessonIndex: lessonIndex, format: storyFormat.rawValue),
                               ["total_questions": totalQuestions,
                                // Each wrong answer re-queues the question, so extra queue items = wrong answers.
                                "wrong_answers": max(0, queue.count - totalQuestions),

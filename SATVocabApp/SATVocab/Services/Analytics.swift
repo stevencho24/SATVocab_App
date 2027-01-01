@@ -93,14 +93,17 @@ enum Analytics {
         case storyModePicker = "story-mode-picker"
     }
 
+    /// Posted when flags finish downloading, so open screens can re-check `isEnabled`.
+    static let flagsDidLoad = PostHogSDK.didReceiveFeatureFlags
+
     static func isEnabled(_ flag: Flag) -> Bool {
         PostHogSDK.shared.isFeatureEnabled(flag.rawValue)
     }
 
     // MARK: Events
 
-    /// Lesson context attached to every lesson event. `format` is "short" until the
-    /// long-story option ships.
+    /// Lesson context attached to every lesson event. `format` is the story format on
+    /// screen ("short" or "long"; always "short" for lessons without a long story).
     struct LessonContext {
         let week: Int        // 1-based
         let day: Int         // day in week, 1–5

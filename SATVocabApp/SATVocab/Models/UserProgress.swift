@@ -300,17 +300,23 @@ final class UserProgress: ObservableObject {
     // MARK: - Last audio timestamp (before first full listen only)
 
     /// Save last playback position (word boundary) for a lesson. Call only when hasCompletedPlaybackOnce is false.
-    func saveLastAudioTimestamp(lessonIndex: Int, time: TimeInterval) {
+    /// Each story format keeps its own position, because the two recordings don't line up.
+    func saveLastAudioTimestamp(lessonIndex: Int, format: StoryFormat = .short, time: TimeInterval) {
         var dict = (UserDefaults.standard.dictionary(forKey: kLastAudioTimestamps) as? [String: Double]) ?? [:]
-        dict["\(lessonIndex)"] = time
+        dict[audioPositionKey(lessonIndex, format)] = time
         UserDefaults.standard.set(dict, forKey: kLastAudioTimestamps)
     }
 
     /// Load saved timestamp for lesson. Nil if never saved or already completed first listen.
-    func loadLastAudioTimestamp(lessonIndex: Int) -> TimeInterval? {
+    func loadLastAudioTimestamp(lessonIndex: Int, format: StoryFormat = .short) -> TimeInterval? {
         guard let dict = UserDefaults.standard.dictionary(forKey: kLastAudioTimestamps) as? [String: Double],
-              let t = dict["\(lessonIndex)"] else { return nil }
+              let t = dict[audioPositionKey(lessonIndex, format)] else { return nil }
         return t
+    }
+
+    /// Short keeps the original key, so positions saved by older builds still load.
+    private func audioPositionKey(_ lessonIndex: Int, _ format: StoryFormat) -> String {
+        format == .short ? "\(lessonIndex)" : "\(lessonIndex)-\(format.rawValue)"
     }
 
     /// Clears all progress (circles, streak, audio-completed set, in-progress exercise, last audio timestamps, resume context). Call after user confirms.

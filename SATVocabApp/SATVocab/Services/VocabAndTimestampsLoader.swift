@@ -59,8 +59,9 @@ enum VocabAndTimestampsLoader {
     }
 
     /// Word -> timestamp for the day (from word_timestamps). Returns nil if no key or missing file.
-    static func timestampsByWord(forDayKey key: String) -> [String: TimeInterval]? {
-        guard let url = Bundle.main.url(forResource: "word_timestamps", withExtension: "json"),
+    static func timestampsByWord(forDayKey key: String, format: StoryFormat = .short) -> [String: TimeInterval]? {
+        let file = format == .long ? "word_timestamps_long" : "word_timestamps"
+        guard let url = Bundle.main.url(forResource: file, withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let json = try? JSONSerialization.jsonObject(with: data) as? [String: [String: Double]],
               let dayDict = json[key] else { return nil }
@@ -68,10 +69,10 @@ enum VocabAndTimestampsLoader {
     }
 
     /// Ordered (word, timestamp) for the day. Uses vocab order; timestamp from word_timestamps. Missing timestamp = 0.
-    static func wordsWithTimestamps(groupIndex: Int, dayInWeek: Int) -> [WordWithTimestamp] {
+    static func wordsWithTimestamps(groupIndex: Int, dayInWeek: Int, format: StoryFormat = .short) -> [WordWithTimestamp] {
         guard let key = dayKey(groupIndex: groupIndex, dayInWeek: dayInWeek),
               let words = words(forDayKey: key),
-              let times = timestampsByWord(forDayKey: key) else { return [] }
+              let times = timestampsByWord(forDayKey: key, format: format) else { return [] }
         return words.map { word in
             WordWithTimestamp(
                 id: word,
